@@ -6,4 +6,4 @@ redoslijed: 1
 izvori: [4, 6]
 ---
 
-Glavna aktivnost u Mimicama je kupanje. TZ preporučuje plaže **Juto** i **Kutleša** te posjet u kasno popodne. Pogledajte stranicu [Plaže](/hr/plaze/).
+Glavna aktivnost u Mimicama je kupanje. Naše plaže su **Juto** i **Kutleša**, a najljepše su u kasno popodne. Pogledajte stranicu [Plaže](/hr/plaze/).

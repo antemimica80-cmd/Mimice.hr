@@ -52,8 +52,31 @@ export function routeExists(key: RouteKey, lang: Locale): boolean {
   return localesFor(key).includes(lang);
 }
 
+/**
+ * Stranice spojene u druge (prosinac 2026.: manje stavki u izborniku).
+ * Stari URL ostaje kao kratka stranica za preusmjeravanje, a sve poveznice
+ * (pathFor) vode ravno na odjeljak nove stranice.
+ */
+export const MERGED: Partial<Record<RouteKey, { into: RouteKey; anchor: string }>> = {
+  excursions: { into: 'activities', anchor: 'izleti' },
+  events: { into: 'culture', anchor: 'dogadaji' },
+  map: { into: 'gettingHere', anchor: 'karta' },
+  weather: { into: 'practical', anchor: 'vrijeme' },
+  emergency: { into: 'practical', anchor: 'hitno' },
+  faq: { into: 'practical', anchor: 'pitanja' },
+};
+
+/** Stvarna (nespojena) putanja stranice, bez preusmjeravanja. */
+export function ownPathFor(key: RouteKey, lang: Locale, sub?: string): string {
+  const slug = ROUTES[key].slugs[lang];
+  const parts = [lang, slug, sub].filter(Boolean);
+  return `/${parts.join('/')}/`;
+}
+
 /** Relativna putanja, npr. pathFor('beaches','en','zlatna') → /en/beaches/zlatna/ */
 export function pathFor(key: RouteKey, lang: Locale, sub?: string): string {
+  const m = MERGED[key];
+  if (m && !sub) return `${ownPathFor(m.into, lang)}#${m.anchor}`;
   const slug = ROUTES[key].slugs[lang];
   const parts = [lang, slug, sub].filter(Boolean);
   return `/${parts.join('/')}/`;
@@ -71,7 +94,7 @@ export function alternatesFor(
   for (const l of localesFor(key)) {
     const sub = typeof subByLocale === 'string' ? subByLocale : subByLocale?.[l];
     if (subByLocale && typeof subByLocale !== 'string' && sub === undefined) continue;
-    out[l] = pathFor(key, l, sub);
+    out[l] = MERGED[key] ? ownPathFor(key, l, sub) : pathFor(key, l, sub);
   }
   return out;
 }

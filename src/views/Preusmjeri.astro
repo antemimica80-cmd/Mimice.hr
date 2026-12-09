@@ -1,0 +1,29 @@
+---
+/**
+ * Stara adresa stranice koja je spojena u drugu (vidi MERGED u src/i18n/routes.ts).
+ * Statični hosting nema preusmjeravanja na poslužitelju, pa ovdje šaljemo
+ * preglednik na novu adresu (meta refresh) i tražilicama kažemo canonical + noindex.
+ */
+import { SITE } from '@/site.config';
+import type { Locale } from '@/i18n';
+interface Props {
+  lang: Locale;
+  href: string;
+  title: string;
+}
+const { lang, href, title } = Astro.props;
+const cilj = href;
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <title>{title}</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={new URL(href, SITE.url).href} />
+    <meta http-equiv="refresh" content={`0; url=${cilj}`} />
+  </head>
+  <body>
+    <p><a href={cilj}>{title}</a></p>
+  </body>
+</html>

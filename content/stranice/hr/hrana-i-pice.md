@@ -5,7 +5,7 @@ lead: "Riba s gradela, pašticada, soparnik i čaša domaćeg vina uz pogled na 
 izvori: [5, 19, 20, 42, 43]
 ---
 
-Prema Turističkoj zajednici Omiša u Mimicama i Medićima je **nekoliko restorana i trgovina**. Za veći izbor restorana, kafića i slastičarnica treba otići u Omiš (dvadesetak minuta vožnje) ili Makarsku.
+U Mimicama i Medićima ima **nekoliko restorana i trgovina**. Za veći izbor restorana, kafića i slastičarnica treba otići u Omiš (dvadesetak minuta vožnje) ili Makarsku.
 
 Popis lokala nalazi se u nastavku. Ako znate lokal koji nedostaje ili je zatvoren, [javite nam](/hr/kontakt/).
 

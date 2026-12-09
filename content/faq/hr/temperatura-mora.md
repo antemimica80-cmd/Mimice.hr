@@ -5,4 +5,4 @@ redoslijed: 21
 izvori: []
 ---
 
-Aktualnu temperaturu mora i prognozu valova pogledajte na stranici [Vrijeme i more](/hr/vrijeme-i-more/).
+Aktualnu temperaturu mora i prognozu valova pogledajte na stranici [Vrijeme i more](/hr/prakticne-informacije/#vrijeme).

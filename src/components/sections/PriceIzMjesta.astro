@@ -1,0 +1,68 @@
+---
+/**
+ * "Priče iz mjesta" (content/odlomci/*\/prica-*.md) na stranici Povijest.
+ * Prikazuju se samo priče koje imaju stvaran tekst; priča koja je samo
+ * PROVJERITI oznaka čeka da je netko ispriča.
+ */
+import Body from './Body.astro';
+import Crtez from '@/components/art/Crtez.astro';
+import { useT, type Locale } from '@/i18n';
+import { getLocalized } from '@/lib/content';
+import { inline, plain } from '@/lib/provjeriti';
+
+type Motiv = 'skure' | 'kupe' | 'maslina' | 'smokva' | 'pasara' | 'sunce' | 'kuca' | 'crkva' | 'oleandar';
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const sve = (await getLocalized('odlomci', lang)).filter((o) => o.slug.startsWith('prica-'));
+const price = sve.filter((p) => plain(p.entry.body ?? '').replace(/[\s.]/g, '').length > 40);
+---
+{
+  price.length > 0 && (
+    <section class="price-sekcija" id="price" aria-labelledby="price-h">
+      <h2 id="price-h">{t.home.storiesTitle}</h2>
+      <p class="hand price-napomena">{t.home.storiesNote}</p>
+      <ul role="list" class="price">
+        {price.map((p, i) => (
+          <li style={`--tilt:${[-1.2, 0.8, -0.5][i % 3]}deg`}>
+            {p.data.motiv && <Crtez name={p.data.motiv as Motiv} width={110} class="prica-crtez" />}
+            <h3 set:html={inline(p.data.naslov)} />
+            <Body entry={p.entry} lang={lang} />
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+<style>
+  .price-sekcija {
+    margin-top: var(--space-7, 4rem);
+  }
+  .price-napomena {
+    font-size: 1.45rem;
+    color: var(--text-muted);
+  }
+  .price {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: var(--space-6);
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+    margin-top: var(--space-5);
+  }
+  .price li {
+    background: var(--paper);
+    padding: var(--space-5);
+    border: 1px solid var(--border);
+    rotate: var(--tilt);
+  }
+  .price :global(.prica-crtez) {
+    color: var(--olive);
+    margin-bottom: var(--space-3);
+  }
+  .price h3 {
+    margin-bottom: var(--space-2);
+  }
+</style>

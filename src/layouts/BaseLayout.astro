@@ -8,7 +8,8 @@ import Footer from '@/components/Footer.astro';
 import QuickBar from '@/components/QuickBar.astro';
 import Breadcrumbs, { type Crumb } from '@/components/Breadcrumbs.astro';
 import { useT, LOCALES, DEFAULT_LOCALE, type Locale, type RouteKey } from '@/i18n';
-import { plain } from '@/lib/provjeriti';
+import { plain, showProvjeriti } from '@/lib/provjeriti';
+import ProvjeritiPrekidac from '@/components/ProvjeritiPrekidac.astro';
 
 interface Props {
   lang: Locale;
@@ -123,6 +124,7 @@ const allSchema = [...schema, ...(breadcrumbSchema ? [breadcrumbSchema] : [])];
     </main>
     <Footer lang={lang} />
     <QuickBar lang={lang} current={routeKey} />
+    {showProvjeriti && <ProvjeritiPrekidac />}
   </body>
 </html>
 <style>

@@ -29,7 +29,7 @@ redoslijed: 1
 izvori: [4, 6]
 ---
 
-Juto je jedna od dviju plaža na koje Mimičani i sami idu. Turistička zajednica Grada Omiša navodi Juto i Kutlešu kao najpoznatije plaže Mimica, „podjednako omiljene među domaćima i turistima”.
+Juto je jedna od dviju plaža na koje i mi domaći idemo. Uz Kutlešu je najpoznatija plaža u Mimicama.
 
 Plaža je šljunčana, kao i većina plaža na Omiškoj rivijeri. Nalazi se ispod Jadranske magistrale (D8).
 

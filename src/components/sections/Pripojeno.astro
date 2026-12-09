@@ -1,0 +1,47 @@
+---
+/**
+ * Sekcija koja u stranicu "upija" sadržaj druge (spojene) stranice: naslov sa sidrom,
+ * uvod i tekst iz content/stranice, te dodatne komponente (slot).
+ * Npr. "Izleti" se prikazuju na stranici "Aktivnosti i izleti" pod #izleti.
+ */
+import { useT, MERGED, type Locale, type RouteKey } from '@/i18n';
+import { getPage } from '@/lib/content';
+import { inline } from '@/lib/provjeriti';
+import { relink } from '@/lib/relink';
+
+interface Props {
+  lang: Locale;
+  routeKey: RouteKey;
+  /** Prikaži tekst stranice prije ili poslije dodatnog sadržaja. */
+  tekstNakon?: boolean;
+}
+const { lang, routeKey, tekstNakon = false } = Astro.props;
+const t = useT(lang);
+const page = await getPage(routeKey, lang);
+const id = MERGED[routeKey]?.anchor ?? routeKey;
+const naslov = t.pages[routeKey];
+const raw = (page?.entry as { rendered?: { html?: string } } | undefined)?.rendered?.html ?? '';
+// Naslovi unutar spojenog teksta spuštaju se za jednu razinu (h2 → h3).
+const html = relink(raw, lang)
+  .replace(/<h3(\s|>)/g, '<h4$1').replace(/<\/h3>/g, '</h4>')
+  .replace(/<h2(\s|>)/g, '<h3$1').replace(/<\/h2>/g, '</h3>');
+const imaTekst = html.trim().length > 0;
+---
+<section class="pripojeno" id={id} aria-labelledby={`${id}-h`}>
+  <h2 id={`${id}-h`}>{naslov}</h2>
+  {page?.data.lead && <p class="pripojeno-uvod" set:html={inline(page.data.lead)} />}
+  {!tekstNakon && imaTekst && <div class="prose body" set:html={html} />}
+  <slot />
+  {tekstNakon && imaTekst && <div class="prose body" set:html={html} />}
+</section>
+<style>
+  .pripojeno {
+    margin-top: var(--space-7, 4rem);
+    scroll-margin-top: 6rem;
+  }
+  .pripojeno-uvod {
+    font-size: 1.1rem;
+    color: var(--text-muted, inherit);
+    max-width: 62ch;
+  }
+</style>

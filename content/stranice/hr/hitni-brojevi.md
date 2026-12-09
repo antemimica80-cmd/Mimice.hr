@@ -24,5 +24,3 @@ izvori: [29, 33, 34, 35]
 | 18166 | Vremenska prognoza |
 | 18981 | Opće informacije |
 | 11888 | Informacije o telefonskim brojevima u Hrvatskoj |
-
-Brojeve navodi TZ Omiš.

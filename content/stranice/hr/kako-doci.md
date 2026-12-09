@@ -13,7 +13,7 @@ Iz zračne luke do Mimica možete stići:
 
 - **unajmljenim automobilom** (najpraktičnije ako planirate izlete);
 - **taksijem ili privatnim transferom** (dogovorite unaprijed);
-- **autobusom:** prema TZ Omiš, iz zračne luke autobusom do splitskog autobusnog kolodvora, a zatim autobusom prema Omišu i Makarskoj koji staje u Mimicama.
+- **autobusom:** iz zračne luke autobusom do splitskog autobusnog kolodvora, a zatim autobusom prema Omišu i Makarskoj koji staje u Mimicama.
 
 {{PROVJERITI: postoji li izravna autobusna linija zračna luka – Makarska koja staje u Mimicama; cijena taksija zračna luka – Mimice}}
 
@@ -37,7 +37,7 @@ Autobusi na liniji **Split – Omiš – Makarska** (i dalje prema Dubrovniku) v
 
 {{PROVJERITI: ljetni i zimski vozni red, cijena karte Split – Mimice, gdje se kupuje karta}}
 
-Vozni redovi: autobusni kolodvor Split ([ak-split.hr](https://www.ak-split.hr/), tel. 060 327 777 prema TZ Omiš).
+Vozni redovi: autobusni kolodvor Split ([ak-split.hr](https://www.ak-split.hr/), tel. 060 327 777).
 
 ## Trajektom i brodom
 
@@ -46,11 +46,11 @@ U Mimicama nema trajektne luke. Najbliže su:
 - **Split:** trajekti za Brač (Supetar), Hvar, Šoltu, Vis i dalje te međunarodne linije za Italiju;
 - **Makarska:** trajekt za **Sumartin** na Braču.
 
-Vozni red i cijene: [jadrolinija.hr](https://www.jadrolinija.hr/) (tel. 060 321 321 prema TZ Omiš).
+Vozni red i cijene: [jadrolinija.hr](https://www.jadrolinija.hr/) (tel. 060 321 321).
 
 ## Taksi i transferi
 
-TZ Omiš navodi taksi službe na brojevima **+385 98 19 44 906** i **+385 92 336 1084**. Za dolazak iz zračne luke najbolje je transfer **dogovoriti unaprijed**. Mnogi iznajmljivači to mogu organizirati za vas.
+Taksi službe: **+385 98 19 44 906** i **+385 92 336 1084**. Za dolazak iz zračne luke najbolje je transfer **dogovoriti unaprijed**. Mnogi iznajmljivači to mogu organizirati za vas.
 
 {{PROVJERITI: taksi službe koje redovito voze u Mimice; aplikacije (Uber/Bolt) — dostupnost na rivijeri}}
 

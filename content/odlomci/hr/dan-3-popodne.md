@@ -6,6 +6,4 @@ redoslijed: 12
 izvori: [4]
 ---
 
-Kad vrućina popusti, opet na more. Turistička zajednica savjetuje plaže Mimica posjetiti u kasno popodne, i mi se slažemo: sunce je blaže, a šljunak više ne peče.
-
-Djeca se kupaju do zadnje zrake, a odrasli čitaju u hladu.
+Opet na more. Sunce je blaže, šljunak više ne peče, a djeca se kupaju do zadnje zrake.

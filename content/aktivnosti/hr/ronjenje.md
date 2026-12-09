@@ -6,7 +6,7 @@ redoslijed: 2
 izvori: [4]
 ---
 
-Uvala **Vruja**, nedaleko Piska, prema TZ Grada Omiša „po mnogima je jedno od najboljih mjesta u Hrvatskoj za ronjenje”. Nije lako dostupna: ako dolazite automobilom, računajte na pješačenje.
+Uvala **Vruja**, nedaleko Piska, po mnogima je jedno od najboljih mjesta za ronjenje u Hrvatskoj. Nije lako dostupna: ako dolazite automobilom, računajte na pješačenje.
 
 Ronite isključivo s ovlaštenim ronilačkim centrom ili uz odgovarajuću licencu.
 

@@ -5,7 +5,7 @@
  */
 import type { GetStaticPaths } from 'astro';
 import { ENABLED_LOCALES, type Locale } from '@/i18n/config';
-import { ROUTES, ROUTE_KEYS, routeExists, type RouteKey } from '@/i18n/routes';
+import { ROUTES, ROUTE_KEYS, routeExists, pathFor, MERGED, type RouteKey } from '@/i18n/routes';
 import { getSubpages } from '@/lib/subpages';
 import Home from '@/views/Home.astro';
 import GenericPage from '@/views/GenericPage.astro';
@@ -19,6 +19,10 @@ import Glossary from '@/components/sections/Glossary.astro';
 import EventList from '@/components/sections/EventList.astro';
 import JadrankaBox from '@/components/sections/JadrankaBox.astro';
 import FotoNiz from '@/components/sections/FotoNiz.astro';
+import Pripojeno from '@/components/sections/Pripojeno.astro';
+import Preusmjeri from '@/views/Preusmjeri.astro';
+import PriceIzMjesta from '@/components/sections/PriceIzMjesta.astro';
+import IlustriranaKarta from '@/components/sections/IlustriranaKarta.astro';
 import { getCollection } from 'astro:content';
 import { useT } from '@/i18n';
 
@@ -58,23 +62,73 @@ const galerija =
 {
   routeKey === 'home' ? (
     <Home lang={lang} />
+  ) : MERGED[routeKey] && !sub ? (
+    <Preusmjeri lang={lang} href={pathFor(routeKey, lang)} title={t.pages[routeKey]} />
   ) : sub && routeKey === 'beaches' ? (
     <BeachPage lang={lang} slug={sub} />
   ) : (
     <GenericPage lang={lang} routeKey={routeKey}>
-      {routeKey === 'emergency' && <EmergencyNumbers lang={lang} variant="page" slot="before" />}
+      {routeKey === 'practical' && (
+        <nav class="skok" slot="before" aria-label={t.pages.practical}>
+          <a href="#vrijeme">{t.pages.weather}</a>
+          <a href="#hitno">{t.pages.emergency}</a>
+          <a href="#pitanja">{t.pages.faq}</a>
+        </nav>
+      )}
       {routeKey === 'beaches' && <BeachCards lang={lang} slot="before" />}
       {routeKey === 'accommodation' && <JadrankaBox lang={lang} slot="before" />}
       {routeKey === 'accommodation' && <ItemList lang={lang} collection="smjestaj" title={t.labels.accTypes} />}
       {routeKey === 'food' && <ItemList lang={lang} collection="jela" title={t.labels.dishes} id="jela" />}
       {routeKey === 'food' && <ItemList lang={lang} collection="hrana" title={t.labels.places} id="gdje-jesti" />}
       {routeKey === 'activities' && <ItemList lang={lang} collection="aktivnosti" />}
-      {routeKey === 'excursions' && <ItemList lang={lang} collection="izleti" />}
-      {routeKey === 'events' && <EventList lang={lang} />}
-      {routeKey === 'faq' && <FaqList lang={lang} />}
-      {routeKey === 'history' && <Timeline lang={lang} />}
+      {routeKey === 'activities' && (
+        <Pripojeno lang={lang} routeKey="excursions" tekstNakon>
+          <ItemList lang={lang} collection="izleti" />
+        </Pripojeno>
+      )}
       {routeKey === 'culture' && <Glossary lang={lang} />}
+      {routeKey === 'culture' && (
+        <Pripojeno lang={lang} routeKey="events">
+          <EventList lang={lang} />
+        </Pripojeno>
+      )}
+      {routeKey === 'gettingHere' && (
+        <Pripojeno lang={lang} routeKey="map" tekstNakon>
+          <IlustriranaKarta lang={lang} />
+        </Pripojeno>
+      )}
+      {routeKey === 'practical' && <Pripojeno lang={lang} routeKey="weather" />}
+      {routeKey === 'practical' && (
+        <Pripojeno lang={lang} routeKey="emergency" tekstNakon>
+          <EmergencyNumbers lang={lang} variant="page" />
+        </Pripojeno>
+      )}
+      {routeKey === 'practical' && (
+        <Pripojeno lang={lang} routeKey="faq">
+          <FaqList lang={lang} nivo={3} />
+        </Pripojeno>
+      )}
+      {routeKey === 'history' && <Timeline lang={lang} />}
+      {routeKey === 'history' && <PriceIzMjesta lang={lang} />}
       {routeKey === 'gallery' && <FotoNiz fotografije={galerija} wide slot="before" />}
     </GenericPage>
   )
 }
+<style>
+  .skok {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .skok a {
+    font-family: var(--font-hand);
+    font-size: 1.3rem;
+    padding: 0.2rem 0.9rem;
+    border: 1.5px dashed var(--accent);
+    border-radius: 999px;
+    color: var(--text);
+    text-decoration: none;
+  }
+  .skok a:hover { background: var(--paper); }
+</style>

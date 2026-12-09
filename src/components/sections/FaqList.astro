@@ -5,8 +5,11 @@ import { getLocalized } from '@/lib/content';
 import { inline } from '@/lib/provjeriti';
 interface Props {
   lang: Locale;
+  /** Razina naslova kategorija (3 kad je lista unutar druge sekcije). */
+  nivo?: 2 | 3;
 }
-const { lang } = Astro.props;
+const { lang, nivo = 2 } = Astro.props;
+const H = nivo === 3 ? 'h3' : 'h2';
 const t = useT(lang);
 const items = await getLocalized('faq', lang);
 const cats = t.labels.faqCats as Record<string, string>;
@@ -21,7 +24,7 @@ for (const it of items) {
   {
     [...groups.entries()].map(([k, list]) => (
       <section>
-        <h2>{cats[k] ?? k}</h2>
+        <H>{cats[k] ?? k}</H>
         {list.map((it) => {
           return (
             <details id={it.slug}>

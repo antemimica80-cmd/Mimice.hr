@@ -1,6 +1,6 @@
 ---
-title: Kultura i tradicija
-description: "Fešta sv. Roka, klapsko pjevanje, Festival dalmatinskih klapa u Omišu, običaji i mali rječnik lokalnog govora Mimica."
+title: Kultura i fešte
+description: "Fešta sv. Roka, klapsko pjevanje, običaji, rječnik lokalnog govora i kalendar događaja u Mimicama i Omišu."
 lead: "Sv. Roko, klapska pjesma, kamene kale i govor koji se čuje samo ovdje."
 izvori: [11, 14, 16, 17, 18]
 slika: /img/foto/zvonik-i-brac.jpg
@@ -21,11 +21,11 @@ Dalmatinska **fešta** je proslava cijelog mjesta: misa i procesija, a navečer 
 
 **Klapa** je skupina od pet do osam pjevača koji pjevaju višeglasno, **a cappella**, bez pratnje instrumenata. Klapsko pjevanje je od **2012.** na UNESCO-ovu popisu nematerijalne kulturne baštine čovječanstva i zaštićeno je kulturno dobro Republike Hrvatske.
 
-U Omišu se od **1967.** održava **Festival dalmatinskih klapa**, najugledniji klapski festival. Svakog srpnja gotovo svaku večer ispunjava omiške ulice. Iz Mimica je do Omiša dvadesetak minuta vožnje. Više u [Događajima](/hr/dogadaji/).
+U Omišu se od **1967.** održava **Festival dalmatinskih klapa**, najugledniji klapski festival. Svakog srpnja gotovo svaku večer ispunjava omiške ulice. Iz Mimica je do Omiša dvadesetak minuta vožnje. Više u [Događajima](#dogadaji).
 
 ## Likovne kolonije
 
-Prema Turističkoj zajednici Omiša, Mimice i Medići „domaćini su i likovne kolonije inspirirane krajolikom ovog područja”.
+Mimice i Medići domaćini su i likovne kolonije. Slikare privlači isto što i nas: more, kamen i Dinara.
 
 {{PROVJERITI: naziv, godina početka i termin likovne kolonije u Mimicama/Medićima}}
 

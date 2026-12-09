@@ -31,6 +31,6 @@ redoslijed: 2
 izvori: [4, 6]
 ---
 
-Kutleša je, uz Juto, plaža koju TZ Grada Omiša ističe kao **najpoznatiju u Mimicama**. Kao i ostale plaže rivijere, najugodnija je u kasno popodne.
+Kutleša je, uz Juto, **najpoznatija plaža u Mimicama**. Najugodnija je u kasno popodne.
 
 {{PROVJERITI: opis plaže – duljina, sadržaji, ugostiteljski objekti, najam opreme}}

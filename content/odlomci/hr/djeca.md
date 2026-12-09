@@ -1,10 +1,9 @@
 ---
-naslov: Mimice s djecom
+naslov: S djecom
 redoslijed: 20
-izvori: [16, 35, 33]
+izvori: [16, 35]
 ---
 
-- **More:** plaže su šljunčane, pa djeci obujte tenisice za more. Štite od oštrog kamenja i ježinaca. {{PROVJERITI: na kojoj plaži je najbolji plićak za malu djecu}}
-- **Hlad:** od 11 do 16 sati djeca neka budu u hladu. {{PROVJERITI: koja plaža ima prirodni hlad popodne}}
-- **Kad pada kiša:** u Omišu je Gradski muzej, a u Gatima Povijesni muzej Poljica.
-- **Ako zatreba liječnik:** ljeti u Omišu radi turistička ambulanta. Za hitne slučajeve zovite **112**.
+- Plaže su šljunčane: **tenisice za more** štite od kamenčića i ježinaca.
+- Od 11 do 16 sati djeca neka budu **u hladu**.
+- Ljeti u Omišu radi **turistička ambulanta**, a za hitno zovite **112**.

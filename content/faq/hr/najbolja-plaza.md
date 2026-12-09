@@ -5,4 +5,4 @@ redoslijed: 5
 izvori: [4]
 ---
 
-TZ Grada Omiša ističe **Juto** i **Kutlešu** kao najpoznatije plaže Mimica. Najugodnije su u kasno popodne.
+Naše dvije plaže su **Juto** i **Kutleša**. Najugodnije su u kasno popodne.

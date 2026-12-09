@@ -3,11 +3,14 @@ const RE = /\{\{\s*PROVJERITI:?\s*([^}]*?)\s*\}\}/g;
 
 export const showProvjeriti: boolean = Boolean(import.meta.env.SHOW_PROVJERITI);
 
-/** Vraća čisti tekst: u produkciji uklanja oznake, u razvoju ostavlja "⚠ tekst". */
+/**
+ * Vraća čisti tekst bez oznaka (i u pregledu: čisti tekst se ne može sakriti prekidačem,
+ * pa bi oznaka u alt tekstu ili citatu izgledala kao nedovršen sadržaj).
+ */
 export function plain(text: string | undefined | null): string {
   if (!text) return '';
   return text
-    .replace(RE, (_m, inner: string) => (showProvjeriti ? `⚠ PROVJERITI: ${inner}` : ''))
+    .replace(RE, '')
     .replace(/\s{2,}/g, ' ')
     .trim();
 }

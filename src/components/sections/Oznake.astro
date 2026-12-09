@@ -11,10 +11,13 @@ const { oznake = {}, lang, size = 'sm' } = Astro.props;
 const t = useT(lang).home;
 const order: OznakaIme[] = ['plicak', 'hlad', 'wcTus', 'kolica', 'kafic', 'psi'];
 const state = (v: unknown) => (v === true ? 'yes' : v === false ? 'no' : 'unknown');
+// Prikazujemo samo ono što znamo. Neprovjerene stavke (s upitnikom) ne pokazujemo gostima.
+const known = order.filter((k) => state(oznake[k]) !== 'unknown');
 ---
+{known.length > 0 && (
 <ul role="list" class:list={['oznake', size]} aria-label={t.amenTitle}>
   {
-    order.map((k) => {
+    known.map((k) => {
       const s = state(oznake[k]);
       return (
         <li class={s} title={`${t.amen[k]}: ${t.status[s]}`}>
@@ -31,6 +34,7 @@ const state = (v: unknown) => (v === true ? 'yes' : v === false ? 'no' : 'unknow
     })
   }
 </ul>
+)}
 <style>
   .oznake {
     list-style: none;

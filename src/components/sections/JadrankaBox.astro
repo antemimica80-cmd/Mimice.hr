@@ -6,8 +6,11 @@ import { useT, type Locale } from '@/i18n';
 import { SITE } from '@/site.config';
 interface Props {
   lang: Locale;
+  /** Bez fotografije (dok nema prave slike apartmana). */
+  bezSlike?: boolean;
 }
 const t = useT(Astro.props.lang);
+const bezSlike = Astro.props.bezSlike ?? SITE.jadranka.image.includes('placeholder');
 const j = SITE.jadranka;
 const schema: Record<string, unknown> = {
   '@context': 'https://schema.org',
@@ -27,8 +30,8 @@ const schema: Record<string, unknown> = {
   ...(j.email ? { email: j.email } : {}),
 };
 ---
-<aside class="razglednica-box" aria-labelledby="jadranka-h">
-  <Polaroid src={j.image} alt={j.name} variant="razglednica" tilt={-1.5} sizes="(min-width: 50rem) 22rem, 90vw" />
+<aside class:list={['razglednica-box', { 'bez-slike': bezSlike }]} aria-labelledby="jadranka-h">
+  {!bezSlike && <Polaroid src={j.image} alt={j.name} variant="razglednica" tilt={-1.5} sizes="(min-width: 50rem) 22rem, 90vw" />}
   <div class="txt">
     <div class="marka" aria-hidden="true"><Crtez name="kuca" width={54} /></div>
     <h2 id="jadranka-h" class="hand">{t.labels.jadranka.title}</h2>
@@ -55,6 +58,13 @@ const schema: Record<string, unknown> = {
       grid-template-columns: 22rem 1fr;
       padding: var(--space-6);
     }
+    .razglednica-box.bez-slike {
+      grid-template-columns: 1fr;
+    }
+  }
+  .bez-slike {
+    max-width: 46rem;
+    margin-inline: auto;
   }
   .txt {
     position: relative;

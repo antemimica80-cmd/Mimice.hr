@@ -1,9 +1,8 @@
 ---
-import EmergencyNumbers from './EmergencyNumbers.astro';
 import Crtez from './art/Crtez.astro';
 import Valovi from './art/Valovi.astro';
 import { useT, pathFor, routeExists, type Locale } from '@/i18n';
-import { NAV_GROUPS } from '@/lib/nav';
+import { NAV_GROUPS, FOOTER_EXTRA } from '@/lib/nav';
 interface Props {
   lang: Locale;
 }
@@ -25,7 +24,7 @@ const year = new Date().getFullYear();
         <nav aria-label={t.nav.groups[g.id]}>
           <h2 class="footer-h">{t.nav.groups[g.id]}</h2>
           <ul role="list">
-            {g.items
+            {[...g.items, ...(FOOTER_EXTRA[g.id] ?? [])]
               .filter((k) => routeExists(k, lang))
               .map((k) => (
                 <li>
@@ -37,11 +36,10 @@ const year = new Date().getFullYear();
       ))
     }
   </div>
-  <section class="container footer-emergency" aria-labelledby="footer-emergency-title">
-    <h2 id="footer-emergency-title" class="footer-h">{t.emergency.title}</h2>
-    <EmergencyNumbers lang={lang} variant="footer" />
-    <p class="more"><a href={pathFor('emergency', lang)}>{t.emergency.allInfo} →</a></p>
-  </section>
+  <p class="container footer-emergency">
+    <span class="hitno">{t.quick.emergency}: <a href="tel:112" class="broj">112</a></span>
+    <a href={pathFor('emergency', lang)}>{t.emergency.allInfo} →</a>
+  </p>
   <div class="container footer-bottom">
     <p><span class="hand love">{t.footer.rights}</span> <span class="year">© {year} mimice.hr</span></p>
   </div>
@@ -109,16 +107,24 @@ const year = new Date().getFullYear();
     text-decoration: underline;
   }
   .footer-emergency {
-    padding-block: var(--space-5);
+    padding-block: var(--space-4);
     border-top: 1px dashed var(--border-strong);
   }
-  .footer-emergency .footer-h {
-    color: var(--danger);
-    margin-bottom: var(--space-3);
-  }
-  .more {
-    margin-top: var(--space-3);
+  .footer-emergency {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    align-items: baseline;
     font-size: var(--fs-sm);
+  }
+  .hitno {
+    font-weight: 600;
+  }
+  .broj {
+    color: var(--danger);
+    font-weight: 700;
+    font-size: 1.15rem;
+    text-decoration: none;
   }
   .footer-bottom {
     padding-block: var(--space-4) var(--space-5);

@@ -6,6 +6,6 @@ redoslijed: 11
 izvori: [21]
 ---
 
-TZ spominje let **paraglajderom** s planine iznad Omiša do pješčane plaže.
+Moguć je let **paraglajderom** s planine iznad Omiša do pješčane plaže.
 
 {{PROVJERITI: organizator tandem letova, polazište i sezona}}

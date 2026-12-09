@@ -1,0 +1,54 @@
+---
+/**
+ * Samo u pregledu (SHOW_PROVJERITI): gumb koji pokazuje/skriva žute oznake "PROVJERITI".
+ * Zadano su skrivene, pa pregled izgleda kao prava stranica. U produkciji se ništa od ovoga ne ispisuje.
+ */
+---
+<button type="button" class="provjeriti-prekidac" aria-pressed="false" hidden>
+  ⚠ Što treba provjeriti <span class="broj"></span>
+</button>
+<script is:inline>
+  (function () {
+    var b = document.querySelector('.provjeriti-prekidac');
+    var n = document.querySelectorAll('mark.provjeriti').length;
+    if (!b || !n) return;
+    b.hidden = false;
+    b.querySelector('.broj').textContent = '(' + n + ')';
+    var root = document.documentElement;
+    var set = function (on) {
+      root.classList.toggle('pokazi-provjeriti', on);
+      b.setAttribute('aria-pressed', String(on));
+    };
+    try { set(localStorage.getItem('provjeriti') === '1'); } catch (e) {}
+    b.addEventListener('click', function () {
+      var on = !root.classList.contains('pokazi-provjeriti');
+      set(on);
+      try { localStorage.setItem('provjeriti', on ? '1' : '0'); } catch (e) {}
+    });
+  })();
+</script>
+<style is:global>
+  html:not(.pokazi-provjeriti) mark.provjeriti,
+  html:not(.pokazi-provjeriti) .samo-provjeriti {
+    display: none;
+  }
+  .provjeriti-prekidac {
+    position: fixed;
+    left: 0.75rem;
+    bottom: 5.5rem;
+    z-index: 60;
+    padding: 0.4rem 0.7rem;
+    font: 600 0.8rem/1.2 var(--font-sans, system-ui);
+    background: var(--mark-bg);
+    color: var(--mark-text);
+    border: 1px dashed currentColor;
+    border-radius: 6px;
+    box-shadow: var(--shadow);
+    cursor: pointer;
+  }
+  @media (min-width: 60rem) {
+    .provjeriti-prekidac {
+      bottom: 1rem;
+    }
+  }
+</style>

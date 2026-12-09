@@ -29,7 +29,7 @@ Fritule su naše male pržene krafne s limunovom koricom i grožđicama. Tradici
 
 Ljeti rijetko pada kiša, ali kad padne:
 
-- **Gradski muzej Omiš** (20 minuta vožnje). Ljeti TZ Omiš organizira obilaske s vodičem.
+- **Gradski muzej Omiš** (20 minuta vožnje). Ljeti ima i obilazaka s vodičem.
 - **Povijesni muzej Poljica** u Gatima, u zaleđu Omiša.
 - **Omiš Summer Frei**: ljeti u Omišu ima besplatnih programa za djecu (lutkarske predstave, radionice, igre na gradskoj plaži).
 

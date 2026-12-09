@@ -1,13 +1,13 @@
 ---
-title: Praktične informacije
-description: "Trgovine, ljekarna, ambulanta u Omišu, bankomat, pošta, benzinska, turistička zajednica, turistička pristojba, otpad, pravila na plaži i sigurnost u Mimicama."
-lead: "Sve što trebate znati tijekom boravka: od trgovine i ljekarne do turističke pristojbe i sigurnosti na moru."
+title: Praktično
+description: "Trgovine, ljekarna, ambulanta u Omišu, vremenska prognoza i temperatura mora, hitni brojevi i česta pitanja o Mimicama."
+lead: "Ono što nas gosti najčešće pitaju: gdje je dućan i ljekarna, kakvo je vrijeme, koga zvati kad zatreba."
 izvori: [5, 29, 35, 36, 38, 39]
 ---
 
 ## Trgovine i usluge u Mimicama
 
-Prema TZ Omiš u Mimicama i Medićima je „nekoliko restorana i trgovina”. Veće trgovine, ljekarne, banke i pošta su u **Omišu** (oko 13 km) i **Makarskoj** (oko 24 km).
+U Mimicama i Medićima ima nekoliko restorana i trgovina. Veće trgovine, ljekarne, banke i pošta su u **Omišu** (oko 13 km) i **Makarskoj** (oko 24 km).
 
 | Usluga | Gdje | Napomena |
 |---|---|---|

@@ -1,13 +1,13 @@
 ---
-title: Aktivnosti
-description: "Kupanje, ronjenje, kajak, SUP, ribolov, planinarenje na Omiškoj Dinari i Biokovu, rafting i zipline na Cetini, bicikl. Sve aktivnosti iz Mimica."
-lead: "More ispred kuće, planina iza nje i rijeka Cetina na dvadesetak minuta."
+title: Aktivnosti i izleti
+description: "Kupanje, ronjenje, kajak, SUP, planinarenje, rafting na Cetini i izleti iz Mimica: Omiš, Makarska, Split, Brač, Hvar, Biokovo Skywalk i Mostar."
+lead: "More ispred kuće, planina iza nje, Cetina na dvadesetak minuta. A kad poželite dalje: Split, Makarska, otoci i Biokovo."
 izvori: [4, 21, 22, 23, 24]
 slika: /img/foto/zaljev-borovi.jpg
 slikaAlt: "Pogled kroz borove na Kutlešu, preko mora Brač"
 ---
 
-„Gotovo da ne postoji aktivnost na moru, vodi, planini ili u zraku koja se na području grada ne nudi”, kaže Turistička zajednica Omiša. Iz Mimica sve stižete brzo: more je ispred kuće, Omiška Dinara iza nje, a kanjon Cetine dvadesetak minuta vožnje dalje.
+Oko Omiša se može raditi gotovo sve: na moru, na rijeci, u planini i u zraku. Iz Mimica sve stižete brzo: more je ispred kuće, Omiška Dinara iza nje, a kanjon Cetine dvadesetak minuta vožnje dalje.
 
 Pojedine aktivnosti opisane su u nastavku.
 

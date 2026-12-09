@@ -21,7 +21,7 @@ Udaljenosti cestom izračunate su iz podataka OpenStreetMapa i približne su.
 
 Kroz Mimice prolazi **Jadranska magistrala (državna cesta D8)**. Iznad ceste je staro selo s kamenim kućama, a ispod nje su kuće i apartmani koji se spuštaju prema moru i plažama.
 
-Susjedna mjesta uz obalu su **Medići**, **Lokva Rogoznica** (prema Omišu) te **Marušići** i **Pisak** (prema Makarskoj). Turistička zajednica Omiša Mimice i Medići opisuje zajedno kao „turistički biser rivijere s nekolicinom restorana i trgovina”, a u njima se održavaju i likovne kolonije.
+Susjedna mjesta uz obalu su **Medići**, **Lokva Rogoznica** (prema Omišu) te **Marušići** i **Pisak** (prema Makarskoj). S Medićima dijelimo nekoliko restorana i trgovina, a zajedno smo domaćini i likovnih kolonija.
 
 ## Dijelovi mjesta
 
@@ -61,7 +61,7 @@ Za ovu obalu karakteristični su vjetrovi **bura** (hladan i jak, s kopna), **ju
 
 {{PROVJERITI: službeni klimatski podaci (DHMZ) — prosječne mjesečne temperature zraka i mora za Split ili Makarsku}}
 
-Aktualna prognoza i temperatura mora nalaze se na stranici [Vrijeme i more](/hr/vrijeme-i-more/).
+Aktualna prognoza i temperatura mora nalaze se na stranici [Vrijeme i more](/hr/prakticne-informacije/#vrijeme).
 
 ## Gospodarstvo
 

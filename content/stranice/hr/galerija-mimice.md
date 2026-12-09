@@ -11,7 +11,7 @@ Mimice su mjesto s jednim prezimenom i, kažu, s najviše umjetnina po stanovnik
 
 ## Likovna kolonija
 
-Turistička zajednica Omiša piše da su Mimice i Medići domaćini **likovnih kolonija**. Dušu svemu dala je **Mladenka Mimica**, keramičarka iz Mimica koja živi i radi u Stuttgartu. Ona je desetljećima pozivala slikare i kipare da dođu, rade i ostave nešto mjestu.
+Mimice i Medići domaćini su **likovnih kolonija**. Dušu svemu dala je **Mladenka Mimica**, keramičarka iz Mimica koja živi i radi u Stuttgartu. Ona je desetljećima pozivala slikare i kipare da dođu, rade i ostave nešto mjestu.
 
 ## Galerija Mimice
 

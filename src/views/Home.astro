@@ -6,7 +6,7 @@ import Crtez, { type Motiv } from '@/components/art/Crtez.astro';
 import Valovi from '@/components/art/Valovi.astro';
 import Body from '@/components/sections/Body.astro';
 import BeachCards from '@/components/sections/BeachCards.astro';
-import IlustriranaKarta from '@/components/sections/IlustriranaKarta.astro';
+import Savjet from '@/components/Savjet.astro';
 import JadrankaBox from '@/components/sections/JadrankaBox.astro';
 import Photo from '@/components/Photo.astro';
 import Polaroid from '@/components/art/Polaroid.astro';
@@ -25,7 +25,6 @@ const get = (slug: string) => odlomci.find((o) => o.slug === slug);
 const pismo = get('dobrodoslica');
 const dan = odlomci.filter((o) => o.slug.startsWith('dan-'));
 const djeca = get('djeca');
-const price = odlomci.filter((o) => o.slug.startsWith('prica-'));
 const anyFallback = odlomci.some((o) => o.fallback);
 const nase = [
   { key: 'village', src: '/img/foto/staro-selo-skale.jpg', alt: 'Kamene skaline u starom selu Mimice', tilt: -1.5 },
@@ -67,61 +66,43 @@ const nase = [
   <section class="container section" aria-labelledby="plaze-h">
     <h2 id="plaze-h" class="sekcija-naslov">{t.home.beachesTitle}</h2>
     <BeachCards lang={lang} onlyFeatured headingLevel={3} />
-    <p class="vise"><a href={pathFor('beaches', lang)}>{t.home.beachesLink} →</a></p>
-  </section>
-
-  <section class="dan section" aria-labelledby="dan-h">
-    <div class="container-narrow">
-      <h2 id="dan-h" class="sekcija-naslov">{t.home.dayTitle}</h2>
-      <ol role="list" class="dan-lista">
-        {
-          dan.map((d) => (
-            <li>
-              <div class="dan-glava">
-                {d.data.motiv && <Crtez name={d.data.motiv as Motiv} width={64} class="dan-crtez" />}
-                <p class="hand dan-doba">
-                  {d.data.naslov}
-                  {d.data.doba && <span class="dan-sat">{d.data.doba}</span>}
-                </p>
-              </div>
-              <Body entry={d.entry} lang={lang} />
-            </li>
-          ))
-        }
-      </ol>
+    <div class="plaze-dno">
+      {djeca && (
+        <Savjet lang={lang} title={djeca.data.naslov} tilt={-0.8}>
+          <Body entry={djeca.entry} lang={lang} />
+          <p class="vise"><a href={pathFor('kids', lang)}>{t.home.kidsLink} →</a></p>
+        </Savjet>
+      )}
+      <p class="vise"><a href={pathFor('beaches', lang)}>{t.home.beachesLink} →</a></p>
     </div>
   </section>
 
-  <section class="zalazak" aria-labelledby="zalazak-h">
+  <section class="zalazak" aria-labelledby="dan-h">
     <div class="zalazak-foto">
       <Photo src="/img/foto/zalazak-ruzicasti.jpg" alt="Ružičasti zalazak sunca nad Bračkim kanalom" sizes="100vw" />
     </div>
     <div class="container">
-      <div class="zalazak-kartica">
+      <div class="dan-kartica">
         <Crtez name="sunce" width={70} class="zalazak-sunce" />
-        <h2 id="zalazak-h" class="hand zalazak-naslov">{t.home.sunsetTitle}</h2>
-        <p>{t.home.sunsetText}</p>
+        <h2 id="dan-h" class="hand dan-naslov">{t.home.dayTitle}</h2>
+        <ol role="list" class="dan-lista">
+          {
+            dan.map((d) => (
+              <li>
+                <p class="hand dan-doba">
+                  {d.data.motiv && <Crtez name={d.data.motiv as Motiv} width={40} class="dan-crtez" />}
+                  {d.data.naslov}
+                  {d.data.doba && <span class="dan-sat">{d.data.doba}</span>}
+                </p>
+                <Body entry={d.entry} lang={lang} />
+              </li>
+            ))
+          }
+        </ol>
         <p class="vise"><a href={pathFor('sunsets', lang)}>{t.home.sunsetLink} →</a></p>
       </div>
     </div>
   </section>
-
-  {
-    djeca && (
-      <section class="djeca section" aria-labelledby="djeca-h">
-        <div class="container djeca-grid">
-          <div>
-            <h2 id="djeca-h" class="sekcija-naslov">{t.home.kidsTitle}</h2>
-            <Body entry={djeca.entry} lang={lang} />
-            <p class="vise">
-              <a href={pathFor('kids', lang)}>{t.home.kidsLink} →</a>
-            </p>
-          </div>
-          <Crtez name="oleandar" width={180} class="djeca-crtez" />
-        </div>
-      </section>
-    )
-  }
 
   <section class="container section" aria-labelledby="nase-h">
     <h2 id="nase-h" class="sekcija-naslov">{t.home.ourTitle}</h2>
@@ -135,29 +116,6 @@ const nase = [
               <span class="nase-ime">{t.pages[n.key]}</span>
               <span class="nase-opis hand">{t.nav.hints[n.key]}</span>
             </a>
-          </li>
-        ))
-      }
-    </ul>
-  </section>
-
-  <section class="container section" aria-labelledby="karta-h">
-    <h2 id="karta-h" class="sekcija-naslov">{t.home.mapTitle}</h2>
-    <IlustriranaKarta lang={lang} />
-  </section>
-
-  <Valovi class="container razdjelnik" />
-
-  <section class="container section" aria-labelledby="price-h">
-    <h2 id="price-h" class="sekcija-naslov">{t.home.storiesTitle}</h2>
-    <p class="hand price-napomena">{t.home.storiesNote}</p>
-    <ul role="list" class="price">
-      {
-        price.map((p, i) => (
-          <li style={`--tilt:${[-1.2, 0.8, -0.5][i % 3]}deg`}>
-            {p.data.motiv && <Crtez name={p.data.motiv as Motiv} width={110} class="prica-crtez" />}
-            <h3 set:html={inline(p.data.naslov)} />
-            <Body entry={p.entry} lang={lang} />
           </li>
         ))
       }
@@ -187,29 +145,77 @@ const nase = [
     height: 100%;
     object-fit: cover;
   }
-  .zalazak-kartica {
+  .dan-kartica {
     position: relative;
-    max-width: 30rem;
-    margin: -5rem 0 0 auto;
-    padding: var(--space-5) var(--space-5) var(--space-4);
+    margin: -6rem auto 0;
+    max-width: 64rem;
+    padding: var(--space-6) var(--space-5) var(--space-4);
     background-color: var(--paper);
     background-image: var(--grain);
     border: 1px solid var(--border);
     box-shadow: var(--shadow-lg);
-    rotate: -1deg;
+    rotate: -0.5deg;
   }
-  .zalazak-kartica :global(.zalazak-sunce) {
+  .dan-kartica :global(.zalazak-sunce) {
     position: absolute;
     top: -2.2rem;
     right: 1.2rem;
     color: var(--accent);
   }
-  .zalazak-naslov {
+  .dan-naslov {
     font-size: 2.4rem;
     font-weight: 700;
     color: var(--accent);
     line-height: 1.1;
+  }
+  .dan-lista {
+    list-style: none;
+    padding: 0;
+    margin-top: var(--space-4);
+    display: grid;
+    gap: var(--space-4) var(--space-5);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  }
+  .dan-lista li {
+    border-top: 1.5px dashed var(--border-strong);
+    padding-top: var(--space-3);
+  }
+  .dan-lista :global(.prose p) {
+    font-size: var(--fs-sm);
+  }
+  .dan-doba {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: var(--sea);
+    line-height: 1;
     margin-bottom: var(--space-2);
+  }
+  .dan-doba :global(.dan-crtez) {
+    color: var(--sea);
+    flex: none;
+  }
+  .dan-sat {
+    font-family: var(--font-sans);
+    font-size: var(--fs-sm);
+    font-weight: 500;
+    color: var(--text-muted);
+  }
+  .plaze-dno {
+    display: grid;
+    gap: var(--space-4);
+    align-items: end;
+    margin-top: var(--space-5);
+  }
+  @media (min-width: 52rem) {
+    .plaze-dno {
+      grid-template-columns: minmax(0, 34rem) 1fr;
+    }
+    .plaze-dno > .vise {
+      justify-self: end;
+    }
   }
 
   /* Naše Mimice */
@@ -296,103 +302,10 @@ const nase = [
     justify-self: center;
     width: clamp(110px, 30vw, 190px);
   }
-
-  /* Dan u Mimicama */
-  .dan {
-    background: var(--sea-soft);
-  }
-  .dan-lista {
-    list-style: none;
-    padding: 0;
-    margin-top: var(--space-5);
-    position: relative;
-  }
-  .dan-lista li {
-    position: relative;
-    padding: 0 0 var(--space-6) 0;
-  }
-  .dan-glava {
-    display: flex;
-    align-items: center;
-    gap: var(--space-3);
-    margin-bottom: var(--space-2);
-  }
-  .dan-glava :global(.dan-crtez) {
-    color: var(--sea);
-    flex: none;
-  }
-  .dan-doba {
-    font-size: 2rem;
-    font-weight: 700;
-    color: var(--sea);
-    line-height: 1;
-  }
-  .dan-sat {
-    font-family: var(--font-sans);
-    font-size: var(--fs-sm);
-    font-weight: 500;
-    color: var(--text-muted);
-    margin-left: 0.6rem;
-  }
-
-  /* S djecom */
-  .djeca {
-    background: var(--pink-soft);
-  }
-  .djeca-grid {
-    display: grid;
-    gap: var(--space-5);
-    align-items: center;
-  }
-  @media (min-width: 52rem) {
-    .djeca-grid {
-      grid-template-columns: minmax(0, 42rem) auto;
-      justify-content: center;
+  @media (max-width: 52rem) {
+    .pismo-wrap :global(.pismo-skure) {
+      display: none;
     }
   }
-  .djeca :global(.djeca-crtez) {
-    color: var(--pink);
-    justify-self: center;
-  }
-  .djeca :global(.prose ul) {
-    list-style: none;
-    padding-left: 0;
-  }
-  .djeca :global(.prose li) {
-    padding-left: 1.6rem;
-    position: relative;
-  }
-  .djeca :global(.prose li)::before {
-    content: '✿';
-    position: absolute;
-    left: 0;
-    color: var(--pink);
-  }
 
-  /* Priče */
-  .price-napomena {
-    font-size: 1.45rem;
-    color: var(--text-muted);
-  }
-  .price {
-    list-style: none;
-    padding: 0;
-    display: grid;
-    gap: var(--space-6);
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
-    margin-top: var(--space-5);
-  }
-  .price li {
-    background: var(--paper);
-    padding: var(--space-5);
-    border: 1px solid var(--border);
-    rotate: var(--tilt);
-  }
-  .price :global(.prica-crtez) {
-    color: var(--olive);
-    margin-bottom: var(--space-3);
-  }
-  .price h3 {
-    margin-bottom: var(--space-2);
-  }
 </style>
