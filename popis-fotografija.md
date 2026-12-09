@@ -3,7 +3,7 @@
 Stranica je zasad složena s privremenim slikama tople boje s crtežom i opisom. Kad snimite fotografiju:
 
 1. spremite je u `public/img/` pod imenom iz stupca **Datoteka** (npr. `plaza-juto.jpg`);
-2. u sadržaju zamijenite `placeholder-plaza-juto.jpg` s `plaza-juto.jpg` (ili jednostavno prepišite placeholder datoteku istim imenom);
+2. u sadržaju zamijenite putanju u polju `slika` (npr. `content/plaze/hr/juto.md`) novom datotekom;
 3. `npm run build` sam napravi manje inačice (AVIF/WebP) za mobitele.
 
 **Općenito:** snimajte vodoravno (osim ako piše drugačije), u jutarnjem ili kasnom popodnevnom svjetlu, bez jakog podnevnog sunca. Ljudi neka budu prirodni, ne poziraju. Za snimke prepoznatljivih osoba, a posebno djece, tražite **pisani pristanak** (roditelja). Na slikama ne smiju biti vidljive registarske tablice ni lica slučajnih prolaznika.
@@ -14,16 +14,26 @@ Ove fotografije su poslali domaći i već su na stranici (`public/img/foto/`). I
 
 | Datoteka | Što je na slici | Gdje se koristi |
 |---|---|---|
-| `foto/lucica-barke.jpg` | Barke u lučici, prozirno more | Naslovna fotografija početne, Fotografije |
+| `foto/lucica-barke.jpg` | Barke u lučici na Jutu, prozirno more | Naslovna fotografija početne, Juto, Fotografije |
 | `foto/lucica-tamaris.jpg` | Barka ispod tamarisa | Udruga Naše vale, početna (Naše Mimice) |
 | `foto/mjesto-odozgo.jpg` | Mimice odozgo, oblaci | Staro selo, Fotografije |
-| `foto/plaza-pod-dinarom.jpg`, `foto/plaza-pod-dinarom-2.jpg` | Plaža ispod stijena Dinare | Fotografije (**koja je to plaža?**) |
-| `foto/plaza-stijene-ljeto.jpg`, `foto/plaza-stijena-biokovo.jpg` | Plaža sa stijenama u moru, Biokovo u daljini | Fotografije (**koja je to plaža?** Kad se potvrdi, ide i na stranicu te plaže) |
+| `foto/juto-ljeto.jpg` | Plaža Juto ljeti, iza lučica | Juto (glavna), kartica plaže, Fotografije |
+| `foto/juto-odozgo.jpg`, `foto/plaza-pod-dinarom.jpg`, `foto/plaza-pod-dinarom-2.jpg` | Juto odozgo i ispod stijena Dinare | Juto, Fotografije |
+| `foto/juto-vecer.jpg` | Večer na mulu, svjetla u moru | Juto, Fotografije |
+| `foto/kutlesa-stijene.jpg`, `foto/kutlesa-odozgo.jpg` | Kutleša odozgo, velike stijene | Kutleša (glavna), kartica plaže, Fotografije |
+| `foto/plaza-stijene-ljeto.jpg`, `foto/plaza-stijena-biokovo.jpg`, `foto/nevera.jpg` | Kutleša ljeti i pred neveru | Kutleša, Zalasci sunca, Fotografije |
+| `foto/mol-i-mjesto.jpg` | Kameni mol i mjesto | Fotografije |
+| `foto/plaza-obitelji.jpg` | Šljunčana plaža, obitelji i suncobrani (**koja plaža?**) | Fotografije |
+| `foto/zaljev-borovi.jpg` | Zaljev i plaža kroz borove (**koja plaža?**) | Fotografije |
+| `foto/kamene-kuce.jpg` | Stare kamene kuće pod stijenama (**je li to staro selo?**) | Fotografije |
+| `foto/kamene-skale.jpg` | Kamene skaline u selu | Fotografije |
+| `foto/snijeg-cesta.jpg` | Snijeg iznad Mimica | Fotografije |
 | `foto/staro-selo-skale.jpg`, `foto/staro-selo-jesen.jpg` | Skaline i kuća s bršljanom u starom selu | Staro selo, početna |
 | `foto/zvonik-i-brac.jpg` | Krovovi, zvonik sv. Roka i Brač | Galerija Mimice, Staro selo, početna |
 | `foto/spomenik-iseljenicima.jpg` | Spomenik iseljenicima u sumrak | Staro selo, Zalasci sunca |
 | `foto/zalazak-ruzicasti.jpg`, `foto/zalazak-zlatni.jpg` | Zalasci sunca | Zalasci sunca, početna |
-| `foto/nevera.jpg` | Oblaci prije nevere | Zalasci sunca, Fotografije |
+
+Fotografije iz Google Drive mape „Mimice.hr” (prosinac 2026.) također su očišćene od EXIF/GPS podataka. Na fotografijama na kojima se vide ljudi lica su sitna i iz daljine; fotografije s prepoznatljivim osobama nismo uzeli.
 
 ## Još nedostaje za nove stranice
 

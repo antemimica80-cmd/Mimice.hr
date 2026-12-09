@@ -17,8 +17,13 @@ oznake:
   kafic: "{{PROVJERITI: kafić na Jutu}}"
   psi: "{{PROVJERITI: psi na Jutu}}"
 savjet: "Dođite poslije pet popodne. Sunce je tada blaže, a šljunak više ne peče."
-slika: /img/placeholder-plaza-juto.jpg
-slikaAlt: "Plaža Juto u Mimicama"
+slika: /img/foto/juto-ljeto.jpg
+slikaAlt: "Plaža Juto ljeti: šljunak, tirkizno more, lučica i kuće ispod Dinare"
+fotografije:
+  - { src: /img/foto/juto-odozgo.jpg, opis: "Juto odozgo, s puta iznad mjesta" }
+  - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Ispod stijena Dinare" }
+  - { src: /img/foto/lucica-barke.jpg, opis: "Lučica uz plažu" }
+  - { src: /img/foto/juto-vecer.jpg, opis: "Večer na mulu" }
 istaknuto: true
 redoslijed: 1
 izvori: [4, 6]

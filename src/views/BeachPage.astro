@@ -8,6 +8,7 @@ import Oznake from '@/components/sections/Oznake.astro';
 import Facts from '@/components/sections/Facts.astro';
 import Body from '@/components/sections/Body.astro';
 import BeachCards from '@/components/sections/BeachCards.astro';
+import FotoNiz from '@/components/sections/FotoNiz.astro';
 import { useT, alternatesFor, pathFor, type Locale } from '@/i18n';
 import { getLocalized } from '@/lib/content';
 import { inline, plain } from '@/lib/provjeriti';
@@ -96,6 +97,7 @@ const schema: Record<string, unknown> = {
         />
       </aside>
     </div>
+    {d.fotografije && <FotoNiz fotografije={d.fotografije} />}
     <Valovi class="razdjelnik" />
     <h2 class="druge">{L.allBeaches}</h2>
     <BeachCards lang={lang} headingLevel={3} exclude={slug} />

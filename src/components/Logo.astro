@@ -1,4 +1,5 @@
 ---
+import LogoZnak from './LogoZnak.astro';
 interface Props {
   href: string;
   label: string;
@@ -6,30 +7,62 @@ interface Props {
 const { href, label } = Astro.props;
 ---
 <a class="logo" href={href} aria-label={label}>
-  <svg width="40" height="34" viewBox="0 0 40 34" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M10 17 a10 10 0 0 1 20 0" stroke="var(--accent)" stroke-width="2.2" />
-    <path d="M20 3 v3 M9 8 l2 2 M31 8 l-2 2" stroke="var(--accent)" stroke-width="2" />
-    <path d="M2 22 q4.5 -4 9 0 t9 0 t9 0 t9 0" stroke="var(--sea)" stroke-width="2.2" />
-    <path d="M6 29 q4.5 -4 9 0 t9 0 t9 0" stroke="var(--sea)" stroke-width="2" opacity="0.7" />
-  </svg>
-  <span class="logo-text">Mimice</span>
+  <LogoZnak size={54} />
+  <span class="logo-text">
+    <span class="logo-ime">Mimice</span>
+    <span class="logo-crta" aria-hidden="true"><i></i></span>
+  </span>
 </a>
 <style>
   .logo {
     display: inline-flex;
-    align-items: center;
-    gap: 0.55rem;
-    color: var(--text);
+    align-items: flex-end;
+    gap: 0.4rem;
+    color: var(--logo-ink, #0d2a5c);
     text-decoration: none;
     font-family: var(--font-serif);
-    font-weight: 600;
-    font-size: 1.45rem;
-    letter-spacing: 0;
+  }
+  :global([data-theme='dark']) .logo {
+    --logo-ink: var(--text);
+  }
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme='light'])) .logo {
+      --logo-ink: var(--text);
+    }
   }
   .logo:hover {
-    color: var(--text);
+    color: var(--logo-ink, #0d2a5c);
   }
-  .logo svg {
+  .logo :global(svg) {
     flex: none;
+  }
+  .logo-text {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    line-height: 1;
+    padding-bottom: 0.15rem;
+  }
+  .logo-ime {
+    font-weight: 600;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+  }
+  .logo-crta {
+    position: relative;
+    height: 1px;
+    margin-top: 0.3rem;
+    background: currentColor;
+    opacity: 0.85;
+  }
+  .logo-crta i {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 5px;
+    height: 5px;
+    background: currentColor;
+    transform: translate(-50%, -50%) rotate(45deg);
   }
 </style>

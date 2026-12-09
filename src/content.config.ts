@@ -57,6 +57,7 @@ const plaze = defineCollection({
     sadrzaji: z.array(z.string()).optional(),
     slika: z.string().optional(),
     slikaAlt: z.string().optional(),
+    fotografije: z.array(z.object({ src: z.string(), opis: z.string() })).optional(),
     istaknuto: z.boolean().optional(),
     redoslijed: z.number().optional(),
     izvori,

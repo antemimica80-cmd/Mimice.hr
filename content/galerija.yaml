@@ -2,7 +2,7 @@
 # Autor fotografija: {{PROVJERITI}} (fotografije poslao vlasnik stranice, prosinac 2026.).
 - id: lucica-barke
   slika: /img/foto/lucica-barke.jpg
-  alt: { hr: "Barke u lučici u Mimicama, more prozirno do dna", en: "Boats in the small harbour of Mimice, water clear to the bottom" }
+  alt: { hr: "Barke u lučici na Jutu, more prozirno do dna", en: "Boats in the small harbour at Juto, water clear to the bottom" }
 - id: lucica-tamaris
   slika: /img/foto/lucica-tamaris.jpg
   alt: { hr: "Barka na vezu ispod grana tamarisa, u pozadini Brač", en: "A boat moored under tamarisk branches, Brač in the background" }
@@ -11,7 +11,7 @@
   alt: { hr: "Mimice odozgo: krovovi, zvonik sv. Roka i more, iznad oblaci", en: "Mimice from above: roofs, the bell tower of St Roch and the sea" }
 - id: plaza-pod-dinarom
   slika: /img/foto/plaza-pod-dinarom.jpg
-  alt: { hr: "Šljunčana plaža i tirkizno more ispod stijena Dinare", en: "Pebble beach and turquoise sea below the cliffs of Dinara" }
+  alt: { hr: "Plaža Juto: šljunak i tirkizno more ispod stijena Dinare", en: "Juto beach: pebbles and turquoise sea below the cliffs of Dinara" }
 - id: staro-selo-skale
   slika: /img/foto/staro-selo-skale.jpg
   alt: { hr: "Kamene skaline i kuće u starom selu, uz zid raste smokva", en: "Stone steps and houses in the old village, a fig tree by the wall" }
@@ -20,13 +20,13 @@
   alt: { hr: "Ružičasti zalazak sunca nad Bračkim kanalom", en: "Pink sunset over the Brač channel" }
 - id: plaza-stijene-ljeto
   slika: /img/foto/plaza-stijene-ljeto.jpg
-  alt: { hr: "Plaža sa stijenama u moru, ljeti puna kupača, u daljini Biokovo", en: "Beach with rocks in the sea, busy in summer, Biokovo in the distance" }
+  alt: { hr: "Plaža Kutleša sa stijenama u moru, ljeti puna kupača, u daljini Biokovo", en: "Kutleša beach with rocks in the sea, busy in summer, Biokovo in the distance" }
 - id: zvonik-i-brac
   slika: /img/foto/zvonik-i-brac.jpg
   alt: { hr: "Crveni krovovi i zvonik sv. Roka, iza more i Brač", en: "Red roofs and the bell tower of St Roch, the sea and Brač behind" }
 - id: plaza-stijena-biokovo
   slika: /img/foto/plaza-stijena-biokovo.jpg
-  alt: { hr: "Velika stijena u plićaku, šljunčana plaža i Biokovo u daljini", en: "A large rock in the shallows, pebble beach and Biokovo in the distance" }
+  alt: { hr: "Kutleša: velika stijena u plićaku, Biokovo u daljini", en: "Kutleša: a large rock in the shallows, Biokovo in the distance" }
 - id: staro-selo-jesen
   slika: /img/foto/staro-selo-jesen.jpg
   alt: { hr: "Kamena kuća obrasla crvenim bršljanom, zvonik i more", en: "Stone house covered in red ivy, the bell tower and the sea" }
@@ -35,10 +35,43 @@
   alt: { hr: "Spomenik iseljenicima u sumrak, ispod osvijetljena crkva i selo", en: "Monument to the emigrants at dusk, the lit church and village below" }
 - id: plaza-pod-dinarom-2
   slika: /img/foto/plaza-pod-dinarom-2.jpg
-  alt: { hr: "Kamenita obala i plaža ispod Dinare, more bistro", en: "Rocky shore and beach below Dinara, clear sea" }
+  alt: { hr: "Juto: kamenita obala ispod Dinare, more bistro", en: "Juto: rocky shore below Dinara, clear sea" }
 - id: nevera
   slika: /img/foto/nevera.jpg
   alt: { hr: "Tmurni oblaci nad morem i stijene na plaži prije nevere", en: "Dark clouds over the sea and rocks on the beach before a storm" }
 - id: zalazak-zlatni
   slika: /img/foto/zalazak-zlatni.jpg
   alt: { hr: "Zlatni zalazak sunca, mirno more i silueta Brača", en: "Golden sunset, calm sea and the silhouette of Brač" }
+- id: juto-ljeto
+  slika: /img/foto/juto-ljeto.jpg
+  alt: { hr: "Plaža Juto ljeti, iza nje lučica i kuće ispod Dinare", en: "Juto beach in summer, the harbour and houses below Dinara behind" }
+- id: kutlesa-stijene
+  slika: /img/foto/kutlesa-stijene.jpg
+  alt: { hr: "Kutleša odozgo: stijene u tirkiznom moru, Biokovo u daljini", en: "Kutleša from above: rocks in turquoise water, Biokovo in the distance" }
+- id: mol-i-mjesto
+  slika: /img/foto/mol-i-mjesto.jpg
+  alt: { hr: "Kameni mol, bistro more i Mimice ispod stijena", en: "Stone pier, clear sea and Mimice below the cliffs" }
+- id: juto-odozgo
+  slika: /img/foto/juto-odozgo.jpg
+  alt: { hr: "Juto odozgo kroz zelenilo, iznad oblaci i Dinara", en: "Juto from above through the greenery, clouds and Dinara overhead" }
+- id: kutlesa-odozgo
+  slika: /img/foto/kutlesa-odozgo.jpg
+  alt: { hr: "Kutleša s puta iznad plaže, plavo more do Biokova", en: "Kutleša from the path above, blue sea all the way to Biokovo" }
+- id: plaza-obitelji
+  slika: /img/foto/plaza-obitelji.jpg
+  alt: { hr: "Šljunčana plaža ljeti: suncobrani, obitelji i plitko more", en: "Pebble beach in summer: umbrellas, families and shallow water" }
+- id: zaljev-borovi
+  slika: /img/foto/zaljev-borovi.jpg
+  alt: { hr: "Pogled kroz borove na zaljev i plažu, preko mora Brač", en: "View through the pines to the bay and beach, Brač across the sea" }
+- id: juto-vecer
+  slika: /img/foto/juto-vecer.jpg
+  alt: { hr: "Večer na mulu, svjetla mjesta odražavaju se u moru", en: "Evening on the pier, village lights reflected in the sea" }
+- id: kamene-kuce
+  slika: /img/foto/kamene-kuce.jpg
+  alt: { hr: "Stare kamene kuće pod stijenama, obrasle bršljanom", en: "Old stone houses below the cliffs, overgrown with ivy" }
+- id: kamene-skale
+  slika: /img/foto/kamene-skale.jpg
+  alt: { hr: "Kamene skaline i trava među kamenjem u selu", en: "Stone steps with grass growing between the stones in the village" }
+- id: snijeg-cesta
+  slika: /img/foto/snijeg-cesta.jpg
+  alt: { hr: "Rijetki snijeg iznad Mimica, sunce i pogled na more", en: "Rare snow above Mimice, sunshine and a view of the sea" }

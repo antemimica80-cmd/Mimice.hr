@@ -17,8 +17,13 @@ oznake:
   kafic: "{{PROVJERITI: kafić na Kutleši}}"
   psi: "{{PROVJERITI: psi na Kutleši}}"
 savjet: "{{PROVJERITI: savjet domaćina za Kutlešu}}"
-slika: /img/placeholder-plaza-kutlesa.jpg
-slikaAlt: "Plaža Kutleša u Mimicama"
+slika: /img/foto/kutlesa-stijene.jpg
+slikaAlt: "Plaža Kutleša odozgo: velike stijene u tirkiznom moru, u daljini Biokovo"
+fotografije:
+  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša s puta iznad plaže" }
+  - { src: /img/foto/plaza-stijena-biokovo.jpg, opis: "Velika stijena u plićaku" }
+  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Ljeti, u podne" }
+  - { src: /img/foto/nevera.jpg, opis: "Kad dolazi nevera" }
 istaknuto: true
 redoslijed: 2
 izvori: [4, 6]
