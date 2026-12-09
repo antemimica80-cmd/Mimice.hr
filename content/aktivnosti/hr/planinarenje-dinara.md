@@ -10,6 +10,6 @@ Iznad Mimica uzdiže se **Omiška Dinara**, planinski hrbat dug oko 16 km. Najvi
 
 Oko Omiša postoji nekoliko desetaka označenih staza. Za informacije o stazama i uvjetima javite se **PD-u Imber** iz Omiša ([pdimber.com](http://www.pdimber.com/), pd.imber@hps.hr). Svakog proljeća održava se **Proljetni treking kup** (Imbertrek, Jesenice treking kup, Mosor Grebbening).
 
-**Ljeti** krenite rano ujutro, ponesite dovoljno vode i zaštitu od sunca. Istočni obronci Dinare više su puta goreli, pa na planini nikad ne palite vatru.
+**Ljeti** krenite rano ujutro, ponesite dovoljno vode i zaštitu od sunca. Istočni obronci Omiške Dinare više su puta goreli, pa na planini nikad ne palite vatru.
 
-{{PROVJERITI: konkretna označena staza iz Mimica prema Dinari (početak, trajanje, oznake)}}
+{{PROVJERITI: konkretna označena staza iz Mimica prema Omiškoj Dinari (početak, trajanje, oznake)}}

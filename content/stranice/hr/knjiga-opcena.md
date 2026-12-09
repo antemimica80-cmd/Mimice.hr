@@ -16,7 +16,7 @@ U mnogim kućama u Mimicama na polici stoji jedna debela knjiga. Zove se **Knjig
 - **Izdavač:** Poljoprivredna zadruga Mimice, **1972.**
 - **Opseg:** 460 stranica
 
-Građu su skupljali **trideset godina**. Knjiga opisuje Mimice od postanka do 1971. i tri stoljeća života na malom komadu zemlje između mora i Cetine, podno Dinare.
+Građu su skupljali **trideset godina**. Knjiga opisuje Mimice od postanka do 1971. i tri stoljeća života na malom komadu zemlje između mora i Cetine, podno Omiške Dinare.
 
 Najdragocjeniji dio je **rodoslovlje**. U njemu su svi Mimičani, od prvoga, **Mije Tavrića Tavre zvanog Mijo Mimica**, rođenog 1672., kroz deset generacija do 1971. Tu su i oni koji su otišli preko oceana.
 

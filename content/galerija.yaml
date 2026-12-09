@@ -11,7 +11,7 @@
   alt: { hr: "Mimice odozgo: krovovi, zvonik sv. Roka i more, iznad oblaci", en: "Mimice from above: roofs, the bell tower of St Roch and the sea" }
 - id: plaza-pod-dinarom
   slika: /img/foto/plaza-pod-dinarom.jpg
-  alt: { hr: "Plaža Juto: šljunak i tirkizno more ispod stijena Dinare", en: "Juto beach: pebbles and turquoise sea below the cliffs of Dinara" }
+  alt: { hr: "Plaža Juto: šljunak i tirkizno more ispod stijena Omiške Dinare", en: "Juto beach: pebbles and turquoise sea below the cliffs of Omiška Dinara" }
 - id: staro-selo-skale
   slika: /img/foto/staro-selo-skale.jpg
   alt: { hr: "Kamene skaline i kuće u starom selu, uz zid raste smokva", en: "Stone steps and houses in the old village, a fig tree by the wall" }
@@ -35,7 +35,7 @@
   alt: { hr: "Spomenik iseljenicima u sumrak, ispod osvijetljena crkva i selo", en: "Monument to the emigrants at dusk, the lit church and village below" }
 - id: plaza-pod-dinarom-2
   slika: /img/foto/plaza-pod-dinarom-2.jpg
-  alt: { hr: "Juto: kamenita obala ispod Dinare, more bistro", en: "Juto: rocky shore below Dinara, clear sea" }
+  alt: { hr: "Juto: kamenita obala ispod Omiške Dinare, more bistro", en: "Juto: rocky shore below Omiška Dinara, clear sea" }
 - id: nevera
   slika: /img/foto/nevera.jpg
   alt: { hr: "Tmurni oblaci nad morem i stijene na plaži prije nevere", en: "Dark clouds over the sea and rocks on the beach before a storm" }
@@ -44,7 +44,7 @@
   alt: { hr: "Zlatni zalazak sunca, mirno more i silueta Brača", en: "Golden sunset, calm sea and the silhouette of Brač" }
 - id: juto-ljeto
   slika: /img/foto/juto-ljeto.jpg
-  alt: { hr: "Plaža Juto ljeti, iza nje lučica i kuće ispod Dinare", en: "Juto beach in summer, the harbour and houses below Dinara behind" }
+  alt: { hr: "Plaža Juto ljeti, iza nje lučica i kuće ispod Omiške Dinare", en: "Juto beach in summer, the harbour and houses below Omiška Dinara behind" }
 - id: kutlesa-stijene
   slika: /img/foto/kutlesa-stijene.jpg
   alt: { hr: "Kutleša odozgo: stijene u tirkiznom moru, Biokovo u daljini", en: "Kutleša from above: rocks in turquoise water, Biokovo in the distance" }
@@ -53,7 +53,7 @@
   alt: { hr: "Kameni mol, bistro more i Mimice ispod stijena", en: "Stone pier, clear sea and Mimice below the cliffs" }
 - id: juto-odozgo
   slika: /img/foto/juto-odozgo.jpg
-  alt: { hr: "Juto odozgo kroz zelenilo, iznad oblaci i Dinara", en: "Juto from above through the greenery, clouds and Dinara overhead" }
+  alt: { hr: "Juto odozgo kroz zelenilo, iznad oblaci i Omiška Dinara", en: "Juto from above through the greenery, clouds and Omiška Dinara overhead" }
 - id: kutlesa-odozgo
   slika: /img/foto/kutlesa-odozgo.jpg
   alt: { hr: "Kutleša s puta iznad plaže, plavo more do Biokova", en: "Kutleša from the path above, blue sea all the way to Biokovo" }

@@ -49,9 +49,9 @@ Mimice se kao zasebno naselje iskazuju od **1948.**, kad su izdvojene iz naselja
 
 ## Priroda
 
-Iznad Mimica uzdiže se **Omiška Dinara**, brdo dugo oko 16 km koje se pruža usporedno s obalom istočno od Omiša. Najviši vrh je Kula (864 m). Na susjednom dijelu Dinare, iznad Lokve Rogoznice, nalazi se crkvica **sv. Vida** (639 m), do koje vodi uređena pješačka staza.
+Iznad Mimica uzdiže se **Omiška Dinara**, brdo dugo oko 16 km koje se pruža usporedno s obalom istočno od Omiša. Najviši vrh je Kula (864 m). Na susjednom dijelu Omiške Dinare, iznad Lokve Rogoznice, nalazi se crkvica **sv. Vida** (639 m), do koje vodi uređena pješačka staza.
 
-Obala je šljunčana i kamenita, s malim uvalama, a more je čisto i bistro. Uz plaže rastu borovi i tamaris. Obronci Dinare su kamenjar i makija, a istočni dio Dinare u prošlosti je više puta gorio. Zato je ljeti zaštita od požara posebno važna (vidi [Praktične informacije](/hr/prakticne-informacije/)).
+Obala je šljunčana i kamenita, s malim uvalama, a more je čisto i bistro. Uz plaže rastu borovi i tamaris. Obronci Omiške Dinare su kamenjar i makija, a istočni dio Omiške Dinare u prošlosti je više puta gorio. Zato je ljeti zaštita od požara posebno važna (vidi [Praktične informacije](/hr/prakticne-informacije/)).
 
 ## Klima
 

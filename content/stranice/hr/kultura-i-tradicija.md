@@ -25,7 +25,7 @@ U Omišu se od **1967.** održava **Festival dalmatinskih klapa**, najugledniji 
 
 ## Likovne kolonije
 
-Mimice i Medići domaćini su i likovne kolonije. Slikare privlači isto što i nas: more, kamen i Dinara.
+Mimice i Medići domaćini su i likovne kolonije. Slikare privlači isto što i nas: more, kamen i Omiška Dinara.
 
 {{PROVJERITI: naziv, godina početka i termin likovne kolonije u Mimicama/Medićima}}
 

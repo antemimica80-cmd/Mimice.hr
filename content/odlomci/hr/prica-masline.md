@@ -1,5 +1,5 @@
 ---
-naslov: Masline podno Dinare
+naslov: Masline podno Omiške Dinare
 motiv: maslina
 redoslijed: 31
 izvori: [8]

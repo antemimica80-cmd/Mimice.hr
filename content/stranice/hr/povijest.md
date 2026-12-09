@@ -66,7 +66,7 @@ Od **1991.** Mimice su dio samostalne **Republike Hrvatske**, u sastavu Grada Om
 ## Tradicionalna zanimanja
 
 - **Ribarstvo:** ribari i danas izlaze na more iz malih luka na rivijeri.
-- **Maslinarstvo:** masline se uzgajaju na terasama podno Dinare.
+- **Maslinarstvo:** masline se uzgajaju na terasama podno Omiške Dinare.
 - **Vinogradarstvo:** kraj je poznat po vinu još od srednjega vijeka; u susjednim Marušićima uzgaja se plavac mali.
 - **Suhozidi:** kamene terase i međe svjedoče o stoljetnom radu na škrtoj zemlji.
 

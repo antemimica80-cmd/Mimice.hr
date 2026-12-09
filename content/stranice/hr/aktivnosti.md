@@ -14,5 +14,5 @@ Pojedine aktivnosti opisane su u nastavku.
 ## Sigurnost
 
 - Za adrenalinske aktivnosti (rafting, kanjoning, zipline) birajte **registrirane agencije** s licenciranim vodičima i opremom.
-- U planinu krećite **rano ujutro**, s dovoljno vode i zaštitom od sunca, jer na Dinari i Biokovu gotovo da nema hlada ni izvora.
+- U planinu krećite **rano ujutro**, s dovoljno vode i zaštitom od sunca, jer na Omiškoj Dinari i Biokovu gotovo da nema hlada ni izvora.
 - Ljeti je **opasnost od požara** vrlo velika: na otvorenom ne palite vatru.

@@ -5,4 +5,4 @@ redoslijed: 6
 izvori: [11, 10]
 ---
 
-Obitelj Mimica dolazi iz Svinišća sa sjeverne strane Dinare. {{PROVJERITI: godina osnutka}}
+Obitelj Mimica dolazi iz Svinišća sa sjeverne strane Omiške Dinare. {{PROVJERITI: godina osnutka}}

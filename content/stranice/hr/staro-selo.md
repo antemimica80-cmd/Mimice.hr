@@ -25,7 +25,7 @@ To je **staro selo Mimice**. Tako ga zovemo mi, a tako ga zove i urbanistički p
 
 ## Kako je selo nastalo
 
-Selo je osnovano **oko 1772.** Osnovale su ga obitelji Mimica koje su došle iz **Svinišća**, sa sjeverne strane Dinare. {{PROVJERITI: godina osnutka — potvrditi u Knjizi općenoj}}
+Selo je osnovano **oko 1772.** Osnovale su ga obitelji Mimica koje su došle iz **Svinišća**, sa sjeverne strane Omiške Dinare. {{PROVJERITI: godina osnutka — potvrditi u Knjizi općenoj}}
 
 Rodoslovlje u našoj [Knjizi općenoj](/hr/knjiga-opcena/) počinje od **Mije Tavrića Tavre, zvanog Mijo Mimica**, rođenog **1672.** Zato smo 2022. slavili 250 godina Mimica i 350 godina od rođenja prvog Mimice.
 
