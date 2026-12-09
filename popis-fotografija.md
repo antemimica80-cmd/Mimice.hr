@@ -14,13 +14,14 @@ Sve fotografije snimio je **Ante Mimica** i već su na stranici (`public/img/fot
 
 | Datoteka | Što je na slici | Gdje se koristi |
 |---|---|---|
-| `foto/lucica-barke.jpg` | Barke u lučici na Jutu, prozirno more | Naslovna fotografija početne, Juto, Fotografije |
+| `foto/lucica-barke.jpg` | Barke u lučici na Jutu, prozirno more | Juto, Fotografije |
 | `foto/lucica-tamaris.jpg` | Barka ispod tamarisa | Udruga Naše vale, početna (Naše Mimice) |
 | `foto/mjesto-odozgo.jpg` | Mimice odozgo, oblaci | Staro selo, Fotografije |
 | `foto/juto-ljeto.jpg` | Plaža Juto ljeti, iza lučica | Juto (glavna), kartica plaže, Fotografije |
 | `foto/juto-odozgo.jpg`, `foto/plaza-pod-dinarom.jpg`, `foto/plaza-pod-dinarom-2.jpg` | Juto odozgo i ispod stijena Dinare | Juto, Fotografije |
 | `foto/juto-vecer.jpg` | Večer na mulu, svjetla u moru | Juto, Fotografije |
-| `foto/kutlesa-stijene.jpg`, `foto/kutlesa-odozgo.jpg` | Kutleša odozgo, velike stijene | Kutleša (glavna), kartica plaže, Fotografije |
+| `foto/kutlesa-odozgo.jpg` | Kutleša odozgo, velike stijene, Biokovo | **Naslovna fotografija početne**, Kutleša, Fotografije |
+| `foto/kutlesa-stijene.jpg` | Kutleša odozgo, velike stijene | Kutleša (glavna), kartica plaže, Fotografije |
 | `foto/plaza-stijene-ljeto.jpg`, `foto/plaza-stijena-biokovo.jpg`, `foto/nevera.jpg` | Kutleša ljeti i pred neveru | Kutleša, Zalasci sunca, Fotografije |
 | `foto/mol-i-mjesto.jpg` | Kameni mol i mjesto | Fotografije |
 | `foto/plaza-obitelji.jpg` | Kutleša: obitelji i suncobrani | Kutleša, Fotografije |

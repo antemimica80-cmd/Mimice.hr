@@ -94,7 +94,7 @@ const pl: UiDict = {
     subtitle: 'Spokojna nadmorska miejscowość na Riwierze Omiškiej, między Omišem a Makarską.',
     ctaBeaches: 'Zobacz plaże',
     ctaPlan: 'Zaplanuj przyjazd',
-    imageAlt: 'Łodzie w małym porcie w Mimicach, woda przejrzysta aż do dna',
+    imageAlt: 'Plaża Kutleša z góry: duże skały w turkusowym morzu, w oddali Biokovo',
   },
   emergency: {
     title: 'Numery alarmowe',

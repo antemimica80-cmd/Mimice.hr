@@ -6,7 +6,7 @@ interface Props {
   lang: Locale;
   image?: string;
 }
-const { lang, image = '/img/foto/lucica-barke.jpg' } = Astro.props;
+const { lang, image = '/img/foto/kutlesa-odozgo.jpg' } = Astro.props;
 const t = useT(lang);
 ---
 <section class="hero">
@@ -36,6 +36,8 @@ const t = useT(lang);
     width: 100%;
     height: 100%;
     object-fit: cover;
+    /* Kutleša: stijene i plaža su u donjem dijelu fotografije */
+    object-position: 50% 100%;
   }
   .hero-card-wrap {
     position: relative;
