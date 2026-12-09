@@ -43,6 +43,21 @@ const t = useT(lang);
     position: relative;
     margin-top: -5.5rem;
   }
+  /* Na mobitelu je okvir uzak i visok, pa bi nebo zauzelo pola slike.
+     Fotografiju uvećavamo prema plaži (dolje lijevo) i režemo dio neba. */
+  @media (max-width: 40rem) {
+    .hero-photo {
+      height: clamp(18rem, 56svh, 30rem);
+    }
+    .hero-photo :global(.hero-img img) {
+      object-position: 22% 100%;
+      transform: scale(1.5);
+      transform-origin: 16% 96%;
+    }
+    .hero-card-wrap {
+      margin-top: -2.25rem;
+    }
+  }
   .hero-card {
     position: relative;
     max-width: 36rem;
