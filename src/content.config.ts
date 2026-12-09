@@ -132,6 +132,14 @@ const izleti = defineCollection({
     slika: z.string().optional(),
     slikaAlt: z.string().optional(),
     redoslijed: z.number().optional(),
+    /** Istaknuti izlet (okvir na Početnoj i na vrhu izleta), npr. brod Jelen iz Mimica. */
+    istaknuto: z.boolean().optional(),
+    polazak: z.string().optional(),
+    povratak: z.string().optional(),
+    ruta: z.string().optional(),
+    ukljuceno: z.string().optional(),
+    cijena: z.string().optional(),
+    rezervacija: z.object({ web: z.string().optional(), telefon: z.string().optional(), email: z.string().optional() }).optional(),
     izvori,
   }),
 });

@@ -7,6 +7,7 @@ import Valovi from '@/components/art/Valovi.astro';
 import Body from '@/components/sections/Body.astro';
 import BeachCards from '@/components/sections/BeachCards.astro';
 import Savjet from '@/components/Savjet.astro';
+import IzletBrodom from '@/components/sections/IzletBrodom.astro';
 import JadrankaBox from '@/components/sections/JadrankaBox.astro';
 import Photo from '@/components/Photo.astro';
 import Polaroid from '@/components/art/Polaroid.astro';
@@ -103,6 +104,10 @@ const nase = [
       </div>
     </div>
   </section>
+
+  <div class="container">
+    <IzletBrodom lang={lang} kratko vise={`${pathFor('activities', lang)}#brod`} />
+  </div>
 
   <section class="container section" aria-labelledby="nase-h">
     <h2 id="nase-h" class="sekcija-naslov">{t.home.ourTitle}</h2>

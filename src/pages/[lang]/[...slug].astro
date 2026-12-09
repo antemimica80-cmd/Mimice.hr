@@ -20,6 +20,7 @@ import EventList from '@/components/sections/EventList.astro';
 import JadrankaBox from '@/components/sections/JadrankaBox.astro';
 import FotoNiz from '@/components/sections/FotoNiz.astro';
 import Pripojeno from '@/components/sections/Pripojeno.astro';
+import IzletBrodom from '@/components/sections/IzletBrodom.astro';
 import Preusmjeri from '@/views/Preusmjeri.astro';
 import PriceIzMjesta from '@/components/sections/PriceIzMjesta.astro';
 import IlustriranaKarta from '@/components/sections/IlustriranaKarta.astro';
@@ -75,6 +76,12 @@ const galerija =
           <a href="#pitanja">{t.pages.faq}</a>
         </nav>
       )}
+      {routeKey === 'activities' && (
+        <nav class="skok" slot="before" aria-label={t.pages.activities}>
+          <a href="#izleti">{t.pages.excursions}</a>
+          <a href="#brod">⛵ Jelen · Brač</a>
+        </nav>
+      )}
       {routeKey === 'beaches' && <BeachCards lang={lang} slot="before" />}
       {routeKey === 'accommodation' && <JadrankaBox lang={lang} slot="before" />}
       {routeKey === 'accommodation' && <ItemList lang={lang} collection="smjestaj" title={t.labels.accTypes} />}
@@ -83,6 +90,7 @@ const galerija =
       {routeKey === 'activities' && <ItemList lang={lang} collection="aktivnosti" />}
       {routeKey === 'activities' && (
         <Pripojeno lang={lang} routeKey="excursions" tekstNakon>
+          <IzletBrodom lang={lang} />
           <ItemList lang={lang} collection="izleti" />
         </Pripojeno>
       )}

@@ -27,6 +27,7 @@ const R = {
   omis: { hr: '← Omiš 13 km', en: '← Omiš 13 km', de: '← Omiš 13 km', pl: '← Omiš 13 km', cs: '← Omiš 13 km' },
   mak: { hr: 'Makarska 24 km →', en: 'Makarska 24 km →', de: 'Makarska 24 km →', pl: 'Makarska 24 km →', cs: 'Makarska 24 km →' },
   more: { hr: 'Jadransko more', en: 'Adriatic Sea', de: 'Adria', pl: 'Morze Adriatyckie', cs: 'Jaderské moře' },
+  jelen: { hr: 'brodom Jelen na Brač', en: 'Jelen boat trip to Brač', de: 'mit dem Boot Jelen nach Brač', pl: 'statkiem Jelen na Brač', cs: 'lodí Jelen na Brač' },
   jelo: { hr: 'Kafići i restorani', en: 'Cafés & restaurants', de: 'Cafés & Restaurants', pl: 'Kawiarnie i restauracje', cs: 'Kavárny a restaurace' },
 } satisfies Record<string, Rjecnik>;
 const d = (k: keyof typeof R) => (R[k] as Record<string, string>)[lang] ?? R[k].en;
@@ -37,8 +38,9 @@ const OBJEKTI = [
   { n: 2, x: 150, y: 318, naziv: 'Caffe bar Kontra' },
   { n: 3, x: 318, y: 296, naziv: 'Emi bar & restaurant' },
   { n: 4, x: 346, y: 320, naziv: 'Caffe bar Pere s mora' },
-  { n: 5, x: 470, y: 352, naziv: 'White Beach Bar' },
+  { n: 5, x: 496, y: 340, naziv: 'White Beach Bar (Kutleša)' },
   { n: 6, x: 540, y: 176, naziv: 'Carevi Dvori' },
+  { n: 7, x: 462, y: 312, naziv: 'Restoran Val' },
 ];
 const KUCE = [
   [470, 160], [500, 174], [528, 150], [478, 196], [505, 140], [580, 172], [610, 160], [640, 186],
@@ -94,12 +96,16 @@ const obala =
     {[[262, 336], [282, 344], [246, 348]].map(([x, y]) => (
       <path class="barka" d={`M${x} ${y} h18 l-3 4 q-6 2 -12 0 z`} stroke-width="1.5" />
     ))}
-    <text class="h small plavo" x="280" y="388" text-anchor="middle">{d('luka')}</text>
+    <text class="h small plavo" x="292" y="390" text-anchor="end">{d('luka')}</text>
     <!-- valovi -->
     {[440, 470, 500].map((y) => (
       <path class="val" d={`M${(y % 50) + 40} ${y} q15 -8 30 0 t30 0 M${(y % 50) + 560} ${y + 4} q15 -8 30 0 t30 0 M${(y % 50) + 760} ${y - 6} q15 -8 30 0 t30 0`} stroke-width="1.5" />
     ))}
-    <text class="h more" x="440" y="492" text-anchor="middle">{d('more')}</text>
+    <!-- brod Jelen iz luke Juto prema Braču -->
+    <path class="ruta" d="M300 362 C318 410 340 450 376 512" stroke-width="2.2" stroke-dasharray="8 7" />
+    <path class="ruta" d="M368 500 l8 12 l3 -14" stroke-width="2.2" />
+    <text class="h small plavo jak" x="300" y="452" text-anchor="end">{d('jelen')} ↓</text>
+    <text class="h more" x="560" y="492" text-anchor="middle">{d('more')}</text>
     <!-- pješice uz more od Juta do Kutleše -->
     <path class="pjesice" d="M200 332 C260 330 300 336 330 344 C380 360 420 396 470 372 C520 352 600 352 680 348" stroke-width="2.2" stroke-dasharray="2 7" />
     <text class="h small crveno" x="560" y="388" text-anchor="middle">{d('pjesice')}</text>
@@ -216,6 +222,12 @@ const obala =
   }
   .more-fill {
     fill: var(--sea-soft);
+  }
+  .ruta {
+    color: var(--sea);
+  }
+  .jak {
+    font-weight: 700;
   }
   .pjesice {
     color: var(--accent);

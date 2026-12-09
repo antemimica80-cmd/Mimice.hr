@@ -2,7 +2,7 @@
 pitanje: "Jesu li plaže pogodne za djecu?"
 kategorija: plaze
 redoslijed: 6
-izvori: []
+izvori: [65]
 ---
 
-{{PROVJERITI: koje plaže imaju plićak i lagan ulaz u more}} Na šljunčanim plažama djeci će dobro doći obuća za more.
+Jesu. I **Juto** i **Kutleša** imaju plićak, a do obje plaže može se s dječjim kolicima. Na šljunčanim plažama djeci će dobro doći obuća za more.

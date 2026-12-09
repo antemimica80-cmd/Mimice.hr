@@ -1,0 +1,147 @@
+---
+/**
+ * Istaknuti izlet iz content/izleti/<jezik>/ s `istaknuto: true` (brod Jelen na Brač).
+ * Na Početnoj kratko (bez teksta), na stranici izleta s punim opisom.
+ */
+import Polaroid from '@/components/art/Polaroid.astro';
+import Crtez from '@/components/art/Crtez.astro';
+import Body from './Body.astro';
+import { type Locale } from '@/i18n';
+import { getLocalized } from '@/lib/content';
+import { inline } from '@/lib/provjeriti';
+
+interface Props {
+  lang: Locale;
+  kratko?: boolean;
+  /** Poveznica "više" (na Početnoj vodi na stranicu izleta). */
+  vise?: string;
+}
+const { lang, kratko = false, vise } = Astro.props;
+const izlet = (await getLocalized('izleti', lang)).find((i) => i.data.istaknuto);
+
+type Tekst = Record<'kicker' | 'polazak' | 'povratak' | 'ruta' | 'ukljuceno' | 'cijena' | 'rez' | 'zovi' | 'vise', string>;
+const T: Record<string, Tekst> = {
+  hr: { kicker: 'Naš savjet za jedan dan', polazak: 'Polazak', povratak: 'Povratak', ruta: 'Ruta', ukljuceno: 'Uključeno', cijena: 'Cijena', rez: 'Rezerviraj datum', zovi: 'Nazovi / WhatsApp', vise: 'Sve o izletu' },
+  en: { kicker: 'Our tip for a day out', polazak: 'Departure', povratak: 'Return', ruta: 'Route', ukljuceno: 'Included', cijena: 'Price', rez: 'Book a date', zovi: 'Call / WhatsApp', vise: 'More about the trip' },
+  de: { kicker: 'Unser Tipp für einen Tag', polazak: 'Abfahrt', povratak: 'Rückkehr', ruta: 'Route', ukljuceno: 'Inklusive', cijena: 'Preis', rez: 'Termin buchen', zovi: 'Anrufen / WhatsApp', vise: 'Mehr zum Ausflug' },
+  pl: { kicker: 'Nasz pomysł na jeden dzień', polazak: 'Wypłynięcie', povratak: 'Powrót', ruta: 'Trasa', ukljuceno: 'W cenie', cijena: 'Cena', rez: 'Zarezerwuj termin', zovi: 'Zadzwoń / WhatsApp', vise: 'Więcej o wycieczce' },
+  cs: { kicker: 'Náš tip na jeden den', polazak: 'Odjezd', povratak: 'Návrat', ruta: 'Trasa', ukljuceno: 'V ceně', cijena: 'Cena', rez: 'Rezervovat termín', zovi: 'Zavolat / WhatsApp', vise: 'Více o výletu' },
+};
+const t = T[lang] ?? T.en;
+const d = izlet?.data;
+const tel = d?.rezervacija?.telefon?.replace(/[^\d+]/g, '');
+const wa = tel ? `https://wa.me/${tel.replace('+', '')}` : undefined;
+const cinjenice: [string, string | undefined][] = d
+  ? [
+      [t.polazak, d.polazak],
+      [t.povratak, d.povratak],
+      [t.ruta, d.ruta],
+      ...(kratko ? [] : ([[t.ukljuceno, d.ukljuceno]] as [string, string | undefined][])),
+      [t.cijena, d.cijena],
+    ]
+  : [];
+---
+{
+  izlet && d && (
+    <aside class="izlet" id="brod" aria-labelledby="brod-h">
+      {d.slika && (
+        <Polaroid src={d.slika} alt={d.slikaAlt ?? ''} tilt={-2} sizes="(min-width: 52rem) 20rem, 90vw" class="izlet-foto" />
+      )}
+      <div class="izlet-txt">
+        <p class="hand izlet-kicker">
+          <Crtez name="pasara" width={46} class="izlet-crtez" />
+          {t.kicker}
+        </p>
+        <h2 id="brod-h" set:html={inline(d.naziv)} />
+        {d.kratko && <p class="izlet-kratko" set:html={inline(d.kratko)} />}
+        <dl class="izlet-cinjenice">
+          {cinjenice.filter(([, v]) => v).map(([k, v]) => (
+            <div>
+              <dt>{k}</dt>
+              <dd set:html={inline(v)} />
+            </div>
+          ))}
+        </dl>
+        {!kratko && <Body entry={izlet.entry} lang={lang} />}
+        <p class="izlet-gumbi">
+          {d.rezervacija?.web && (
+            <a class="btn btn-primary" href={d.rezervacija.web} rel="noopener">
+              {t.rez} <span aria-hidden="true">→</span>
+            </a>
+          )}
+          {wa && <a class="btn btn-secondary" href={wa} rel="noopener">{t.zovi}</a>}
+          {kratko && vise && <a class="izlet-vise" href={vise}>{t.vise} →</a>}
+        </p>
+      </div>
+    </aside>
+  )
+}
+<style>
+  .izlet {
+    position: relative;
+    display: grid;
+    gap: var(--space-5);
+    align-items: start;
+    margin: var(--space-6) 0;
+    padding: var(--space-5);
+    background-color: var(--sea-soft);
+    background-image: var(--grain);
+    border: 2px dashed var(--sea);
+    border-radius: 6px;
+    scroll-margin-top: 6rem;
+  }
+  @media (min-width: 52rem) {
+    .izlet {
+      grid-template-columns: 20rem 1fr;
+      padding: var(--space-6);
+      gap: var(--space-6);
+    }
+  }
+  .izlet-kicker {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--sea);
+  }
+  .izlet :global(.izlet-crtez) {
+    color: var(--sea);
+  }
+  h2 {
+    font-size: var(--fs-2xl, 2rem);
+    margin: 0.25rem 0 0.5rem;
+  }
+  .izlet-kratko {
+    font-size: 1.1rem;
+  }
+  .izlet-cinjenice {
+    display: grid;
+    gap: 0.4rem 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    margin: var(--space-4) 0;
+    padding: var(--space-3) 0;
+    border-block: 1.5px dashed var(--border-strong);
+  }
+  .izlet-cinjenice dt {
+    font-family: var(--font-hand);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.1;
+  }
+  .izlet-cinjenice dd {
+    margin: 0;
+    font-size: var(--fs-sm);
+  }
+  .izlet-gumbi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+    align-items: center;
+    margin-top: var(--space-4);
+  }
+  .izlet-vise {
+    font-weight: 600;
+  }
+</style>

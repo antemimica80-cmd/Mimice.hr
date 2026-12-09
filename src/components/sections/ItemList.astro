@@ -20,7 +20,8 @@ interface Props {
 const { lang, collection, title, id } = Astro.props;
 const t = useT(lang);
 const L = t.labels;
-const items = await getLocalized(collection, lang);
+// Istaknuti izleti imaju svoj okvir (IzletBrodom), pa ih ovdje ne ponavljamo.
+const items = (await getLocalized(collection, lang)).filter((i) => !(i.data as { istaknuto?: boolean }).istaknuto);
 
 function facts(d: any): [string, string | undefined][] {
   switch (collection) {

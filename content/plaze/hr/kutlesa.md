@@ -7,14 +7,14 @@ tip: sljunak
 pristup: "Pješice od Juta, 5–10 minuta."
 parking: "Najbliži je u luci Juto (besplatno), pa 5–10 minuta pješice."
 hlad: "Ima ga, ali malo. Ponesite suncobran."
-djeca: "{{PROVJERITI: pogodnost za djecu}}"
+djeca: "Da: ima plićak, a do plaže se može s kolicima."
 psi: "Da, na posebnom, označenom dijelu plaže."
 oznake:
-  plicak: "{{PROVJERITI: plićak na Kutleši}}"
+  plicak: true
   hlad: "{{PROVJERITI: prirodni hlad na Kutleši}}"
   wcTus: false
-  kolica: "{{PROVJERITI: može li se do Kutleše s dječjim kolicima}}"
-  kafic: "{{PROVJERITI: kafić na Kutleši}}"
+  kolica: true
+  kafic: true
   psi: true
 savjet: "{{PROVJERITI: savjet domaćina za Kutlešu}}"
 slika: /img/foto/kutlesa-stijene.jpg
@@ -28,11 +28,11 @@ fotografije:
   - { src: /img/foto/zaljev-borovi.jpg, opis: "Kroz borove, preko mora Brač" }
 istaknuto: true
 redoslijed: 2
-izvori: [4, 6, 62, 63]
+izvori: [4, 6, 62, 63, 65]
 ---
 
 Kutleša je, uz Juto, **najpoznatija plaža u Mimicama**. Najugodnija je u kasno popodne.
 
-Od Juta do Kutleše je **5–10 minuta hoda**, a parking je u luci Juto. **Javnog WC-a nema**, ali kao gost kafića ili restorana možete koristiti njihov. Hlada ima malo, pa ponesite suncobran. Za pse postoji **poseban, označeni dio plaže**.
+Od Juta do Kutleše je **5–10 minuta hoda**, a parking je u luci Juto. Do plaže se može i s **dječjim kolicima**, a za malu djecu ima **plićak**. Na plaži je **White Beach Bar**, a povrh njega restoran **Val**. **Javnog WC-a nema**, ali kao gost kafića ili restorana možete koristiti njihov. Hlada ima malo, pa ponesite suncobran. Za pse postoji **poseban, označeni dio plaže**.
 
 {{PROVJERITI: opis plaže – duljina, sadržaji, najam opreme}}
