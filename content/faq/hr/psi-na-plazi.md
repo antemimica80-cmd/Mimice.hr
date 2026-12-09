@@ -2,7 +2,7 @@
 pitanje: "Smiju li psi na plažu?"
 kategorija: plaze
 redoslijed: 7
-izvori: []
+izvori: [62]
 ---
 
-{{PROVJERITI: postoji li u Mimicama ili okolici označena plaža za pse i lokalna pravila}}
+Mogu, ali samo na posebne dijelove plaže. I **Juto** i **Kutleša** imaju označen dio za pse.

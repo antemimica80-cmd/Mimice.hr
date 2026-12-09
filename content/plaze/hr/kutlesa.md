@@ -4,18 +4,18 @@ title: "Plaža Kutleša, Mimice – šljunčana plaža kod Omiša"
 description: "Kutleša je, uz Juto, najpoznatija plaža u Mimicama. Pristup, parking i savjeti za kupanje."
 kratko: "Naša druga plaža. Najljepša je u kasno popodne."
 tip: sljunak
-pristup: "{{PROVJERITI: pristup s ceste D8 – stepenice, staza, vrijeme hoda}}"
-parking: "{{PROVJERITI: parking uz plažu}}"
-hlad: "{{PROVJERITI: prirodni hlad}}"
+pristup: "Pješice od Juta, 5–10 minuta."
+parking: "Najbliži je u luci Juto (besplatno), pa 5–10 minuta pješice."
+hlad: "Ima ga, ali malo. Ponesite suncobran."
 djeca: "{{PROVJERITI: pogodnost za djecu}}"
-psi: "{{PROVJERITI: jesu li psi dopušteni}}"
+psi: "Da, na posebnom, označenom dijelu plaže."
 oznake:
   plicak: "{{PROVJERITI: plićak na Kutleši}}"
   hlad: "{{PROVJERITI: prirodni hlad na Kutleši}}"
-  wcTus: "{{PROVJERITI: WC i tuš na Kutleši}}"
+  wcTus: false
   kolica: "{{PROVJERITI: može li se do Kutleše s dječjim kolicima}}"
   kafic: "{{PROVJERITI: kafić na Kutleši}}"
-  psi: "{{PROVJERITI: psi na Kutleši}}"
+  psi: true
 savjet: "{{PROVJERITI: savjet domaćina za Kutlešu}}"
 slika: /img/foto/kutlesa-stijene.jpg
 slikaAlt: "Plaža Kutleša odozgo: velike stijene u tirkiznom moru, u daljini Biokovo"
@@ -28,9 +28,11 @@ fotografije:
   - { src: /img/foto/zaljev-borovi.jpg, opis: "Kroz borove, preko mora Brač" }
 istaknuto: true
 redoslijed: 2
-izvori: [4, 6]
+izvori: [4, 6, 62, 63]
 ---
 
 Kutleša je, uz Juto, **najpoznatija plaža u Mimicama**. Najugodnija je u kasno popodne.
 
-{{PROVJERITI: opis plaže – duljina, sadržaji, ugostiteljski objekti, najam opreme}}
+Od Juta do Kutleše je **5–10 minuta hoda**, a parking je u luci Juto. **Javnog WC-a nema**, ali kao gost kafića ili restorana možete koristiti njihov. Hlada ima malo, pa ponesite suncobran. Za pse postoji **poseban, označeni dio plaže**.
+
+{{PROVJERITI: opis plaže – duljina, sadržaji, najam opreme}}

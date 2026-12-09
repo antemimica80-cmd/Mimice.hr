@@ -2,7 +2,7 @@
 title: Mimice s djecom
 description: "Mimice s djecom: plićak i hlad na plaži, tenisice za more i ježinci, sladoled, što raditi kad pada kiša, liječnik i ljekarna. Savjeti domaćih za obitelji."
 lead: "Mimice su mjesto obiteljskog odmora. Evo što mi kažemo roditeljima koji nam dolaze prvi put."
-izvori: [4, 16, 33, 35]
+izvori: [4, 16, 33, 35, 62]
 slika: /img/foto/plaza-obitelji.jpg
 slikaAlt: "Obitelji pod suncobranima na plaži Kutleša, more plitko i bistro"
 ---
@@ -13,7 +13,7 @@ Plaže u Mimicama su šljunčane. To znači bistro more, ali i kamenčiće pod n
 
 - **Tenisice za more** su najvažnija stvar u koferu. Štite od oštrog kamenja i ježinaca.
 - **Plićak:** {{PROVJERITI: na kojoj plaži je najblaži ulaz u more i plićak za malu djecu}}
-- **Hlad:** {{PROVJERITI: gdje ima prirodnog hlada i u koje doba dana}}
+- **Hlad:** na plažama ga ima malo, pa ponesite suncobran.
 - Na plažu idite **ujutro ili kasno popodne**. Između 11 i 16 sati sunce je najjače.
 
 > [!savjet]

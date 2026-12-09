@@ -2,7 +2,7 @@
 pitanje: "Ima li trgovina u Mimicama?"
 kategorija: usluge
 redoslijed: 13
-izvori: [5]
+izvori: [5, 62]
 ---
 
-U Mimicama i Medićima ima nekoliko trgovina i restorana. {{PROVJERITI: koje trgovine rade u Mimicama i radno vrijeme}} Veće trgovine i tržnica nalaze se u Omišu.
+Ima. **Supermarket je na magistrali**, odmah do Caffe bara Puntari, a uz njega je i pošta. Od plaže Juto je 10 minuta hoda, od Kutleše 15. {{PROVJERITI: radno vrijeme supermarketa}} Veće trgovine i tržnica su u Omišu.

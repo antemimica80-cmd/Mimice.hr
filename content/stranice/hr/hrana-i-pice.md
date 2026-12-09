@@ -2,14 +2,21 @@
 title: Hrana i piće
 description: "Gdje jesti u Mimicama i okolici: konobe, restorani, kafići i pekare. Lokalna jela (pašticada, soparnik, brudet), vino i maslinovo ulje."
 lead: "Riba s gradela, pašticada, soparnik i čaša domaćeg vina uz pogled na Brač."
-izvori: [5, 19, 20, 42, 43]
+izvori: [5, 19, 20, 42, 43, 63]
 ---
 
 U Mimicama i Medićima ima **nekoliko restorana i trgovina**. Za veći izbor restorana, kafića i slastičarnica treba otići u Omiš (dvadesetak minuta vožnje) ili Makarsku.
 
 Popis lokala nalazi se u nastavku. Ako znate lokal koji nedostaje ili je zatvoren, [javite nam](/hr/kontakt/).
 
-{{PROVJERITI: popis restorana, konoba, kafića i pekara u samim Mimicama — nazivi, adrese, radno vrijeme, sezona}}
+U samim Mimicama:
+
+- **uz lučicu Juto:** Emi bar & restaurant, Caffe bar Pere s mora i Caffe bar Kontra;
+- **na magistrali,** kod crkve i dućana: Caffe bar Puntari;
+- **na putu prema Kutleši:** White Beach Bar;
+- **gore u mjestu:** restoran Carevi Dvori.
+
+{{PROVJERITI: radno vrijeme i sezona za svaki objekt; ima li pekara}}
 
 ## Lokalna kuhinja
 

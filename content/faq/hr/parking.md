@@ -2,7 +2,7 @@
 pitanje: "Gdje parkirati?"
 kategorija: promet
 redoslijed: 12
-izvori: []
+izvori: [62]
 ---
 
-{{PROVJERITI: parkirališta u Mimicama, naplata i pravila parkiranja uz D8}} Najsigurnije je parkirati na mjestu koje osigurava vaš smještaj.
+U **luci Juto**, besplatno. U sezoni zna biti gužva, pa je najsigurnije parkirati na mjestu koje osigurava vaš smještaj.

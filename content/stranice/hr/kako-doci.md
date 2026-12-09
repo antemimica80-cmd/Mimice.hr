@@ -2,7 +2,7 @@
 title: Kako doći u Mimice
 description: "Kako doći u Mimice: avionom (Zračna luka Split), autom iz Zagreba i Dubrovnika, autobusom po magistrali, trajektom, taksijem. Parking u mjestu."
 lead: "Mimice su uz Jadransku magistralu (D8), 13 km od Omiša i 54 km od zračne luke Split."
-izvori: [28, 29, 30, 31, 32]
+izvori: [28, 29, 30, 31, 32, 62, 63]
 ---
 
 ## Avionom
@@ -56,8 +56,6 @@ Taksi službe: **+385 98 19 44 906** i **+385 92 336 1084**. Za dolazak iz zrač
 
 ## Parking u Mimicama
 
-Parking uz more je **ograničen**, osobito u srpnju i kolovozu. Najbolje je odabrati smještaj s vlastitim parkirnim mjestom. Ne parkirajte na magistrali ni na uskim kalama, jer tako ometate promet i hitne službe.
-
-{{PROVJERITI: postoje li javna (i plaćena) parkirališta u Mimicama, gdje i po kojoj cijeni; parking uz plaže Juto i Kutleša}}
+Javni parking je **u luci Juto** i **ne plaća se**. U srpnju i kolovozu zna biti pun, pa je najbolje odabrati smještaj s vlastitim parkirnim mjestom. Od luke do Kutleše je 5–10 minuta hoda. Ne parkirajte na magistrali ni na uskim kalama, jer tako ometate promet i hitne službe.
 
 Za parking u Omišu pogledajte [omis.hr – parking](https://omis.hr/gradska-uprava/vlastiti-pogon/parking/).
