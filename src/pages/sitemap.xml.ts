@@ -1,11 +1,13 @@
 import type { APIRoute } from 'astro';
 import { LOCALES, DEFAULT_LOCALE, type Locale } from '@/i18n/config';
 import { ROUTE_KEYS, alternatesFor } from '@/i18n/routes';
+import { getSubpages } from '@/lib/subpages';
 
 /** sitemap.xml s hreflang alternativama (xhtml:link) za svaku stranicu. */
-export const GET: APIRoute = ({ site }) => {
+export const GET: APIRoute = async ({ site }) => {
   const base = site!;
   const groups: Partial<Record<Locale, string>>[] = ROUTE_KEYS.map((k) => alternatesFor(k));
+  for (const { key, sub } of await getSubpages()) groups.push(alternatesFor(key, sub));
   const urls: string[] = [];
   for (const alts of groups) {
     const entries = Object.entries(alts) as [Locale, string][];

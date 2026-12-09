@@ -1,0 +1,43 @@
+---
+/** Popis činjenica (oznaka → vrijednost). Prazne vrijednosti i one koje su u produkciji
+ *  samo oznaka PROVJERITI preskaču se. */
+import { inline } from '@/lib/provjeriti';
+interface Props {
+  rows: [string, string | undefined | null | boolean][];
+  class?: string;
+}
+const rows = Astro.props.rows
+  .map(([k, v]) => [k, typeof v === 'boolean' ? (v ? '✓' : '✗') : inline(v)] as const)
+  .filter(([, v]) => v);
+---
+{
+  rows.length > 0 && (
+    <dl class:list={['facts', Astro.props.class]}>
+      {rows.map(([k, v]) => (
+        <div>
+          <dt>{k}</dt>
+          <dd set:html={v} />
+        </div>
+      ))}
+    </dl>
+  )
+}
+<style>
+  .facts {
+    display: grid;
+    gap: 0.4rem 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+    font-size: var(--fs-sm);
+    margin: var(--space-3) 0;
+  }
+  dt {
+    font-weight: 600;
+    color: var(--text-muted);
+    font-size: 0.85em;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  dd {
+    margin: 0;
+  }
+</style>

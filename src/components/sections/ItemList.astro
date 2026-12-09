@@ -1,0 +1,128 @@
+---
+/**
+ * Popis unosa iz kolekcije (jela, smještaj, aktivnosti, izleti, mjesta za jelo).
+ * Svaki unos: naslov, kratki opis, činjenice i tijelo iz Markdowna.
+ */
+import Photo from '@/components/Photo.astro';
+import Facts from './Facts.astro';
+import Body from './Body.astro';
+import { useT, type Locale } from '@/i18n';
+import { getLocalized } from '@/lib/content';
+import { inline, plain } from '@/lib/provjeriti';
+
+type Kind = 'jela' | 'smjestaj' | 'aktivnosti' | 'izleti' | 'hrana';
+interface Props {
+  lang: Locale;
+  collection: Kind;
+  title?: string;
+  id?: string;
+}
+const { lang, collection, title, id } = Astro.props;
+const t = useT(lang);
+const L = t.labels;
+const items = await getLocalized(collection, lang);
+
+function facts(d: any): [string, string | undefined][] {
+  switch (collection) {
+    case 'izleti':
+      return [
+        [L.distance, d.udaljenost],
+        [L.drive, d.voznja],
+        [L.howTo, d.kakoDoci],
+        [L.duration, d.trajanje],
+      ];
+    case 'hrana':
+      return [
+        [L.where, d.mjesto],
+        [L.address, d.adresa],
+        [L.hours, d.radnoVrijeme],
+      ];
+    case 'aktivnosti':
+      return [];
+    default:
+      return [];
+  }
+}
+---
+<section class="items" id={id}>
+  {title && <h2>{title}</h2>}
+  <div class="list">
+    {
+      items.map((it) => {
+        const d = it.data as any;
+        return (
+          <article class="card item" id={it.slug}>
+            {d.slika && (
+              <Photo src={d.slika} alt={plain(d.slikaAlt ?? d.naziv)} sizes="(min-width: 50rem) 18rem, 100vw" class="thumb" />
+            )}
+            <div class="content">
+              {collection === 'aktivnosti' && d.kategorija && <p class="kicker">{L.activityCats[d.kategorija as keyof typeof L.activityCats]}</p>}
+              <h3 set:html={inline(d.naziv)} />
+              {d.kratko && <p class="short" set:html={inline(d.kratko)} />}
+              <Facts rows={facts(d)} />
+              {collection === 'hrana' && d.telefon && (
+                <p class="tel">
+                  {L.phone}: <a href={`tel:${d.telefon.replace(/\s+/g, '')}`}>{d.telefon}</a>
+                </p>
+              )}
+              {d.web && (
+                <p>
+                  <a href={d.web} rel="noopener">{L.website}</a>
+                </p>
+              )}
+              {(it.entry.body ?? '').trim() && <Body entry={it.entry} />}
+            </div>
+          </article>
+        );
+      })
+    }
+  </div>
+</section>
+<style>
+  .items {
+    margin-top: var(--space-6);
+  }
+  .list {
+    display: grid;
+    gap: var(--space-4);
+    margin-top: var(--space-4);
+  }
+  .item {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 50rem) {
+    .item:has(.thumb) {
+      grid-template-columns: 18rem 1fr;
+    }
+  }
+  .item :global(.thumb img) {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+  .content {
+    padding: var(--space-4) var(--space-5);
+  }
+  h3 {
+    margin: 0;
+    font-size: var(--fs-lg);
+  }
+  .short {
+    color: var(--text-muted);
+    margin-top: 0.25rem;
+  }
+  .kicker {
+    font-size: var(--fs-sm);
+    font-weight: 600;
+    color: var(--olive-700, var(--olive));
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin: 0 0 0.2rem;
+  }
+  .content :global(.body) {
+    margin-top: var(--space-3);
+    max-width: none;
+  }
+</style>

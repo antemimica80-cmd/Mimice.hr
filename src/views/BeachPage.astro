@@ -1,0 +1,92 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import FallbackNotice from '@/components/FallbackNotice.astro';
+import Photo from '@/components/Photo.astro';
+import Facts from '@/components/sections/Facts.astro';
+import Body from '@/components/sections/Body.astro';
+import BeachCards from '@/components/sections/BeachCards.astro';
+import { useT, alternatesFor, pathFor, type Locale } from '@/i18n';
+import { getLocalized } from '@/lib/content';
+import { inline, plain } from '@/lib/provjeriti';
+import { SITE } from '@/site.config';
+
+interface Props {
+  lang: Locale;
+  slug: string;
+}
+const { lang, slug } = Astro.props;
+const t = useT(lang);
+const L = t.labels;
+const all = await getLocalized('plaze', lang);
+const beach = all.find((b) => b.slug === slug)!;
+const d = beach.data;
+const yesNo = (v: boolean | string | undefined) => (typeof v === 'boolean' ? v : v);
+const schema: Record<string, unknown> = {
+  '@context': 'https://schema.org',
+  '@type': 'Beach',
+  name: d.naziv,
+  description: plain(d.description ?? d.kratko),
+  url: new URL(pathFor('beaches', lang, slug), SITE.url).href,
+  ...(d.slika ? { image: new URL(d.slika, SITE.url).href } : {}),
+  ...(d.koordinate ? { geo: { '@type': 'GeoCoordinates', latitude: d.koordinate[0], longitude: d.koordinate[1] } } : {}),
+  containedInPlace: { '@type': 'Place', name: 'Mimice, Omiš, Croatia' },
+};
+---
+<BaseLayout
+  lang={lang}
+  routeKey="beaches"
+  title={plain(d.title ?? d.naziv)}
+  description={plain(d.description ?? d.kratko)}
+  alternates={alternatesFor('beaches', slug)}
+  breadcrumbs={[
+    { label: t.pages.beaches, href: pathFor('beaches', lang) },
+    { label: d.naziv, href: pathFor('beaches', lang, slug) },
+  ]}
+  image={d.slika}
+  imageAlt={d.slikaAlt}
+  schema={[schema]}
+>
+  <article class="page container">
+    <header class="page-header">
+      <h1>{d.naziv}</h1>
+      {d.kratko && <p class="lead" set:html={inline(d.kratko)} />}
+    </header>
+    {beach.fallback && <FallbackNotice lang={lang} />}
+    {d.slika && <Photo src={d.slika} alt={plain(d.slikaAlt ?? d.naziv)} sizes="(min-width: 70rem) 68rem, 100vw" loading="eager" class="hero-img" />}
+    <Facts
+      rows={[
+        [L.beachType, d.tip ? L.types[d.tip] : undefined],
+        [L.access, d.pristup],
+        [L.parking, d.parking],
+        [L.shade, d.hlad],
+        [L.kids, yesNo(d.djeca)],
+        [L.dogs, yesNo(d.psi)],
+        [L.facilities, d.sadrzaji?.join(', ')],
+      ]}
+    />
+    <Body entry={beach.entry} />
+    <h2 class="others">{L.allBeaches}</h2>
+    <BeachCards lang={lang} headingLevel={3} />
+  </article>
+</BaseLayout>
+<style>
+  .page {
+    padding-bottom: var(--space-6);
+  }
+  .page-header {
+    padding-block: var(--space-5);
+  }
+  .page-header .lead {
+    margin-top: var(--space-3);
+  }
+  .page :global(.hero-img img) {
+    width: 100%;
+    max-height: 32rem;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--space-4);
+  }
+  .others {
+    margin-top: var(--space-7);
+  }
+</style>

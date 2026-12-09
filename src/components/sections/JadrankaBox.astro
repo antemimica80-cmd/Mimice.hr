@@ -1,0 +1,66 @@
+---
+/** Istaknuti okvir za Apartmane Jadranka (Početna i Smještaj) + LodgingBusiness schema. */
+import Photo from '@/components/Photo.astro';
+import { useT, type Locale } from '@/i18n';
+import { SITE } from '@/site.config';
+interface Props {
+  lang: Locale;
+}
+const t = useT(Astro.props.lang);
+const j = SITE.jadranka;
+const schema: Record<string, unknown> = {
+  '@context': 'https://schema.org',
+  '@type': 'LodgingBusiness',
+  name: j.name,
+  url: j.url,
+  image: new URL(j.image, SITE.url).href,
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Mimice',
+    addressRegion: 'Splitsko-dalmatinska županija',
+    addressCountry: 'HR',
+    ...(j.streetAddress ? { streetAddress: j.streetAddress } : {}),
+    ...(j.postalCode ? { postalCode: j.postalCode } : {}),
+  },
+  ...(j.telephone ? { telephone: j.telephone } : {}),
+  ...(j.email ? { email: j.email } : {}),
+};
+---
+<aside class="jadranka card" aria-labelledby="jadranka-h">
+  <Photo src={j.image} alt={j.name} sizes="(min-width: 50rem) 20rem, 100vw" class="img" />
+  <div class="txt">
+    <h2 id="jadranka-h">{t.labels.jadranka.title}</h2>
+    <p>{t.labels.jadranka.text}</p>
+    <a class="btn" href={j.url}>{t.labels.jadranka.cta} <span aria-hidden="true">→</span></a>
+  </div>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</aside>
+<style>
+  .jadranka {
+    display: grid;
+    margin: var(--space-6) 0;
+    border: 2px solid var(--accent);
+    background: var(--surface);
+  }
+  @media (min-width: 50rem) {
+    .jadranka {
+      grid-template-columns: 20rem 1fr;
+      align-items: center;
+    }
+  }
+  .jadranka :global(.img img) {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+  .txt {
+    padding: var(--space-5);
+  }
+  h2 {
+    margin: 0 0 var(--space-2);
+  }
+  .btn {
+    margin-top: var(--space-3);
+  }
+</style>

@@ -6,6 +6,9 @@ import FallbackNotice from '@/components/FallbackNotice.astro';
 import { render } from 'astro:content';
 import { useT, alternatesFor, type Locale } from '@/i18n';
 import { getPage } from '@/lib/content';
+import BeachCards from '@/components/sections/BeachCards.astro';
+import JadrankaBox from '@/components/sections/JadrankaBox.astro';
+import { pathFor } from '@/i18n';
 
 interface Props {
   lang: Locale;
@@ -39,5 +42,11 @@ const Content = page ? (await render(page.entry)).Content : null;
         <p class="lead">{t.ui.inPreparation}</p>
       )
     }
+  </section>
+  <section class="section container">
+    <h2>{t.pages.beaches}</h2>
+    <BeachCards lang={lang} onlyFeatured headingLevel={3} />
+    <p><a href={pathFor('beaches', lang)}>{t.labels.allBeaches} →</a></p>
+    <JadrankaBox lang={lang} />
   </section>
 </BaseLayout>

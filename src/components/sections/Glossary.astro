@@ -1,0 +1,60 @@
+---
+import { getCollection } from 'astro:content';
+import { useT, DEFAULT_LOCALE, type Locale } from '@/i18n';
+import { inline } from '@/lib/provjeriti';
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const words = (await getCollection('rjecnik')).sort((a, b) => a.data.izraz.localeCompare(b.data.izraz, 'hr'));
+---
+<section class="glossary" id="rjecnik" aria-labelledby="glossary-h">
+  <h2 id="glossary-h">{t.labels.glossary}</h2>
+  <dl>
+    {
+      words.map((w) => (
+        <div>
+          <dt lang="hr">{w.data.izraz}</dt>
+          <dd>
+            <span set:html={inline(w.data.znacenje[lang] ?? w.data.znacenje[DEFAULT_LOCALE])} />
+            {w.data.primjer && (
+              <span class="ex" lang="hr">
+                „{w.data.primjer}”
+              </span>
+            )}
+          </dd>
+        </div>
+      ))
+    }
+  </dl>
+</section>
+<style>
+  .glossary {
+    margin-top: var(--space-6);
+  }
+  dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+    gap: var(--space-3) var(--space-5);
+    margin-top: var(--space-4);
+  }
+  dl > div {
+    border-left: 3px solid var(--olive);
+    padding-left: var(--space-3);
+  }
+  dt {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    font-size: var(--fs-lg);
+  }
+  dd {
+    margin: 0;
+  }
+  .ex {
+    display: block;
+    font-style: italic;
+    color: var(--text-muted);
+    font-size: var(--fs-sm);
+  }
+</style>

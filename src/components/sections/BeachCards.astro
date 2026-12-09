@@ -1,0 +1,73 @@
+---
+import Photo from '@/components/Photo.astro';
+import { useT, pathFor, type Locale } from '@/i18n';
+import { getLocalized } from '@/lib/content';
+import { inline, plain } from '@/lib/provjeriti';
+interface Props {
+  lang: Locale;
+  onlyFeatured?: boolean;
+  headingLevel?: 2 | 3;
+}
+const { lang, onlyFeatured = false, headingLevel = 2 } = Astro.props;
+const t = useT(lang);
+const beaches = (await getLocalized('plaze', lang)).filter((b) => !onlyFeatured || b.data.istaknuto);
+const H = (headingLevel === 3 ? 'h3' : 'h2') as 'h2' | 'h3';
+---
+<ul role="list" class="grid beach-cards">
+  {
+    beaches.map((b) => (
+      <li class="card beach">
+        {b.data.slika && <Photo src={b.data.slika} alt={plain(b.data.slikaAlt ?? b.data.naziv)} sizes="(min-width: 60rem) 30vw, 100vw" />}
+        <div class="body">
+          <H class="name">
+            <a href={pathFor('beaches', lang, b.slug)}>{b.data.naziv}</a>
+          </H>
+          {b.data.tip && <p class="type">{t.labels.types[b.data.tip]}</p>}
+          {b.data.kratko && <p set:html={inline(b.data.kratko)} />}
+        </div>
+      </li>
+    ))
+  }
+</ul>
+<style>
+  .beach-cards {
+    list-style: none;
+    padding: 0;
+    margin: var(--space-5) 0;
+  }
+  .beach {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+  .beach :global(img) {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    width: 100%;
+  }
+  .body {
+    padding: var(--space-4);
+  }
+  .name {
+    font-size: var(--fs-lg);
+    margin: 0;
+  }
+  .name a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .name a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+  }
+  .beach:focus-within {
+    outline: 3px solid var(--focus, var(--primary));
+    outline-offset: 2px;
+  }
+  .type {
+    color: var(--text-muted);
+    font-size: var(--fs-sm);
+    margin: 0.2rem 0 0.5rem;
+  }
+</style>

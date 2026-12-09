@@ -1,0 +1,9 @@
+---
+/** Renderira Markdown tijelo unosa iz kolekcije. */
+import { render, type CollectionEntry, type CollectionKey } from 'astro:content';
+interface Props {
+  entry: CollectionEntry<CollectionKey>;
+}
+const { Content } = await render(Astro.props.entry);
+---
+<div class="prose body"><Content /></div>

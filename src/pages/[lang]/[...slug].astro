@@ -1,20 +1,37 @@
 ---
 /**
  * Jedna ruta za sve stranice svih jezika. URL-ovi dolaze iz src/i18n/routes.ts.
+ * Podstranice (npr. pojedine plaže) dolaze iz src/lib/subpages.ts.
  */
 import type { GetStaticPaths } from 'astro';
 import { ENABLED_LOCALES, type Locale } from '@/i18n/config';
 import { ROUTES, ROUTE_KEYS, routeExists, type RouteKey } from '@/i18n/routes';
+import { getSubpages } from '@/lib/subpages';
 import Home from '@/views/Home.astro';
 import GenericPage from '@/views/GenericPage.astro';
+import BeachPage from '@/views/BeachPage.astro';
+import EmergencyNumbers from '@/components/EmergencyNumbers.astro';
+import BeachCards from '@/components/sections/BeachCards.astro';
+import ItemList from '@/components/sections/ItemList.astro';
+import FaqList from '@/components/sections/FaqList.astro';
+import Timeline from '@/components/sections/Timeline.astro';
+import Glossary from '@/components/sections/Glossary.astro';
+import EventList from '@/components/sections/EventList.astro';
+import JadrankaBox from '@/components/sections/JadrankaBox.astro';
+import { useT } from '@/i18n';
 
-export const getStaticPaths = (() => {
+export const getStaticPaths = (async () => {
+  const subpages = await getSubpages();
   const paths = [];
   for (const lang of ENABLED_LOCALES) {
     for (const key of ROUTE_KEYS) {
       if (!routeExists(key, lang)) continue;
       const slug = ROUTES[key].slugs[lang] || undefined;
       paths.push({ params: { lang, slug }, props: { lang, routeKey: key } });
+    }
+    for (const { key, sub } of subpages) {
+      if (!routeExists(key, lang)) continue;
+      paths.push({ params: { lang, slug: `${ROUTES[key].slugs[lang]}/${sub}` }, props: { lang, routeKey: key, sub } });
     }
   }
   return paths;
@@ -23,7 +40,30 @@ export const getStaticPaths = (() => {
 interface Props {
   lang: Locale;
   routeKey: RouteKey;
+  sub?: string;
 }
-const { lang, routeKey } = Astro.props;
+const { lang, routeKey, sub } = Astro.props;
+const t = useT(lang);
 ---
-{routeKey === 'home' ? <Home lang={lang} /> : <GenericPage lang={lang} routeKey={routeKey} />}
+{
+  routeKey === 'home' ? (
+    <Home lang={lang} />
+  ) : sub && routeKey === 'beaches' ? (
+    <BeachPage lang={lang} slug={sub} />
+  ) : (
+    <GenericPage lang={lang} routeKey={routeKey}>
+      {routeKey === 'emergency' && <EmergencyNumbers lang={lang} variant="page" slot="before" />}
+      {routeKey === 'beaches' && <BeachCards lang={lang} slot="before" />}
+      {routeKey === 'accommodation' && <JadrankaBox lang={lang} slot="before" />}
+      {routeKey === 'accommodation' && <ItemList lang={lang} collection="smjestaj" title={t.labels.accTypes} />}
+      {routeKey === 'food' && <ItemList lang={lang} collection="jela" title={t.labels.dishes} id="jela" />}
+      {routeKey === 'food' && <ItemList lang={lang} collection="hrana" title={t.labels.places} id="gdje-jesti" />}
+      {routeKey === 'activities' && <ItemList lang={lang} collection="aktivnosti" />}
+      {routeKey === 'excursions' && <ItemList lang={lang} collection="izleti" />}
+      {routeKey === 'events' && <EventList lang={lang} />}
+      {routeKey === 'faq' && <FaqList lang={lang} />}
+      {routeKey === 'history' && <Timeline lang={lang} />}
+      {routeKey === 'culture' && <Glossary lang={lang} />}
+    </GenericPage>
+  )
+}

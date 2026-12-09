@@ -1,0 +1,68 @@
+---
+import { render } from 'astro:content';
+import { useT, type Locale } from '@/i18n';
+import { getLocalized } from '@/lib/content';
+import { inline } from '@/lib/provjeriti';
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const items = await getLocalized('povijest', lang);
+const rendered = await Promise.all(items.map(async (it) => (await render(it.entry)).Content));
+---
+<section class="timeline-wrap" aria-labelledby="timeline-h">
+  <h2 id="timeline-h">{t.labels.timeline}</h2>
+  <ol class="timeline">
+    {
+      items.map((it, i) => {
+        const C = rendered[i];
+        return (
+          <li>
+            <p class="when">{it.data.razdoblje}</p>
+            <h3 set:html={inline(it.data.naslov)} />
+            <div class="prose">
+              <C />
+            </div>
+          </li>
+        );
+      })
+    }
+  </ol>
+</section>
+<style>
+  .timeline-wrap {
+    margin-top: var(--space-6);
+  }
+  .timeline {
+    list-style: none;
+    padding: 0;
+    margin: var(--space-5) 0 0;
+    border-left: 3px solid var(--wall);
+  }
+  li {
+    position: relative;
+    padding: 0 0 var(--space-5) var(--space-5);
+  }
+  li::before {
+    content: '';
+    position: absolute;
+    left: -0.6rem;
+    top: 0.3rem;
+    width: 0.9rem;
+    height: 0.9rem;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 3px solid var(--primary);
+  }
+  .when {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    color: var(--primary);
+    margin: 0;
+  }
+  h3 {
+    font-size: var(--fs-base);
+    margin: 0.1rem 0 0.25rem;
+  }
+</style>

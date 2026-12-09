@@ -1,0 +1,61 @@
+---
+import Facts from './Facts.astro';
+import Body from './Body.astro';
+import { useT, LOCALES, type Locale } from '@/i18n';
+import { getLocalized } from '@/lib/content';
+import { inline } from '@/lib/provjeriti';
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const items = (await getLocalized('dogadaji', lang)).sort((a, b) => {
+  const da = a.data.datumOd?.getTime() ?? Infinity;
+  const db = b.data.datumOd?.getTime() ?? Infinity;
+  return da - db;
+});
+const fmt = new Intl.DateTimeFormat(LOCALES[lang].htmlLang, { day: 'numeric', month: 'long', year: 'numeric' });
+const when = (d: (typeof items)[number]['data']) =>
+  d.datumOd ? fmt.format(d.datumOd) + (d.datumDo ? ` – ${fmt.format(d.datumDo)}` : '') : d.okvirno;
+---
+<div class="events">
+  {
+    items.map((it) => (
+      <article class="card ev" id={it.slug}>
+        <h2 set:html={inline(it.data.naziv)} />
+        {it.data.kratko && <p class="short" set:html={inline(it.data.kratko)} />}
+        <Facts
+          rows={[
+            [t.labels.when, when(it.data)],
+            [t.labels.where, it.data.mjesto],
+          ]}
+        />
+        {it.data.web && (
+          <p>
+            <a href={it.data.web} rel="noopener">
+              {t.labels.website}
+            </a>
+          </p>
+        )}
+        {(it.entry.body ?? '').trim() && <Body entry={it.entry} />}
+      </article>
+    ))
+  }
+</div>
+<style>
+  .events {
+    display: grid;
+    gap: var(--space-4);
+    margin-top: var(--space-6);
+  }
+  .ev {
+    padding: var(--space-4) var(--space-5);
+  }
+  h2 {
+    font-size: var(--fs-xl);
+    margin: 0;
+  }
+  .short {
+    color: var(--text-muted);
+  }
+</style>

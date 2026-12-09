@@ -12,3 +12,55 @@
   opis: "Slika za dijeljenje na društvenim mrežama (Facebook, WhatsApp): prepoznatljiv prizor Mimica s morem."
   sirina: 1200
   visina: 630
+- id: plaza-juto
+  opis: "Plaža Juto u Mimicama: cijela plaža s morem, po mogućnosti s ceste ili stepenica iznad, kasno popodne."
+  sirina: 1600
+  visina: 1067
+- id: plaza-kutlesa
+  opis: "Plaža Kutleša u Mimicama: pogled na plažu i more, s Bračem u pozadini ako se vidi."
+  sirina: 1600
+  visina: 1067
+- id: crkva-sv-roka
+  opis: "Crkva sv. Roka u Mimicama: pročelje s rozetom i kameni zvonik."
+  sirina: 1600
+  visina: 1067
+- id: staro-selo
+  opis: "Staro selo Mimice: uske kale i stare kamene kuće."
+  sirina: 1600
+  visina: 1067
+- id: dinara
+  opis: "Omiška Dinara iznad Mimica, s maslinama ili suhozidima u prvom planu."
+  sirina: 1600
+  visina: 1067
+- id: zalazak
+  opis: "Zalazak sunca nad morem i Bračem, snimljen iz Mimica."
+  sirina: 1600
+  visina: 1067
+- id: jelo-pasticada
+  opis: "Pašticada s njokima na tanjuru (snimiti u lokalnoj konobi uz dopuštenje)."
+  sirina: 1200
+  visina: 800
+- id: jelo-soparnik
+  opis: "Soparnik izrezan na romboidne komade."
+  sirina: 1200
+  visina: 800
+- id: jelo-brudet
+  opis: "Brudet od miješane ribe s palentom."
+  sirina: 1200
+  visina: 800
+- id: jelo-riba
+  opis: "Riba s gradela uz blitvu s krumpirom."
+  sirina: 1200
+  visina: 800
+- id: jelo-fritule
+  opis: "Fritule posute šećerom."
+  sirina: 1200
+  visina: 800
+- id: izlet-omis
+  opis: "Stari grad Omiš s utvrdom Mirabelom (ili pogled s Fortice na ušće Cetine)."
+  sirina: 1600
+  visina: 1067
+- id: apartmani-jadranka
+  opis: "Apartmani Jadranka: vanjski izgled kuće ili pogled s terase na more."
+  sirina: 1600
+  visina: 1067

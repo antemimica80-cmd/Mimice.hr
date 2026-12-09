@@ -1,2 +1,195 @@
-# Mali rječnik lokalnog govora (popunjava se u fazi 3).
-[]
+# Mali rječnik lokalnog govora.
+# Govor Mimica pripada mlađem ikavskom (zapadnom) štokavskom dijalektu (izvor 11).
+# PROVJERITI: svaki izraz treba potvrditi s mještanima (izgovor i stvarna upotreba u Mimicama).
+# Polje znacenje: prijevod za svaki jezik (hr, en, de, pl, cs).
+- id: lito
+  izraz: lito
+  znacenje:
+    hr: ljeto
+    en: summer
+    de: Sommer
+    pl: lato
+    cs: léto
+  primjer: Lito je, svi su na moru.
+  izvori:
+  - 11
+- id: mliko
+  izraz: mliko
+  znacenje:
+    hr: mlijeko
+    en: milk
+    de: Milch
+    pl: mleko
+    cs: mléko
+  izvori:
+  - 11
+- id: divojka
+  izraz: divojka
+  znacenje:
+    hr: djevojka
+    en: girl
+    de: Mädchen
+    pl: dziewczyna
+    cs: dívka
+  izvori:
+  - 11
+- id: pisma
+  izraz: pisma
+  znacenje:
+    hr: pjesma
+    en: song
+    de: Lied
+    pl: piosenka
+    cs: píseň
+  primjer: Klapa pjeva staru pismu.
+  izvori:
+  - 11
+  - 16
+- id: di
+  izraz: di
+  znacenje:
+    hr: gdje
+    en: where
+    de: wo
+    pl: gdzie
+    cs: kde
+  primjer: Di si?
+  izvori:
+  - 11
+- id: kala
+  izraz: kala / kaleta
+  znacenje:
+    hr: uska kamena ulica
+    en: narrow stone alley
+    de: enge Steingasse
+    pl: wąska kamienna uliczka
+    cs: úzká kamenná ulička
+  izvori:
+  - 5
+- id: konoba
+  izraz: konoba
+  znacenje:
+    hr: podrum za vino i ulje; danas i tradicionalni restoran
+    en: cellar for wine and oil; today also a traditional tavern
+    de: Wein- und Ölkeller; heute auch traditionelles Lokal
+    pl: piwnica na wino i oliwę; dziś też tradycyjna gospoda
+    cs: sklep na víno a olej; dnes i tradiční hospoda
+  izvori:
+  - 42
+- id: fjaka
+  izraz: fjaka
+  znacenje:
+    hr: ugodna ljetna lijenost, dalmatinski mir
+    en: pleasant summer idleness, the Dalmatian art of doing nothing
+    de: angenehme sommerliche Trägheit
+    pl: przyjemne letnie lenistwo
+    cs: příjemná letní lenost
+  izvori: []
+- id: bura
+  izraz: bura
+  znacenje:
+    hr: hladan, jak sjeveroistočni vjetar
+    en: cold, strong north-easterly wind
+    de: kalter, starker Nordostwind
+    pl: zimny, silny wiatr północno-wschodni
+    cs: studený silný severovýchodní vítr
+  izvori: []
+- id: jugo
+  izraz: jugo
+  znacenje:
+    hr: topao, vlažan jugoistočni vjetar
+    en: warm, humid south-easterly wind
+    de: warmer, feuchter Südostwind
+    pl: ciepły, wilgotny wiatr południowo-wschodni
+    cs: teplý vlhký jihovýchodní vítr
+  izvori: []
+- id: maestral
+  izraz: maestral
+  znacenje:
+    hr: ljetni sjeverozapadni vjetar s mora, osvježava poslijepodne
+    en: summer north-westerly sea breeze in the afternoon
+    de: sommerliche Nordwestbrise am Nachmittag
+    pl: letnia północno-zachodnia bryza po południu
+    cs: letní severozápadní vánek odpoledne
+  izvori: []
+- id: riva
+  izraz: riva
+  znacenje:
+    hr: obala, šetnica uz more
+    en: seafront promenade
+    de: Uferpromenade
+    pl: nadmorska promenada
+    cs: nábřežní promenáda
+  izvori: []
+- id: pomidor
+  izraz: pomidor
+  znacenje:
+    hr: rajčica
+    en: tomato
+    de: Tomate
+    pl: pomidor
+    cs: rajče
+  izvori: []
+- id: kumpir
+  izraz: kumpir
+  znacenje:
+    hr: krumpir
+    en: potato
+    de: Kartoffel
+    pl: ziemniak
+    cs: brambor
+  izvori: []
+- id: tovar
+  izraz: tovar
+  znacenje:
+    hr: magarac
+    en: donkey
+    de: Esel
+    pl: osioł
+    cs: osel
+  izvori: []
+- id: japa
+  izraz: japa / ćaća
+  znacenje:
+    hr: otac
+    en: father
+    de: Vater
+    pl: ojciec
+    cs: otec
+  izvori: []
+- id: festa
+  izraz: fešta
+  znacenje:
+    hr: pučka proslava, obično na blagdan zaštitnika
+    en: village festival, usually on the patron saint's day
+    de: Dorffest, meist am Patronatsfest
+    pl: festyn, zwykle w dniu patrona
+    cs: slavnost, obvykle na svátek patrona
+  izvori: []
+- id: gradele
+  izraz: gradele
+  znacenje:
+    hr: roštilj, žar
+    en: grill
+    de: Grillrost
+    pl: ruszt
+    cs: gril
+  izvori: []
+- id: bevanda
+  izraz: bevanda
+  znacenje:
+    hr: vino razrijeđeno vodom
+    en: wine mixed with water
+    de: mit Wasser verdünnter Wein
+    pl: wino rozcieńczone wodą
+    cs: víno ředěné vodou
+  izvori: []
+- id: suhozid
+  izraz: suhozid / gromača
+  znacenje:
+    hr: kameni zid složen bez žbuke
+    en: dry-stone wall
+    de: Trockensteinmauer
+    pl: mur z kamienia na sucho
+    cs: suchá kamenná zídka
+  izvori: []
