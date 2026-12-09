@@ -1,0 +1,78 @@
+---
+/** Donja traka s brzim linkovima – samo na mobitelu. */
+import Icon from './Icon.astro';
+import { useT, pathFor, type Locale, type RouteKey } from '@/i18n';
+interface Props {
+  lang: Locale;
+  current?: RouteKey;
+}
+const { lang, current } = Astro.props;
+const t = useT(lang);
+const items = [
+  { key: 'beaches', icon: 'beach', label: t.quick.beaches },
+  { key: 'gettingHere', icon: 'route', label: t.quick.gettingHere },
+  { key: 'accommodation', icon: 'bed', label: t.quick.accommodation },
+  { key: 'emergency', icon: 'sos', label: t.quick.emergency, sos: true },
+] as const;
+---
+<nav class="quickbar" aria-label={t.ui.quickLinks}>
+  <ul role="list">
+    {
+      items.map((i) => (
+        <li>
+          <a
+            href={pathFor(i.key, lang)}
+            class:list={{ sos: 'sos' in i }}
+            aria-current={current === i.key ? 'page' : undefined}
+          >
+            <Icon name={i.icon} size={22} />
+            <span>{i.label}</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
+<style>
+  .quickbar {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 46;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    box-shadow: 0 -4px 16px rgb(0 0 0 / 0.08);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    list-style: none;
+    padding: 0;
+    height: var(--quickbar-h);
+  }
+  a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+    height: 100%;
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.1;
+    text-align: center;
+  }
+  a[aria-current='page'] {
+    color: var(--link);
+  }
+  a.sos {
+    color: var(--danger);
+  }
+  @media (min-width: 60rem) {
+    .quickbar {
+      display: none;
+    }
+  }
+</style>

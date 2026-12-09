@@ -1,0 +1,44 @@
+---
+import { useT, pathFor, type Locale } from '@/i18n';
+export interface Crumb {
+  label: string;
+  href: string;
+}
+interface Props {
+  lang: Locale;
+  items: Crumb[];
+}
+const { lang, items } = Astro.props;
+const t = useT(lang);
+const all: Crumb[] = [{ label: t.pages.home, href: pathFor('home', lang) }, ...items];
+---
+<nav class="breadcrumbs container" aria-label={t.ui.breadcrumbs}>
+  <ol role="list">
+    {
+      all.map((c, i) => (
+        <li>
+          {i < all.length - 1 ? <a href={c.href}>{c.label}</a> : <span aria-current="page">{c.label}</span>}
+        </li>
+      ))
+    }
+  </ol>
+</nav>
+<style>
+  .breadcrumbs {
+    padding-top: var(--space-4);
+    font-size: var(--fs-sm);
+  }
+  ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.5rem;
+    list-style: none;
+    padding: 0;
+    color: var(--text-muted);
+  }
+  li + li::before {
+    content: '/';
+    margin-right: 0.5rem;
+    color: var(--border-strong);
+  }
+</style>

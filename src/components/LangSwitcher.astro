@@ -1,0 +1,57 @@
+---
+import Icon from './Icon.astro';
+import { ENABLED_LOCALES, LOCALES, type Locale } from '@/i18n/config';
+import { useT } from '@/i18n';
+interface Props {
+  lang: Locale;
+  alternates: Partial<Record<Locale, string>>;
+}
+const { lang, alternates } = Astro.props;
+const t = useT(lang);
+---
+<details class="dropdown lang-switcher" data-dropdown>
+  <summary class="icon-btn lang-btn" aria-label={`${t.ui.chooseLanguage} (${LOCALES[lang].label})`}>
+    <Icon name="globe" size={20} />
+    <span>{LOCALES[lang].short}</span>
+  </summary>
+  <ul class="dropdown-panel lang-list" role="list">
+    {
+      ENABLED_LOCALES.map((l) => (
+        <li>
+          <a
+            href={alternates[l] ?? `/${l}/`}
+            hreflang={LOCALES[l].htmlLang}
+            lang={LOCALES[l].htmlLang}
+            aria-current={l === lang ? 'true' : undefined}
+          >
+            <span class="lang-short">{LOCALES[l].short}</span> {LOCALES[l].label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</details>
+<style>
+  .lang-btn span {
+    font-weight: 600;
+    font-size: var(--fs-sm);
+  }
+  .lang-list {
+    right: 0;
+    left: auto;
+    min-width: 12rem;
+  }
+  .lang-list a {
+    display: flex;
+    gap: 0.6rem;
+  }
+  .lang-short {
+    font-weight: 700;
+    width: 1.8rem;
+    color: var(--text-muted);
+  }
+  .lang-list a[aria-current='true'] {
+    font-weight: 650;
+    background: var(--sea-soft);
+  }
+</style>

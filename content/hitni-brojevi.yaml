@@ -1,0 +1,21 @@
+# Hitni brojevi. Prikazuju se u podnožju SVAKE stranice i na stranici "Hitni brojevi".
+# Izvori: vidi content/_izvori.md (dopunjava se u fazi 3).
+- id: "112"
+  broj: "112"
+  oznaka: general
+  istaknuto: true
+- id: "192"
+  broj: "192"
+  oznaka: police
+- id: "193"
+  broj: "193"
+  oznaka: fire
+- id: "194"
+  broj: "194"
+  oznaka: ambulance
+- id: "195"
+  broj: "195"
+  oznaka: sea
+- id: "1987"
+  broj: "1987"
+  oznaka: roadside

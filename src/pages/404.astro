@@ -1,0 +1,55 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { useT, ENABLED_LOCALES, LOCALES } from '@/i18n';
+const t = useT('hr');
+const texts = Object.fromEntries(
+  ENABLED_LOCALES.map((l) => {
+    const d = useT(l);
+    return [l, { title: d.notFound.title, text: d.notFound.text, home: d.notFound.home }];
+  }),
+);
+---
+<BaseLayout lang="hr" title={t.notFound.title} noindex>
+  <section class="section container-narrow nf" data-texts={JSON.stringify(texts)}>
+    <p class="code" aria-hidden="true">404</p>
+    <h1 data-nf="title">{t.notFound.title}</h1>
+    <p class="lead" data-nf="text">{t.notFound.text}</p>
+    <p><a class="btn btn-primary" data-nf="home" href="/hr/">{t.notFound.home}</a></p>
+    <ul role="list" class="langs">
+      {ENABLED_LOCALES.map((l) => <li><a href={`/${l}/`} lang={l}>{LOCALES[l].label}</a></li>)}
+    </ul>
+  </section>
+</BaseLayout>
+<style>
+  .nf > * + * {
+    margin-top: var(--space-4);
+  }
+  .code {
+    font-family: var(--font-serif);
+    font-size: 5rem;
+    line-height: 1;
+    color: var(--primary);
+  }
+  .langs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    list-style: none;
+    padding: 0;
+  }
+</style>
+<script>
+  // Prikaz poruke na jeziku iz URL-a (npr. /de/nesto → njemački).
+  const box = document.querySelector<HTMLElement>('[data-texts]');
+  const lang = location.pathname.split('/')[1];
+  const texts = box ? JSON.parse(box.dataset.texts ?? '{}') : {};
+  const tr = texts[lang];
+  if (tr) {
+    document.documentElement.lang = lang;
+    for (const k of ['title', 'text', 'home'] as const) {
+      const el = document.querySelector<HTMLElement>(`[data-nf="${k}"]`);
+      if (el) el.textContent = tr[k];
+    }
+    document.querySelector<HTMLAnchorElement>('[data-nf="home"]')!.href = `/${lang}/`;
+  }
+</script>

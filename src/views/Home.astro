@@ -1,0 +1,43 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Hero from '@/components/Hero.astro';
+import QuickLinks from '@/components/QuickLinks.astro';
+import FallbackNotice from '@/components/FallbackNotice.astro';
+import { render } from 'astro:content';
+import { useT, alternatesFor, type Locale } from '@/i18n';
+import { getPage } from '@/lib/content';
+
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const page = await getPage('home', lang);
+const Content = page ? (await render(page.entry)).Content : null;
+---
+<BaseLayout
+  lang={lang}
+  routeKey="home"
+  title={page?.data.title ?? t.site.name}
+  description={page?.data.description}
+  alternates={alternatesFor('home')}
+>
+  <Hero lang={lang} />
+  <section class="section container">
+    <h2 class="visually-hidden">{t.ui.quickLinks}</h2>
+    <QuickLinks lang={lang} />
+  </section>
+  <div class="suhozid" aria-hidden="true"></div>
+  <section class="section container-narrow">
+    {page?.fallback && <FallbackNotice lang={lang} />}
+    {
+      Content ? (
+        <div class="prose">
+          <Content />
+        </div>
+      ) : (
+        <p class="lead">{t.ui.inPreparation}</p>
+      )
+    }
+  </section>
+</BaseLayout>

@@ -1,0 +1,71 @@
+import { DEFAULT_LOCALE, ENABLED_LOCALES, type Locale } from './config';
+
+/**
+ * Jedini izvor istine za URL-ove. Ključ stranice → slug po jeziku.
+ * `locales` ograničava na kojim jezicima stranica postoji (zadano: svi uključeni).
+ */
+type RouteDef = { slugs: Record<Locale, string>; locales?: Locale[] };
+
+export const ROUTES = {
+  home: { slugs: { hr: '', en: '', de: '', pl: '', cs: '', sl: '' } },
+  about: { slugs: { hr: 'o-mimicama', en: 'about', de: 'ueber-mimice', pl: 'o-mimicach', cs: 'o-mimicich', sl: 'o-mimicah' } },
+  history: { slugs: { hr: 'povijest', en: 'history', de: 'geschichte', pl: 'historia', cs: 'historie', sl: 'zgodovina' } },
+  culture: { slugs: { hr: 'kultura-i-tradicija', en: 'culture-and-traditions', de: 'kultur-und-tradition', pl: 'kultura-i-tradycje', cs: 'kultura-a-tradice', sl: 'kultura-in-tradicija' } },
+  beaches: { slugs: { hr: 'plaze', en: 'beaches', de: 'straende', pl: 'plaze', cs: 'plaze', sl: 'plaze' } },
+  accommodation: { slugs: { hr: 'smjestaj', en: 'accommodation', de: 'unterkunft', pl: 'noclegi', cs: 'ubytovani', sl: 'nastanitev' } },
+  food: { slugs: { hr: 'hrana-i-pice', en: 'food-and-drink', de: 'essen-und-trinken', pl: 'jedzenie-i-picie', cs: 'jidlo-a-piti', sl: 'hrana-in-pijaca' } },
+  activities: { slugs: { hr: 'aktivnosti', en: 'activities', de: 'aktivitaeten', pl: 'aktywnosci', cs: 'aktivity', sl: 'aktivnosti' } },
+  excursions: { slugs: { hr: 'izleti', en: 'day-trips', de: 'ausfluege', pl: 'wycieczki', cs: 'vylety', sl: 'izleti' } },
+  gettingHere: { slugs: { hr: 'kako-doci', en: 'getting-here', de: 'anreise', pl: 'dojazd', cs: 'jak-se-dostat', sl: 'kako-priti' } },
+  practical: { slugs: { hr: 'prakticne-informacije', en: 'practical-information', de: 'praktische-informationen', pl: 'informacje-praktyczne', cs: 'prakticke-informace', sl: 'prakticne-informacije' } },
+  emergency: { slugs: { hr: 'hitni-brojevi', en: 'emergency-numbers', de: 'notrufnummern', pl: 'numery-alarmowe', cs: 'tisnove-linky', sl: 'nujne-stevilke' } },
+  events: { slugs: { hr: 'dogadaji', en: 'events', de: 'veranstaltungen', pl: 'wydarzenia', cs: 'akce', sl: 'dogodki' } },
+  weather: { slugs: { hr: 'vrijeme-i-more', en: 'weather-and-sea', de: 'wetter-und-meer', pl: 'pogoda-i-morze', cs: 'pocasi-a-more', sl: 'vreme-in-morje' } },
+  gallery: { slugs: { hr: 'galerija', en: 'gallery', de: 'galerie', pl: 'galeria', cs: 'galerie', sl: 'galerija' } },
+  hosts: {
+    slugs: { hr: 'za-iznajmljivace', en: 'for-hosts', de: 'fuer-vermieter', pl: 'dla-wynajmujacych', cs: 'pro-pronajimatele', sl: 'za-sobodajalce' },
+    locales: ['hr', 'en'],
+  },
+  faq: { slugs: { hr: 'cesta-pitanja', en: 'faq', de: 'haeufige-fragen', pl: 'czeste-pytania', cs: 'caste-dotazy', sl: 'pogosta-vprasanja' } },
+  contact: { slugs: { hr: 'kontakt', en: 'contact', de: 'kontakt', pl: 'kontakt', cs: 'kontakt', sl: 'kontakt' } },
+  map: { slugs: { hr: 'karta', en: 'map', de: 'karte', pl: 'mapa', cs: 'mapa', sl: 'zemljevid' } },
+} satisfies Record<string, RouteDef>;
+
+export type RouteKey = keyof typeof ROUTES;
+export const ROUTE_KEYS = Object.keys(ROUTES) as RouteKey[];
+
+/** Jezici na kojima stranica postoji (presjek s uključenim jezicima). */
+export function localesFor(key: RouteKey): Locale[] {
+  const def: RouteDef = ROUTES[key];
+  return ENABLED_LOCALES.filter((l) => !def.locales || def.locales.includes(l));
+}
+
+export function routeExists(key: RouteKey, lang: Locale): boolean {
+  return localesFor(key).includes(lang);
+}
+
+/** Relativna putanja, npr. pathFor('beaches','en','zlatna') → /en/beaches/zlatna/ */
+export function pathFor(key: RouteKey, lang: Locale, sub?: string): string {
+  const slug = ROUTES[key].slugs[lang];
+  const parts = [lang, slug, sub].filter(Boolean);
+  return `/${parts.join('/')}/`;
+}
+
+/**
+ * Alternativne verzije stranice po jeziku (za hreflang i izbornik jezika).
+ * `subByLocale` služi za podstranice čiji slug ovisi o jeziku.
+ */
+export function alternatesFor(
+  key: RouteKey,
+  subByLocale?: Partial<Record<Locale, string>> | string,
+): Partial<Record<Locale, string>> {
+  const out: Partial<Record<Locale, string>> = {};
+  for (const l of localesFor(key)) {
+    const sub = typeof subByLocale === 'string' ? subByLocale : subByLocale?.[l];
+    if (subByLocale && typeof subByLocale !== 'string' && sub === undefined) continue;
+    out[l] = pathFor(key, l, sub);
+  }
+  return out;
+}
+
+export { DEFAULT_LOCALE };

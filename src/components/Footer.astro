@@ -1,0 +1,126 @@
+---
+import EmergencyNumbers from './EmergencyNumbers.astro';
+import Icon from './Icon.astro';
+import { useT, pathFor, routeExists, type Locale } from '@/i18n';
+import { NAV_GROUPS } from '@/lib/nav';
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="suhozid" aria-hidden="true"></div>
+  <section class="footer-emergency" aria-labelledby="footer-emergency-title">
+    <div class="container">
+      <h2 id="footer-emergency-title" class="emergency-title">
+        <Icon name="sos" size={22} />
+        {t.emergency.title}
+      </h2>
+      <EmergencyNumbers lang={lang} />
+      <p class="more"><a href={pathFor('emergency', lang)}>{t.emergency.allInfo} →</a></p>
+    </div>
+  </section>
+  <div class="container footer-main">
+    <div class="footer-about">
+      <p class="footer-name">{t.site.name}</p>
+      <p>{t.footer.about}</p>
+      <p class="muted">{t.footer.disclaimer}</p>
+    </div>
+    {
+      NAV_GROUPS.map((g) => (
+        <nav aria-label={t.nav.groups[g.id]}>
+          <h2 class="eyebrow">{t.nav.groups[g.id]}</h2>
+          <ul role="list">
+            {g.items
+              .filter((k) => routeExists(k, lang))
+              .map((k) => (
+                <li>
+                  <a href={pathFor(k, lang)}>{t.pages[k]}</a>
+                </li>
+              ))}
+          </ul>
+        </nav>
+      ))
+    }
+  </div>
+  <div class="container footer-bottom">
+    <p>© {year} mimice.hr · {t.footer.rights}</p>
+  </div>
+</footer>
+<style>
+  .site-footer {
+    margin-top: var(--space-8);
+    background: var(--bg-alt);
+    border-top: 1px solid var(--border);
+  }
+  .footer-emergency {
+    padding-block: var(--space-6);
+    border-bottom: 1px solid var(--border);
+  }
+  .emergency-title {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: var(--fs-lg);
+    margin-bottom: var(--space-4);
+    color: var(--danger);
+  }
+  .more {
+    margin-top: var(--space-3);
+    font-size: var(--fs-sm);
+  }
+  .footer-main {
+    display: grid;
+    gap: var(--space-6);
+    padding-block: var(--space-7);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  }
+  .footer-about {
+    grid-column: 1 / -1;
+    max-width: 40rem;
+  }
+  @media (min-width: 60rem) {
+    .footer-main {
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+    }
+    .footer-about {
+      grid-column: auto;
+    }
+  }
+  .footer-name {
+    font-family: var(--font-serif);
+    font-size: var(--fs-xl);
+    font-weight: 650;
+  }
+  .footer-about p + p {
+    margin-top: var(--space-2);
+  }
+  .muted {
+    color: var(--text-muted);
+    font-size: var(--fs-sm);
+  }
+  .footer-main ul {
+    list-style: none;
+    padding: 0;
+    margin-top: var(--space-3);
+  }
+  .footer-main li + li {
+    margin-top: 0.4rem;
+  }
+  .footer-main a {
+    color: var(--text);
+    text-decoration: none;
+  }
+  .footer-main a:hover {
+    color: var(--link);
+    text-decoration: underline;
+  }
+  .footer-bottom {
+    padding-block: var(--space-4);
+    border-top: 1px solid var(--border);
+    font-size: var(--fs-sm);
+    color: var(--text-muted);
+  }
+</style>

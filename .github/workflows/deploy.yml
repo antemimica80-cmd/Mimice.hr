@@ -1,0 +1,70 @@
+# Build i deploy za Hostinger.
+# Na svaki push na granu "main": Astro build → sadržaj dist/ ide u granu "deploy"
+# (samo izgrađene datoteke). Hostinger Git deploy povlači granu "deploy" u public_html.
+name: Build & deploy (grana deploy)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Instalacija
+        run: npm ci
+
+      - name: Provjera tipova i sadržaja
+        run: npm run check
+
+      - name: Build
+        run: npm run build
+
+      - name: Objava u granu "deploy"
+        env:
+          REPO: ${{ github.repository }}
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          REMOTE="https://x-access-token:${TOKEN}@github.com/${REPO}.git"
+          WORK="$(mktemp -d)"
+          # Postojeća povijest grane "deploy" se čuva (Hostinger radi običan git pull).
+          if git ls-remote --exit-code --heads "$REMOTE" deploy >/dev/null 2>&1; then
+            git clone --quiet --depth 1 --branch deploy "$REMOTE" "$WORK"
+          else
+            git init --quiet "$WORK"
+            git -C "$WORK" checkout --quiet --orphan deploy
+            git -C "$WORK" remote add origin "$REMOTE"
+          fi
+          # Zamijeni sav sadržaj (osim .git) novim buildom; dotfileovi (.htaccess) uključeni.
+          find "$WORK" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a dist/. "$WORK"/
+          cd "$WORK"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nema promjena u buildu."
+            exit 0
+          fi
+          git commit --quiet -m "Deploy ${SHA}"
+          git push --quiet origin HEAD:deploy
+          echo "Objavljeno u granu deploy: $(git rev-parse --short HEAD)"

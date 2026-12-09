@@ -1,0 +1,298 @@
+---
+import Logo from './Logo.astro';
+import Icon from './Icon.astro';
+import LangSwitcher from './LangSwitcher.astro';
+import ThemeToggle from './ThemeToggle.astro';
+import { useT, pathFor, routeExists, type Locale, type RouteKey } from '@/i18n';
+import { NAV_GROUPS } from '@/lib/nav';
+
+interface Props {
+  lang: Locale;
+  current?: RouteKey;
+  alternates: Partial<Record<Locale, string>>;
+}
+const { lang, current, alternates } = Astro.props;
+const t = useT(lang);
+const groups = NAV_GROUPS.map((g) => ({ ...g, items: g.items.filter((k) => routeExists(k, lang)) }));
+---
+<header class="site-header">
+  <div class="container header-inner">
+    <Logo href={pathFor('home', lang)} label={`${t.site.name} – ${t.pages.home}`} />
+
+    <nav class="nav-desktop" aria-label={t.nav.main}>
+      <ul role="list" class="nav-groups">
+        {
+          groups.map((g) => (
+            <li>
+              <details class="dropdown" data-dropdown>
+                <summary class:list={['nav-summary', { active: current && g.items.includes(current) }]}>
+                  {t.nav.groups[g.id]}
+                  <Icon name="chevron" size={16} />
+                </summary>
+                <ul role="list" class="dropdown-panel">
+                  {g.items.map((k) => (
+                    <li>
+                      <a href={pathFor(k, lang)} aria-current={k === current ? 'page' : undefined}>
+                        {t.pages[k]}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a class="sos-link" href={pathFor('emergency', lang)}>
+        <Icon name="sos" size={18} />
+        <span>{t.quick.emergency}</span>
+      </a>
+      <LangSwitcher lang={lang} alternates={alternates} />
+      <ThemeToggle label={t.ui.themeToggle} />
+      <details class="mobile-menu" data-dropdown>
+        <summary class="icon-btn menu-btn" aria-label={t.nav.menu}>
+          <Icon name="menu" size={24} class="i-open" />
+          <Icon name="close" size={24} class="i-close" />
+        </summary>
+        <nav class="mobile-panel" aria-label={t.nav.main}>
+          {
+            groups.map((g) => (
+              <section>
+                <h2 class="eyebrow">{t.nav.groups[g.id]}</h2>
+                <ul role="list">
+                  {g.items.map((k) => (
+                    <li>
+                      <a href={pathFor(k, lang)} aria-current={k === current ? 'page' : undefined}>
+                        {t.pages[k]}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))
+          }
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+
+<style is:global>
+  .icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    padding: 0 0.5rem;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+    list-style: none;
+  }
+  .icon-btn:hover {
+    background: var(--surface-2);
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary {
+    list-style: none;
+  }
+  .dropdown {
+    position: relative;
+  }
+  .dropdown-panel {
+    position: absolute;
+    top: calc(100% + 0.4rem);
+    left: 0;
+    z-index: 50;
+    min-width: 15rem;
+    padding: 0.4rem;
+    list-style: none;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lg);
+  }
+  .dropdown-panel a {
+    display: block;
+    padding: 0.55rem 0.8rem;
+    border-radius: var(--radius-sm);
+    color: var(--text);
+    text-decoration: none;
+  }
+  .dropdown-panel a:hover {
+    background: var(--surface-2);
+    color: var(--text);
+  }
+  .dropdown-panel a[aria-current='page'] {
+    font-weight: 650;
+    color: var(--link);
+  }
+</style>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    border-bottom: 1px solid var(--border);
+  }
+  /* Pozadina u pseudo-elementu: backdrop-filter na samom headeru bi "zarobio" position:fixed izbornik */
+  .site-header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: saturate(1.4) blur(10px);
+    -webkit-backdrop-filter: saturate(1.4) blur(10px);
+  }
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    min-height: var(--header-h);
+  }
+  .nav-desktop {
+    display: none;
+  }
+  .nav-groups {
+    display: flex;
+    gap: 0.25rem;
+    list-style: none;
+    padding: 0;
+  }
+  .nav-summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    min-height: 2.75rem;
+    padding: 0 0.85rem;
+    border-radius: 999px;
+    font-weight: 550;
+    cursor: pointer;
+  }
+  .nav-summary:hover,
+  details[open] > .nav-summary {
+    background: var(--surface-2);
+  }
+  .nav-summary.active {
+    color: var(--link);
+  }
+  details[open] > .nav-summary :global(svg) {
+    transform: rotate(180deg);
+  }
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+  .sos-link {
+    display: none;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 2.5rem;
+    padding: 0 0.9rem;
+    margin-right: 0.25rem;
+    border-radius: 999px;
+    background: var(--danger);
+    color: #fff;
+    font-weight: 650;
+    font-size: var(--fs-sm);
+    text-decoration: none;
+  }
+  :global(:root[data-theme='dark']) .sos-link {
+    color: #2a0b08;
+  }
+  .sos-link:hover {
+    background: var(--danger-hover);
+    color: #fff;
+  }
+
+  /* Mobilni izbornik */
+  .menu-btn :global(.i-close) {
+    display: none;
+  }
+  .mobile-menu[open] .menu-btn :global(.i-close) {
+    display: block;
+  }
+  .mobile-menu[open] .menu-btn :global(.i-open) {
+    display: none;
+  }
+  .mobile-panel {
+    position: fixed;
+    inset: var(--header-h) 0 0 0;
+    z-index: 45;
+    overflow-y: auto;
+    padding: var(--space-5) var(--space-4) calc(var(--quickbar-h) + var(--space-6));
+    background: var(--bg);
+    display: grid;
+    gap: var(--space-5);
+    align-content: start;
+  }
+  .mobile-panel ul {
+    list-style: none;
+    padding: 0;
+    margin-top: var(--space-2);
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+    gap: 0.25rem;
+  }
+  .mobile-panel a {
+    display: block;
+    padding: 0.65rem 0.75rem;
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 550;
+  }
+  .mobile-panel a[aria-current='page'] {
+    border-color: var(--link);
+    color: var(--link);
+  }
+
+  @media (min-width: 60rem) {
+    .nav-desktop {
+      display: block;
+    }
+    .mobile-menu {
+      display: none;
+    }
+    .sos-link {
+      display: inline-flex;
+    }
+  }
+</style>
+
+<script>
+  // Zatvaranje padajućih izbornika: klik izvan, Escape, i samo jedan otvoren u isto vrijeme.
+  const all = () => Array.from(document.querySelectorAll<HTMLDetailsElement>('details[data-dropdown]'));
+  for (const d of all()) {
+    d.addEventListener('toggle', () => {
+      if (d.open) for (const o of all()) if (o !== d && !o.contains(d)) o.open = false;
+      if (d.classList.contains('mobile-menu')) document.body.style.overflow = d.open ? 'hidden' : '';
+    });
+  }
+  document.addEventListener('click', (e) => {
+    for (const d of all()) if (d.open && !d.contains(e.target as Node)) d.open = false;
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    for (const d of all())
+      if (d.open) {
+        d.open = false;
+        d.querySelector('summary')?.focus();
+      }
+  });
+</script>

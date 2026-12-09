@@ -1,0 +1,14 @@
+# Popis fotografija koje treba snimiti.
+# Za svaku stavku generira se privremena slika public/img/placeholder-<id>.jpg (npm run placeholders).
+# Kad snimite fotografiju: spremite je kao public/img/<id>.jpg i u sadržaju zamijenite
+# "placeholder-<id>.jpg" s "<id>.jpg" (ili samo prepišite placeholder datoteku istim imenom).
+#
+# sirina/visina = omjer i minimalna preporučena veličina u pikselima.
+- id: hero
+  opis: "Glavna fotografija za naslovnicu: pogled na more i obalu Mimica, po mogućnosti u jutarnjem ili večernjem svjetlu."
+  sirina: 2400
+  visina: 1350
+- id: og-default
+  opis: "Slika za dijeljenje na društvenim mrežama (Facebook, WhatsApp): prepoznatljiv prizor Mimica s morem."
+  sirina: 1200
+  visina: 630

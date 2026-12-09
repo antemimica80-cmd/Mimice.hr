@@ -1,0 +1,35 @@
+---
+interface Props {
+  href: string;
+  label: string;
+}
+const { href, label } = Astro.props;
+---
+<a class="logo" href={href} aria-label={label}>
+  <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+    <rect x="1" y="1" width="34" height="34" rx="9" fill="var(--logo-bg, #0b5675)" />
+    <path d="M7 15l4-4 5 1 4-3 4 2 5-1v5H7z" fill="#e3dac9" />
+    <path d="M6 21c2-2 4-2 6 0s4 2 6 0 4-2 6 0 4 2 6 0" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" />
+    <path d="M6 26c2-2 4-2 6 0s4 2 6 0 4-2 6 0 4 2 6 0" stroke="#8fd0ec" stroke-width="2.2" fill="none" stroke-linecap="round" />
+  </svg>
+  <span class="logo-text">Mimice</span>
+</a>
+<style>
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--text);
+    text-decoration: none;
+    font-family: var(--font-serif);
+    font-weight: 650;
+    font-size: 1.4rem;
+    letter-spacing: -0.01em;
+  }
+  .logo:hover {
+    color: var(--text);
+  }
+  .logo svg {
+    flex: none;
+  }
+</style>

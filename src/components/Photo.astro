@@ -1,0 +1,44 @@
+---
+/**
+ * Responzivna slika iz /public/img/. Inačice (AVIF/WebP) generira scripts/optimize-images.mjs.
+ * Ako slika još nije obrađena, prikazuje se izvorna datoteka.
+ */
+import manifest from '@/data/images.json';
+import { plain } from '@/lib/provjeriti';
+
+interface Props {
+  src: string;
+  alt: string;
+  sizes?: string;
+  loading?: 'lazy' | 'eager';
+  fetchpriority?: 'high' | 'low' | 'auto';
+  class?: string;
+}
+const { src, alt, sizes = '100vw', loading = 'lazy', fetchpriority, class: cls } = Astro.props;
+type Entry = { width: number; height: number; variants: { w: number; fmt: string; src: string }[] };
+const m = (manifest as Record<string, Entry>)[src];
+const srcset = (fmt: string) =>
+  m?.variants
+    .filter((v) => v.fmt === fmt)
+    .map((v) => `${v.src} ${v.w}w`)
+    .join(', ');
+---
+{
+  m ? (
+    <picture class={cls}>
+      <source type="image/avif" srcset={srcset('avif')} sizes={sizes} />
+      <source type="image/webp" srcset={srcset('webp')} sizes={sizes} />
+      <img
+        src={src}
+        alt={plain(alt)}
+        width={m.width}
+        height={m.height}
+        loading={loading}
+        decoding={loading === 'eager' ? 'sync' : 'async'}
+        fetchpriority={fetchpriority}
+      />
+    </picture>
+  ) : (
+    <img class={cls} src={src} alt={plain(alt)} loading={loading} decoding="async" />
+  )
+}

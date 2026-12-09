@@ -1,0 +1,90 @@
+import type { RouteKey } from '../routes';
+
+const hr = {
+  site: {
+    name: 'Mimice',
+    tagline: 'Mjesto na moru između Omiša i Makarske',
+    description:
+      'Sve o Mimicama kraj Omiša: plaže, smještaj, hrana, izleti, kako doći, vrijeme i praktične informacije. Vodič za goste i domaće.',
+  },
+  pages: {
+    home: 'Početna',
+    about: 'O Mimicama',
+    history: 'Povijest',
+    culture: 'Kultura i tradicija',
+    beaches: 'Plaže',
+    accommodation: 'Smještaj',
+    food: 'Hrana i piće',
+    activities: 'Aktivnosti',
+    excursions: 'Izleti',
+    gettingHere: 'Kako doći',
+    practical: 'Praktične informacije',
+    emergency: 'Hitni brojevi',
+    events: 'Događaji',
+    weather: 'Vrijeme i more',
+    gallery: 'Galerija',
+    hosts: 'Za iznajmljivače',
+    faq: 'Česta pitanja',
+    contact: 'Kontakt',
+    map: 'Karta',
+  } satisfies Record<RouteKey, string>,
+  nav: {
+    main: 'Glavna navigacija',
+    menu: 'Izbornik',
+    close: 'Zatvori',
+    groups: { discover: 'Upoznaj Mimice', holiday: 'Odmor', info: 'Informacije' },
+  },
+  ui: {
+    skip: 'Preskoči na sadržaj',
+    language: 'Jezik',
+    chooseLanguage: 'Odaberite jezik',
+    themeToggle: 'Promijeni temu (svijetla/tamna)',
+    breadcrumbs: 'Putanja',
+    inPreparation: 'Sadržaj ove stranice je u pripremi.',
+    translationFallback: 'Ovaj tekst još nije preveden na vaš jezik pa je prikazan na hrvatskom.',
+    onlyInLanguages: 'Ova stranica postoji samo na sljedećim jezicima:',
+    readMore: 'Saznaj više',
+    sources: 'Izvori',
+    lastUpdated: 'Zadnje ažuriranje',
+    quickLinks: 'Brzi linkovi',
+  },
+  quick: {
+    beaches: 'Plaže',
+    gettingHere: 'Kako doći',
+    accommodation: 'Smještaj',
+    emergency: 'Hitni brojevi',
+  },
+  hero: {
+    title: 'Mimice',
+    subtitle: 'Mirno mjesto uz more na Omiškoj rivijeri, između Omiša i Makarske.',
+    ctaBeaches: 'Pogledaj plaže',
+    ctaPlan: 'Planiraj dolazak',
+    imageAlt: 'Pogled na more i obalu Mimica (privremena slika)',
+  },
+  emergency: {
+    title: 'Hitni brojevi',
+    general: 'Jedinstveni europski broj za hitne slučajeve',
+    police: 'Policija',
+    fire: 'Vatrogasci',
+    ambulance: 'Hitna medicinska pomoć',
+    sea: 'Traganje i spašavanje na moru',
+    roadside: 'Pomoć na cesti (HAK)',
+    call: 'Nazovi',
+    allInfo: 'Sve o hitnim situacijama',
+  },
+  footer: {
+    about: 'Neovisni informativni vodič o mjestu Mimice (Općina Omiš, Splitsko-dalmatinska županija).',
+    disclaimer: 'Informacije provjeravamo, ali se mogu promijeniti. Prije puta provjerite službene izvore.',
+    rights: 'Sva prava pridržana.',
+    explore: 'Istraži',
+    help: 'Pomoć',
+  },
+  notFound: {
+    title: 'Stranica nije pronađena',
+    text: 'Stranica koju tražite ne postoji ili je premještena.',
+    home: 'Natrag na početnu',
+  },
+};
+
+export default hr;
+export type UiDict = typeof hr;

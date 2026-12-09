@@ -1,0 +1,21 @@
+---
+/** Korijen "/" – na Hostingeru .htaccess radi 301 na /hr/; ova stranica je rezerva. */
+import { ENABLED_LOCALES, LOCALES } from '@/i18n/config';
+---
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mimice</title>
+    <meta http-equiv="refresh" content="0; url=/hr/" />
+    <link rel="canonical" href="https://mimice.hr/hr/" />
+    <meta name="robots" content="noindex, follow" />
+  </head>
+  <body>
+    <p><a href="/hr/">Mimice</a></p>
+    <ul>
+      {ENABLED_LOCALES.map((l) => <li><a href={`/${l}/`} lang={l}>{LOCALES[l].label}</a></li>)}
+    </ul>
+  </body>
+</html>

@@ -1,0 +1,145 @@
+---
+import '@fontsource-variable/inter/wght.css';
+import '@fontsource-variable/fraunces/wght.css';
+import '@/styles/base.css';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import QuickBar from '@/components/QuickBar.astro';
+import Breadcrumbs, { type Crumb } from '@/components/Breadcrumbs.astro';
+import { useT, LOCALES, DEFAULT_LOCALE, type Locale, type RouteKey } from '@/i18n';
+import { plain } from '@/lib/provjeriti';
+
+interface Props {
+  lang: Locale;
+  title: string;
+  description?: string;
+  /** Ključ stranice iz src/i18n/routes.ts (za aktivnu stavku navigacije). */
+  routeKey?: RouteKey;
+  /** Verzije ove stranice na drugim jezicima (za hreflang i izbornik jezika). */
+  alternates?: Partial<Record<Locale, string>>;
+  breadcrumbs?: Crumb[];
+  image?: string;
+  imageAlt?: string;
+  ogType?: 'website' | 'article';
+  noindex?: boolean;
+  /** schema.org JSON-LD objekti */
+  schema?: Record<string, unknown>[];
+}
+
+const {
+  lang,
+  title,
+  description,
+  routeKey,
+  alternates = {},
+  breadcrumbs,
+  image = '/img/placeholder-og-default.jpg',
+  imageAlt,
+  ogType = 'website',
+  noindex = false,
+  schema = [],
+} = Astro.props;
+
+const t = useT(lang);
+const site = Astro.site!;
+const canonical = new URL(Astro.url.pathname, site).href;
+const fullTitle = routeKey === 'home' ? `${t.site.name} – ${t.site.tagline}` : `${plain(title)} | ${t.site.name}`;
+const desc = plain(description) || t.site.description;
+const ogImage = new URL(image, site).href;
+const altLocales = Object.keys(alternates) as Locale[];
+const xDefault = alternates[DEFAULT_LOCALE];
+
+const breadcrumbSchema =
+  breadcrumbs && breadcrumbs.length
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [{ label: t.pages.home, href: `/${lang}/` }, ...breadcrumbs].map((c, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: plain(c.label),
+          item: new URL(c.href, site).href,
+        })),
+      }
+    : null;
+const allSchema = [...schema, ...(breadcrumbSchema ? [breadcrumbSchema] : [])];
+---
+<!doctype html>
+<html lang={LOCALES[lang].htmlLang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={desc} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    {
+      altLocales.map((l) => (
+        <link rel="alternate" hreflang={LOCALES[l].htmlLang} href={new URL(alternates[l]!, site).href} />
+      ))
+    }
+    {xDefault && <link rel="alternate" hreflang="x-default" href={new URL(xDefault, site).href} />}
+
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={t.site.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={desc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    {imageAlt && <meta property="og:image:alt" content={plain(imageAlt)} />}
+    <meta property="og:locale" content={LOCALES[lang].og} />
+    {altLocales.filter((l) => l !== lang).map((l) => <meta property="og:locale:alternate" content={LOCALES[l].og} />)}
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="theme-color" content="#f8f5ef" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="sitemap" href="/sitemap.xml" />
+
+    <script is:inline>
+      (function () {
+        try {
+          var s = localStorage.getItem('theme');
+          if (s === 'dark' || s === 'light') document.documentElement.dataset.theme = s;
+          else if (window.matchMedia('(prefers-color-scheme: dark)').matches)
+            document.documentElement.dataset.theme = 'dark';
+        } catch (e) {}
+      })();
+    </script>
+
+    {allSchema.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t.ui.skip}</a>
+    <Header lang={lang} current={routeKey} alternates={alternates} />
+    {breadcrumbs && breadcrumbs.length > 0 && <Breadcrumbs lang={lang} items={breadcrumbs} />}
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <Footer lang={lang} />
+    <QuickBar lang={lang} current={routeKey} />
+  </body>
+</html>
+<style>
+  .skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -10rem;
+    z-index: 100;
+    padding: 0.75rem 1rem;
+    background: var(--primary);
+    color: var(--primary-contrast);
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+  }
+  .skip-link:focus {
+    top: 1rem;
+  }
+  main:focus {
+    outline: none;
+  }
+</style>

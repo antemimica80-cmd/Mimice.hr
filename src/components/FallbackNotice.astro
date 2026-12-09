@@ -1,0 +1,14 @@
+---
+import { useT, type Locale } from '@/i18n';
+interface Props {
+  lang: Locale;
+}
+const t = useT(Astro.props.lang);
+---
+<p class="notice notice-olive fallback" lang={Astro.props.lang}>{t.ui.translationFallback}</p>
+<style>
+  .fallback {
+    font-size: var(--fs-sm);
+    margin-bottom: var(--space-5);
+  }
+</style>

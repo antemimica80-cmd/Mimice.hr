@@ -1,0 +1,62 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import FallbackNotice from '@/components/FallbackNotice.astro';
+import { render } from 'astro:content';
+import { useT, alternatesFor, pathFor, type Locale, type RouteKey } from '@/i18n';
+import { getPage } from '@/lib/content';
+import { inline } from '@/lib/provjeriti';
+
+interface Props {
+  lang: Locale;
+  routeKey: RouteKey;
+  schema?: Record<string, unknown>[];
+}
+const { lang, routeKey, schema } = Astro.props;
+const t = useT(lang);
+const page = await getPage(routeKey, lang);
+const Content = page ? (await render(page.entry)).Content : null;
+const title = page?.data.title ?? t.pages[routeKey];
+---
+<BaseLayout
+  lang={lang}
+  routeKey={routeKey}
+  title={title}
+  description={page?.data.description}
+  alternates={alternatesFor(routeKey)}
+  breadcrumbs={[{ label: t.pages[routeKey], href: pathFor(routeKey, lang) }]}
+  image={page?.data.slika}
+  imageAlt={page?.data.slikaAlt}
+  schema={schema}
+>
+  <article class="page">
+    <header class="page-header container">
+      <h1 set:html={inline(title)} />
+      {page?.data.lead && <p class="lead" set:html={inline(page.data.lead)} />}
+    </header>
+    <div class="container page-body">
+      {page?.fallback && <FallbackNotice lang={lang} />}
+      <slot name="before" />
+      {
+        Content ? (
+          <div class="prose">
+            <Content />
+          </div>
+        ) : (
+          <p class="notice">{t.ui.inPreparation}</p>
+        )
+      }
+      <slot />
+    </div>
+  </article>
+</BaseLayout>
+<style>
+  .page-header {
+    padding-block: var(--space-5) var(--space-5);
+  }
+  .page-header .lead {
+    margin-top: var(--space-3);
+  }
+  .page-body {
+    padding-bottom: var(--space-6);
+  }
+</style>

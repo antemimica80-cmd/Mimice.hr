@@ -1,0 +1,29 @@
+---
+/**
+ * Jedna ruta za sve stranice svih jezika. URL-ovi dolaze iz src/i18n/routes.ts.
+ */
+import type { GetStaticPaths } from 'astro';
+import { ENABLED_LOCALES, type Locale } from '@/i18n/config';
+import { ROUTES, ROUTE_KEYS, routeExists, type RouteKey } from '@/i18n/routes';
+import Home from '@/views/Home.astro';
+import GenericPage from '@/views/GenericPage.astro';
+
+export const getStaticPaths = (() => {
+  const paths = [];
+  for (const lang of ENABLED_LOCALES) {
+    for (const key of ROUTE_KEYS) {
+      if (!routeExists(key, lang)) continue;
+      const slug = ROUTES[key].slugs[lang] || undefined;
+      paths.push({ params: { lang, slug }, props: { lang, routeKey: key } });
+    }
+  }
+  return paths;
+}) satisfies GetStaticPaths;
+
+interface Props {
+  lang: Locale;
+  routeKey: RouteKey;
+}
+const { lang, routeKey } = Astro.props;
+---
+{routeKey === 'home' ? <Home lang={lang} /> : <GenericPage lang={lang} routeKey={routeKey} />}
