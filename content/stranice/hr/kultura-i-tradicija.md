@@ -3,6 +3,8 @@ title: Kultura i tradicija
 description: "Fešta sv. Roka, klapsko pjevanje, Festival dalmatinskih klapa u Omišu, običaji i mali rječnik lokalnog govora Mimica."
 lead: "Sv. Roko, klapska pjesma, kamene kale i govor koji se čuje samo ovdje."
 izvori: [11, 14, 16, 17, 18]
+slika: /img/foto/zvonik-i-brac.jpg
+slikaAlt: "Crveni krovovi i zvonik sv. Roka, iza more i Brač"
 ---
 
 ## Sv. Roko — zaštitnik Mimica

@@ -3,7 +3,7 @@
  * Popis unosa iz kolekcije (jela, smještaj, aktivnosti, izleti, mjesta za jelo).
  * Svaki unos: naslov, kratki opis, činjenice i tijelo iz Markdowna.
  */
-import Photo from '@/components/Photo.astro';
+import Polaroid from '@/components/art/Polaroid.astro';
 import Facts from './Facts.astro';
 import Body from './Body.astro';
 import { useT, type Locale } from '@/i18n';
@@ -44,19 +44,25 @@ function facts(d: any): [string, string | undefined][] {
   }
 }
 ---
-<section class="items" id={id}>
+<section class:list={['items', `items-${collection}`]} id={id}>
   {title && <h2>{title}</h2>}
   <div class="list">
     {
-      items.map((it) => {
+      items.map((it, i) => {
         const d = it.data as any;
         return (
-          <article class="card item" id={it.slug}>
+          <article class:list={['stavka', { 's-slikom': d.slika }]} id={it.slug}>
             {d.slika && (
-              <Photo src={d.slika} alt={plain(d.slikaAlt ?? d.naziv)} sizes="(min-width: 50rem) 18rem, 100vw" class="thumb" />
+              <Polaroid
+                src={d.slika}
+                alt={plain(d.slikaAlt ?? d.naziv)}
+                tilt={i % 2 ? 1.6 : -1.4}
+                sizes="(min-width: 50rem) 15rem, 90vw"
+                class="stavka-foto"
+              />
             )}
             <div class="content">
-              {collection === 'aktivnosti' && d.kategorija && <p class="kicker">{L.activityCats[d.kategorija as keyof typeof L.activityCats]}</p>}
+              {collection === 'aktivnosti' && d.kategorija && <p class="kicker hand">{L.activityCats[d.kategorija as keyof typeof L.activityCats]}</p>}
               <h3 set:html={inline(d.naziv)} />
               {d.kratko && <p class="short" set:html={inline(d.kratko)} />}
               <Facts rows={facts(d)} />
@@ -84,42 +90,71 @@ function facts(d: any): [string, string | undefined][] {
   }
   .list {
     display: grid;
-    gap: var(--space-4);
-    margin-top: var(--space-4);
+    gap: var(--space-5);
+    margin-top: var(--space-5);
   }
-  .item {
+  /* Papirnata kartica, kao bilješka domaćina */
+  .stavka {
     display: grid;
-    grid-template-columns: 1fr;
+    gap: var(--space-4) var(--space-5);
+    padding: var(--space-4) var(--space-5);
+    background-color: var(--paper);
+    background-image: var(--grain);
+    box-shadow: var(--shadow);
+    border-radius: 3px;
+    border-left: 3px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  }
+  .s-slikom {
+    border-left: 0;
+    padding-top: var(--space-5);
   }
   @media (min-width: 50rem) {
-    .item:has(.thumb) {
-      grid-template-columns: 18rem 1fr;
+    .s-slikom {
+      grid-template-columns: 15rem minmax(0, 1fr);
+      align-items: start;
+      padding: var(--space-5);
     }
   }
-  .item :global(.thumb img) {
+  .stavka :global(.stavka-foto) {
+    max-width: 18rem;
     width: 100%;
-    height: 100%;
-    aspect-ratio: 3 / 2;
-    object-fit: cover;
+    justify-self: center;
   }
-  .content {
-    padding: var(--space-4) var(--space-5);
+  /* Mjesta za jelo: bez fotografija, kao popis u bilježnici */
+  .items-hrana .list {
+    gap: 0;
+    background-color: var(--paper);
+    background-image: var(--grain);
+    box-shadow: var(--shadow);
+    border-radius: 3px;
+    padding: var(--space-2) var(--space-5);
+  }
+  .items-hrana .stavka {
+    background: none;
+    box-shadow: none;
+    border-left: 0;
+    border-radius: 0;
+    padding: var(--space-4) 0;
+  }
+  .items-hrana .stavka + .stavka {
+    border-top: 1.5px dashed var(--border-strong);
   }
   h3 {
     margin: 0;
-    font-size: var(--fs-lg);
+    font-size: var(--fs-xl);
   }
   .short {
-    color: var(--text-muted);
-    margin-top: 0.25rem;
+    font-family: var(--font-hand);
+    font-size: 1.3rem;
+    line-height: 1.25;
+    color: var(--accent);
+    margin-top: 0.2rem;
   }
   .kicker {
-    font-size: var(--fs-sm);
-    font-weight: 600;
-    color: var(--olive-700, var(--olive));
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    margin: 0 0 0.2rem;
+    font-size: 1.25rem;
+    color: var(--sea);
+    margin: 0;
+    line-height: 1;
   }
   .content :global(.body) {
     margin-top: var(--space-3);

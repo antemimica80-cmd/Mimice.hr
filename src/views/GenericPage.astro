@@ -4,6 +4,9 @@ import FallbackNotice from '@/components/FallbackNotice.astro';
 import Body from '@/components/sections/Body.astro';
 import Polaroid from '@/components/art/Polaroid.astro';
 import FotoNiz from '@/components/sections/FotoNiz.astro';
+import Crtez from '@/components/art/Crtez.astro';
+import Valovi from '@/components/art/Valovi.astro';
+import { NAV_GROUPS } from '@/lib/nav';
 import { useT, alternatesFor, pathFor, type Locale, type RouteKey } from '@/i18n';
 import { getPage } from '@/lib/content';
 import { inline } from '@/lib/provjeriti';
@@ -17,6 +20,16 @@ const { lang, routeKey, schema } = Astro.props;
 const t = useT(lang);
 const page = await getPage(routeKey, lang);
 const title = page?.data.title ?? t.pages[routeKey];
+const grupa = NAV_GROUPS.find((g) => g.items.includes(routeKey));
+/** Rukom crtani motiv u zaglavlju stranice (kad stranica nema svoju fotografiju). */
+const MOTIVI: Partial<Record<RouteKey, 'skure' | 'kupe' | 'maslina' | 'smokva' | 'pasara' | 'sunce' | 'kuca' | 'crkva' | 'oleandar'>> = {
+  beaches: 'sunce', kids: 'pasara', sunsets: 'sunce', food: 'maslina', accommodation: 'skure', activities: 'pasara',
+  excursions: 'pasara', about: 'kuca', village: 'kuca', history: 'crkva', book: 'skure', artGallery: 'crkva',
+  association: 'pasara', culture: 'oleandar', events: 'oleandar', gallery: 'smokva', gettingHere: 'pasara',
+  map: 'kuca', weather: 'sunce', practical: 'skure', faq: 'maslina', hosts: 'kuca', contact: 'smokva',
+};
+const motiv = MOTIVI[routeKey];
+const imaSadrzaj = Astro.slots.has('default') || Astro.slots.has('before') || !!page?.data.fotografije;
 ---
 <BaseLayout
   lang={lang}
@@ -30,8 +43,9 @@ const title = page?.data.title ?? t.pages[routeKey];
   schema={schema}
 >
   <article class="page">
-    <header class:list={['page-header container', { 's-fotografijom': page?.data.slika }]}>
+    <header class:list={['page-header container', { 's-fotografijom': page?.data.slika, 's-motivom': !page?.data.slika && motiv }]}>
       <div>
+        {grupa && <p class="hand nadnaslov">{t.nav.groups[grupa.id]}</p>}
         <h1 set:html={inline(title)} />
         {page?.data.lead && <p class="lead" set:html={inline(page.data.lead)} />}
       </div>
@@ -46,7 +60,9 @@ const title = page?.data.title ?? t.pages[routeKey];
           class="page-polaroid"
         />
       )}
+      {!page?.data.slika && motiv && <Crtez name={motiv} class="page-motiv" />}
     </header>
+    <Valovi class="container page-valovi" />
     <div class="container page-body">
       {page?.fallback && <FallbackNotice lang={lang} />}
       <slot name="before" />
@@ -54,7 +70,7 @@ const title = page?.data.title ?? t.pages[routeKey];
         page && (page.entry.body ?? '').trim() ? (
           <Body entry={page.entry} lang={lang} />
         ) : (
-          <p class="notice">{t.ui.inPreparation}</p>
+          !imaSadrzaj && <p class="notice">{t.ui.inPreparation}</p>
         )
       }
       {page?.data.fotografije && <FotoNiz fotografije={page.data.fotografije} />}
@@ -84,8 +100,65 @@ const title = page?.data.title ?? t.pages[routeKey];
   }
   .page-header .lead {
     margin-top: var(--space-3);
+    max-width: 40rem;
+  }
+  .nadnaslov {
+    font-size: 1.6rem;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 0.15rem;
+  }
+  .page-header h1 {
+    font-size: var(--fs-3xl);
+  }
+  .s-motivom {
+    display: grid;
+    gap: var(--space-5);
+    align-items: center;
+  }
+  .s-motivom :global(.page-motiv) {
+    display: none;
+  }
+  @media (min-width: 52rem) {
+    .s-motivom {
+      grid-template-columns: minmax(0, 1fr) 11rem;
+    }
+    .s-motivom :global(.page-motiv) {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 9rem;
+      color: var(--accent);
+      opacity: 0.75;
+      rotate: 3deg;
+    }
+  }
+  .page :global(.page-valovi) {
+    color: var(--sea);
+    opacity: 0.45;
   }
   .page-body {
-    padding-bottom: var(--space-6);
+    padding-block: var(--space-5) var(--space-6);
+  }
+  /* Naslovi odjeljaka: mala ručno nacrtana valovita crta ispod */
+  .page-body :global(h2) {
+    position: relative;
+    padding-bottom: 0.55rem;
+    margin-top: var(--space-7);
+  }
+  .page-body :global(h2:first-child) {
+    margin-top: var(--space-3);
+  }
+  .page-body :global(h2::after) {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 4.5rem;
+    height: 8px;
+    background-color: var(--accent);
+    opacity: 0.8;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='8' viewBox='0 0 72 8'%3E%3Cpath d='M1 5 Q10 1 19 4.5 T37 4 T55 4.5 T71 3' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat left / 100% 100%;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='8' viewBox='0 0 72 8'%3E%3Cpath d='M1 5 Q10 1 19 4.5 T37 4 T55 4.5 T71 3' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat left / 100% 100%;
   }
 </style>

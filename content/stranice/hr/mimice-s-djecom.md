@@ -3,6 +3,8 @@ title: Mimice s djecom
 description: "Mimice s djecom: plićak i hlad na plaži, tenisice za more i ježinci, sladoled, što raditi kad pada kiša, liječnik i ljekarna. Savjeti domaćih za obitelji."
 lead: "Mimice su mjesto obiteljskog odmora. Evo što mi kažemo roditeljima koji nam dolaze prvi put."
 izvori: [4, 16, 33, 35]
+slika: /img/foto/plaza-obitelji.jpg
+slikaAlt: "Obitelji pod suncobranima na plaži Kutleša, more plitko i bistro"
 ---
 
 ## More i plaža

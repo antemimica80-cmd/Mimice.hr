@@ -3,6 +3,8 @@ title: Povijest Mimica
 description: "Povijest Mimica i okolice: općina Rogoznica, Turci i Venecija, obitelj Mimica, crkva sv. Roka, iseljavanje i razvoj turizma."
 lead: "Od srednjovjekovne općine Rogoznice do današnjeg ljetovališta na Omiškoj rivijeri."
 izvori: [1, 8, 9, 10, 11, 12, 13, 14, 15]
+slika: /img/foto/spomenik-iseljenicima.jpg
+slikaAlt: "Spomenik iseljenicima u sumrak, ispod osvijetljena crkva i selo"
 ---
 
 Mimice su mlado naselje u starom kraju. Tek su 1948. postale zasebno naselje. Do tada su bile dio **Lokve Rogoznice**, a stoljećima prije toga dio srednjovjekovne općine **Rogoznice**. Zato se povijest Mimica ne može odvojiti od povijesti Rogoznice i Omiša.

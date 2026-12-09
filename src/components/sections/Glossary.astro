@@ -39,14 +39,26 @@ const words = (await getCollection('rjecnik')).sort((a, b) => a.data.izraz.local
     gap: var(--space-3) var(--space-5);
     margin-top: var(--space-4);
   }
+  /* Riječi kao cedulje s rukom napisanim izrazom */
   dl > div {
-    border-left: 3px solid var(--olive);
-    padding-left: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    background-color: var(--paper);
+    background-image: var(--grain);
+    box-shadow: var(--shadow);
+    border-radius: 3px;
+  }
+  dl > div:nth-child(3n + 1) {
+    rotate: -0.6deg;
+  }
+  dl > div:nth-child(3n + 2) {
+    rotate: 0.5deg;
   }
   dt {
-    font-family: var(--font-serif);
-    font-weight: 700;
-    font-size: var(--fs-lg);
+    font-family: var(--font-hand);
+    font-weight: 600;
+    font-size: 1.7rem;
+    line-height: 1.1;
+    color: var(--accent);
   }
   dd {
     margin: 0;

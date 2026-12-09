@@ -3,7 +3,7 @@ import Facts from './Facts.astro';
 import Body from './Body.astro';
 import { useT, LOCALES, type Locale } from '@/i18n';
 import { getLocalized } from '@/lib/content';
-import { inline } from '@/lib/provjeriti';
+import { inline, plain } from '@/lib/provjeriti';
 interface Props {
   lang: Locale;
 }
@@ -20,16 +20,12 @@ const when = (d: (typeof items)[number]['data']) =>
 ---
 <div class="events">
   {
-    items.map((it) => (
-      <article class="card ev" id={it.slug}>
-        <h2 set:html={inline(it.data.naziv)} />
+    items.map((it, i) => (
+      <article class="ev" id={it.slug} style={`--tilt:${i % 2 ? 0.5 : -0.5}deg`}>
+        {plain(when(it.data)) && <p class="kada hand" set:html={inline(when(it.data) ?? '')} />}
+        <h3 set:html={inline(it.data.naziv)} />
         {it.data.kratko && <p class="short" set:html={inline(it.data.kratko)} />}
-        <Facts
-          rows={[
-            [t.labels.when, when(it.data)],
-            [t.labels.where, it.data.mjesto],
-          ]}
-        />
+        <Facts rows={[[t.labels.where, it.data.mjesto]]} />
         {it.data.web && (
           <p>
             <a href={it.data.web} rel="noopener">
@@ -45,17 +41,45 @@ const when = (d: (typeof items)[number]['data']) =>
 <style>
   .events {
     display: grid;
-    gap: var(--space-4);
+    gap: var(--space-5);
     margin-top: var(--space-6);
+    align-items: start;
+  }
+  @media (min-width: 56rem) {
+    .events {
+      grid-template-columns: 1fr 1fr;
+    }
   }
   .ev {
-    padding: var(--space-4) var(--space-5);
+    position: relative;
+    padding: var(--space-5) var(--space-5) var(--space-4);
+    background-color: var(--paper);
+    background-image: var(--grain);
+    box-shadow: var(--shadow-lg);
+    border-radius: 3px;
+    rotate: var(--tilt);
   }
-  h2 {
+  /* Datum kao ručno napisana cedulja zalijepljena na rub */
+  .kada {
+    display: inline-block;
+    margin: calc(-1 * var(--space-5)) 0 var(--space-3) calc(-1 * var(--space-2));
+    translate: 0 -0.6rem;
+    padding: 0.2rem 0.75rem 0.15rem;
+    background: color-mix(in srgb, var(--accent) 14%, var(--paper));
+    color: var(--accent);
+    font-size: 1.35rem;
+    rotate: -2deg;
+    box-shadow: var(--shadow);
+  }
+  h3 {
     font-size: var(--fs-xl);
     margin: 0;
   }
   .short {
     color: var(--text-muted);
+    margin-top: 0.2rem;
+  }
+  .ev :global(.body) {
+    max-width: none;
   }
 </style>

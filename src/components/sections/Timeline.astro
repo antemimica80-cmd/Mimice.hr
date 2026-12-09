@@ -17,7 +17,7 @@ const items = await getLocalized('povijest', lang);
       items.map((it) => {
         return (
           <li>
-            <p class="when">{it.data.razdoblje}</p>
+            <p class="when hand">{it.data.razdoblje}</p>
             <h3 set:html={inline(it.data.naslov)} />
             <Body entry={it.entry} lang={lang} />
           </li>
@@ -34,31 +34,40 @@ const items = await getLocalized('povijest', lang);
     list-style: none;
     padding: 0;
     margin: var(--space-5) 0 0;
-    border-left: 3px solid var(--wall);
+    border-left: 2px dashed color-mix(in srgb, var(--accent) 60%, transparent);
+    max-width: 46rem;
   }
   li {
     position: relative;
-    padding: 0 0 var(--space-5) var(--space-5);
+    padding: 0 0 var(--space-6) var(--space-6);
   }
+  /* Malo ručno nacrtano sunce kao točka na crti */
   li::before {
     content: '';
     position: absolute;
-    left: -0.6rem;
-    top: 0.3rem;
-    width: 0.9rem;
-    height: 0.9rem;
+    left: -0.72rem;
+    top: 0.35rem;
+    width: 1.3rem;
+    height: 1.3rem;
     border-radius: 50%;
-    background: var(--surface);
-    border: 3px solid var(--primary);
+    background: var(--bg);
+    border: 2px solid var(--accent);
+    box-shadow: 0 0 0 3px var(--bg);
+  }
+  li:nth-child(odd)::before {
+    border-radius: 45% 55% 50% 50%;
   }
   .when {
-    font-family: var(--font-serif);
-    font-weight: 700;
-    color: var(--primary);
+    font-size: 1.6rem;
+    color: var(--accent);
     margin: 0;
+    line-height: 1.1;
   }
   h3 {
-    font-size: var(--fs-base);
-    margin: 0.1rem 0 0.25rem;
+    font-size: var(--fs-lg);
+    margin: 0.15rem 0 0.35rem;
+  }
+  li :global(.body) {
+    max-width: none;
   }
 </style>

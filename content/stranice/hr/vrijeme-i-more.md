@@ -3,6 +3,8 @@ title: Vrijeme i more
 description: "Vremenska prognoza za Mimice, temperatura mora i najbolje vrijeme za posjet po mjesecima."
 lead: "Prognoza za Mimice, temperatura mora i kada je najbolje doći."
 izvori: [1]
+slika: /img/foto/nevera.jpg
+slikaAlt: "Oblaci nad morem prije nevere"
 ---
 
 ## Najbolje vrijeme za posjet

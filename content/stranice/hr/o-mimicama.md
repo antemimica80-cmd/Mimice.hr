@@ -3,6 +3,8 @@ title: O Mimicama
 description: "Gdje su Mimice, koliko imaju stanovnika, kakva je priroda i klima. Osnovni podaci o mjestu Mimice na Omiškoj rivijeri."
 lead: "Malo mjesto na moru podno Omiške Dinare, između Omiša i Makarske."
 izvori: [1, 2, 3, 5, 7, 8, 22, 28]
+slika: /img/foto/mjesto-odozgo.jpg
+slikaAlt: "Mimice odozgo: krovovi, zvonik sv. Roka i more"
 ---
 
 ## Položaj
