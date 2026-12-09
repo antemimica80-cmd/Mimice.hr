@@ -24,6 +24,8 @@ fotografije:
   - { src: /img/foto/plaza-stijena-biokovo.jpg, opis: "Velika stijena u plićaku" }
   - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Ljeti, u podne" }
   - { src: /img/foto/nevera.jpg, opis: "Kad dolazi nevera" }
+  - { src: /img/foto/plaza-obitelji.jpg, opis: "Obitelji pod suncobranima" }
+  - { src: /img/foto/zaljev-borovi.jpg, opis: "Kroz borove, preko mora Brač" }
 istaknuto: true
 redoslijed: 2
 izvori: [4, 6]

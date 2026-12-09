@@ -10,7 +10,7 @@ Stranica je zasad složena s privremenim slikama tople boje s crtežom i opisom.
 
 ## Već imamo (prosinac 2026.)
 
-Ove fotografije su poslali domaći i već su na stranici (`public/img/foto/`). Iz njih su uklonjeni GPS i ostali EXIF podaci. **Treba upisati ime autora** i potvrditi dopuštenje za objavu.
+Sve fotografije snimio je **Ante Mimica** i već su na stranici (`public/img/foto/`). Iz njih su uklonjeni GPS i ostali EXIF podaci.
 
 | Datoteka | Što je na slici | Gdje se koristi |
 |---|---|---|
@@ -23,9 +23,9 @@ Ove fotografije su poslali domaći i već su na stranici (`public/img/foto/`). I
 | `foto/kutlesa-stijene.jpg`, `foto/kutlesa-odozgo.jpg` | Kutleša odozgo, velike stijene | Kutleša (glavna), kartica plaže, Fotografije |
 | `foto/plaza-stijene-ljeto.jpg`, `foto/plaza-stijena-biokovo.jpg`, `foto/nevera.jpg` | Kutleša ljeti i pred neveru | Kutleša, Zalasci sunca, Fotografije |
 | `foto/mol-i-mjesto.jpg` | Kameni mol i mjesto | Fotografije |
-| `foto/plaza-obitelji.jpg` | Šljunčana plaža, obitelji i suncobrani (**koja plaža?**) | Fotografije |
-| `foto/zaljev-borovi.jpg` | Zaljev i plaža kroz borove (**koja plaža?**) | Fotografije |
-| `foto/kamene-kuce.jpg` | Stare kamene kuće pod stijenama (**je li to staro selo?**) | Fotografije |
+| `foto/plaza-obitelji.jpg` | Kutleša: obitelji i suncobrani | Kutleša, Fotografije |
+| `foto/zaljev-borovi.jpg` | Kutleša kroz borove | Kutleša, Fotografije |
+| `foto/kamene-kuce.jpg` | Kršćani: stare kamene kuće ispod brda | Fotografije |
 | `foto/kamene-skale.jpg` | Kamene skaline u selu | Fotografije |
 | `foto/snijeg-cesta.jpg` | Snijeg iznad Mimica | Fotografije |
 | `foto/staro-selo-skale.jpg`, `foto/staro-selo-jesen.jpg` | Skaline i kuća s bršljanom u starom selu | Staro selo, početna |

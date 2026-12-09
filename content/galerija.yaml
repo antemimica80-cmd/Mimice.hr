@@ -1,5 +1,5 @@
 # Fotografije za stranicu Fotografije. Datoteke su u public/img/foto/.
-# Autor fotografija: {{PROVJERITI}} (fotografije poslao vlasnik stranice, prosinac 2026.).
+# Autor svih fotografija: Ante Mimica (izvor 61).
 - id: lucica-barke
   slika: /img/foto/lucica-barke.jpg
   alt: { hr: "Barke u lučici na Jutu, more prozirno do dna", en: "Boats in the small harbour at Juto, water clear to the bottom" }
@@ -59,16 +59,16 @@
   alt: { hr: "Kutleša s puta iznad plaže, plavo more do Biokova", en: "Kutleša from the path above, blue sea all the way to Biokovo" }
 - id: plaza-obitelji
   slika: /img/foto/plaza-obitelji.jpg
-  alt: { hr: "Šljunčana plaža ljeti: suncobrani, obitelji i plitko more", en: "Pebble beach in summer: umbrellas, families and shallow water" }
+  alt: { hr: "Kutleša ljeti: suncobrani, obitelji i plitko more", en: "Kutleša in summer: umbrellas, families and shallow water" }
 - id: zaljev-borovi
   slika: /img/foto/zaljev-borovi.jpg
-  alt: { hr: "Pogled kroz borove na zaljev i plažu, preko mora Brač", en: "View through the pines to the bay and beach, Brač across the sea" }
+  alt: { hr: "Kutleša kroz borove, preko mora Brač", en: "Kutleša through the pines, Brač across the sea" }
 - id: juto-vecer
   slika: /img/foto/juto-vecer.jpg
   alt: { hr: "Večer na mulu, svjetla mjesta odražavaju se u moru", en: "Evening on the pier, village lights reflected in the sea" }
 - id: kamene-kuce
   slika: /img/foto/kamene-kuce.jpg
-  alt: { hr: "Stare kamene kuće pod stijenama, obrasle bršljanom", en: "Old stone houses below the cliffs, overgrown with ivy" }
+  alt: { hr: "Kršćani: stare kamene kuće ispod brda, obrasle bršljanom", en: "Kršćani: old stone houses below the hill, overgrown with ivy" }
 - id: kamene-skale
   slika: /img/foto/kamene-skale.jpg
   alt: { hr: "Kamene skaline i trava među kamenjem u selu", en: "Stone steps with grass growing between the stones in the village" }
