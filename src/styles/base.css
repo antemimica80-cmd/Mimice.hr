@@ -101,6 +101,7 @@ strong {
 }
 .hand {
   font-family: var(--font-hand);
+  font-style: italic;
   font-weight: 500;
   line-height: 1.15;
   letter-spacing: 0;
@@ -304,7 +305,8 @@ mark.provjeriti {
 }
 .savjet-naslov {
   font-family: var(--font-hand);
-  font-size: 1.6rem;
+  font-style: italic;
+  font-size: 1.184rem;
   font-weight: 700;
   line-height: 1;
   color: var(--accent);
@@ -313,6 +315,7 @@ mark.provjeriti {
 .savjet > :not(.savjet-naslov),
 .savjet-tekst {
   font-family: var(--font-hand);
+  font-style: italic;
   font-size: var(--fs-hand);
   line-height: 1.3;
 }
