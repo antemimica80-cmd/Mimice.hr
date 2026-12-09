@@ -18,6 +18,8 @@ import Timeline from '@/components/sections/Timeline.astro';
 import Glossary from '@/components/sections/Glossary.astro';
 import EventList from '@/components/sections/EventList.astro';
 import JadrankaBox from '@/components/sections/JadrankaBox.astro';
+import FotoNiz from '@/components/sections/FotoNiz.astro';
+import { getCollection } from 'astro:content';
 import { useT } from '@/i18n';
 
 export const getStaticPaths = (async () => {
@@ -44,6 +46,14 @@ interface Props {
 }
 const { lang, routeKey, sub } = Astro.props;
 const t = useT(lang);
+const galerija =
+  routeKey === 'gallery'
+    ? (await getCollection('galerija')).map((g) => ({
+        src: g.data.slika,
+        opis: g.data.opis?.[lang] ?? g.data.alt[lang] ?? g.data.alt.hr,
+        alt: g.data.alt[lang] ?? g.data.alt.hr,
+      }))
+    : [];
 ---
 {
   routeKey === 'home' ? (
@@ -64,6 +74,7 @@ const t = useT(lang);
       {routeKey === 'faq' && <FaqList lang={lang} />}
       {routeKey === 'history' && <Timeline lang={lang} />}
       {routeKey === 'culture' && <Glossary lang={lang} />}
+      {routeKey === 'gallery' && <FotoNiz fotografije={galerija} wide slot="before" />}
     </GenericPage>
   )
 }

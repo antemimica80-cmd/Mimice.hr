@@ -1,0 +1,63 @@
+---
+/** Niz fotografija u polaroid okvirima, blago zakrenutih. Klik otvara fotografiju u punoj veličini. */
+import Polaroid from '@/components/art/Polaroid.astro';
+interface Props {
+  fotografije: { src: string; opis: string; alt?: string }[];
+  title?: string;
+  wide?: boolean;
+}
+const { fotografije, title, wide = false } = Astro.props;
+const tilts = [-1.6, 1.2, -0.6, 1.8, -1.1, 0.7];
+---
+{
+  fotografije.length > 0 && (
+    <section class:list={['foto-niz', { wide }]} aria-label={title}>
+      {title && <h2>{title}</h2>}
+      <ul role="list">
+        {fotografije.map((f, i) => (
+          <li>
+            <a href={f.src} class="foto-link">
+              <Polaroid
+                src={f.src}
+                alt={f.alt ?? f.opis}
+                caption={f.opis}
+                tilt={tilts[i % tilts.length]}
+                sizes="(min-width: 60rem) 30vw, (min-width: 36rem) 45vw, 92vw"
+              />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+<style>
+  .foto-niz {
+    margin-block: var(--space-7);
+  }
+  .foto-niz ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: var(--space-6) var(--space-5);
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  }
+  .wide ul {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  }
+  .foto-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+  }
+  .foto-link:hover :global(.polaroid),
+  .foto-link:focus-visible :global(.polaroid) {
+    rotate: 0deg;
+    transition: rotate 0.2s ease;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .foto-link:hover :global(.polaroid) {
+      transition: none;
+    }
+  }
+</style>

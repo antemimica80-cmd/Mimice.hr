@@ -8,6 +8,32 @@ Stranica je zasad složena s privremenim slikama tople boje s crtežom i opisom.
 
 **Općenito:** snimajte vodoravno (osim ako piše drugačije), u jutarnjem ili kasnom popodnevnom svjetlu, bez jakog podnevnog sunca. Ljudi neka budu prirodni, ne poziraju. Za snimke prepoznatljivih osoba, a posebno djece, tražite **pisani pristanak** (roditelja). Na slikama ne smiju biti vidljive registarske tablice ni lica slučajnih prolaznika.
 
+## Već imamo (prosinac 2026.)
+
+Ove fotografije su poslali domaći i već su na stranici (`public/img/foto/`). Iz njih su uklonjeni GPS i ostali EXIF podaci. **Treba upisati ime autora** i potvrditi dopuštenje za objavu.
+
+| Datoteka | Što je na slici | Gdje se koristi |
+|---|---|---|
+| `foto/lucica-barke.jpg` | Barke u lučici, prozirno more | Naslovna fotografija početne, Fotografije |
+| `foto/lucica-tamaris.jpg` | Barka ispod tamarisa | Udruga Naše vale, početna (Naše Mimice) |
+| `foto/mjesto-odozgo.jpg` | Mimice odozgo, oblaci | Staro selo, Fotografije |
+| `foto/plaza-pod-dinarom.jpg`, `foto/plaza-pod-dinarom-2.jpg` | Plaža ispod stijena Dinare | Fotografije (**koja je to plaža?**) |
+| `foto/plaza-stijene-ljeto.jpg`, `foto/plaza-stijena-biokovo.jpg` | Plaža sa stijenama u moru, Biokovo u daljini | Fotografije (**koja je to plaža?** Kad se potvrdi, ide i na stranicu te plaže) |
+| `foto/staro-selo-skale.jpg`, `foto/staro-selo-jesen.jpg` | Skaline i kuća s bršljanom u starom selu | Staro selo, početna |
+| `foto/zvonik-i-brac.jpg` | Krovovi, zvonik sv. Roka i Brač | Galerija Mimice, Staro selo, početna |
+| `foto/spomenik-iseljenicima.jpg` | Spomenik iseljenicima u sumrak | Staro selo, Zalasci sunca |
+| `foto/zalazak-ruzicasti.jpg`, `foto/zalazak-zlatni.jpg` | Zalasci sunca | Zalasci sunca, početna |
+| `foto/nevera.jpg` | Oblaci prije nevere | Zalasci sunca, Fotografije |
+
+## Još nedostaje za nove stranice
+
+| Stranica | Što snimiti | Datoteka |
+|---|---|---|
+| Knjiga općena | Naslovnica ili otvorena knjiga na stolu (stranica s rodoslovljem) | `knjiga-opcena.jpg` |
+| Galerija Mimice | Zgrada galerije izvana i jedna prostorija s djelima (uz dopuštenje) | `galerija-mimice.jpg` |
+| Galerija Mimice | Zbirka „Svevidno svjetlo” u crkvi sv. Roka (uz dopuštenje župe) | `crkva-slike.jpg` |
+| Udruga Naše vale | Ribarska večer ili fešta: stolovi, gradele, ljudi (uz pristanak) | `ribarska-vecer.jpg` |
+
 ## Početna stranica
 
 | Sekcija | Što snimiti | Datoteka | Format |

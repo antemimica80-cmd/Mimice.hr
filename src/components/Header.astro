@@ -3,6 +3,7 @@ import Logo from './Logo.astro';
 import Icon from './Icon.astro';
 import LangSwitcher from './LangSwitcher.astro';
 import ThemeToggle from './ThemeToggle.astro';
+import Crtez from './art/Crtez.astro';
 import { useT, pathFor, routeExists, type Locale, type RouteKey } from '@/i18n';
 import { NAV_GROUPS } from '@/lib/nav';
 
@@ -29,15 +30,19 @@ const groups = NAV_GROUPS.map((g) => ({ ...g, items: g.items.filter((k) => route
                   {t.nav.groups[g.id]}
                   <Icon name="chevron" size={16} />
                 </summary>
-                <ul role="list" class="dropdown-panel">
-                  {g.items.map((k) => (
-                    <li>
-                      <a href={pathFor(k, lang)} aria-current={k === current ? 'page' : undefined}>
-                        {t.pages[k]}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
+                <div class="dropdown-panel">
+                  <p class="panel-hint hand">{t.nav.groupHints[g.id]}</p>
+                  <ul role="list">
+                    {g.items.map((k) => (
+                      <li>
+                        <a href={pathFor(k, lang)} aria-current={k === current ? 'page' : undefined}>
+                          <span class="nav-name">{t.pages[k]}</span>
+                          <span class="nav-hint">{t.nav.hints[k]}</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               </details>
             </li>
           ))
@@ -54,15 +59,25 @@ const groups = NAV_GROUPS.map((g) => ({ ...g, items: g.items.filter((k) => route
           <Icon name="close" size={24} class="i-close" />
         </summary>
         <nav class="mobile-panel" aria-label={t.nav.main}>
+          <a class="mobile-home" href={pathFor('home', lang)} aria-current={current === 'home' ? 'page' : undefined}>
+            <span class="hand">{t.home.welcome}</span>
+          </a>
           {
             groups.map((g) => (
-              <section>
-                <h2 class="eyebrow">{t.nav.groups[g.id]}</h2>
+              <section class="mobile-group">
+                <header class="mobile-group-head">
+                  <Crtez name={g.motiv} width={44} class="mobile-motiv" />
+                  <div>
+                    <h2 class="mobile-group-title">{t.nav.groups[g.id]}</h2>
+                    <p class="mobile-group-hint">{t.nav.groupHints[g.id]}</p>
+                  </div>
+                </header>
                 <ul role="list">
                   {g.items.map((k) => (
                     <li>
                       <a href={pathFor(k, lang)} aria-current={k === current ? 'page' : undefined}>
-                        {t.pages[k]}
+                        <span class="nav-name">{t.pages[k]}</span>
+                        <span class="nav-hint">{t.nav.hints[k]}</span>
                       </a>
                     </li>
                   ))}
@@ -107,30 +122,57 @@ const groups = NAV_GROUPS.map((g) => ({ ...g, items: g.items.filter((k) => route
   .dropdown-panel {
     position: absolute;
     top: calc(100% + 0.4rem);
-    left: 0;
+    left: 50%;
+    translate: -50% 0;
     z-index: 50;
-    min-width: 15rem;
-    padding: 0.4rem;
-    list-style: none;
-    background: var(--surface);
+    width: 21rem;
+    padding: 0.75rem 0.5rem 0.5rem;
+    background-color: var(--paper);
+    background-image: var(--grain);
     border: 1px solid var(--border);
     border-radius: var(--radius);
     box-shadow: var(--shadow-lg);
   }
+  .dropdown-panel ul {
+    list-style: none;
+    padding: 0;
+  }
+  .panel-hint {
+    margin: 0 0.75rem 0.4rem;
+    font-size: 1.25rem;
+    line-height: 1.2;
+    color: var(--accent);
+  }
   .dropdown-panel a {
-    display: block;
-    padding: 0.55rem 0.8rem;
+    display: flex;
+    flex-direction: column;
+    padding: 0.45rem 0.75rem;
     border-radius: var(--radius-sm);
     color: var(--text);
     text-decoration: none;
+  }
+  .dropdown-panel li + li a {
+    border-top: 1px dashed var(--border);
+    border-radius: 0;
+  }
+  .nav-name {
+    font-weight: 560;
+  }
+  .nav-hint {
+    font-family: var(--font-hand);
+    font-size: 1.2rem;
+    line-height: 1.15;
+    color: var(--text-muted);
   }
   .dropdown-panel a:hover {
     background: var(--surface-2);
     color: var(--text);
   }
-  .dropdown-panel a[aria-current='page'] {
-    font-weight: 650;
+  .dropdown-panel a[aria-current='page'] .nav-name {
     color: var(--link);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
   }
 </style>
 
@@ -192,27 +234,6 @@ const groups = NAV_GROUPS.map((g) => ({ ...g, items: g.items.filter((k) => route
     align-items: center;
     gap: 0.25rem;
   }
-  .sos-link {
-    display: none;
-    align-items: center;
-    gap: 0.35rem;
-    min-height: 2.5rem;
-    padding: 0 0.9rem;
-    margin-right: 0.25rem;
-    border-radius: 999px;
-    background: var(--danger);
-    color: #fff;
-    font-weight: 650;
-    font-size: var(--fs-sm);
-    text-decoration: none;
-  }
-  :global(:root[data-theme='dark']) .sos-link {
-    color: #2a0b08;
-  }
-  .sos-link:hover {
-    background: var(--danger-hover);
-    color: #fff;
-  }
 
   /* Mobilni izbornik */
   .menu-btn :global(.i-close) {
@@ -229,33 +250,65 @@ const groups = NAV_GROUPS.map((g) => ({ ...g, items: g.items.filter((k) => route
     inset: var(--header-h) 0 0 0;
     z-index: 45;
     overflow-y: auto;
-    padding: var(--space-5) var(--space-4) calc(var(--quickbar-h) + var(--space-6));
-    background: var(--bg);
+    padding: var(--space-4) var(--space-4) calc(var(--quickbar-h) + var(--space-6));
+    background-color: var(--bg);
+    background-image: var(--grain);
     display: grid;
     gap: var(--space-5);
     align-content: start;
   }
+  .mobile-home {
+    font-size: 1.9rem;
+    color: var(--accent);
+    text-decoration: none;
+    line-height: 1.1;
+  }
+  .mobile-group-head {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1.5px solid var(--text);
+  }
+  .mobile-group-head :global(.mobile-motiv) {
+    flex: none;
+    color: var(--accent);
+  }
+  .mobile-group-title {
+    font-size: 1.35rem;
+    margin: 0;
+  }
+  .mobile-group-hint {
+    margin: 0;
+    font-family: var(--font-hand);
+    font-size: 1.15rem;
+    line-height: 1.1;
+    color: var(--text-muted);
+  }
   .mobile-panel ul {
     list-style: none;
     padding: 0;
-    margin-top: var(--space-2);
+    margin: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
-    gap: 0.25rem;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    column-gap: var(--space-5);
   }
-  .mobile-panel a {
-    display: block;
-    padding: 0.65rem 0.75rem;
-    border-radius: var(--radius-sm);
-    background: var(--surface);
-    border: 1px solid var(--border);
+  .mobile-panel li a {
+    display: flex;
+    flex-direction: column;
+    padding: 0.6rem 0.1rem;
+    border-bottom: 1px dashed var(--border-strong, var(--border));
     color: var(--text);
     text-decoration: none;
-    font-weight: 550;
   }
-  .mobile-panel a[aria-current='page'] {
-    border-color: var(--link);
+  .mobile-panel li a .nav-name {
+    font-size: 1.08rem;
+  }
+  .mobile-panel a[aria-current='page'] .nav-name {
     color: var(--link);
+  }
+  .mobile-panel a[aria-current='page'] .nav-name::before {
+    content: '→ ';
   }
 
   @media (min-width: 60rem) {
@@ -264,9 +317,6 @@ const groups = NAV_GROUPS.map((g) => ({ ...g, items: g.items.filter((k) => route
     }
     .mobile-menu {
       display: none;
-    }
-    .sos-link {
-      display: inline-flex;
     }
   }
 </style>

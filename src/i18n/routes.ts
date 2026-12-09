@@ -24,7 +24,12 @@ export const ROUTES = {
   kids: {
     slugs: { hr: 'mimice-s-djecom', en: 'mimice-with-kids', de: 'mimice-mit-kindern', pl: 'mimice-z-dziecmi', cs: 'mimice-s-detmi', sl: 'mimice-z-otroki' },
   },
-  gallery: { slugs: { hr: 'galerija', en: 'gallery', de: 'galerie', pl: 'galeria', cs: 'galerie', sl: 'galerija' } },
+  gallery: { slugs: { hr: 'fotografije', en: 'photos', de: 'fotos', pl: 'zdjecia', cs: 'fotografie', sl: 'fotografije' } },
+  sunsets: { slugs: { hr: 'zalasci-sunca', en: 'sunsets', de: 'sonnenuntergaenge', pl: 'zachody-slonca', cs: 'zapady-slunce', sl: 'soncni-zahodi' } },
+  village: { slugs: { hr: 'staro-selo', en: 'old-village', de: 'altes-dorf', pl: 'stara-wies', cs: 'stara-vesnice', sl: 'stara-vas' } },
+  artGallery: { slugs: { hr: 'galerija-mimice', en: 'mimice-art-gallery', de: 'galerie-mimice', pl: 'galeria-mimice', cs: 'galerie-mimice', sl: 'galerija-mimice' } },
+  book: { slugs: { hr: 'knjiga-opcena', en: 'knjiga-opcena', de: 'knjiga-opcena', pl: 'knjiga-opcena', cs: 'knjiga-opcena', sl: 'knjiga-opcena' } },
+  association: { slugs: { hr: 'udruga-nase-vale', en: 'nase-vale-association', de: 'verein-nase-vale', pl: 'stowarzyszenie-nase-vale', cs: 'spolek-nase-vale', sl: 'drustvo-nase-vale' } },
   hosts: {
     slugs: { hr: 'za-iznajmljivace', en: 'for-hosts', de: 'fuer-vermieter', pl: 'dla-wynajmujacych', cs: 'pro-pronajimatele', sl: 'za-sobodajalce' },
     locales: ['hr', 'en'],

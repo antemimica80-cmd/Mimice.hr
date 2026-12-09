@@ -2,6 +2,8 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import FallbackNotice from '@/components/FallbackNotice.astro';
 import Body from '@/components/sections/Body.astro';
+import Polaroid from '@/components/art/Polaroid.astro';
+import FotoNiz from '@/components/sections/FotoNiz.astro';
 import { useT, alternatesFor, pathFor, type Locale, type RouteKey } from '@/i18n';
 import { getPage } from '@/lib/content';
 import { inline } from '@/lib/provjeriti';
@@ -28,9 +30,22 @@ const title = page?.data.title ?? t.pages[routeKey];
   schema={schema}
 >
   <article class="page">
-    <header class="page-header container">
-      <h1 set:html={inline(title)} />
-      {page?.data.lead && <p class="lead" set:html={inline(page.data.lead)} />}
+    <header class:list={['page-header container', { 's-fotografijom': page?.data.slika }]}>
+      <div>
+        <h1 set:html={inline(title)} />
+        {page?.data.lead && <p class="lead" set:html={inline(page.data.lead)} />}
+      </div>
+      {page?.data.slika && (
+        <Polaroid
+          src={page.data.slika}
+          alt={page.data.slikaAlt ?? ''}
+          tilt={2}
+          loading="eager"
+          fetchpriority="high"
+          sizes="(min-width: 52rem) 24rem, 90vw"
+          class="page-polaroid"
+        />
+      )}
     </header>
     <div class="container page-body">
       {page?.fallback && <FallbackNotice lang={lang} />}
@@ -42,6 +57,7 @@ const title = page?.data.title ?? t.pages[routeKey];
           <p class="notice">{t.ui.inPreparation}</p>
         )
       }
+      {page?.data.fotografije && <FotoNiz fotografije={page.data.fotografije} />}
       <slot />
     </div>
   </article>
@@ -49,6 +65,22 @@ const title = page?.data.title ?? t.pages[routeKey];
 <style>
   .page-header {
     padding-block: var(--space-5) var(--space-5);
+  }
+  .s-fotografijom {
+    display: grid;
+    gap: var(--space-6);
+    align-items: center;
+  }
+  @media (min-width: 52rem) {
+    .s-fotografijom {
+      grid-template-columns: minmax(0, 1fr) 24rem;
+      gap: var(--space-7);
+    }
+  }
+  .s-fotografijom :global(.page-polaroid) {
+    max-width: 26rem;
+    justify-self: center;
+    width: 100%;
   }
   .page-header .lead {
     margin-top: var(--space-3);

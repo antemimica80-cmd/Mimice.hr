@@ -64,3 +64,11 @@
   opis: "Apartmani Jadranka: vanjski izgled kuće ili pogled s terase na more."
   sirina: 1600
   visina: 1067
+- id: knjiga-opcena
+  opis: "Knjiga općena (1972.): naslovnica ili otvorena knjiga na stolu, po mogućnosti stranica s rodoslovljem."
+  sirina: 1600
+  visina: 1200
+- id: galerija-mimice
+  opis: "Galerija Mimice: zgrada galerije izvana i jedna prostorija sa slikama ili skulpturama (uz dopuštenje)."
+  sirina: 1600
+  visina: 1200
