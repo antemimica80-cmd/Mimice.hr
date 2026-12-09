@@ -1,0 +1,85 @@
+---
+/**
+ * Ikone sadržaja plaže (line-art): plićak, prirodni hlad, WC i tuš, kolica, kafić, psi.
+ */
+export type OznakaIme = 'plicak' | 'hlad' | 'wcTus' | 'kolica' | 'kafic' | 'psi';
+interface Props {
+  name: OznakaIme;
+  size?: number;
+}
+const { name, size = 32 } = Astro.props;
+---
+<svg
+  class="oznaka-ikona"
+  viewBox="0 0 48 48"
+  width={size}
+  height={size}
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2.2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  aria-hidden="true"
+  focusable="false"
+>
+  {
+    name === 'plicak' && (
+      <Fragment>
+        <circle cx="24" cy="10" r="4" />
+        <path d="M24 14 V26 M16 20 L24 17 L32 20" />
+        <path d="M4 30 q5 -4 10 0 t10 0 t10 0 t10 0" />
+        <path d="M4 38 q5 -4 10 0 t10 0 t10 0 t10 0" />
+      </Fragment>
+    )
+  }
+  {
+    name === 'hlad' && (
+      <Fragment>
+        <path d="M6 20 Q24 4 42 20 Q33 17 24 19 Q15 17 6 20 Z" />
+        <path d="M24 19 Q22 30 25 42" />
+        <path d="M10 44 H38" stroke-dasharray="2 4" />
+      </Fragment>
+    )
+  }
+  {
+    name === 'wcTus' && (
+      <Fragment>
+        <path d="M12 44 V8 H26 V12" />
+        <path d="M20 12 H32" />
+        <path d="M22 18 v3 M26 18 v3 M30 18 v3 M24 26 v3 M28 26 v3" />
+        <path d="M8 44 H40" />
+      </Fragment>
+    )
+  }
+  {
+    name === 'kolica' && (
+      <Fragment>
+        <path d="M24 24 V12 A12 12 0 0 1 36 24 Z" />
+        <path d="M12 24 H40 A8 8 0 0 1 32 32 H20 A8 8 0 0 1 12 24 Z" />
+        <path d="M12 24 L7 14 H4" />
+        <circle cx="18" cy="39" r="4" />
+        <circle cx="34" cy="39" r="4" />
+      </Fragment>
+    )
+  }
+  {
+    name === 'kafic' && (
+      <Fragment>
+        <path d="M10 20 H32 V30 A8 8 0 0 1 24 38 H18 A8 8 0 0 1 10 30 Z" />
+        <path d="M32 23 H35 A4 4 0 0 1 35 31 H32" />
+        <path d="M17 8 q-2 3 0 6 M24 8 q-2 3 0 6" />
+        <path d="M6 43 H38" />
+      </Fragment>
+    )
+  }
+  {
+    name === 'psi' && (
+      <Fragment>
+        <path d="M10 22 L12 12 L17 18 H22 L26 22" />
+        <path d="M10 22 Q8 28 14 28 H18 V40 M18 30 H36 Q42 30 42 24 L46 18" />
+        <path d="M24 30 V40 M34 30 V40 M40 28 V40" />
+        <circle cx="15" cy="21" r="0.8" fill="currentColor" />
+      </Fragment>
+    )
+  }
+</svg>

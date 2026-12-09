@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import { remarkProvjeriti } from './src/lib/remark-provjeriti.mjs';
+import remarkSavjet from './src/lib/remark-savjet.mjs';
 
 /**
  * PROVJERITI oznake ({{PROVJERITI: ...}}) vidljive su u razvoju (npm run dev),
@@ -20,7 +21,7 @@ export default defineConfig({
   },
   integrations: [mdx()],
   markdown: {
-    remarkPlugins: [[remarkProvjeriti, { show: showProvjeriti }]],
+    remarkPlugins: [[remarkProvjeriti, { show: showProvjeriti }], remarkSavjet],
   },
   vite: {
     define: {

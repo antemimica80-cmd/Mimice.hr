@@ -1,7 +1,10 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import FallbackNotice from '@/components/FallbackNotice.astro';
-import Photo from '@/components/Photo.astro';
+import Polaroid from '@/components/art/Polaroid.astro';
+import Valovi from '@/components/art/Valovi.astro';
+import Savjet from '@/components/Savjet.astro';
+import Oznake from '@/components/sections/Oznake.astro';
 import Facts from '@/components/sections/Facts.astro';
 import Body from '@/components/sections/Body.astro';
 import BeachCards from '@/components/sections/BeachCards.astro';
@@ -16,10 +19,12 @@ interface Props {
 }
 const { lang, slug } = Astro.props;
 const t = useT(lang);
-const L = t.labels;
 const all = await getLocalized('plaze', lang);
 const beach = all.find((b) => b.slug === slug)!;
 const d = beach.data;
+// Neprevedena plaža: oznake na hrvatskom, da se jezici ne miješaju.
+const tl = beach.fallback ? 'hr' : lang;
+const L = useT(tl).labels;
 const yesNo = (v: boolean | string | undefined) => (typeof v === 'boolean' ? v : v);
 const schema: Record<string, unknown> = {
   '@context': 'https://schema.org',
@@ -46,47 +51,108 @@ const schema: Record<string, unknown> = {
   imageAlt={d.slikaAlt}
   schema={[schema]}
 >
-  <article class="page container">
-    <header class="page-header">
-      <h1>{d.naziv}</h1>
-      {d.kratko && <p class="lead" set:html={inline(d.kratko)} />}
-    </header>
+  <article class="plaza container" lang={beach.fallback ? 'hr' : undefined}>
     {beach.fallback && <FallbackNotice lang={lang} />}
-    {d.slika && <Photo src={d.slika} alt={plain(d.slikaAlt ?? d.naziv)} sizes="(min-width: 70rem) 68rem, 100vw" loading="eager" class="hero-img" />}
-    <Facts
-      rows={[
-        [L.beachType, d.tip ? L.types[d.tip] : undefined],
-        [L.access, d.pristup],
-        [L.parking, d.parking],
-        [L.shade, d.hlad],
-        [L.kids, yesNo(d.djeca)],
-        [L.dogs, yesNo(d.psi)],
-        [L.facilities, d.sadrzaji?.join(', ')],
-      ]}
-    />
-    <Body entry={beach.entry} />
-    <h2 class="others">{L.allBeaches}</h2>
-    <BeachCards lang={lang} headingLevel={3} />
+    <header class="plaza-glava">
+      <div class="plaza-uvod">
+        <p class="hand nadnaslov">Mimice</p>
+        <h1>{d.naziv}</h1>
+        {d.kratko && <p class="lead" set:html={inline(d.kratko)} />}
+        <Oznake oznake={d.oznake} lang={tl} size="lg" />
+      </div>
+      {
+        d.slika && (
+          <Polaroid
+            src={d.slika}
+            alt={plain(d.slikaAlt ?? d.naziv)}
+            caption={d.naziv}
+            tilt={2}
+            loading="eager"
+            fetchpriority="high"
+            sizes="(min-width: 60rem) 30rem, 92vw"
+            class="plaza-foto"
+          />
+        )
+      }
+    </header>
+    {plain(d.savjet) && (
+      <Savjet lang={tl} tilt={-1.5}>
+        <p set:html={inline(d.savjet)} />
+      </Savjet>
+    )}
+    <div class="plaza-tijelo">
+      <Body entry={beach.entry} lang={lang} />
+      <aside class="cinjenice">
+        <Facts
+          rows={[
+            [L.beachType, d.tip ? L.types[d.tip] : undefined],
+            [L.access, d.pristup],
+            [L.parking, d.parking],
+            [L.shade, d.hlad],
+            [L.kids, yesNo(d.djeca)],
+            [L.dogs, yesNo(d.psi)],
+            [L.facilities, d.sadrzaji?.join(', ')],
+          ]}
+        />
+      </aside>
+    </div>
+    <Valovi class="razdjelnik" />
+    <h2 class="druge">{L.allBeaches}</h2>
+    <BeachCards lang={lang} headingLevel={3} exclude={slug} />
   </article>
 </BaseLayout>
 <style>
-  .page {
-    padding-bottom: var(--space-6);
+  .plaza {
+    padding-block: var(--space-5) var(--space-6);
   }
-  .page-header {
-    padding-block: var(--space-5);
+  .plaza-glava {
+    display: grid;
+    gap: var(--space-6);
+    align-items: center;
+    padding-block: var(--space-4) var(--space-5);
   }
-  .page-header .lead {
-    margin-top: var(--space-3);
+  @media (min-width: 56rem) {
+    .plaza-glava {
+      grid-template-columns: 1fr 28rem;
+    }
   }
-  .page :global(.hero-img img) {
-    width: 100%;
-    max-height: 32rem;
-    object-fit: cover;
-    border-radius: var(--radius-lg);
-    margin-bottom: var(--space-4);
+  .nadnaslov {
+    font-size: 1.6rem;
+    color: var(--accent);
+    line-height: 1;
   }
-  .others {
-    margin-top: var(--space-7);
+  h1 {
+    font-size: var(--fs-3xl);
+    margin: 0.1rem 0 var(--space-3);
+  }
+  .plaza-glava :global(.plaza-foto) {
+    max-width: 30rem;
+    justify-self: center;
+  }
+  .plaza-tijelo {
+    display: grid;
+    gap: var(--space-6);
+    margin-top: var(--space-5);
+  }
+  @media (min-width: 56rem) {
+    .plaza-tijelo {
+      grid-template-columns: minmax(0, 40rem) 1fr;
+    }
+  }
+  .cinjenice {
+    align-self: start;
+    padding: var(--space-4) var(--space-5);
+    border-left: 3px solid var(--sea);
+    background: var(--sea-soft);
+  }
+  .cinjenice :global(.facts) {
+    grid-template-columns: 1fr;
+    margin: 0;
+  }
+  .razdjelnik {
+    margin-block: var(--space-7) var(--space-5);
+  }
+  .druge {
+    font-size: var(--fs-2xl);
   }
 </style>

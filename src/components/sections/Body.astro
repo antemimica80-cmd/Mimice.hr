@@ -1,9 +1,25 @@
 ---
-/** Renderira Markdown tijelo unosa iz kolekcije. */
+/**
+ * Renderira Markdown tijelo unosa. Poveznice na /hr/... prepisuju se na jezik stranice.
+ */
 import { render, type CollectionEntry, type CollectionKey } from 'astro:content';
+import type { Locale } from '@/i18n';
+import { relink } from '@/lib/relink';
 interface Props {
   entry: CollectionEntry<CollectionKey>;
+  lang: Locale;
+  class?: string;
 }
-const { Content } = await render(Astro.props.entry);
+const { entry, lang, class: cls } = Astro.props;
+const html = (entry as { rendered?: { html?: string } }).rendered?.html;
+const Content = html === undefined ? (await render(entry)).Content : null;
 ---
-<div class="prose body"><Content /></div>
+{
+  Content ? (
+    <div class:list={['prose body', cls]}>
+      <Content />
+    </div>
+  ) : (
+    <div class:list={['prose body', cls]} set:html={relink(html!, lang)} />
+  )
+}

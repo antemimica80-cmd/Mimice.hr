@@ -1,6 +1,7 @@
 ---
-/** Istaknuti okvir za Apartmane Jadranka (Početna i Smještaj) + LodgingBusiness schema. */
-import Photo from '@/components/Photo.astro';
+/** Apartmani Jadranka kao stara razglednica (Početna i Smještaj) + LodgingBusiness schema. */
+import Polaroid from '@/components/art/Polaroid.astro';
+import Crtez from '@/components/art/Crtez.astro';
 import { useT, type Locale } from '@/i18n';
 import { SITE } from '@/site.config';
 interface Props {
@@ -26,41 +27,56 @@ const schema: Record<string, unknown> = {
   ...(j.email ? { email: j.email } : {}),
 };
 ---
-<aside class="jadranka card" aria-labelledby="jadranka-h">
-  <Photo src={j.image} alt={j.name} sizes="(min-width: 50rem) 20rem, 100vw" class="img" />
+<aside class="razglednica-box" aria-labelledby="jadranka-h">
+  <Polaroid src={j.image} alt={j.name} variant="razglednica" tilt={-1.5} sizes="(min-width: 50rem) 22rem, 90vw" />
   <div class="txt">
-    <h2 id="jadranka-h">{t.labels.jadranka.title}</h2>
+    <div class="marka" aria-hidden="true"><Crtez name="kuca" width={54} /></div>
+    <h2 id="jadranka-h" class="hand">{t.labels.jadranka.title}</h2>
     <p>{t.labels.jadranka.text}</p>
-    <a class="btn" href={j.url}>{t.labels.jadranka.cta} <span aria-hidden="true">→</span></a>
+    <a class="btn btn-primary" href={j.url}>{t.labels.jadranka.cta} <span aria-hidden="true">→</span></a>
   </div>
   <script type="application/ld+json" set:html={JSON.stringify(schema)} />
 </aside>
 <style>
-  .jadranka {
+  .razglednica-box {
     display: grid;
-    margin: var(--space-6) 0;
-    border: 2px solid var(--accent);
-    background: var(--surface);
+    gap: var(--space-5);
+    align-items: center;
+    margin: var(--space-7) 0;
+    padding: var(--space-5);
+    background-color: var(--paper);
+    background-image: var(--grain);
+    border: 1px solid var(--border);
+    outline: 1px dashed var(--border-strong);
+    outline-offset: -0.6rem;
   }
   @media (min-width: 50rem) {
-    .jadranka {
-      grid-template-columns: 20rem 1fr;
-      align-items: center;
+    .razglednica-box {
+      grid-template-columns: 22rem 1fr;
+      padding: var(--space-6);
     }
   }
-  .jadranka :global(.img img) {
-    width: 100%;
-    height: 100%;
-    aspect-ratio: 3 / 2;
-    object-fit: cover;
-  }
   .txt {
-    padding: var(--space-5);
+    position: relative;
+    padding-right: 4.5rem;
+  }
+  .marka {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 0.35rem;
+    border: 2px dotted var(--accent);
+    color: var(--accent);
+    rotate: 6deg;
   }
   h2 {
-    margin: 0 0 var(--space-2);
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: var(--space-3);
   }
   .btn {
-    margin-top: var(--space-3);
+    margin-top: var(--space-4);
   }
 </style>

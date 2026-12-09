@@ -21,6 +21,9 @@ export const ROUTES = {
   emergency: { slugs: { hr: 'hitni-brojevi', en: 'emergency-numbers', de: 'notrufnummern', pl: 'numery-alarmowe', cs: 'tisnove-linky', sl: 'nujne-stevilke' } },
   events: { slugs: { hr: 'dogadaji', en: 'events', de: 'veranstaltungen', pl: 'wydarzenia', cs: 'akce', sl: 'dogodki' } },
   weather: { slugs: { hr: 'vrijeme-i-more', en: 'weather-and-sea', de: 'wetter-und-meer', pl: 'pogoda-i-morze', cs: 'pocasi-a-more', sl: 'vreme-in-morje' } },
+  kids: {
+    slugs: { hr: 'mimice-s-djecom', en: 'mimice-with-kids', de: 'mimice-mit-kindern', pl: 'mimice-z-dziecmi', cs: 'mimice-s-detmi', sl: 'mimice-z-otroki' },
+  },
   gallery: { slugs: { hr: 'galerija', en: 'gallery', de: 'galerie', pl: 'galeria', cs: 'galerie', sl: 'galerija' } },
   hosts: {
     slugs: { hr: 'za-iznajmljivace', en: 'for-hosts', de: 'fuer-vermieter', pl: 'dla-wynajmujacych', cs: 'pro-pronajimatele', sl: 'za-sobodajalce' },

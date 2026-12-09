@@ -70,7 +70,7 @@ function facts(d: any): [string, string | undefined][] {
                   <a href={d.web} rel="noopener">{L.website}</a>
                 </p>
               )}
-              {(it.entry.body ?? '').trim() && <Body entry={it.entry} />}
+              {(it.entry.body ?? '').trim() && <Body entry={it.entry} lang={lang} />}
             </div>
           </article>
         );

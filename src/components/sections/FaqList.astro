@@ -1,5 +1,5 @@
 ---
-import { render } from 'astro:content';
+import Body from './Body.astro';
 import { useT, type Locale } from '@/i18n';
 import { getLocalized } from '@/lib/content';
 import { inline } from '@/lib/provjeriti';
@@ -16,8 +16,6 @@ for (const it of items) {
   if (!groups.has(k)) groups.set(k, []);
   groups.get(k)!.push(it);
 }
-const rendered = await Promise.all(items.map(async (it) => [it.slug, (await render(it.entry)).Content] as const));
-const Content = new Map(rendered);
 ---
 <div class="faq">
   {
@@ -25,13 +23,10 @@ const Content = new Map(rendered);
       <section>
         <h2>{cats[k] ?? k}</h2>
         {list.map((it) => {
-          const C = Content.get(it.slug)!;
           return (
             <details id={it.slug}>
               <summary set:html={inline(it.data.pitanje)} />
-              <div class="prose answer">
-                <C />
-              </div>
+              <Body entry={it.entry} lang={lang} class="answer" />
             </details>
           );
         })}
@@ -72,7 +67,7 @@ const Content = new Map(rendered);
   summary:hover {
     color: var(--link-hover);
   }
-  .answer {
+  details :global(.answer) {
     padding: 0 0 var(--space-4);
   }
 </style>

@@ -1,0 +1,58 @@
+---
+/** Fotografija u okviru polaroida / stare razglednice, blago zakrenuta. */
+import Photo from '@/components/Photo.astro';
+import { plain } from '@/lib/provjeriti';
+interface Props {
+  src: string;
+  alt: string;
+  caption?: string;
+  tilt?: number;
+  sizes?: string;
+  loading?: 'lazy' | 'eager';
+  fetchpriority?: 'high' | 'low' | 'auto';
+  variant?: 'polaroid' | 'razglednica';
+  class?: string;
+}
+const { src, alt, caption, tilt = 0, sizes, loading, fetchpriority, variant = 'polaroid', class: cls } = Astro.props;
+---
+<figure class:list={['polaroid', variant, cls]} style={`--tilt:${tilt}deg`}>
+  <Photo src={src} alt={plain(alt)} sizes={sizes} loading={loading} fetchpriority={fetchpriority} />
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>
+<style>
+  .polaroid {
+    background: var(--paper);
+    padding: 0.6rem 0.6rem 0.4rem;
+    box-shadow: var(--shadow-lg);
+    rotate: var(--tilt);
+    border: 1px solid var(--border);
+  }
+  .razglednica {
+    padding: 0.5rem;
+    outline: 1px dashed var(--border-strong);
+    outline-offset: -0.3rem;
+  }
+  .polaroid :global(img) {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background: var(--surface-2);
+  }
+  figcaption {
+    font-family: var(--font-hand);
+    font-size: 1.35rem;
+    line-height: 1.2;
+    text-align: center;
+    padding: 0.45rem 0.2rem 0.2rem;
+    color: var(--text);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .polaroid {
+      transition: rotate 0.25s ease;
+    }
+    :global(a:hover) > .polaroid,
+    :global(a:focus-visible) > .polaroid {
+      rotate: 0deg;
+    }
+  }
+</style>

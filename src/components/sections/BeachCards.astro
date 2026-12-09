@@ -1,5 +1,6 @@
 ---
-import Photo from '@/components/Photo.astro';
+import Polaroid from '@/components/art/Polaroid.astro';
+import Oznake from './Oznake.astro';
 import { useT, pathFor, type Locale } from '@/i18n';
 import { getLocalized } from '@/lib/content';
 import { inline, plain } from '@/lib/provjeriti';
@@ -7,67 +8,86 @@ interface Props {
   lang: Locale;
   onlyFeatured?: boolean;
   headingLevel?: 2 | 3;
+  exclude?: string;
 }
-const { lang, onlyFeatured = false, headingLevel = 2 } = Astro.props;
-const t = useT(lang);
-const beaches = (await getLocalized('plaze', lang)).filter((b) => !onlyFeatured || b.data.istaknuto);
+const { lang, onlyFeatured = false, headingLevel = 2, exclude } = Astro.props;
+const beaches = (await getLocalized('plaze', lang)).filter((b) => (!onlyFeatured || b.data.istaknuto) && b.slug !== exclude);
 const H = (headingLevel === 3 ? 'h3' : 'h2') as 'h2' | 'h3';
+const tilts = [-2, 1.5, -1, 2];
 ---
-<ul role="list" class="grid beach-cards">
+<ul role="list" class="beach-cards">
   {
-    beaches.map((b) => (
-      <li class="card beach">
-        {b.data.slika && <Photo src={b.data.slika} alt={plain(b.data.slikaAlt ?? b.data.naziv)} sizes="(min-width: 60rem) 30vw, 100vw" />}
-        <div class="body">
-          <H class="name">
-            <a href={pathFor('beaches', lang, b.slug)}>{b.data.naziv}</a>
-          </H>
-          {b.data.tip && <p class="type">{t.labels.types[b.data.tip]}</p>}
-          {b.data.kratko && <p set:html={inline(b.data.kratko)} />}
-        </div>
-      </li>
-    ))
+    beaches.map((b, i) => {
+      // Ako tekst plaže još nije preveden, i oznake su na hrvatskom – da se jezici ne miješaju.
+      const tl = b.fallback ? 'hr' : lang;
+      const L = useT(tl).labels;
+      const savjet = plain(b.data.savjet);
+      return (
+        <li class="beach" lang={b.fallback ? 'hr' : undefined}>
+          <a class="photo-link" href={pathFor('beaches', lang, b.slug)} tabindex="-1" aria-hidden="true">
+            <Polaroid
+              src={b.data.slika ?? '/img/placeholder-plaza-juto.jpg'}
+              alt=""
+              caption={b.data.naziv}
+              tilt={tilts[i % tilts.length]}
+              sizes="(min-width: 60rem) 28rem, 90vw"
+            />
+          </a>
+          <div class="body">
+            <H class="name">
+              <a href={pathFor('beaches', lang, b.slug)}>{b.data.naziv}</a>
+            </H>
+            {b.data.kratko && <p set:html={inline(b.data.kratko)} />}
+            <p class="type">{b.data.tip && L.types[b.data.tip]}</p>
+            <Oznake oznake={b.data.oznake} lang={tl} />
+            {savjet && <p class="mini-savjet hand">„{savjet}”</p>}
+          </div>
+        </li>
+      );
+    })
   }
 </ul>
 <style>
   .beach-cards {
     list-style: none;
     padding: 0;
-    margin: var(--space-5) 0;
+    margin: var(--space-6) 0;
+    display: grid;
+    gap: var(--space-7) var(--space-6);
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
   }
-  .beach {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-  }
-  .beach :global(img) {
-    aspect-ratio: 3 / 2;
-    object-fit: cover;
-    width: 100%;
+  .photo-link {
+    display: block;
+    max-width: 26rem;
+    margin-inline: auto;
   }
   .body {
-    padding: var(--space-4);
+    padding: var(--space-5) var(--space-2) 0;
+    max-width: 26rem;
+    margin-inline: auto;
   }
   .name {
-    font-size: var(--fs-lg);
-    margin: 0;
+    font-size: var(--fs-xl);
+    margin: 0 0 var(--space-1);
   }
   .name a {
     color: inherit;
     text-decoration: none;
   }
-  .name a::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-  }
-  .beach:focus-within {
-    outline: 3px solid var(--focus, var(--primary));
-    outline-offset: 2px;
+  .name a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
   }
   .type {
     color: var(--text-muted);
     font-size: var(--fs-sm);
-    margin: 0.2rem 0 0.5rem;
+    font-style: italic;
+    margin-top: 0.2rem;
+  }
+  .mini-savjet {
+    font-size: 1.4rem;
+    color: var(--accent);
+    margin-top: var(--space-2);
+    line-height: 1.2;
   }
 </style>

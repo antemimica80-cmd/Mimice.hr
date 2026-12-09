@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import FallbackNotice from '@/components/FallbackNotice.astro';
-import { render } from 'astro:content';
+import Body from '@/components/sections/Body.astro';
 import { useT, alternatesFor, pathFor, type Locale, type RouteKey } from '@/i18n';
 import { getPage } from '@/lib/content';
 import { inline } from '@/lib/provjeriti';
@@ -14,7 +14,6 @@ interface Props {
 const { lang, routeKey, schema } = Astro.props;
 const t = useT(lang);
 const page = await getPage(routeKey, lang);
-const Content = page ? (await render(page.entry)).Content : null;
 const title = page?.data.title ?? t.pages[routeKey];
 ---
 <BaseLayout
@@ -37,10 +36,8 @@ const title = page?.data.title ?? t.pages[routeKey];
       {page?.fallback && <FallbackNotice lang={lang} />}
       <slot name="before" />
       {
-        Content ? (
-          <div class="prose">
-            <Content />
-          </div>
+        page && (page.entry.body ?? '').trim() ? (
+          <Body entry={page.entry} lang={lang} />
         ) : (
           <p class="notice">{t.ui.inPreparation}</p>
         )

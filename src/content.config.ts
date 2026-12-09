@@ -47,6 +47,12 @@ const plaze = defineCollection({
     hlad: z.string().optional(),
     djeca: daNe,
     psi: daNe,
+    /** Ikone na kartici plaže: true = ima, false = nema, tekst s {{PROVJERITI}} = još ne znamo. */
+    oznake: z
+      .object({ plicak: daNe, hlad: daNe, wcTus: daNe, kolica: daNe, kafic: daNe, psi: daNe })
+      .optional(),
+    /** Rukom pisani savjet domaćina na kartici i stranici plaže. */
+    savjet: z.string().optional(),
     sadrzaji: z.array(z.string()).optional(),
     slika: z.string().optional(),
     slikaAlt: z.string().optional(),
@@ -164,6 +170,20 @@ const povijest = defineCollection({
   }),
 });
 
+/** Odlomci za početnu stranicu (dobrodošlica, dan u Mimicama, s djecom, priče...). */
+const odlomci = defineCollection({
+  loader: md('odlomci'),
+  schema: z.object({
+    naslov: z.string().optional(),
+    potpis: z.string().optional(),
+    /** Za "Dan u Mimicama": doba dana, npr. "Jutro" */
+    doba: z.string().optional(),
+    motiv: z.string().optional(),
+    redoslijed: z.number().optional(),
+    izvori,
+  }),
+});
+
 const prijevodi = z.record(z.string(), z.string());
 
 const rjecnik = defineCollection({
@@ -207,6 +227,7 @@ export const collections = {
   dogadaji,
   faq,
   povijest,
+  odlomci,
   rjecnik,
   galerija,
   hitni,

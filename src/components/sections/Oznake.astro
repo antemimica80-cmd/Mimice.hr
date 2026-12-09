@@ -1,0 +1,107 @@
+---
+/** Red ikona sadržaja plaže: plićak, hlad, WC/tuš, kolica, kafić, psi. */
+import Oznaka, { type OznakaIme } from '@/components/art/Oznaka.astro';
+import { useT, type Locale } from '@/i18n';
+interface Props {
+  oznake?: Partial<Record<OznakaIme, boolean | string | undefined>>;
+  lang: Locale;
+  size?: 'sm' | 'lg';
+}
+const { oznake = {}, lang, size = 'sm' } = Astro.props;
+const t = useT(lang).home;
+const order: OznakaIme[] = ['plicak', 'hlad', 'wcTus', 'kolica', 'kafic', 'psi'];
+const state = (v: unknown) => (v === true ? 'yes' : v === false ? 'no' : 'unknown');
+---
+<ul role="list" class:list={['oznake', size]} aria-label={t.amenTitle}>
+  {
+    order.map((k) => {
+      const s = state(oznake[k]);
+      return (
+        <li class={s} title={`${t.amen[k]}: ${t.status[s]}`}>
+          <span class="ico">
+            <Oznaka name={k} size={size === 'lg' ? 34 : 26} />
+            {s === 'unknown' && <span class="q" aria-hidden="true">?</span>}
+          </span>
+          <span class="lbl">
+            {t.amen[k]}
+            <span class="visually-hidden">: {t.status[s]}</span>
+          </span>
+        </li>
+      );
+    })
+  }
+</ul>
+<style>
+  .oznake {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 0.25rem;
+    margin: var(--space-3) 0;
+  }
+  .lg {
+    gap: var(--space-3);
+  }
+  li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.15rem;
+    min-width: 0;
+  }
+  .ico {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 2.6rem;
+    height: 2.6rem;
+    border-radius: 50%;
+  }
+  .lg .ico {
+    width: 3.4rem;
+    height: 3.4rem;
+  }
+  .lbl {
+    font-size: 0.72rem;
+    line-height: 1.15;
+    color: var(--text-muted);
+    overflow-wrap: anywhere;
+  }
+  .lg .lbl {
+    font-size: var(--fs-sm);
+  }
+  .yes .ico {
+    color: var(--primary);
+    background: var(--green-soft);
+  }
+  .yes .lbl {
+    color: var(--text);
+  }
+  .no .ico {
+    color: var(--text-muted);
+    opacity: 0.55;
+  }
+  .no .ico::after {
+    content: '';
+    position: absolute;
+    inset: 20% 48%;
+    border-left: 2px solid currentColor;
+    rotate: 45deg;
+  }
+  .unknown .ico {
+    color: var(--text-muted);
+    border: 1.5px dashed var(--border-strong);
+  }
+  .q {
+    position: absolute;
+    right: -0.2rem;
+    top: -0.3rem;
+    font-family: var(--font-hand);
+    font-weight: 700;
+    font-size: 1.1rem;
+    line-height: 1;
+    color: var(--accent);
+  }
+</style>

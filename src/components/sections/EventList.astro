@@ -37,7 +37,7 @@ const when = (d: (typeof items)[number]['data']) =>
             </a>
           </p>
         )}
-        {(it.entry.body ?? '').trim() && <Body entry={it.entry} />}
+        {(it.entry.body ?? '').trim() && <Body entry={it.entry} lang={lang} />}
       </article>
     ))
   }

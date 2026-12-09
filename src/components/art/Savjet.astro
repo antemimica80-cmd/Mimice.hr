@@ -1,0 +1,15 @@
+---
+/** "Naš savjet" – rukom pisana poruka domaćina. */
+import { useT, type Locale } from '@/i18n';
+interface Props {
+  lang: Locale;
+  tilt?: number;
+  title?: string;
+}
+const { lang, tilt = -1, title } = Astro.props;
+const t = useT(lang);
+---
+<aside class="savjet" style={`--tilt:${tilt}deg`}>
+  <p class="savjet-naslov">{title ?? t.home.tip}</p>
+  <div class="savjet-tekst"><slot /></div>
+</aside>

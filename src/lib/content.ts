@@ -13,7 +13,8 @@ export type LocalizedKey =
   | 'izleti'
   | 'dogadaji'
   | 'faq'
-  | 'povijest';
+  | 'povijest'
+  | 'odlomci';
 
 export interface Localized<C extends LocalizedKey> {
   /** id bez jezika, npr. "plaza-mimice" */

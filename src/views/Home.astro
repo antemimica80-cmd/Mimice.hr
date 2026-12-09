@@ -1,14 +1,16 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Hero from '@/components/Hero.astro';
-import QuickLinks from '@/components/QuickLinks.astro';
 import FallbackNotice from '@/components/FallbackNotice.astro';
-import { render } from 'astro:content';
-import { useT, alternatesFor, type Locale } from '@/i18n';
-import { getPage } from '@/lib/content';
+import Crtez, { type Motiv } from '@/components/art/Crtez.astro';
+import Valovi from '@/components/art/Valovi.astro';
+import Body from '@/components/sections/Body.astro';
 import BeachCards from '@/components/sections/BeachCards.astro';
+import IlustriranaKarta from '@/components/sections/IlustriranaKarta.astro';
 import JadrankaBox from '@/components/sections/JadrankaBox.astro';
-import { pathFor } from '@/i18n';
+import { useT, alternatesFor, pathFor, type Locale } from '@/i18n';
+import { getPage, getLocalized } from '@/lib/content';
+import { inline } from '@/lib/provjeriti';
 
 interface Props {
   lang: Locale;
@@ -16,7 +18,13 @@ interface Props {
 const { lang } = Astro.props;
 const t = useT(lang);
 const page = await getPage('home', lang);
-const Content = page ? (await render(page.entry)).Content : null;
+const odlomci = await getLocalized('odlomci', lang);
+const get = (slug: string) => odlomci.find((o) => o.slug === slug);
+const pismo = get('dobrodoslica');
+const dan = odlomci.filter((o) => o.slug.startsWith('dan-'));
+const djeca = get('djeca');
+const price = odlomci.filter((o) => o.slug.startsWith('prica-'));
+const anyFallback = odlomci.some((o) => o.fallback);
 ---
 <BaseLayout
   lang={lang}
@@ -26,27 +34,250 @@ const Content = page ? (await render(page.entry)).Content : null;
   alternates={alternatesFor('home')}
 >
   <Hero lang={lang} />
-  <section class="section container">
-    <h2 class="visually-hidden">{t.ui.quickLinks}</h2>
-    <QuickLinks lang={lang} />
-  </section>
-  <div class="suhozid" aria-hidden="true"></div>
-  <section class="section container-narrow">
-    {page?.fallback && <FallbackNotice lang={lang} />}
-    {
-      Content ? (
-        <div class="prose">
-          <Content />
+
+  {anyFallback && (
+    <div class="container fb">
+      <FallbackNotice lang={lang} />
+    </div>
+  )}
+
+  {
+    pismo && (
+      <section class="container pismo-wrap" aria-labelledby="pismo-h">
+        <div class="pismo">
+          <h2 id="pismo-h" class="hand pismo-naslov" set:html={inline(pismo.data.naslov ?? t.home.letterTitle)} />
+          <Body entry={pismo.entry} lang={lang} />
+          {pismo.data.potpis && <p class="potpis hand">{pismo.data.potpis}</p>}
         </div>
-      ) : (
-        <p class="lead">{t.ui.inPreparation}</p>
-      )
-    }
-  </section>
-  <section class="section container">
-    <h2>{t.pages.beaches}</h2>
+        <Crtez name="skure" width={190} class="pismo-skure" />
+      </section>
+    )
+  }
+
+  <Valovi class="container razdjelnik" />
+
+  <section class="container section" aria-labelledby="plaze-h">
+    <h2 id="plaze-h" class="sekcija-naslov">{t.home.beachesTitle}</h2>
     <BeachCards lang={lang} onlyFeatured headingLevel={3} />
-    <p><a href={pathFor('beaches', lang)}>{t.labels.allBeaches} →</a></p>
-    <JadrankaBox lang={lang} />
+    <p class="vise"><a href={pathFor('beaches', lang)}>{t.home.beachesLink} →</a></p>
   </section>
+
+  <section class="dan section" aria-labelledby="dan-h">
+    <div class="container-narrow">
+      <h2 id="dan-h" class="sekcija-naslov">{t.home.dayTitle}</h2>
+      <ol role="list" class="dan-lista">
+        {
+          dan.map((d) => (
+            <li>
+              <div class="dan-glava">
+                {d.data.motiv && <Crtez name={d.data.motiv as Motiv} width={64} class="dan-crtez" />}
+                <p class="hand dan-doba">
+                  {d.data.naslov}
+                  {d.data.doba && <span class="dan-sat">{d.data.doba}</span>}
+                </p>
+              </div>
+              <Body entry={d.entry} lang={lang} />
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  {
+    djeca && (
+      <section class="djeca section" aria-labelledby="djeca-h">
+        <div class="container djeca-grid">
+          <div>
+            <h2 id="djeca-h" class="sekcija-naslov">{t.home.kidsTitle}</h2>
+            <Body entry={djeca.entry} lang={lang} />
+            <p class="vise">
+              <a href={pathFor('kids', lang)}>{t.home.kidsLink} →</a>
+            </p>
+          </div>
+          <Crtez name="oleandar" width={180} class="djeca-crtez" />
+        </div>
+      </section>
+    )
+  }
+
+  <section class="container section" aria-labelledby="karta-h">
+    <h2 id="karta-h" class="sekcija-naslov">{t.home.mapTitle}</h2>
+    <IlustriranaKarta lang={lang} />
+  </section>
+
+  <Valovi class="container razdjelnik" />
+
+  <section class="container section" aria-labelledby="price-h">
+    <h2 id="price-h" class="sekcija-naslov">{t.home.storiesTitle}</h2>
+    <p class="hand price-napomena">{t.home.storiesNote}</p>
+    <ul role="list" class="price">
+      {
+        price.map((p, i) => (
+          <li style={`--tilt:${[-1.2, 0.8, -0.5][i % 3]}deg`}>
+            {p.data.motiv && <Crtez name={p.data.motiv as Motiv} width={110} class="prica-crtez" />}
+            <h3 set:html={inline(p.data.naslov)} />
+            <Body entry={p.entry} lang={lang} />
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <div class="container">
+    <JadrankaBox lang={lang} />
+  </div>
 </BaseLayout>
+<style>
+  .fb {
+    margin-top: var(--space-5);
+  }
+  .sekcija-naslov {
+    font-size: var(--fs-2xl);
+    margin-bottom: var(--space-2);
+  }
+  .vise {
+    font-weight: 600;
+  }
+  .razdjelnik {
+    margin-block: var(--space-4);
+  }
+
+  /* Pismo domaćina */
+  .pismo-wrap {
+    display: grid;
+    gap: var(--space-6);
+    align-items: center;
+    padding-block: var(--space-8) var(--space-7);
+  }
+  @media (min-width: 52rem) {
+    .pismo-wrap {
+      grid-template-columns: minmax(0, 40rem) auto;
+      justify-content: center;
+    }
+  }
+  .pismo-naslov {
+    font-size: 2.3rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: var(--space-3);
+  }
+  .pismo :global(.prose) {
+    font-size: 1.12rem;
+  }
+  .potpis {
+    margin-top: var(--space-4);
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: var(--accent);
+    rotate: -3deg;
+    width: fit-content;
+  }
+  .potpis::before {
+    content: '— ';
+  }
+  .pismo-wrap :global(.pismo-skure) {
+    color: var(--primary);
+    justify-self: center;
+    width: clamp(110px, 30vw, 190px);
+  }
+
+  /* Dan u Mimicama */
+  .dan {
+    background: var(--sea-soft);
+  }
+  .dan-lista {
+    list-style: none;
+    padding: 0;
+    margin-top: var(--space-5);
+    position: relative;
+  }
+  .dan-lista li {
+    position: relative;
+    padding: 0 0 var(--space-6) 0;
+  }
+  .dan-glava {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-bottom: var(--space-2);
+  }
+  .dan-glava :global(.dan-crtez) {
+    color: var(--sea);
+    flex: none;
+  }
+  .dan-doba {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--sea);
+    line-height: 1;
+  }
+  .dan-sat {
+    font-family: var(--font-sans);
+    font-size: var(--fs-sm);
+    font-weight: 500;
+    color: var(--text-muted);
+    margin-left: 0.6rem;
+  }
+
+  /* S djecom */
+  .djeca {
+    background: var(--pink-soft);
+  }
+  .djeca-grid {
+    display: grid;
+    gap: var(--space-5);
+    align-items: center;
+  }
+  @media (min-width: 52rem) {
+    .djeca-grid {
+      grid-template-columns: minmax(0, 42rem) auto;
+      justify-content: center;
+    }
+  }
+  .djeca :global(.djeca-crtez) {
+    color: var(--pink);
+    justify-self: center;
+  }
+  .djeca :global(.prose ul) {
+    list-style: none;
+    padding-left: 0;
+  }
+  .djeca :global(.prose li) {
+    padding-left: 1.6rem;
+    position: relative;
+  }
+  .djeca :global(.prose li)::before {
+    content: '✿';
+    position: absolute;
+    left: 0;
+    color: var(--pink);
+  }
+
+  /* Priče */
+  .price-napomena {
+    font-size: 1.45rem;
+    color: var(--text-muted);
+  }
+  .price {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: var(--space-6);
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+    margin-top: var(--space-5);
+  }
+  .price li {
+    background: var(--paper);
+    padding: var(--space-5);
+    border: 1px solid var(--border);
+    rotate: var(--tilt);
+  }
+  .price :global(.prica-crtez) {
+    color: var(--olive);
+    margin-bottom: var(--space-3);
+  }
+  .price h3 {
+    margin-bottom: var(--space-2);
+  }
+</style>

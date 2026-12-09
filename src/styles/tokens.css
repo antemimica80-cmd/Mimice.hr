@@ -1,68 +1,89 @@
-/* ===== Dizajn tokeni: dalmatinski kamen, more, maslina ===== */
+/* ===== Dizajn tokeni: boje mjesta =====
+ * Bijeli/bež kamen kuća, zelene drvene škure, crvenkasti kupe kanalice,
+ * plavo more, ružičasti oleandri, maslina.
+ * Svi parovi tekst/pozadina provjereni su na WCAG AA (≥ 4.5 : 1).
+ */
 :root {
   /* Kamen */
-  --stone-50: #f8f5ef;
-  --stone-100: #f0eadf;
-  --stone-200: #e3dac9;
-  --stone-300: #cfc3ad;
-  --stone-500: #8c8070;
-  --stone-700: #554d44;
-  --stone-900: #2a2622;
+  --kamen-50: #faf6ee;
+  --kamen-100: #f4ecdf;
+  --kamen-200: #e9dcc6;
+  --kamen-300: #d6c4a6;
+  --kamen-600: #6b5d4c;
+  --kamen-900: #2e2720;
+  /* Škure (zelena) */
+  --skure-100: #e2ebe1;
+  --skure-600: #2f5f48;
+  --skure-700: #244a38;
+  /* Kupe kanalice (terakota) */
+  --kupa-100: #f6e1d6;
+  --kupa-500: #c0603c;
+  --kupa-600: #a4482a;
+  --kupa-700: #873a21;
   /* More */
-  --sea-50: #e8f4f8;
-  --sea-100: #cfe7f0;
-  --sea-500: #1c7fa6;
-  --sea-700: #0b5675;
-  --sea-900: #073247;
+  --more-100: #dcebf1;
+  --more-600: #1d5e7e;
+  --more-700: #164a64;
+  /* Oleandar */
+  --oleandar-100: #f8e1ea;
+  --oleandar-600: #a83a66;
   /* Maslina */
-  --olive-100: #e8ebd6;
-  --olive-500: #7a8a3f;
-  --olive-700: #4f5a24;
-  /* Terakota (poziv na akciju) */
-  --terra-600: #a84a22;
-  --terra-700: #8c3b18;
+  --maslina-100: #e9ebd8;
+  --maslina-600: #5a662b;
   /* Hitno */
   --red-600: #b42318;
   --red-700: #912018;
 
   /* Semantičke boje – svijetla tema */
-  --bg: var(--stone-50);
-  --bg-alt: var(--stone-100);
-  --surface: #fffdf9;
-  --surface-2: var(--stone-100);
-  --border: var(--stone-200);
-  --border-strong: var(--stone-300);
-  --text: var(--stone-900);
-  --text-muted: var(--stone-700);
-  --link: var(--sea-700);
-  --link-hover: var(--sea-900);
-  --primary: var(--sea-700);
+  --bg: var(--kamen-50);
+  --bg-alt: var(--kamen-100);
+  --surface: #fffcf6;
+  --surface-2: var(--kamen-100);
+  --paper: #fffdf8;
+  --border: var(--kamen-200);
+  --border-strong: var(--kamen-300);
+  --text: var(--kamen-900);
+  --text-muted: var(--kamen-600);
+  --link: var(--more-600);
+  --link-hover: var(--more-700);
+  --primary: var(--skure-600);
   --primary-contrast: #ffffff;
-  --accent: var(--terra-600);
-  --accent-hover: var(--terra-700);
+  --accent: var(--kupa-600);
+  --accent-hover: var(--kupa-700);
   --accent-contrast: #ffffff;
-  --olive: var(--olive-700);
-  --olive-soft: var(--olive-100);
-  --sea-soft: var(--sea-50);
+  --accent-soft: var(--kupa-100);
+  --pink: var(--oleandar-600);
+  --pink-soft: var(--oleandar-100);
+  --sea: var(--more-600);
+  --olive: var(--maslina-600);
+  --olive-soft: var(--maslina-100);
+  --sea-soft: var(--more-100);
+  --green-soft: var(--skure-100);
+  --note-bg: #fff6d9;
+  --note-text: #3b2f1c;
   --danger: var(--red-600);
   --danger-hover: var(--red-700);
-  --focus: #0a6ebd;
+  --focus: #1d5e7e;
   --mark-bg: #ffe58a;
   --mark-text: #3d2c00;
-  --wall: var(--stone-300);
-  --shadow: 0 1px 2px rgb(42 38 34 / 0.06), 0 4px 16px rgb(42 38 34 / 0.08);
-  --shadow-lg: 0 8px 32px rgb(42 38 34 / 0.16);
+  --wall: var(--kamen-300);
+  --shadow: 0 1px 2px rgb(46 39 32 / 0.08);
+  --shadow-lg: 0 2px 4px rgb(46 39 32 / 0.08), 0 10px 24px rgb(46 39 32 / 0.1);
+  /* Papirnata tekstura (vrlo suptilna) */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 
   /* Tipografija */
-  --font-sans: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-serif: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
-  --fs-sm: 0.875rem;
+  --font-sans: 'Literata Variable', Georgia, 'Times New Roman', serif;
+  --font-serif: 'Literata Variable', Georgia, 'Times New Roman', serif;
+  --font-hand: 'Caveat Variable', 'Segoe Print', 'Bradley Hand', cursive;
+  --fs-sm: 0.9rem;
   --fs-base: 1.0625rem;
   --fs-lg: 1.25rem;
-  --fs-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
-  --fs-2xl: clamp(1.9rem, 1.4rem + 2.2vw, 2.75rem);
-  --fs-3xl: clamp(2.6rem, 1.8rem + 4vw, 4.5rem);
-  --lh: 1.65;
+  --fs-xl: clamp(1.5rem, 1.25rem + 1vw, 1.95rem);
+  --fs-2xl: clamp(1.9rem, 1.45rem + 2vw, 2.7rem);
+  --fs-3xl: clamp(2.5rem, 1.8rem + 3.6vw, 4.25rem);
+  --fs-hand: clamp(1.45rem, 1.25rem + 0.8vw, 1.85rem);
+  --lh: 1.7;
 
   /* Razmaci i oblici */
   --space-1: 0.25rem;
@@ -72,78 +93,96 @@
   --space-5: 1.5rem;
   --space-6: 2rem;
   --space-7: 3rem;
-  --space-8: 4.5rem;
-  --radius-sm: 6px;
-  --radius: 12px;
-  --radius-lg: 20px;
-  --container: 72rem;
-  --container-narrow: 46rem;
+  --space-8: 5rem;
+  --radius-sm: 3px;
+  --radius: 4px;
+  --radius-lg: 6px;
+  --container: 70rem;
+  --container-narrow: 42rem;
   --header-h: 4rem;
   --quickbar-h: 4.25rem;
 
   color-scheme: light;
 }
 
-/* Tamna tema: ručni izbor */
+/* Tamna tema: ljetna noć na rivi */
 :root[data-theme='dark'] {
-  --bg: #171614;
-  --bg-alt: #1f1d1a;
-  --surface: #24221f;
-  --surface-2: #2d2a26;
-  --border: #3a3632;
-  --border-strong: #4c4741;
-  --text: #efe9dd;
-  --text-muted: #c4bbad;
-  --link: #8fd0ec;
-  --link-hover: #b9e3f5;
-  --primary: #7cc4e4;
-  --primary-contrast: #07212f;
-  --accent: #e88a5e;
-  --accent-hover: #f0a37e;
-  --accent-contrast: #261006;
-  --olive: #b7c77a;
-  --olive-soft: #2c3019;
-  --sea-soft: #13303d;
+  --bg: #1b1915;
+  --bg-alt: #23201b;
+  --surface: #26231e;
+  --surface-2: #2e2a24;
+  --paper: #2b2822;
+  --border: #3b362f;
+  --border-strong: #4d473e;
+  --text: #f1e8da;
+  --text-muted: #cbbfac;
+  --link: #8fcbe6;
+  --link-hover: #b8e0f2;
+  --primary: #93c9a8;
+  --primary-contrast: #10241a;
+  --accent: #ea9470;
+  --accent-hover: #f2ad8f;
+  --accent-contrast: #2a1108;
+  --accent-soft: #3a2419;
+  --pink: #f08fb6;
+  --pink-soft: #3a2230;
+  --sea: #8fcbe6;
+  --olive: #c3cd8a;
+  --olive-soft: #2c2f1b;
+  --sea-soft: #16313e;
+  --green-soft: #1c2f25;
+  --note-bg: #332c1c;
+  --note-text: #f6e9c8;
   --danger: #ff8a80;
   --danger-hover: #ffaba3;
-  --focus: #8fd0ec;
+  --focus: #8fcbe6;
   --mark-bg: #6b5600;
   --mark-text: #fff4c2;
-  --wall: #3d3934;
-  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 4px 16px rgb(0 0 0 / 0.35);
-  --shadow-lg: 0 8px 32px rgb(0 0 0 / 0.5);
+  --wall: #4a443b;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.35);
+  --shadow-lg: 0 2px 4px rgb(0 0 0 / 0.3), 0 10px 24px rgb(0 0 0 / 0.4);
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .95 0 0 0 0 .85 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   color-scheme: dark;
 }
 
-/* Tamna tema: sistemska postavka (bez JS-a ili bez ručnog izbora) */
+/* Tamna tema: sistemska postavka (bez ručnog izbora) */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --bg: #171614;
-    --bg-alt: #1f1d1a;
-    --surface: #24221f;
-    --surface-2: #2d2a26;
-    --border: #3a3632;
-    --border-strong: #4c4741;
-    --text: #efe9dd;
-    --text-muted: #c4bbad;
-    --link: #8fd0ec;
-    --link-hover: #b9e3f5;
-    --primary: #7cc4e4;
-    --primary-contrast: #07212f;
-    --accent: #e88a5e;
-    --accent-hover: #f0a37e;
-    --accent-contrast: #261006;
-    --olive: #b7c77a;
-    --olive-soft: #2c3019;
-    --sea-soft: #13303d;
+    --bg: #1b1915;
+    --bg-alt: #23201b;
+    --surface: #26231e;
+    --surface-2: #2e2a24;
+    --paper: #2b2822;
+    --border: #3b362f;
+    --border-strong: #4d473e;
+    --text: #f1e8da;
+    --text-muted: #cbbfac;
+    --link: #8fcbe6;
+    --link-hover: #b8e0f2;
+    --primary: #93c9a8;
+    --primary-contrast: #10241a;
+    --accent: #ea9470;
+    --accent-hover: #f2ad8f;
+    --accent-contrast: #2a1108;
+    --accent-soft: #3a2419;
+    --pink: #f08fb6;
+    --pink-soft: #3a2230;
+    --sea: #8fcbe6;
+    --olive: #c3cd8a;
+    --olive-soft: #2c2f1b;
+    --sea-soft: #16313e;
+    --green-soft: #1c2f25;
+    --note-bg: #332c1c;
+    --note-text: #f6e9c8;
     --danger: #ff8a80;
     --danger-hover: #ffaba3;
-    --focus: #8fd0ec;
+    --focus: #8fcbe6;
     --mark-bg: #6b5600;
     --mark-text: #fff4c2;
-    --wall: #3d3934;
-    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 4px 16px rgb(0 0 0 / 0.35);
-    --shadow-lg: 0 8px 32px rgb(0 0 0 / 0.5);
+    --wall: #4a443b;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.35);
+    --shadow-lg: 0 2px 4px rgb(0 0 0 / 0.3), 0 10px 24px rgb(0 0 0 / 0.4);
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .95 0 0 0 0 .85 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
     color-scheme: dark;
   }
 }

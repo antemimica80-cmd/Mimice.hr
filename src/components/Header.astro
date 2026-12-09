@@ -46,10 +46,6 @@ const groups = NAV_GROUPS.map((g) => ({ ...g, items: g.items.filter((k) => route
     </nav>
 
     <div class="header-actions">
-      <a class="sos-link" href={pathFor('emergency', lang)}>
-        <Icon name="sos" size={18} />
-        <span>{t.quick.emergency}</span>
-      </a>
       <LangSwitcher lang={lang} alternates={alternates} />
       <ThemeToggle label={t.ui.themeToggle} />
       <details class="mobile-menu" data-dropdown>

@@ -1,0 +1,203 @@
+---
+/**
+ * Ručno crtana, shematska karta Mimica (nije u mjerilu).
+ * Točke s `potvrdjeno: false` prikazuju se samo u razvoju/pregledu (PROVJERITI),
+ * a u produkciji tek kad se položaj potvrdi na terenu.
+ */
+import { useT, pathFor, type Locale } from '@/i18n';
+import { showProvjeriti } from '@/lib/provjeriti';
+
+type Vrsta = 'plaza' | 'crkva' | 'bus' | 'pekara' | 'ducan' | 'parking';
+interface Tocka {
+  x: number;
+  y: number;
+  vrsta: Vrsta;
+  naziv: Record<string, string>;
+  potvrdjeno: boolean;
+  dx?: number;
+  dy?: number;
+}
+const TOCKE: Tocka[] = [
+  { x: 285, y: 318, vrsta: 'plaza', naziv: { hr: 'Plaža Juto' }, potvrdjeno: false, dy: 34 },
+  { x: 560, y: 326, vrsta: 'plaza', naziv: { hr: 'Plaža Kutleša' }, potvrdjeno: false, dy: 34 },
+  { x: 430, y: 150, vrsta: 'crkva', naziv: { hr: 'Crkva sv. Roka', en: 'St Roch church', de: 'Kirche St. Rochus', pl: 'Kościół św. Rocha', cs: 'Kostel sv. Rocha' }, potvrdjeno: false, dx: 0, dy: -26 },
+  { x: 372, y: 236, vrsta: 'bus', naziv: { hr: 'Autobus', en: 'Bus stop', de: 'Bushaltestelle', pl: 'Przystanek', cs: 'Zastávka' }, potvrdjeno: false, dy: -24 },
+  { x: 490, y: 208, vrsta: 'pekara', naziv: { hr: 'Pekara?', en: 'Bakery?', de: 'Bäckerei?', pl: 'Piekarnia?', cs: 'Pekárna?' }, potvrdjeno: false, dy: -24 },
+  { x: 610, y: 214, vrsta: 'ducan', naziv: { hr: 'Dućan?', en: 'Shop?', de: 'Laden?', pl: 'Sklep?', cs: 'Obchod?' }, potvrdjeno: false, dy: -24 },
+  { x: 205, y: 250, vrsta: 'parking', naziv: { hr: 'Parking?', en: 'Parking?', de: 'Parkplatz?', pl: 'Parking?', cs: 'Parkoviště?' }, potvrdjeno: false, dy: 30 },
+];
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const t = useT(lang);
+const tocke = TOCKE.filter((p) => p.potvrdjeno || showProvjeriti);
+const label = (p: Tocka) => p.naziv[lang] ?? p.naziv.hr;
+const dir = {
+  omis: { hr: '← Omiš 13 km', en: '← Omiš 13 km', de: '← Omiš 13 km', pl: '← Omiš 13 km', cs: '← Omiš 13 km' },
+  mak: { hr: 'Makarska 24 km →', en: 'Makarska 24 km →', de: 'Makarska 24 km →', pl: 'Makarska 24 km →', cs: 'Makarska 24 km →' },
+  staro: { hr: 'staro selo', en: 'old village', de: 'altes Dorf', pl: 'stara wieś', cs: 'stará vesnice' },
+  more: { hr: 'Jadransko more', en: 'Adriatic Sea', de: 'Adria', pl: 'Morze Adriatyckie', cs: 'Jaderské moře' },
+} as const;
+const d = (k: keyof typeof dir) => (dir[k] as Record<string, string>)[lang] ?? dir[k].en;
+---
+<figure class="ilu-karta">
+  <svg viewBox="0 0 800 440" role="img" aria-labelledby="ilu-title" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <title id="ilu-title">{t.home.mapTitle}. {t.home.mapNote}</title>
+    <!-- Dinara -->
+    <path class="planina" d="M0 110 L60 70 L95 88 L150 40 L210 80 L260 52 L330 96 L390 58 L450 92 L520 46 L590 84 L650 60 L720 96 L800 70" stroke-width="2" />
+    <path class="planina" d="M150 40 l12 22 M520 46 l14 24 M390 58 l10 20" stroke-width="1.4" />
+    <text class="h" x="610" y="40">Omiška Dinara</text>
+    <!-- masline -->
+    {[[90, 150], [130, 175], [680, 150], [720, 175], [250, 140]].map(([x, y]) => (
+      <g class="maslina" stroke-width="1.6">
+        <path d={`M${x} ${y + 14} v-10`} />
+        <path d={`M${x} ${y} m-10 0 a10 8 0 1 0 20 0 a10 8 0 1 0 -20 0`} />
+      </g>
+    ))}
+    <!-- staro selo -->
+    {[[400, 168], [425, 178], [450, 166], [470, 180], [445, 192]].map(([x, y]) => (
+      <path class="kuca" d={`M${x - 9} ${y} l9 -8 l9 8 v10 h-18 z`} stroke-width="1.6" />
+    ))}
+    <text class="h small" x="470" y="160">{d('staro')}</text>
+    <!-- cesta D8 -->
+    <path class="cesta" d="M0 246 C120 228 220 252 330 236 S520 214 640 226 S760 236 800 228" stroke-width="7" />
+    <path class="cesta-crta" d="M0 246 C120 228 220 252 330 236 S520 214 640 226 S760 236 800 228" stroke-width="1.5" stroke-dasharray="10 10" />
+    <text class="h small" x="18" y="272">{d('omis')}</text>
+    <text class="h small" x="785" y="262" text-anchor="end">{d('mak')}</text>
+    <text class="tag" x="96" y="230">D8</text>
+    <!-- obala -->
+    <path class="more-fill" d="M0 300 C70 290 120 310 190 300 C250 292 280 312 330 306 C400 298 460 318 520 310 C590 302 640 322 700 312 C740 306 770 312 800 306 V440 H0 Z" stroke="none" />
+    <path class="obala" d="M0 300 C70 290 120 310 190 300 C250 292 280 312 330 306 C400 298 460 318 520 310 C590 302 640 322 700 312 C740 306 770 312 800 306" stroke-width="2" />
+    {[350, 380, 410].map((y) => (
+      <path class="val" d={`M${(y % 60) + 20} ${y} q15 -8 30 0 t30 0 M${(y % 60) + 340} ${y + 6} q15 -8 30 0 t30 0 M${(y % 60) + 600} ${y - 4} q15 -8 30 0 t30 0`} stroke-width="1.5" />
+    ))}
+    <!-- pasara -->
+    <path class="barka" d="M640 362 h60 l-6 8 q-24 6 -48 0 z M660 362 l-10 -12 M684 362 l10 -12" stroke-width="1.8" />
+    <text class="h more" x="400" y="420" text-anchor="middle">{d('more')}</text>
+    <!-- sjever -->
+    <g class="sjever" stroke-width="1.8">
+      <path d="M760 120 l8 -22 l8 22 l-8 -6 z" />
+      <text class="h small" x="768" y="140" text-anchor="middle">N</text>
+    </g>
+    <!-- točke -->
+    {
+      tocke.map((p) => (
+        <g class:list={['tocka', p.vrsta, { neprovjereno: !p.potvrdjeno }]}>
+          <circle cx={p.x} cy={p.y} r="13" stroke-width="2" />
+          {p.vrsta === 'plaza' && <path d={`M${p.x - 7} ${p.y + 1} a7 6 0 0 1 14 0 z M${p.x} ${p.y + 1} v7`} stroke-width="1.6" />}
+          {p.vrsta === 'crkva' && <path d={`M${p.x - 5} ${p.y + 7} v-8 l5 -5 l5 5 v8 z M${p.x} ${p.y - 6} v-4 M${p.x - 2} ${p.y - 8} h4`} stroke-width="1.6" />}
+          {p.vrsta === 'bus' && <path d={`M${p.x - 6} ${p.y - 6} h12 v10 h-12 z M${p.x - 6} ${p.y} h12 M${p.x - 3} ${p.y + 6} v2 M${p.x + 3} ${p.y + 6} v2`} stroke-width="1.6" />}
+          {p.vrsta === 'pekara' && <path d={`M${p.x - 7} ${p.y + 3} q7 -12 14 0 z M${p.x - 3} ${p.y - 1} l1 3 M${p.x + 2} ${p.y - 2} l-1 3`} stroke-width="1.6" />}
+          {p.vrsta === 'ducan' && <path d={`M${p.x - 6} ${p.y - 2} h12 l-2 8 h-8 z M${p.x - 3} ${p.y - 2} q3 -7 6 0`} stroke-width="1.6" />}
+          {p.vrsta === 'parking' && <text class="p" x={p.x} y={p.y + 5} text-anchor="middle">P</text>}
+          <text class="h lbl" x={p.x + (p.dx ?? 0)} y={p.y + (p.dy ?? -22)} text-anchor="middle">
+            {label(p)}
+          </text>
+        </g>
+      ))
+    }
+  </svg>
+  <figcaption>
+    <span class="hand">{t.home.mapNote}</span>
+    {showProvjeriti && <mark class="provjeriti">PROVJERITI: položaje svih točaka na crtežu potvrditi na terenu</mark>}
+    <a href={pathFor('map', lang)}>{t.home.mapLink} →</a>
+  </figcaption>
+</figure>
+<style>
+  .ilu-karta {
+    margin: var(--space-5) 0 0;
+    overflow-x: auto;
+  }
+  svg {
+    width: 100%;
+    min-width: 40rem;
+    height: auto;
+    color: var(--text);
+    background: var(--paper);
+    border: 1px solid var(--border);
+    padding: 0.5rem;
+  }
+  .planina {
+    color: var(--olive);
+  }
+  .maslina {
+    color: var(--olive);
+  }
+  .kuca {
+    color: var(--accent);
+  }
+  .cesta {
+    color: var(--border-strong);
+  }
+  .cesta-crta {
+    color: var(--paper);
+  }
+  .obala {
+    color: var(--sea);
+  }
+  .more-fill {
+    fill: var(--sea-soft);
+  }
+  .val,
+  .barka {
+    color: var(--sea);
+  }
+  text {
+    fill: currentColor;
+    stroke: none;
+  }
+  .h {
+    font-family: var(--font-hand);
+    font-size: 26px;
+    font-weight: 600;
+  }
+  .small {
+    font-size: 22px;
+  }
+  .more {
+    fill: var(--sea);
+    font-size: 28px;
+  }
+  .tag {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-weight: 700;
+    fill: var(--text-muted);
+  }
+  .tocka circle {
+    fill: var(--paper);
+    color: var(--accent);
+  }
+  .tocka.plaza circle {
+    color: var(--sea);
+  }
+  .tocka path {
+    color: var(--text);
+  }
+  .tocka .lbl {
+    font-size: 24px;
+    font-weight: 700;
+  }
+  .p {
+    font-family: var(--font-sans);
+    font-weight: 800;
+    font-size: 15px;
+    fill: var(--more-600, var(--sea));
+  }
+  .neprovjereno circle {
+    stroke-dasharray: 4 3;
+  }
+  figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-top: var(--space-2);
+    color: var(--text-muted);
+  }
+  figcaption .hand {
+    font-size: 1.3rem;
+  }
+</style>

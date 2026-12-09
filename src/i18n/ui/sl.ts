@@ -24,6 +24,7 @@ const sl: UiDict = {
     weather: 'Vreme in morje',
     gallery: 'Galerija',
     hosts: 'Za sobodajalce',
+    kids: 'Mimice z otroki',
     faq: 'Pogosta vprašanja',
     contact: 'Kontakt',
     map: 'Zemljevid',

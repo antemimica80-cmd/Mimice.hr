@@ -1,0 +1,27 @@
+---
+/** Mekana valovita linija kao razdjelnik. */
+interface Props {
+  class?: string;
+  tone?: 'sea' | 'muted';
+}
+const { class: cls, tone = 'sea' } = Astro.props;
+---
+<div class:list={['valovi', `valovi-${tone}`, cls]} aria-hidden="true"></div>
+<style>
+  .valovi {
+    height: 18px;
+    width: 100%;
+    background-color: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='18' viewBox='0 0 120 18'%3E%3Cpath d='M0 9 Q15 1 30 9 T60 9 T90 9 T120 9' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")
+      repeat-x center / 120px 18px;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='18' viewBox='0 0 120 18'%3E%3Cpath d='M0 9 Q15 1 30 9 T60 9 T90 9 T120 9' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E")
+      repeat-x center / 120px 18px;
+  }
+  .valovi-sea {
+    color: var(--sea);
+    opacity: 0.55;
+  }
+  .valovi-muted {
+    color: var(--border-strong);
+  }
+</style>
