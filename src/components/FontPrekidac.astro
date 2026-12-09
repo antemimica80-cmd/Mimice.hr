@@ -1,0 +1,49 @@
+---
+/**
+ * Samo u pregledu: usporedba fontova. Prekidač uključuje drugi font (Source Sans 3)
+ * za izbornik, gumbe, natpise i kartu (klasa html.ui-sans). Može i preko adrese: ?font=sans / ?font=serif.
+ * Odluka se pamti u pregledniku. U produkciji se ne ispisuje.
+ */
+---
+<button type="button" class="font-prekidac" aria-pressed="false">
+  Aa <span class="font-ime">Samo Literata</span>
+</button>
+<script is:inline>
+  (function () {
+    var b = document.querySelector('.font-prekidac');
+    var root = document.documentElement;
+    var show = function () {
+      var on = root.classList.contains('ui-sans');
+      b.setAttribute('aria-pressed', String(on));
+      b.querySelector('.font-ime').textContent = on ? 'Literata + Source Sans' : 'Samo Literata';
+    };
+    show();
+    b.addEventListener('click', function () {
+      var on = !root.classList.contains('ui-sans');
+      root.classList.toggle('ui-sans', on);
+      try { localStorage.setItem('font', on ? 'sans' : 'serif'); } catch (e) {}
+      show();
+    });
+  })();
+</script>
+<style is:global>
+  .font-prekidac {
+    position: fixed;
+    right: 0.75rem;
+    bottom: 8.5rem;
+    z-index: 60;
+    padding: 0.45rem 0.8rem;
+    font: 700 0.85rem/1.2 system-ui, sans-serif;
+    background: #12355b;
+    color: #fff;
+    border: 0;
+    border-radius: 999px;
+    box-shadow: var(--shadow);
+    cursor: pointer;
+  }
+  @media (min-width: 60rem) {
+    .font-prekidac {
+      bottom: 1rem;
+    }
+  }
+</style>

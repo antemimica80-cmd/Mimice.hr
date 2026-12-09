@@ -349,3 +349,29 @@ mark.provjeriti {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Usporedba fontova (pregled): drugi font za izbornik, gumbe, natpise i kartu. */
+html.ui-sans {
+  --font-ui: 'Source Sans 3 Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+html.ui-sans :is(
+    .nav-desktop, .nav-summary, .dropdown-panel, .mobile-menu, .mobile-group-title, .mobile-group-hint, .nav-hint,
+    .lang-switcher, .icon-btn, .btn, .quickbar, .breadcrumbs, .skok a, .eyebrow,
+    .facts, .facts dt, .facts dd, .oznake .lbl, .beach .type, .izlet-cinjenice dt, .izlet-vise,
+    .footer-main a, .footer-emergency, .footer-bottom .year, .vise, .vise a,
+    .ilu-karta text.tag, .ilu-karta text.p, .ilu-karta .objekt text, .legenda ol, .mala, .dan-sat
+  ) {
+  font-family: var(--font-ui);
+  font-style: normal;
+  letter-spacing: 0.005em;
+}
+html.ui-sans .izlet-cinjenice dt,
+html.ui-sans .facts dt {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+html.ui-sans :is(.btn, .nav-summary, .quickbar) {
+  font-weight: 600;
+}

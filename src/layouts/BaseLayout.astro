@@ -1,6 +1,7 @@
 ---
 import '@fontsource-variable/literata/opsz.css';
 import '@fontsource-variable/literata/opsz-italic.css';
+import '@fontsource-variable/source-sans-3/wght.css';
 import '@/styles/base.css';
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
@@ -9,6 +10,7 @@ import Breadcrumbs, { type Crumb } from '@/components/Breadcrumbs.astro';
 import { useT, LOCALES, DEFAULT_LOCALE, type Locale, type RouteKey } from '@/i18n';
 import { plain, showProvjeriti } from '@/lib/provjeriti';
 import ProvjeritiPrekidac from '@/components/ProvjeritiPrekidac.astro';
+import FontPrekidac from '@/components/FontPrekidac.astro';
 
 interface Props {
   lang: Locale;
@@ -68,6 +70,15 @@ const allSchema = [...schema, ...(breadcrumbSchema ? [breadcrumbSchema] : [])];
 <!doctype html>
 <html lang={LOCALES[lang].htmlLang}>
   <head>
+    {showProvjeriti && (
+      <script is:inline>
+        (function () {
+          var q = new URLSearchParams(location.search).get('font');
+          try { if (q) localStorage.setItem('font', q); q = localStorage.getItem('font'); } catch (e) {}
+          if (q === 'sans') document.documentElement.classList.add('ui-sans');
+        })();
+      </script>
+    )}
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{fullTitle}</title>
@@ -124,6 +135,7 @@ const allSchema = [...schema, ...(breadcrumbSchema ? [breadcrumbSchema] : [])];
     <Footer lang={lang} />
     <QuickBar lang={lang} current={routeKey} />
     {showProvjeriti && <ProvjeritiPrekidac />}
+    {showProvjeriti && <FontPrekidac />}
   </body>
 </html>
 <style>
