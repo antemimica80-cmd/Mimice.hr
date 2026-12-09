@@ -1,0 +1,51 @@
+# PREGLED stranice na GitHub Pages: https://antemimica80-cmd.github.io/Mimice.hr/hr/
+# Pokreće se na svaki push na radne grane (claude/...) i main. Rezultat ide na granu "gh-pages".
+# U pregledu su VIDLJIVE oznake PROVJERITI (žuto) i stranica je skrivena od tražilica.
+# Produkcija (mimice.hr na Hostingeru) ide zasebno preko deploy.yml i grane "deploy".
+#
+# Jednokratno uključivanje: GitHub → Settings → Pages → Build and deployment →
+# Source: "Deploy from a branch", Branch: "gh-pages" / "(root)" → Save.
+name: Pregled (GitHub Pages)
+
+on:
+  push:
+    branches: [main, 'claude/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preview
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build (s oznakama PROVJERITI)
+        run: npm run build
+        env:
+          SHOW_PROVJERITI: '1'
+
+      - name: Prilagodi putanje za github.io/Mimice.hr
+        run: node scripts/rebase-preview.mjs dist /${{ github.event.repository.name }}
+
+      - name: Objavi na granu gh-pages
+        run: |
+          cd dist
+          git init -q -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Pregled: ${GITHUB_SHA::7} (${GITHUB_REF_NAME})"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
