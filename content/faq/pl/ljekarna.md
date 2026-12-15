@@ -2,4 +2,4 @@
 pitanje: "Gdzie jest najbliższa apteka?"
 ---
 
-{{PROVJERITI: najbliža ljekarna (Omiš ili Lokva Rogoznica) i radno vrijeme}}
+W Mimicach nie ma apteki. Najbliższa jest **w Omišu**, ok. 20 minut samochodem. {{PROVJERITI: radno vrijeme ljekarne u Omišu}}

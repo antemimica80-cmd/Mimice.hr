@@ -2,4 +2,4 @@
 pitanje: "Kde je nejbližší lékárna?"
 ---
 
-{{PROVJERITI: najbliža ljekarna (Omiš ili Lokva Rogoznica) i radno vrijeme}}
+V Mimicích lékárna není. Nejbližší je **v Omiši**, asi 20 minut autem. {{PROVJERITI: radno vrijeme ljekarne u Omišu}}
