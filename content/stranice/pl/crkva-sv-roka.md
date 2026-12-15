@@ -4,6 +4,7 @@ description: "Kościół św. Rocha w Mimicach: kamienny kościół z 1913 roku,
 lead: "Dzwonnica, którą widać z plaży, z drogi i z łodzi. Kościół z 1913 roku, patron wsi, a przy okazji mała galeria sztuki współczesnej."
 slikaAlt: "Kościół św. Rocha z dzwonnicą pod rzadkim śniegiem"
 fotografije:
+  - { src: /img/foto/crkva-vrata.jpg, opis: "Wejście do kościoła św. Rocha z rokiem 1912 nad drzwiami, po prawej cmentarz i morze" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stara pocztówka: kościół św. Rocha i domy na zboczu" }
   - { src: /img/foto/suhozid-crkva.jpg, opis: "Suchy mur nad wsią, poniżej kościół św. Rocha i morze" }
   - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruiny starej wsi o zachodzie słońca, poniżej kościół i morze" }
@@ -15,7 +16,7 @@ Szukasz punktu orientacyjnego w Mimicach? To właśnie on. Kamienną dzwonnicę 
 
 ## Krótka historia
 
-Od **1857** roku stała tu mniejsza kaplica. Na jej miejscu w **1913** roku zbudowano dzisiejszy **kościół św. Rocha**. Według Knjigi općenej (1972) nowy kościół budowano od 1912 roku wokół starej kaplicy i poświęcono go w 1914. Kaplicę rozebrano dopiero, gdy nowy kościół był gotowy.
+Od **1857** roku stała tu mniejsza kaplica. Na jej miejscu w **1913** roku zbudowano dzisiejszy **kościół św. Rocha**. Według Knjigi općenej (1972) nowy kościół budowano od 1912 roku wokół starej kaplicy i poświęcono go w 1914. Rok 1912 do dziś widnieje wykuty nad drzwiami wejściowymi. Kaplicę rozebrano dopiero, gdy nowy kościół był gotowy.
 
 Prosty i piękny: jedna nawa, prostokątna absyda z ciosanego kamienia, kamienny krzyż nad drzwiami i rozeta na fasadzie. Obok absydy stoi kamienna dzwonnica.
 

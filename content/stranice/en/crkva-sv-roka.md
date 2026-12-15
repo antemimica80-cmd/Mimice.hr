@@ -4,6 +4,7 @@ description: "St Roch's Church in Mimice: a stone church from 1913, the village'
 lead: "The bell tower you can see from the beach, the road and the boat. A church from 1913, the village's patron saint and, on the side, a small gallery of modern art."
 slikaAlt: "St Roch's Church and its bell tower under a rare snowfall"
 fotografije:
+  - { src: /img/foto/crkva-vrata.jpg, opis: "Entrance to St Roch’s church with the year 1912 above the door, the village cemetery and the sea to the right" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Old postcard: St Roch’s church and houses on the slope" }
   - { src: /img/foto/suhozid-crkva.jpg, opis: "A dry-stone wall above the village, St Roch's church and the sea below" }
   - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruins of the old village at sunset, the church and the sea below" }
@@ -15,7 +16,7 @@ Need a landmark in Mimice? This is it. You can see the stone bell tower of St Ro
 
 ## A short history
 
-A smaller chapel stood here from **1857**. Today's **St Roch's Church** went up in its place in **1913**. According to the Knjiga općena (1972), the new church went up around the old chapel from 1912 and was blessed in 1914. The chapel was only torn down once the new church was finished.
+A smaller chapel stood here from **1857**. Today's **St Roch's Church** went up in its place in **1913**. According to the Knjiga općena (1972), the new church went up around the old chapel from 1912 and was blessed in 1914. You can still read the year 1912 carved above the entrance door. The chapel was only torn down once the new church was finished.
 
 It's simple and beautiful: a single nave, a rectangular apse of dressed stone, a stone cross over the door and a rose window in the façade. A stone bell tower stands next to the apse.
 

@@ -4,6 +4,7 @@ description: "Die Kirche des hl. Rochus in Mimice: Steinkirche von 1913, Schutzp
 lead: "Der Glockenturm, den man vom Strand, von der Straße und vom Boot aus sieht. Eine Kirche von 1913, der Schutzpatron des Ortes und nebenbei eine kleine Galerie moderner Kunst."
 slikaAlt: "Die Kirche des hl. Rochus mit Glockenturm unter seltenem Schnee"
 fotografije:
+  - { src: /img/foto/crkva-vrata.jpg, opis: "Eingang der Kirche St. Rochus mit der Jahreszahl 1912 über der Tür, rechts der Friedhof und das Meer" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Alte Postkarte: die Kirche St. Rochus und Häuser am Hang" }
   - { src: /img/foto/suhozid-crkva.jpg, opis: "Eine Trockenmauer über dem Ort, unten die Kirche des hl. Rochus und das Meer" }
   - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruinen des alten Dorfes bei Sonnenuntergang, unten Kirche und Meer" }
@@ -15,7 +16,7 @@ Sie suchen in Mimice einen Orientierungspunkt? Das ist er. Den steinernen Glocke
 
 ## Kurze Geschichte
 
-Seit **1857** stand hier eine kleinere Kapelle. An ihrer Stelle wurde **1913** die heutige **Kirche des hl. Rochus** gebaut. Laut der Knjiga općena (1972) wurde die neue Kirche ab 1912 um die alte Kapelle herum gebaut und 1914 geweiht. Die Kapelle riss man erst ab, als die neue Kirche fertig war.
+Seit **1857** stand hier eine kleinere Kapelle. An ihrer Stelle wurde **1913** die heutige **Kirche des hl. Rochus** gebaut. Laut der Knjiga općena (1972) wurde die neue Kirche ab 1912 um die alte Kapelle herum gebaut und 1914 geweiht. Die Jahreszahl 1912 ist bis heute über dem Eingangstor eingemeißelt. Die Kapelle riss man erst ab, als die neue Kirche fertig war.
 
 Schlicht und schön: ein Schiff, eine rechteckige Apsis aus behauenem Stein, ein Steinkreuz über der Tür und eine Rosette an der Fassade. Neben der Apsis steht ein steinerner Glockenturm.
 

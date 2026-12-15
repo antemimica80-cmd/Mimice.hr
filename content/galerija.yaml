@@ -390,3 +390,6 @@
 - id: skulptura-mjesec
   slika: /img/foto/skulptura-mjesec.jpg
   alt: { hr: "Kamena skulptura s likovne kolonije pod punim mjesecom", en: "A stone sculpture from the art colony under a full moon", de: "Eine Steinskulptur der Künstlerkolonie unter dem Vollmond", pl: "Kamienna rzeźba z kolonii artystycznej w świetle pełni księżyca", cs: "Kamenná socha z výtvarné kolonie pod úplňkem" }
+- id: crkva-vrata
+  slika: /img/foto/crkva-vrata.jpg
+  alt: { hr: "Ulaz u crkvu sv. Roka s godinom 1912. iznad vrata, desno mjesno groblje i more", en: "Entrance to St Roch’s church with the year 1912 above the door, the village cemetery and the sea to the right", de: "Eingang der Kirche St. Rochus mit der Jahreszahl 1912 über der Tür, rechts der Friedhof und das Meer", pl: "Wejście do kościoła św. Rocha z rokiem 1912 nad drzwiami, po prawej cmentarz i morze", cs: "Vchod do kostela sv. Rocha s letopočtem 1912 nad dveřmi, vpravo hřbitov a moře" }

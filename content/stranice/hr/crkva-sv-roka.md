@@ -4,8 +4,9 @@ description: "Crkva sv. Roka u Mimicama: kamena crkva iz 1913., zaštitnik mjest
 lead: "Zvonik koji vidite s plaže, s ceste i s broda. Crkva iz 1913., zaštitnik Mimica i, usput, mala galerija moderne umjetnosti."
 slika: /img/foto/crkva-snijeg.jpg
 slikaAlt: "Crkva sv. Roka sa zvonikom pod rijetkim snijegom"
-izvori: [14, 51, 53, 54, 63, 66, 67, 68, 70, 72]
+izvori: [14, 51, 53, 54, 61, 63, 66, 67, 68, 70, 72]
 fotografije:
+  - { src: /img/foto/crkva-vrata.jpg, opis: "Ulaz u crkvu sv. Roka s godinom 1912. iznad vrata, desno mjesno groblje i more" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stara razglednica: crkva sv. Roka i kuće na padini" }
   - { src: /img/foto/suhozid-crkva.jpg, opis: "Suhozid iznad mjesta, dolje crkva sv. Roka i more" }
   - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruševine starog sela u zalazak sunca, ispod crkva i more" }
@@ -17,7 +18,7 @@ Ako u Mimicama tražite orijentir, to je ovo. Kameni zvonik sv. Roka vidi se s o
 
 ## Kratka povijest
 
-Prva, manja crkvica stajala je ovdje od **1857.** Današnja **crkva sv. Roka** sagrađena je na njenom mjestu **1913.** Prema Knjizi općenoj (1972.), nova je crkva građena oko stare kapele od 1912. i blagoslovljena 1914. Kapelu su srušili tek kad je nova crkva bila gotova.
+Prva, manja crkvica stajala je ovdje od **1857.** Današnja **crkva sv. Roka** sagrađena je na njenom mjestu **1913.** Prema Knjizi općenoj (1972.), nova je crkva građena oko stare kapele od 1912. i blagoslovljena 1914. Godinu 1912. i danas možete pročitati uklesanu iznad ulaznih vrata. Kapelu su srušili tek kad je nova crkva bila gotova.
 
 Gradnja je jednostavna i lijepa: jedan brod, pravokutna apsida od klesanog kamena, kameni križ nad vratima i rozeta na pročelju. Uz apsidu stoji kameni zvonik.
 
