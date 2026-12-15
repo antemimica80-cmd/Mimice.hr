@@ -38,7 +38,8 @@ Pola stoljeća kasnije stvari postaju plemićke. **Statut općine Rogoznice iz 1
 
 U susjedstvu su, u 12. i 13. stoljeću, vladali čuveni **omiški gusari** pod knezovima **Kačićima**. Naplaćivali su „cestarinu” brodovima od Splita do Dubrovnika, dok ih Mlečani u drugoj polovici 13. stoljeća nisu svladali. Predaja kaže da su Kačići imali luku baš u uvali **Ljuto (Juto)** (str. 23). Na plaži na kojoj se danas sunčate nekad su, dakle, pristajali gusari.
 
-I jedna česta zabluda: Mimice **nikad nisu bile dio Poljica**. Poljička republika imala je samoupravu od 13. stoljeća do 1807., a granica joj je po statutu iz 1482. išla niz Cetinu do Omiša. Sve istočno od Cetine, pa tako i Rogoznica, bilo je izvan Poljica. Susjedi, i to bliski: isti govor, isti način života i, naravno, isti soparnik.
+> [!zanimljivost] Zanimljivost
+> I jedna česta zabluda: Mimice **nikad nisu bile dio Poljica**. Poljička republika imala je samoupravu od 13. stoljeća do 1807., a granica joj je po statutu iz 1482. išla niz Cetinu do Omiša. Sve istočno od Cetine, pa tako i Rogoznica, bilo je izvan Poljica. Susjedi, i to bliski: isti govor, isti način života i, naravno, isti soparnik.
 
 ## Turci, Mlečani i junak iz pjesme
 
@@ -62,7 +63,8 @@ Nakon pada Venecije kraj dolazi pod **Austriju**. Od 1807. do 1813. dio je Napol
 
 Svratio je i jedan slavni putnik. **Alberto Fortis** (Viaggio in Dalmazia, 1774.) plovio je čamcem od Omiša prema Vrulji. Zaustavio se u maloj uvali današnjeg Ljuta jer mu se učinilo da iz mora vire ostaci zidina, i dao je nacrtati uvalu s njezinim prirodnim zidom (str. 53, 150). Nazovimo ga prvim turistom u Mimicama. Doduše, umjesto razglednice dao je nacrtati sliku.
 
-Iz francuskog vremena pamti se priča o **Petru Mimici Tafri**, Mijinu unuku. Izvukao je francuskog vojnika iz jame na Omiškoj Dinari i odveo ga u Omiš. Za nagradu je, kaže predaja, dobio mač i pravo da ga nosi (str. 66).
+> [!prica] Priča
+> Iz francuskog vremena pamti se priča o **Petru Mimici Tafri**, Mijinu unuku. Izvukao je francuskog vojnika iz jame na Omiškoj Dinari i odveo ga u Omiš. Za nagradu je, kaže predaja, dobio mač i pravo da ga nosi (str. 66).
 
 Godine **1815.** kraj je pogodila **kuga**. Predaja kaže da od nje nije umro nijedan Mimica, jer su se zavjetovali **sv. Roku**, zaštitniku od kužnih bolesti (str. 66, 405). Svetac je odradio svoje, a selo mu se odužilo: **1857.** petorica Mimica o svom trošku podižu kapelu na Glavici, blagoslovljenu **15. lipnja 1857.** Desetak godina kasnije dobila je zvonik (str. 77). Godine **1866.** iz **Venecije** stiže kip sv. Roka, blagoslovljen na sam blagdan, 16. kolovoza. Iste godine momci iz sela bore se u **bitci kod Visa** (str. 78). Cijela priča o crkvi, s tvrdoglavim župnikom u glavnoj ulozi, je na stranici [Crkva sv. Roka](/hr/crkva-sv-roka/).
 
@@ -86,7 +88,8 @@ Godine **1925.** djevojke su na smjenu zalijevale tek posađene borove oko crkve
 
 ## Turisti prije turizma i pijesak za pola Splita
 
-Mislite da je turizam stigao s magistralom? Nije. Tridesetih godina razvija se „veći komercijalni turizam”, koji uglavnom vodi Pere s mora. Uz goste iz Beograda, Zagreba i Varaždina dolaze i Austrijanci i Česi (str. 103). Česi, dakle, ovdje ljetuju barem od tridesetih.
+> [!zanimljivost] Zanimljivost
+> Mislite da je turizam stigao s magistralom? Nije. Tridesetih godina razvija se „veći komercijalni turizam”, koji uglavnom vodi Pere s mora. Uz goste iz Beograda, Zagreba i Varaždina dolaze i Austrijanci i Česi (str. 103). Česi, dakle, ovdje ljetuju barem od tridesetih.
 
 Ostatak sela vadio je **pijesak**. Petnaestak brodova krcalo je pržinu i žalo iz mora. Ustajalo se u tri ujutro, punilo brod, i uz levant jedrilo u Split, a natrag uz maestral. Kad vjetra nije bilo, veslalo se cijeli dan i noć (str. 103). Djeca su s Glavice gledala kako brodovi pristaju, a otac bi iz Splita donio meso, manistru i bijeli kruh (str. 103). Kasnije će novinari pisati da je mimičkim pijeskom „sagrađeno pola Splita” (str. 132). Godine 1935. osnovana je i zadruga za izvoz pržine i žala (str. 103).
 
@@ -104,7 +107,8 @@ Spomenik palim borcima, mozaik akademskog slikara Joke Kneževića, otkriven je 
 
 Nakon rata sve se vrti oko **Poljoprivredne zadruge Mimice**, osnovane u proljeće **1945.** Knjiga općena navodi dva datuma, 25. travnja i 27. svibnja (str. 124, 136). Zadruga je 1951. u Zagrebu otvorila točionicu vina u kojoj se uz vino pržila riba (str. 130). Struju je selo dobilo **1955.**: zadruga je prodala brod i bačve, a mještani su sami kopali rupe za stupove. Na trafostanici je pisalo: „Drug do druga, izgradila zadruga” (str. 130). Godine 1957. zadruga je tiskala i svoje „novčanice” (str. 131). Sve priče o zadruzi su na stranici [O Mimicama](/hr/o-mimicama/#poljoprivredna-zadruga-mimice).
 
-Tjednik Globus 1963. opisuje selo od **206 ljudi u 65 domova**, „i u svima je jedno jedino prezime: Mimica”. Kako se onda snaći? Nadimcima: Galin, Bakonja, Škrpun, Cera, Longo… U selu je bilo 25 Antuna i 22 Marije (str. 131–132). Krovovi su još bili od kamene ploče jer konzervatori nisu dali crijep. Isti članak kaže da u Mimicama nema nijednog ribara. Ljudi su bili vinogradari, a zadruga je 1966. prodala **321.721 litru** crnog „Malog plavca” i **46.026 litara** bijele „Zlatarice” (str. 132, 135).
+> [!zanimljivost] Zanimljivost
+> Tjednik Globus 1963. opisuje selo od **206 ljudi u 65 domova**, „i u svima je jedno jedino prezime: Mimica”. Kako se onda snaći? Nadimcima: Galin, Bakonja, Škrpun, Cera, Longo… U selu je bilo 25 Antuna i 22 Marije (str. 131–132). Krovovi su još bili od kamene ploče jer konzervatori nisu dali crijep. Isti članak kaže da u Mimicama nema nijednog ribara. Ljudi su bili vinogradari, a zadruga je 1966. prodala **321.721 litru** crnog „Malog plavca” i **46.026 litara** bijele „Zlatarice” (str. 132, 135).
 
 ## Kraj Europe i početak turizma
 

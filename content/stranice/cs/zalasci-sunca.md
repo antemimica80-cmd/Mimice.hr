@@ -44,7 +44,8 @@ Přibližné časy západu slunce v polovině měsíce, místního času:
 
 Časy jsme vypočítali pro centrum Mimic. Pokud je na obzoru ostrov nebo kopec, slunce zmizí o minutu či dvě dřív. Nejpozdější západ je kolem 21. června, asi ve 20:37.
 
-V létě slunce zapadá na severozápadě, v zimě na jihozápadě. Místo západu se tak během roku pomalu posouvá po obzoru. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
+> [!zanimljivost] Zajímavost
+> V létě slunce zapadá na severozápadě, v zimě na jihozápadě. Místo západu se tak během roku pomalu posouvá po obzoru. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
 
 ## Kde se dívat
 

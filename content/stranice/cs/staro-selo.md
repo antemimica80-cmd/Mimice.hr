@@ -30,13 +30,15 @@ Vesnici založily **kolem roku 1772** rodiny Mimica, které přišly ze **Svini�
 
 Rodokmen v naší [Knjiga općena](/hr/knjiga-opcena/) začíná u **Mija Tavriće Tavry, zvaného Mijo Mimica**, narozeného v roce **1672**. Proto jsme v roce 2022 slavili 250 let Mimic a 350 let od narození prvního Mimici.
 
-V Mimicích se od počátku všichni jmenují **Mimica**. Abychom věděli, kdo je kdo, má každá rodina i svou přezdívku. {{PROVJERITI: obiteljski nadimci — potvrditi s domaćima}}
+> [!zanimljivost] Zajímavost
+> V Mimicích se od počátku všichni jmenují **Mimica**. Abychom věděli, kdo je kdo, má každá rodina i svou přezdívku. {{PROVJERITI: obiteljski nadimci — potvrditi s domaćima}}
 
 ## Jak se žilo
 
 Koncem 19. století žilo ve vesnici asi **200 lidí**. Živili se vinicemi a vínem. Mimičané měli **16 plachetnic**, kterými vozili víno do Terstu, a v Terstu měli i vlastní podniky.
 
-Když vinice onemocněly a plachetnice nahradily parníky, přišla bída. Mnozí odešli za oceán. Z Mimic odešlo do jižního Chile víc lidí než z kterékoli jiné obce v okolí Omiše.
+> [!prica] Příběh
+> Když vinice onemocněly a plachetnice nahradily parníky, přišla bída. Mnozí odešli za oceán. Z Mimic odešlo do jižního Chile víc lidí než z kterékoli jiné obce v okolí Omiše.
 
 Když někdo odcházel, zpívalo se:
 

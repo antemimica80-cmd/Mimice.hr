@@ -29,7 +29,8 @@ Osm sochařů, každý před svým blokem bílého **bračského kamene**:
 - **Niels Tofahrn**, Německo
 - **Hugues Brusa**, Itálie
 
-Předmluvu ke katalogu napsal historik umění **Joško Belamarić**. O Jakšićově Kristu napsal, že „doslova vstal z kamene“.
+> [!prica] Příběh
+> Předmluvu ke katalogu napsal historik umění **Joško Belamarić**. O Jakšićově Kristu napsal, že „doslova vstal z kamene“.
 
 ## Světlo, Láska, Mír
 
@@ -69,7 +70,8 @@ Katalog galerie z roku 2015 vydala sama Umělecká kolonie Mimice v nákladu 700
 
 ## Nejvíc soch na obyvatele?
 
-Uslyšíte to tu často: Mimice mají **nejvíc uměleckých děl na obyvatele**. Jeden novinový článek měl dokonce takový titulek. Je to krásný příběh a rádi mu věříme, ale oficiálně to nikdo nezměřil.
+> [!zanimljivost] Zajímavost
+> Uslyšíte to tu často: Mimice mají **nejvíc uměleckých děl na obyvatele**. Jeden novinový článek měl dokonce takový titulek. Je to krásný příběh a rádi mu věříme, ale oficiálně to nikdo nezměřil.
 
 {{PROVJERITI: postoji li službeno mjerenje ili prijava za Guinnessovu knjigu rekorda}}
 

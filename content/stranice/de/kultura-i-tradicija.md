@@ -29,7 +29,8 @@ Eine dalmatinische **Fešta** ist ein Fest des ganzen Ortes: Messe und Prozessio
 
 Eine **Klapa** ist eine Gruppe von fünf bis acht Sängern, die mehrstimmig **a cappella** singen, ohne Instrumentalbegleitung. Der Klapa-Gesang steht seit **2012** auf der UNESCO-Liste des immateriellen Kulturerbes der Menschheit und ist geschütztes Kulturgut der Republik Kroatien.
 
-In Omiš findet seit **1967** das **Festival der dalmatinischen Klapa** statt, das angesehenste Klapa-Festival. Jeden Juli erfüllt es fast jeden Abend die Straßen von Omiš. Von Mimice nach Omiš sind es etwa zwanzig Minuten Fahrt. Mehr unter [Veranstaltungen](#dogadaji).
+> [!zanimljivost] Wussten Sie schon?
+> In Omiš findet seit **1967** das **Festival der dalmatinischen Klapa** statt, das angesehenste Klapa-Festival. Jeden Juli erfüllt es fast jeden Abend die Straßen von Omiš. Von Mimice nach Omiš sind es etwa zwanzig Minuten Fahrt. Mehr unter [Veranstaltungen](#dogadaji).
 
 ## Künstlerkolonien
 
@@ -45,6 +46,7 @@ Mimice und Medići sind auch Gastgeber einer Künstlerkolonie. Die Maler zieht d
 
 ## Die örtliche Mundart
 
-Die Mundart von Mimice gehört zum **ikavischen** Dialekt (jüngeres Ikavisch, westlicher Dialekt). Man sagt *lipo*, *bilo*, *mliko* statt *lijepo*, *bijelo*, *mlijeko* (schön, weiß, Milch). Wie im übrigen Dalmatien gibt es viele Wörter italienischen und venezianischen Ursprungs.
+> [!zanimljivost] Wussten Sie schon?
+> Die Mundart von Mimice gehört zum **ikavischen** Dialekt (jüngeres Ikavisch, westlicher Dialekt). Man sagt *lipo*, *bilo*, *mliko* statt *lijepo*, *bijelo*, *mlijeko* (schön, weiß, Milch). Wie im übrigen Dalmatien gibt es viele Wörter italienischen und venezianischen Ursprungs.
 
 Ein kleines Wörterbuch mit Ausdrücken folgt weiter unten. {{PROVJERITI: izraze iz rječnika potvrditi s mještanima Mimica}}

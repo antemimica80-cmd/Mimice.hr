@@ -29,7 +29,8 @@ Księga jest **zdigitalizowana** i można ją bezpłatnie przeglądać i pobrać
 
 ## Punta, nasza mała gazetka
 
-Przed Facebookiem była **Punta**. Od 1967 roku wydawała ją grupa mieszkańców Mimic z Zagrzebia, a redagował Ive Marin. Był to powielany miesięcznik, który zanosił wieści z Mimic i Medići rodakom na całym świecie. Z czasem z historii z Punty powstał materiał do Knjigi općenej.
+> [!zanimljivost] Ciekawostka
+> Przed Facebookiem była **Punta**. Od 1967 roku wydawała ją grupa mieszkańców Mimic z Zagrzebia, a redagował Ive Marin. Był to powielany miesięcznik, który zanosił wieści z Mimic i Medići rodakom na całym świecie. Z czasem z historii z Punty powstał materiał do Knjigi općenej.
 
 Numery Punty z lat 1967–1971 opublikowano na [Mimice story](https://mimice-story.com.hr/punta/).
 

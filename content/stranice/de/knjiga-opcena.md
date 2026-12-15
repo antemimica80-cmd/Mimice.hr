@@ -29,7 +29,8 @@ Das Buch ist **digitalisiert** und kann auf der Website [Mimice story](https://m
 
 ## Punta, unser kleines Blatt
 
-Vor Facebook gab es die **Punta**. Ab 1967 gab sie eine Gruppe von Mimičani aus Zagreb heraus, Redakteur war Ive Marin. Es war ein hektografiertes Monatsblatt, das Neuigkeiten aus Mimice und Medići zu den Mimičani in aller Welt brachte. Aus den Geschichten der Punta entstand mit der Zeit Material für die Knjiga općena.
+> [!zanimljivost] Wussten Sie schon?
+> Vor Facebook gab es die **Punta**. Ab 1967 gab sie eine Gruppe von Mimičani aus Zagreb heraus, Redakteur war Ive Marin. Es war ein hektografiertes Monatsblatt, das Neuigkeiten aus Mimice und Medići zu den Mimičani in aller Welt brachte. Aus den Geschichten der Punta entstand mit der Zeit Material für die Knjiga općena.
 
 Die Ausgaben der Punta von 1967 bis 1971 sind auf [Mimice story](https://mimice-story.com.hr/punta/) veröffentlicht.
 

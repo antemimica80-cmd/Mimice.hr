@@ -29,7 +29,8 @@ The book has been **digitised** and can be browsed and downloaded free of charge
 
 ## Punta, our little newsletter
 
-Before Facebook there was **Punta**. From 1967 it was published by a group of Mimice people in Zagreb and edited by Ive Marin. It was a stencilled monthly that carried news from Mimice and Medići to Mimice people all over the world. Over time, stories from Punta grew into material for the Knjiga općena.
+> [!zanimljivost] Did you know?
+> Before Facebook there was **Punta**. From 1967 it was published by a group of Mimice people in Zagreb and edited by Ive Marin. It was a stencilled monthly that carried news from Mimice and Medići to Mimice people all over the world. Over time, stories from Punta grew into material for the Knjiga općena.
 
 The issues of Punta from 1967 to 1971 are published on [Mimice story](https://mimice-story.com.hr/punta/).
 

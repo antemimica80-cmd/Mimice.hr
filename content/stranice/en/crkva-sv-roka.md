@@ -18,7 +18,8 @@ Every village has a landmark. Ours is the stone bell tower of St Roch. You can s
 
 By the mid-19th century there were more and more Mimicas in Rogoznica, and the parish church and cemetery in Lokva were a long walk away. They wanted a place of their own. In **1857** five of them, Nikola, Bartul, Josip, Mate and Marijan Mimica, asked the parish priest, Father Andrija Matešan, for permission to build a chapel on Glavica, **at their own expense and as a vow to St Roch**. The church authorities agreed on one condition: the chapel must not cost the parish a penny. The Mimicas built it fast. On **15 June 1857** Father Andrija said the first Mass in it. About ten years later it got a bell tower (Knjiga općena, p. 77).
 
-Why St Roch? Legend says that in **1815** the plague hit the area, and not a single Mimica died of it, because they had made a vow to St Roch, protector against the plague (pp. 66, 405). So the saint did his part, and the village paid him back with a church. In **1866** his statue arrived, straight from **Venice**, and was blessed on 16 August, his feast day (p. 78).
+> [!prica] A story
+> Why St Roch? Legend says that in **1815** the plague hit the area, and not a single Mimica died of it, because they had made a vow to St Roch, protector against the plague (pp. 66, 405). So the saint did his part, and the village paid him back with a church. In **1866** his statue arrived, straight from **Venice**, and was blessed on 16 August, his feast day (p. 78).
 
 ## The church the priest wouldn't bless
 
@@ -53,7 +54,8 @@ Now for the part nobody expects. Inside there is a permanent exhibition of paint
 
 The artists were given one theme: *"What the eternal light tells us"*. **78 artists** donated paintings, and about fifty are on display. Among them are Berber, Botteri, Budiša, Pulitika, Rabuzin, Trebotić and Veža. The exhibition was put together by art historian **Joško Belamarić** and opened on St Roch's day.
 
-Experts have written that it is a rare, almost unique example of a contemporary art gallery inside a working church. A little village church with a Rabuzin on the wall. Not many villages can say that.
+> [!zanimljivost] Did you know?
+> Experts have written that it is a rare, almost unique example of a contemporary art gallery inside a working church. A little village church with a Rabuzin on the wall. Not many villages can say that.
 
 {{PROVJERITI: godina otvaranja zbirke i kada je crkva otvorena za posjet izvan mise}}
 

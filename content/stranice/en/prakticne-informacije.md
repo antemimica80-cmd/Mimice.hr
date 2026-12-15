@@ -50,7 +50,8 @@ The tourist tax is paid **per person per night**. It is usually collected by you
 | Season (1 April – 30 September) | **€2.00** | €1.80 |
 | Off season | **€1.20** | €1.00 |
 
-**Children under 12** do not pay the tax, and **young people aged 12 to 18** pay 50%. People with a disability of 70% or more, and one companion, do not pay either.
+> [!zanimljivost] Did you know?
+> **Children under 12** do not pay the tax, and **young people aged 12 to 18** pay 50%. People with a disability of 70% or more, and one companion, do not pay either.
 
 ## Rubbish and recycling
 
@@ -75,6 +76,7 @@ The tourist tax is paid **per person per night**. It is usually collected by you
 
 **Wind and sea:** the bura (from the land) and the jugo (from the sea) can raise waves quickly. When the bura blows, don't paddle far from the shore on an airbed, SUP or kayak, because the wind pushes you out to sea. For help at sea, call **195**.
 
-**Fires:** in summer the risk of fire is very high. **Don't light fires** outdoors, don't throw away cigarette butts, and don't leave bottles or glass in the countryside. If you see smoke or fire, call **193** or **112** at once.
+> [!savjet] Our tip
+> **Fires:** in summer the risk of fire is very high. **Don't light fires** outdoors, don't throw away cigarette butts, and don't leave bottles or glass in the countryside. If you see smoke or fire, call **193** or **112** at once.
 
 **Traffic:** the coastal road through Mimice is busy and narrow. Cross carefully and hold children by the hand.

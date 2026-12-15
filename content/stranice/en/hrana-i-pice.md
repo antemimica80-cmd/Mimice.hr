@@ -28,7 +28,8 @@ In Mimice itself:
 {{PROVJERITI: restoran Val i Cafe bar Tam Tam na Google Kartama su označeni kao privremeno zatvoreni (prosinac 2026.)}}
 - **up in the village:** Carevi Dvori restaurant.
 
-We buy bread and pastries at the shop on the coastal road, which has a bakery inside (open from 7 am to 10 pm).
+> [!savjet] Our tip
+> We buy bread and pastries at the shop on the coastal road, which has a bakery inside (open from 7 am to 10 pm).
 
 {{PROVJERITI: radno vrijeme i sezona za svaki kafić i restoran}}
 
@@ -44,6 +45,7 @@ Dalmatian cooking is based on **fish, olive oil, vegetables from the garden and 
 
 ## Wine and olive oil
 
-The area around Omiš and Makarska is known for red wine from the **plavac mali** grape, which is also grown in neighbouring Marušići. In the Middle Ages there is mention of "the famous wine of Rogoznica".
+> [!zanimljivost] Did you know?
+> The area around Omiš and Makarska is known for red wine from the **plavac mali** grape, which is also grown in neighbouring Marušići. In the Middle Ages there is mention of "the famous wine of Rogoznica".
 
 {{PROVJERITI: lokalni proizvođači vina i maslinovog ulja u Mimicama i okolici (OPG, kušaonice)}}

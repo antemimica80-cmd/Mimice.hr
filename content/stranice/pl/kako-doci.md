@@ -27,7 +27,8 @@ Inna możliwość to **lotnisko w Dubrowniku** (około 195 km do Mimic, mniej wi
 
 **Od strony Dubrownika i Makarskiej:** drogą **D8** wzdłuż wybrzeża przez Makarską i Brelę. Z autostrady A1 można zjechać na zjeździe **Šestanovac** i drogą **D39** dojechać do morza, a dalej D8 w stronę Omišu.
 
-**Autostrada** jest płatna za odcinki. Latem największy ruch jest w **soboty** (dzień zmiany gości).
+> [!savjet] Nasza rada
+> **Autostrada** jest płatna za odcinki. Latem największy ruch jest w **soboty** (dzień zmiany gości).
 
 ## Autobusem
 
@@ -56,6 +57,7 @@ Taksówki: **+385 98 19 44 906** i **+385 92 336 1084**. Jeśli przylatujecie sa
 
 ## Parking w Mimicach
 
-Parking publiczny jest **w porcie Juto** i jest **bezpłatny**. W lipcu i sierpniu bywa pełny, więc najlepiej wybrać nocleg z własnym miejscem parkingowym. Z portu na Kutleszę idzie się 5–10 minut. Nie parkujcie przy magistrali ani w wąskich uliczkach, bo blokujecie ruch i służby ratunkowe.
+> [!savjet] Nasza rada
+> Parking publiczny jest **w porcie Juto** i jest **bezpłatny**. W lipcu i sierpniu bywa pełny, więc najlepiej wybrać nocleg z własnym miejscem parkingowym. Z portu na Kutleszę idzie się 5–10 minut. Nie parkujcie przy magistrali ani w wąskich uliczkach, bo blokujecie ruch i służby ratunkowe.
 
 O parkowaniu w Omišu przeczytacie na [omis.hr – parking](https://omis.hr/gradska-uprava/vlastiti-pogon/parking/).

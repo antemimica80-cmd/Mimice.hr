@@ -29,7 +29,8 @@ Ośmiu rzeźbiarzy, każdy przed swoim blokiem białego **kamienia z Braču**:
 - **Niels Tofahrn**, Niemcy
 - **Hugues Brusa**, Włochy
 
-Wstęp do katalogu napisał historyk sztuki **Joško Belamarić**. O Chrystusie Jakšicia napisał, że „dosłownie zmartwychwstał z kamienia”.
+> [!prica] Historia
+> Wstęp do katalogu napisał historyk sztuki **Joško Belamarić**. O Chrystusie Jakšicia napisał, że „dosłownie zmartwychwstał z kamienia”.
 
 ## Światło, Miłość, Pokój
 
@@ -69,7 +70,8 @@ Katalog galerii z 2015 roku wydała sama Kolonia Artystyczna Mimice, w nakładzi
 
 ## Najwięcej rzeźb na mieszkańca?
 
-Słyszy się to tu często: Mimice mają **najwięcej dzieł sztuki na mieszkańca**. Jeden z artykułów prasowych miał nawet taki tytuł. Piękna historia i chętnie w nią wierzymy, ale oficjalnie nikt tego nie zmierzył.
+> [!zanimljivost] Ciekawostka
+> Słyszy się to tu często: Mimice mają **najwięcej dzieł sztuki na mieszkańca**. Jeden z artykułów prasowych miał nawet taki tytuł. Piękna historia i chętnie w nią wierzymy, ale oficjalnie nikt tego nie zmierzył.
 
 {{PROVJERITI: postoji li službeno mjerenje ili prijava za Guinnessovu knjigu rekorda}}
 

@@ -29,7 +29,8 @@ Kniha je **digitalizovaná** a lze ji zdarma prolistovat a stáhnout na webu [Mi
 
 ## Punta, náš malý zpravodaj
 
-Před Facebookem byla **Punta**. Od roku 1967 ji vydávala skupina Mimičanů v Záhřebu a redigoval ji Ive Marin. Byl to cyklostylovaný měsíčník, který nosil novinky z Mimic a Medići Mimičanům po celém světě. Z příběhů v Puntě časem vyrostl materiál pro Knjiga općena.
+> [!zanimljivost] Zajímavost
+> Před Facebookem byla **Punta**. Od roku 1967 ji vydávala skupina Mimičanů v Záhřebu a redigoval ji Ive Marin. Byl to cyklostylovaný měsíčník, který nosil novinky z Mimic a Medići Mimičanům po celém světě. Z příběhů v Puntě časem vyrostl materiál pro Knjiga općena.
 
 Čísla Punty z let 1967–1971 jsou zveřejněna na [Mimice story](https://mimice-story.com.hr/punta/).
 

@@ -27,7 +27,8 @@ Eine weitere Möglichkeit ist der **Flughafen Dubrovnik** (etwa 195 km bis Mimic
 
 **Aus Richtung Dubrovnik und Makarska:** über die **D8** entlang der Küste durch Makarska und Brela. Von der Autobahn A1 kann man an der Ausfahrt **Šestanovac** abfahren und über die **D39** ans Meer und weiter über die D8 Richtung Omiš fahren.
 
-Die **Autobahn** ist abschnittsweise mautpflichtig. Im Sommer ist am **Samstag** (Bettenwechsel) am meisten los.
+> [!savjet] Unser Tipp
+> Die **Autobahn** ist abschnittsweise mautpflichtig. Im Sommer ist am **Samstag** (Bettenwechsel) am meisten los.
 
 ## Mit dem Bus
 
@@ -56,6 +57,7 @@ Taxidienste: **+385 98 19 44 906** und **+385 92 336 1084**. Für die Anreise vo
 
 ## Parken in Mimice
 
-Öffentliche Parkplätze gibt es **im Hafen Juto**, und sie sind **kostenlos**. Im Juli und August kann es voll sein, wählen Sie daher am besten eine Unterkunft mit eigenem Stellplatz. Vom Hafen nach Kutleša sind es 5–10 Minuten zu Fuß. Parken Sie nicht an der Küstenstraße oder in den engen Gassen, denn so behindern Sie den Verkehr und die Rettungsdienste.
+> [!savjet] Unser Tipp
+> Öffentliche Parkplätze gibt es **im Hafen Juto**, und sie sind **kostenlos**. Im Juli und August kann es voll sein, wählen Sie daher am besten eine Unterkunft mit eigenem Stellplatz. Vom Hafen nach Kutleša sind es 5–10 Minuten zu Fuß. Parken Sie nicht an der Küstenstraße oder in den engen Gassen, denn so behindern Sie den Verkehr und die Rettungsdienste.
 
 Zum Parken in Omiš siehe [omis.hr – Parken](https://omis.hr/gradska-uprava/vlastiti-pogon/parking/).

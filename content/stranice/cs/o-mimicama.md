@@ -52,7 +52,8 @@ Podle sčítání lidu Chorvatského statistického úřadu měly Mimice:
 | 2011 | 216 |
 | 2021 | **241** |
 
-Mimice jsou vedeny jako samostatná obec od roku **1948**, kdy byly odděleny od Lokvy Rogoznice. Údaje za dřívější roky se týkají tehdejší části této obce. V létě je tu kvůli hostům a majitelům prázdninových domů mnohem víc lidí.
+> [!zanimljivost] Zajímavost
+> Mimice jsou vedeny jako samostatná obec od roku **1948**, kdy byly odděleny od Lokvy Rogoznice. Údaje za dřívější roky se týkají tehdejší části této obce. V létě je tu kvůli hostům a majitelům prázdninových domů mnohem víc lidí.
 
 ## Příroda
 
@@ -64,7 +65,8 @@ Pobřeží je oblázkové a kamenité, s malými zátokami, a moře je čisté a
 
 Mimice mají **středomořské podnebí**: dlouhá, horká a slunečná léta a mírné, deštivější zimy. Na moře a koupání jsou nejpříjemnější červen, červenec, srpen a září. Květen a říjen se hodí na procházky, turistiku a výlety.
 
-Pro toto pobřeží jsou typické větry **bóra** (studená a silná, z pevniny), **jugo** (vlhké, od moře, přináší vlny a déšť) a letní **maestrál** (osvěžující vítr od moře v odpoledních hodinách).
+> [!zanimljivost] Zajímavost
+> Pro toto pobřeží jsou typické větry **bóra** (studená a silná, z pevniny), **jugo** (vlhké, od moře, přináší vlny a déšť) a letní **maestrál** (osvěžující vítr od moře v odpoledních hodinách).
 
 {{PROVJERITI: službeni klimatski podaci (DHMZ) — prosječne mjesečne temperature zraka i mora za Split ili Makarsku}}
 
@@ -90,17 +92,15 @@ Zemědělské družstvo Mimice vzniklo na jaře **1945** (s. 124, 136). Roku 194
 
 Roku **1951** otevřelo družstvo v Záhřebu, v Jurišićově ulici, vinárnu **„Loza“**. Ke sklence vína se dostal talíř drobných smažených rybiček, „systémem, kterému se později říkalo samoobsluha“. Kniha píše, že to bylo asi deset let předtím, než samoobsluhy dorazily do Jugoslávie (s. 168). Roku 1971 měla „Loza“ patnáct zaměstnanců (s. 168).
 
-### Elektřina, pro kterou si vesnice sama kopala
-
-Vesnice dlouho neměla elektřinu. Peníze sehnali Mimičané žijící ve Splitu, družstvo prodalo svou loď a sudy a vesničané si sami vykopali jámy pro sloupy. Elektřina dorazila roku **1955**. Na trafostanici stálo: „Soudruh vedle soudruha, postavilo družstvo“ (s. 130).
+> [!prica] Elektřina, pro kterou si vesnice sama kopala
+> Vesnice dlouho neměla elektřinu. Peníze sehnali Mimičané žijící ve Splitu, družstvo prodalo svou loď a sudy a vesničané si sami vykopali jámy pro sloupy. Elektřina dorazila roku **1955**. Na trafostanici stálo: „Soudruh vedle soudruha, postavilo družstvo“ (s. 130).
 
 ### Peníze jen pro Mimice
 
 Od **1. května 1957** mělo družstvo vlastní poukázky na 100, 500, 1000 a 5000 dinárů, tištěné ve Splitu. Reportér týdeníku Globus v roce 1963 napsal, že Mimičané „všechno prodávají a kupují jen za ty své peníze“ (s. 131, 151).
 
-### Víno potrubím rovnou do lodi
-
-Týž reportér popsal plastovou hadici dlouhou **270 metrů**, vedoucí z družstevního sklepa do přístavu Kutleša. Víno teklo rovnou do sudu na lodi a z lodi se polním telefonem volalo do sklepa, když byl sud plný (s. 151).
+> [!prica] Víno potrubím rovnou do lodi
+> Týž reportér popsal plastovou hadici dlouhou **270 metrů**, vedoucí z družstevního sklepa do přístavu Kutleša. Víno teklo rovnou do sudu na lodi a z lodi se polním telefonem volalo do sklepa, když byl sud plný (s. 151).
 
 ### Družstvo, které staví vesnici
 

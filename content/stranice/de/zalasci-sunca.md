@@ -44,7 +44,8 @@ Ungefähre Zeiten des Sonnenuntergangs zur Monatsmitte, Ortszeit:
 
 Wir haben die Zeiten für das Zentrum von Mimice berechnet. Liegt eine Insel oder ein Berg am Horizont, verschwindet die Sonne ein, zwei Minuten früher. Der späteste Sonnenuntergang ist um den 21. Juni, gegen 20:37.
 
-Im Sommer geht die Sonne im Nordwesten unter, im Winter im Südwesten. So wandert der Punkt des Sonnenuntergangs im Lauf des Jahres langsam am Horizont entlang. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
+> [!zanimljivost] Wussten Sie schon?
+> Im Sommer geht die Sonne im Nordwesten unter, im Winter im Südwesten. So wandert der Punkt des Sonnenuntergangs im Lauf des Jahres langsam am Horizont entlang. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
 
 ## Wo man zuschaut
 

@@ -52,7 +52,8 @@ According to the censuses of the Croatian Bureau of Statistics, Mimice had:
 | 2011 | 216 |
 | 2021 | **241** |
 
-Mimice has been listed as a separate village since **1948**, when it was split off from Lokva Rogoznica. For earlier years the figures refer to the former part of that village. In summer there are many more people here because of guests and owners of holiday homes.
+> [!zanimljivost] Did you know?
+> Mimice has been listed as a separate village since **1948**, when it was split off from Lokva Rogoznica. For earlier years the figures refer to the former part of that village. In summer there are many more people here because of guests and owners of holiday homes.
 
 ## Nature
 
@@ -64,7 +65,8 @@ The coast is pebbly and rocky, with small coves, and the sea is clean and clear.
 
 Mimice has a **Mediterranean climate**: long, hot, sunny summers and mild, wetter winters. For the sea and swimming, June, July, August and September are the most pleasant. May and October are good for walks, hiking and day trips.
 
-Typical winds on this coast are the **bura** (cold and strong, from the land), the **jugo** (humid, from the sea, bringing waves and rain) and the summer **maestral** (a refreshing sea breeze in the afternoon).
+> [!zanimljivost] Did you know?
+> Typical winds on this coast are the **bura** (cold and strong, from the land), the **jugo** (humid, from the sea, bringing waves and rain) and the summer **maestral** (a refreshing sea breeze in the afternoon).
 
 {{PROVJERITI: službeni klimatski podaci (DHMZ) — prosječne mjesečne temperature zraka i mora za Split ili Makarsku}}
 
@@ -90,17 +92,15 @@ The Mimice farming co-op was founded in spring **1945** (pp. 124, 136). In 1948 
 
 In **1951** the co-op opened the **“Loza”** wine bar on Jurišićeva Street in Zagreb. With your glass of wine came a plate of small fried fish, “in the system that was later called self-service”. The book says this was about ten years before self-service shops reached Yugoslavia (p. 168). By 1971 “Loza” had fifteen staff (p. 168).
 
-### Power lines the village dug itself
-
-For years the village had no electricity. Mimice people living in Split raised the money, the co-op sold its boat and barrels, and the villagers dug the holes for the poles themselves. Power arrived in **1955**. The transformer station read: “Comrade by comrade, the co-op built it” (p. 130).
+> [!prica] Power lines the village dug itself
+> For years the village had no electricity. Mimice people living in Split raised the money, the co-op sold its boat and barrels, and the villagers dug the holes for the poles themselves. Power arrived in **1955**. The transformer station read: “Comrade by comrade, the co-op built it” (p. 130).
 
 ### Money that only worked in Mimice
 
 From **1 May 1957** the co-op had its own vouchers, for 100, 500, 1,000 and 5,000 dinars, printed in Split. A Globus reporter wrote in 1963 that Mimice people “sell and buy everything only with that money of theirs” (pp. 131, 151).
 
-### Wine piped straight into the boat
-
-The same reporter described a plastic pipe **270 meters** long, running from the co-op cellar down to Kutleša harbor. The wine flowed straight into a barrel on the boat, and the boat called the cellar on a field telephone when it was full (p. 151).
+> [!prica] Wine piped straight into the boat
+> The same reporter described a plastic pipe **270 meters** long, running from the co-op cellar down to Kutleša harbor. The wine flowed straight into a barrel on the boat, and the boat called the cellar on a field telephone when it was full (p. 151).
 
 ### A co-op that built the village
 

@@ -50,7 +50,8 @@ Die Kurtaxe wird **pro Person und Nacht** bezahlt. Meist kassiert sie der Vermie
 | Saison (1. 4. – 30. 9.) | **2,00 €** | 1,80 € |
 | Nebensaison | **1,20 €** | 1,00 € |
 
-**Kinder unter 12 Jahren** zahlen keine Kurtaxe, **Jugendliche von 12 bis 18 Jahren** zahlen 50 %. Auch Menschen mit einer Behinderung von 70 % und mehr sowie eine Begleitperson zahlen nicht.
+> [!zanimljivost] Wussten Sie schon?
+> **Kinder unter 12 Jahren** zahlen keine Kurtaxe, **Jugendliche von 12 bis 18 Jahren** zahlen 50 %. Auch Menschen mit einer Behinderung von 70 % und mehr sowie eine Begleitperson zahlen nicht.
 
 ## Müll und Recycling
 
@@ -75,6 +76,7 @@ Die Kurtaxe wird **pro Person und Nacht** bezahlt. Meist kassiert sie der Vermie
 
 **Wind und Meer:** Bora (vom Land) und Jugo (vom Meer) können schnell Wellen aufbauen. Wenn die Bora weht, entfernen Sie sich auf Luftmatratze, SUP oder Kajak nicht weit vom Ufer, denn der Wind treibt Sie aufs offene Meer. Hilfe auf See: **195**.
 
-**Brände:** Im Sommer ist die Brandgefahr sehr hoch. **Machen Sie kein Feuer** im Freien, werfen Sie keine Zigarettenkippen weg und lassen Sie keine Flaschen oder Glas in der Natur liegen. Wenn Sie Rauch oder Feuer sehen, rufen Sie sofort **193** oder **112** an.
+> [!savjet] Unser Tipp
+> **Brände:** Im Sommer ist die Brandgefahr sehr hoch. **Machen Sie kein Feuer** im Freien, werfen Sie keine Zigarettenkippen weg und lassen Sie keine Flaschen oder Glas in der Natur liegen. Wenn Sie Rauch oder Feuer sehen, rufen Sie sofort **193** oder **112** an.
 
 **Verkehr:** Die Küstenstraße durch Mimice ist stark befahren und eng. Überqueren Sie sie vorsichtig und halten Sie Kinder an der Hand.

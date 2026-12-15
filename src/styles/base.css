@@ -546,3 +546,31 @@ html.ui-sans body .love {
 html.ui-sans body .nase a:hover .nase-ime {
   text-decoration-color: var(--link);
 }
+/* Kućice u tekstu: meke pozadine (tirkizna, maslina, kupa, kamen), bez cigle */
+html.ui-sans body .savjet {
+  border-left: 0;
+  border-radius: var(--radius-lg);
+  background: var(--tirkiz-soft);
+  padding: var(--space-4) var(--space-5);
+}
+html.ui-sans body .savjet.kucica-zanimljivost {
+  background: var(--olive-soft);
+}
+html.ui-sans body .savjet.kucica-prica {
+  background: var(--accent-soft);
+}
+html.ui-sans body .prose blockquote:not(.savjet) {
+  border-left: 0;
+  border-radius: var(--radius-lg);
+  background: var(--bg-alt);
+  padding: var(--space-4) var(--space-5);
+  color: var(--text);
+}
+html.ui-sans body .savjet .savjet-naslov {
+  color: var(--text-muted);
+}
+@media (min-width: 64rem) {
+  html.ui-sans body .prose > .savjet {
+    max-width: 60ch;
+  }
+}

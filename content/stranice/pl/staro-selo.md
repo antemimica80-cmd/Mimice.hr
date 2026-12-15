@@ -30,13 +30,15 @@ Wieś założyły **około 1772 roku** rodziny Mimica, które przybyły ze **Svi
 
 Drzewo genealogiczne w naszej [Knjidze općenej](/hr/knjiga-opcena/) zaczyna się od **Mija Tavricia Tavry, zwanego Mijo Mimica**, urodzonego w **1672 roku**. Dlatego w 2022 roku świętowaliśmy 250 lat Mimic i 350 lat od narodzin pierwszego Mimicy.
 
-W Mimicach od początku wszyscy noszą nazwisko **Mimica**. Żeby wiedzieć, kto jest kim, każda rodzina ma też swój przydomek. {{PROVJERITI: obiteljski nadimci — potvrditi s domaćima}}
+> [!zanimljivost] Ciekawostka
+> W Mimicach od początku wszyscy noszą nazwisko **Mimica**. Żeby wiedzieć, kto jest kim, każda rodzina ma też swój przydomek. {{PROVJERITI: obiteljski nadimci — potvrditi s domaćima}}
 
 ## Jak się żyło
 
 Pod koniec XIX wieku we wsi mieszkało około **200 osób**. Żyło się z winnic i wina. Mieszkańcy Mimic mieli **16 żaglowców**, którymi wozili wino do Triestu, a w Trieście mieli też własne lokale.
 
-Gdy winnice zachorowały, a żaglowce zastąpiły parowce, przyszła bieda. Wielu wyjechało za ocean. Z Mimic do południowego Chile wyjechało więcej ludzi niż z jakiejkolwiek innej miejscowości w okolicy Omišu.
+> [!prica] Historia
+> Gdy winnice zachorowały, a żaglowce zastąpiły parowce, przyszła bieda. Wielu wyjechało za ocean. Z Mimic do południowego Chile wyjechało więcej ludzi niż z jakiejkolwiek innej miejscowości w okolicy Omišu.
 
 Gdy ktoś wyjeżdżał, śpiewano:
 

@@ -18,7 +18,7 @@ fotografije:
   - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Bugenvilija u cvatu, iza mjesec" }
 ---
 
-Svake večeri isti prizor, a nikad isti. Jednom je nebo ružičasto, drugi put zlatno, a poslije bure sve se vidi tako jasno da ti se čini da možeš dohvatiti Brač.
+Svake večeri isti prizor, a nikad isti. Jednom je nebo ružičasto, drugi put zlatno, a poslije bure sve se vidi tako jasno da vam se čini da možete dohvatiti Brač.
 
 Mimice gledaju na more prema zapadu i jugozapadu, preko Bračkog kanala. Zato sunce kod nas zalazi u more i iza otoka, a ne iza brda.
 
@@ -46,7 +46,8 @@ Približna vremena zalaska sredinom mjeseca, po našem vremenu:
 
 Vremena smo izračunali za središte Mimica. Ako je na obzoru otok ili brdo, sunce nestane koju minutu ranije. Najkasniji zalazak je oko 21. lipnja, oko 20:37.
 
-Ljeti sunce zalazi na sjeverozapadu, a zimi na jugozapadu. Tako se mjesto zalaska kroz godinu polako pomiče po obzoru. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
+> [!zanimljivost] Zanimljivost
+> Ljeti sunce zalazi na sjeverozapadu, a zimi na jugozapadu. Tako se mjesto zalaska kroz godinu polako pomiče po obzoru. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
 
 ## Gdje gledati
 

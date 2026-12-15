@@ -36,7 +36,8 @@ Half a century later things get aristocratic. The **statute of the commune of Ro
 
 Next door, in the 12th and 13th centuries, the notorious **Omiš pirates** ruled under the **Kačić** princes. They charged ships a "toll" from Split to Dubrovnik until Venice finally beat them in the second half of the 13th century. Legend says the Kačićs kept a harbor right in the cove of **Ljuto (Juto)** (p. 23). So the beach you're lying on was once a pirate port.
 
-And one common mistake: Mimice was **never part of Poljica**. The Republic of Poljica governed itself from the 13th century until 1807, and under its 1482 statute its border ran down the Cetina river to Omiš. Everything east of the Cetina, Rogoznica included, lay outside it. Close neighbors, though: same dialect, same way of life and, of course, the same soparnik.
+> [!zanimljivost] Did you know?
+> And one common mistake: Mimice was **never part of Poljica**. The Republic of Poljica governed itself from the 13th century until 1807, and under its 1482 statute its border ran down the Cetina river to Omiš. Everything east of the Cetina, Rogoznica included, lay outside it. Close neighbors, though: same dialect, same way of life and, of course, the same soparnik.
 
 ## Ottomans, Venetians and a hero from a song
 
@@ -60,7 +61,8 @@ After Venice fell, the area went to **Austria**. From 1807 to 1813 it was part o
 
 A famous traveler dropped by, too. **Alberto Fortis** (Viaggio in Dalmazia, 1774) was rowing from Omiš towards Vrulja. He stopped in a small cove at today's Ljuto because he thought he saw ruined walls sticking out of the sea, and had the cove and its natural wall drawn (pp. 53, 150). Let's call him the first tourist in Mimice. Instead of a postcard, he had a picture drawn.
 
-From the French years comes the story of **Petar Mimica Tafra**, Mijo's grandson. He pulled a French soldier out of a pit on Omiška Dinara and took him to Omiš. As a reward, legend says, he was given a sword and the right to carry it (p. 66).
+> [!prica] A story
+> From the French years comes the story of **Petar Mimica Tafra**, Mijo's grandson. He pulled a French soldier out of a pit on Omiška Dinara and took him to Omiš. As a reward, legend says, he was given a sword and the right to carry it (p. 66).
 
 In **1815** the **plague** hit the area. Legend says not a single Mimica died of it, because they had made a vow to **St Roch**, protector against the plague (pp. 66, 405). The saint did his part, and the village paid him back: in **1857** five Mimica men built a chapel on Glavica at their own expense, and it was blessed on **15 June 1857**. About ten years later it got a bell tower (p. 77). In **1866** a statue of St Roch arrived from **Venice** and was blessed on his feast day, 16 August. The same year young men from the village fought in the **Battle of Vis** (p. 78). The whole story of the church, with a stubborn parish priest in the lead role, is on the [St Roch's church](/en/st-roch-church/) page.
 
@@ -84,7 +86,8 @@ In **1925** the village girls took turns watering the newly planted pines around
 
 ## Tourists before tourism, and sand for half of Split
 
-Think tourism arrived with the coast highway? It didn't. In the 1930s "bigger commercial tourism" took off, run mostly by Pere s mora. Besides guests from Belgrade, Zagreb and Varaždin there were Austrians and Czechs (p. 103). So the Czechs have been summering here since at least the thirties.
+> [!zanimljivost] Did you know?
+> Think tourism arrived with the coast highway? It didn't. In the 1930s "bigger commercial tourism" took off, run mostly by Pere s mora. Besides guests from Belgrade, Zagreb and Varaždin there were Austrians and Czechs (p. 103). So the Czechs have been summering here since at least the thirties.
 
 The rest of the village dug **sand**. About fifteen boats loaded sand and gravel from the sea. Men got up at three in the morning, loaded the boat, sailed to Split on the levant wind and came back on the maestral. When there was no wind, they rowed all day and all night (p. 103). Children watched from Glavica as the boats came in, and a father would bring back meat, pasta and white bread from Split (p. 103). Later, journalists would write that Mimice sand "built half of Split" (p. 132). In 1935 a co-op for exporting sand and gravel was founded (p. 103).
 
@@ -102,7 +105,8 @@ The memorial to the fallen, a mosaic by the painter Joko Knežević, was unveile
 
 After the war everything revolved around the **Mimice farming co-op**, founded in spring **1945**. Knjiga općena gives two dates, 25 April and 27 May (pp. 124, 136). In 1951 the co-op opened a wine bar in Zagreb that served fried fish with the wine (p. 130). Electricity arrived in **1955**: the co-op sold its boat and barrels, and the villagers dug the holes for the poles themselves. The transformer station read: "Comrade by comrade, the co-op built it" (p. 130). In 1957 the co-op even printed its own "money" (p. 131). All the co-op stories are on the [About Mimice](/en/about/#the-mimice-farming-co-op) page.
 
-In 1963 the weekly Globus described a village of **206 people in 65 homes**, "and all of them have one and the same surname: Mimica". So how did anyone tell people apart? Nicknames: Galin, Bakonja, Škrpun, Cera, Longo… The village had 25 Antuns and 22 Marijas (pp. 131–132). Roofs were still stone slabs because the heritage authorities wouldn't allow tiles. The same article says there wasn't a single fisherman in Mimice. These were wine growers, and in 1966 the co-op sold **321,721 liters** of "Mali plavac" red and **46,026 liters** of "Zlatarica" white (pp. 132, 135).
+> [!zanimljivost] Did you know?
+> In 1963 the weekly Globus described a village of **206 people in 65 homes**, "and all of them have one and the same surname: Mimica". So how did anyone tell people apart? Nicknames: Galin, Bakonja, Škrpun, Cera, Longo… The village had 25 Antuns and 22 Marijas (pp. 131–132). Roofs were still stone slabs because the heritage authorities wouldn't allow tiles. The same article says there wasn't a single fisherman in Mimice. These were wine growers, and in 1966 the co-op sold **321,721 liters** of "Mali plavac" red and **46,026 liters** of "Zlatarica" white (pp. 132, 135).
 
 ## The end of Europe and the start of tourism
 

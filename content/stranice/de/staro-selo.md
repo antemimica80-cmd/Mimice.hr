@@ -30,13 +30,15 @@ Das Dorf wurde **um 1772** von Familien Mimica gegründet, die aus **Svinišće*
 
 Der Stammbaum in unserer [Knjiga općena](/hr/knjiga-opcena/) beginnt mit **Mijo Tavrić Tavra, genannt Mijo Mimica**, geboren **1672**. Deshalb haben wir 2022 250 Jahre Mimice und 350 Jahre seit der Geburt des ersten Mimica gefeiert.
 
-In Mimice heißen von Anfang an alle mit Nachnamen **Mimica**. Damit man weiß, wer wer ist, hat jede Familie auch ihren eigenen Beinamen. {{PROVJERITI: obiteljski nadimci — potvrditi s domaćima}}
+> [!zanimljivost] Wussten Sie schon?
+> In Mimice heißen von Anfang an alle mit Nachnamen **Mimica**. Damit man weiß, wer wer ist, hat jede Familie auch ihren eigenen Beinamen. {{PROVJERITI: obiteljski nadimci — potvrditi s domaćima}}
 
 ## Wie man lebte
 
 Ende des 19. Jahrhunderts lebten im Dorf etwa **200 Menschen**. Man lebte von Weinbergen und Wein. Die Mimičani besaßen **16 Segelschiffe**, mit denen sie den Wein nach Triest brachten, und in Triest hatten sie auch eigene Lokale.
 
-Als die Weinberge erkrankten und Dampfschiffe die Segelschiffe ersetzten, kam die Armut. Viele gingen über den Ozean. Aus Mimice gingen mehr Menschen nach Südchile als aus jedem anderen Ort im Gebiet von Omiš.
+> [!prica] Eine Geschichte
+> Als die Weinberge erkrankten und Dampfschiffe die Segelschiffe ersetzten, kam die Armut. Viele gingen über den Ozean. Aus Mimice gingen mehr Menschen nach Südchile als aus jedem anderen Ort im Gebiet von Omiš.
 
 Wenn jemand fortging, sang man:
 

@@ -31,7 +31,8 @@ Osam kipara, svaki pred svojim blokom bijelog **bračkog kamena**:
 - **Niels Tofahrn**, Njemačka
 - **Hugues Brusa**, Italija
 
-Predgovor katalogu napisao je povjesničar umjetnosti **Joško Belamarić**. O Jakšićevu Kristu zapisao je da je „doslovce uskrsao iz kamena”.
+> [!prica] Priča
+> Predgovor katalogu napisao je povjesničar umjetnosti **Joško Belamarić**. O Jakšićevu Kristu zapisao je da je „doslovce uskrsao iz kamena”.
 
 ## Svjetlo, Ljubav, Mir
 
@@ -71,7 +72,8 @@ Katalog galerije iz 2015. izdala je sama Likovna kolonija Mimice, u 700 primjera
 
 ## Najviše kipova po stanovniku?
 
-Ovdje to čujete često: Mimice imaju **najviše umjetnina po stanovniku**. Tako je naslovljen i jedan novinski članak o galeriji. Lijepa je to priča i mi joj vjerujemo, ali službeno je nitko nije izmjerio.
+> [!zanimljivost] Zanimljivost
+> Ovdje to čujete često: Mimice imaju **najviše umjetnina po stanovniku**. Tako je naslovljen i jedan novinski članak o galeriji. Lijepa je to priča i mi joj vjerujemo, ali službeno je nitko nije izmjerio.
 
 {{PROVJERITI: postoji li službeno mjerenje ili prijava za Guinnessovu knjigu rekorda}}
 

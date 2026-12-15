@@ -29,7 +29,8 @@ Eight sculptors, each with a block of white **Brač stone**:
 - **Niels Tofahrn**, Germany
 - **Hugues Brusa**, Italy
 
-Art historian **Joško Belamarić** wrote the catalogue foreword. Of Jakšić's Christ, he said it had "literally risen from the stone".
+> [!prica] A story
+> Art historian **Joško Belamarić** wrote the catalogue foreword. Of Jakšić's Christ, he said it had "literally risen from the stone".
 
 ## Light, Love, Peace
 
@@ -69,7 +70,8 @@ On **26 July 2019**, the **Via Artistica** sculpture road opened. Works from the
 
 ## The most sculptures per person?
 
-You'll hear it a lot around here: Mimice has **more art per person than anywhere else**. One newspaper even ran a headline saying so. It's a great story and we believe it, but nobody has officially measured it.
+> [!zanimljivost] Did you know?
+> You'll hear it a lot around here: Mimice has **more art per person than anywhere else**. One newspaper even ran a headline saying so. It's a great story and we believe it, but nobody has officially measured it.
 
 {{PROVJERITI: postoji li službeno mjerenje ili prijava za Guinnessovu knjigu rekorda}}
 

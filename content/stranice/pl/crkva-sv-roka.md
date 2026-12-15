@@ -18,7 +18,8 @@ Każda wieś ma swój punkt orientacyjny. Naszym jest kamienna dzwonnica św. Ro
 
 W połowie XIX wieku Mimiców w Rogoznicy było coraz więcej, a do kościoła parafialnego i cmentarza w Lokvie było daleko. Chcieli mieć coś swojego. W **1857 roku** pięciu z nich, Nikola, Bartul, Josip, Mate i Marijan Mimica, poprosiło proboszcza don Andriję Matešana o zgodę na budowę kaplicy na Glavicy, **własnym kosztem i jako wotum dla św. Rocha**. Władze kościelne zgodziły się pod jednym warunkiem: kaplica nie może kosztować parafii ani grosza. Mimicowie zbudowali ją szybko. Już **15 czerwca 1857** don Andrija odprawił w niej pierwszą mszę. Jakieś dziesięć lat później dostała dzwonnicę (Knjiga općena, s. 77).
 
-Dlaczego akurat św. Roch? Tradycja mówi, że w **1815 roku** okolicę nawiedziła dżuma i nie zmarł na nią ani jeden Mimica, bo złożyli ślub św. Rochowi, patronowi chroniącemu przed zarazą (s. 66, 405). Święty zrobił więc swoje, a wieś odwdzięczyła mu się kościołem. W **1866 roku** przybyła też jego figura, prosto z **Wenecji**, poświęcona 16 sierpnia, w dniu jego święta (s. 78).
+> [!prica] Historia
+> Dlaczego akurat św. Roch? Tradycja mówi, że w **1815 roku** okolicę nawiedziła dżuma i nie zmarł na nią ani jeden Mimica, bo złożyli ślub św. Rochowi, patronowi chroniącemu przed zarazą (s. 66, 405). Święty zrobił więc swoje, a wieś odwdzięczyła mu się kościołem. W **1866 roku** przybyła też jego figura, prosto z **Wenecji**, poświęcona 16 sierpnia, w dniu jego święta (s. 78).
 
 ## Kościół, którego proboszcz nie chciał poświęcić
 
@@ -45,7 +46,7 @@ Mimice czczą św. Rocha, a jego święto, **16 sierpnia**, jest zarazem **Dniem
 Jak ważny jest św. Roch, widać też po starej pieśni pożegnalnej, z którą mieszkańcy Mimic wyruszali w świat: *„Zbogom Punta, zbogom sveti Roče…”* („Żegnaj, Punto, żegnaj, święty Rochu…”). Zabrali go daleko. W Chile 15 sierpnia 1971 roku zebrało się 45 mieszkańców Mimic, by świętować św. Rocha (s. 185).
 
 > [!savjet] Nasza rada
-> Jeśli jesteś w Mimicach w połowie sierpnia, nie przegap procesji. To nie program dla turystów, tylko prawdziwe święto wsi. Właśnie dlatego warto ją zobaczyć.
+> Jeśli będziecie w Mimicach w połowie sierpnia, nie przegapcie procesji. To nie program dla turystów, tylko prawdziwe święto wsi. Właśnie dlatego warto ją zobaczyć.
 
 ## Galeria w kościele: „Svevidno svjetlo”
 
@@ -53,7 +54,8 @@ A teraz coś, czego nikt się nie spodziewa. W środku jest stała wystawa obraz
 
 Artyści dostali jeden temat: *„Co mówi nam wieczne światło”*. Obrazy podarowało **78 autorów**, a wystawionych jest około pięćdziesięciu. Wśród nich są Berber, Botteri, Budiša, Pulitika, Rabuzin, Trebotić i Veža. Wystawę przygotował historyk sztuki **Joško Belamarić**, a otwarto ją w dniu św. Rocha.
 
-Znawcy pisali, że to rzadki, niemal wyjątkowy przykład galerii sztuki współczesnej w kościele, w którym odprawia się msze. Mały wiejski kościół z Rabuzinem na ścianie. Niewiele wsi może to o sobie powiedzieć.
+> [!zanimljivost] Ciekawostka
+> Znawcy pisali, że to rzadki, niemal wyjątkowy przykład galerii sztuki współczesnej w kościele, w którym odprawia się msze. Mały wiejski kościół z Rabuzinem na ścianie. Niewiele wsi może to o sobie powiedzieć.
 
 {{PROVJERITI: godina otvaranja zbirke i kada je crkva otvorena za posjet izvan mise}}
 

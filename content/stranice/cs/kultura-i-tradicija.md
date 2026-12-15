@@ -29,7 +29,8 @@ Dalmatská **fešta** je oslava celé obce: mše a procesí, večer pak hudba, t
 
 **Klapa** je skupina pěti až osmi zpěváků, kteří zpívají vícehlasně, **a cappella**, bez doprovodu nástrojů. Klapový zpěv je od roku **2012** na seznamu nehmotného kulturního dědictví lidstva UNESCO a je chráněným kulturním statkem Chorvatské republiky.
 
-V Omiši se od roku **1967** koná **Festival dalmatských klap**, nejprestižnější klapový festival. Každý červenec téměř každý večer naplní ulice Omiše. Z Mimic je to do Omiše asi dvacet minut jízdy. Více v [Akcích](#dogadaji).
+> [!zanimljivost] Zajímavost
+> V Omiši se od roku **1967** koná **Festival dalmatských klap**, nejprestižnější klapový festival. Každý červenec téměř každý večer naplní ulice Omiše. Z Mimic je to do Omiše asi dvacet minut jízdy. Více v [Akcích](#dogadaji).
 
 ## Výtvarné kolonie
 
@@ -45,6 +46,7 @@ Mimice a Medići hostí i výtvarnou kolonii. Malíře přitahuje totéž co ná
 
 ## Místní nářečí
 
-Mluva Mimic patří k **ikavskému** nářečí (mladší ikavština, západní dialekt). Říká se *lipo*, *bilo*, *mliko*, nikoli *lijepo*, *bijelo*, *mlijeko* (krásně, bílé, mléko). Stejně jako ve zbytku Dalmácie je v ní mnoho slov italského a benátského původu.
+> [!zanimljivost] Zajímavost
+> Mluva Mimic patří k **ikavskému** nářečí (mladší ikavština, západní dialekt). Říká se *lipo*, *bilo*, *mliko*, nikoli *lijepo*, *bijelo*, *mlijeko* (krásně, bílé, mléko). Stejně jako ve zbytku Dalmácie je v ní mnoho slov italského a benátského původu.
 
 Malý slovníček výrazů najdete níže na této stránce. {{PROVJERITI: izraze iz rječnika potvrditi s mještanima Mimica}}

@@ -28,7 +28,8 @@ Přímo v Mimicích:
 {{PROVJERITI: restoran Val i Cafe bar Tam Tam na Google Kartama su označeni kao privremeno zatvoreni (prosinac 2026.)}}
 - **nahoře v obci:** restaurace Carevi Dvori.
 
-Chléb a pečivo kupujeme v obchodě u magistrály, jehož součástí je pekárna (otevřeno od 7 do 22 hodin).
+> [!savjet] Náš tip
+> Chléb a pečivo kupujeme v obchodě u magistrály, jehož součástí je pekárna (otevřeno od 7 do 22 hodin).
 
 {{PROVJERITI: radno vrijeme i sezona za svaki kafić i restoran}}
 
@@ -44,6 +45,7 @@ Dalmatská kuchyně stojí na **rybách, olivovém oleji, zelenině ze zahrady a
 
 ## Víno a olivový olej
 
-Kraj kolem Omiše a Makarské je známý červeným vínem z odrůdy **plavac mali**, která se pěstuje i v sousedních Marušići. Ve středověku se zmiňuje „známé rogoznické víno".
+> [!zanimljivost] Zajímavost
+> Kraj kolem Omiše a Makarské je známý červeným vínem z odrůdy **plavac mali**, která se pěstuje i v sousedních Marušići. Ve středověku se zmiňuje „známé rogoznické víno".
 
 {{PROVJERITI: lokalni proizvođači vina i maslinovog ulja u Mimicama i okolici (OPG, kušaonice)}}

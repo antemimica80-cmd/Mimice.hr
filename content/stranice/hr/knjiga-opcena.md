@@ -31,7 +31,8 @@ Knjiga je **digitalizirana** i besplatno se može prelistati i preuzeti na stran
 
 ## Punta, naš mali list
 
-Prije Facebooka bila je **Punta**. Od 1967. izdavala ju je grupa Mimičana iz Zagreba, a uređivao ju je Ive Marin. Bio je to šapirografirani mjesečnik koji je novosti iz Mimica i Medića nosio Mimičanima po cijelom svijetu. Iz Punte su s vremenom narasle priče koje su ušle u Knjigu općenu.
+> [!zanimljivost] Zanimljivost
+> Prije Facebooka bila je **Punta**. Od 1967. izdavala ju je grupa Mimičana iz Zagreba, a uređivao ju je Ive Marin. Bio je to šapirografirani mjesečnik koji je novosti iz Mimica i Medića nosio Mimičanima po cijelom svijetu. Iz Punte su s vremenom narasle priče koje su ušle u Knjigu općenu.
 
 Brojevi Punte od 1967. do 1971. objavljeni su na [Mimice story](https://mimice-story.com.hr/punta/).
 

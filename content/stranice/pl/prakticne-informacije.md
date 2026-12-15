@@ -50,7 +50,8 @@ Opłatę turystyczną płaci się **za osobę za noc**. Zwykle pobiera ją gospo
 | Sezon (1.04 – 30.09) | **2,00 €** | 1,80 € |
 | Poza sezonem | **1,20 €** | 1,00 € |
 
-**Dzieci do 12 lat** nie płacą opłaty, a **młodzież od 12 do 18 lat** płaci 50%. Nie płacą jej też osoby z niepełnosprawnością 70% i więcej oraz jeden opiekun.
+> [!zanimljivost] Ciekawostka
+> **Dzieci do 12 lat** nie płacą opłaty, a **młodzież od 12 do 18 lat** płaci 50%. Nie płacą jej też osoby z niepełnosprawnością 70% i więcej oraz jeden opiekun.
 
 ## Śmieci i recykling
 
@@ -75,6 +76,7 @@ Opłatę turystyczną płaci się **za osobę za noc**. Zwykle pobiera ją gospo
 
 **Wiatr i morze:** bura (od lądu) i jugo (od morza) mogą szybko podnieść fale. Gdy wieje bura, nie oddalajcie się od brzegu na materacu, SUP-ie czy kajaku, bo wiatr znosi na pełne morze. Pomoc na morzu: **195**.
 
-**Pożary:** latem zagrożenie pożarowe jest bardzo wysokie. **Nie rozpalajcie ognia** na zewnątrz, nie wyrzucajcie niedopałków i nie zostawiajcie butelek ani szkła w przyrodzie. Jeśli zobaczycie dym lub ogień, od razu dzwońcie pod **193** lub **112**.
+> [!savjet] Nasza rada
+> **Pożary:** latem zagrożenie pożarowe jest bardzo wysokie. **Nie rozpalajcie ognia** na zewnątrz, nie wyrzucajcie niedopałków i nie zostawiajcie butelek ani szkła w przyrodzie. Jeśli zobaczycie dym lub ogień, od razu dzwońcie pod **193** lub **112**.
 
 **Ruch drogowy:** magistrala przez Mimice jest ruchliwa i wąska. Przechodźcie ostrożnie, a dzieci trzymajcie za rękę.

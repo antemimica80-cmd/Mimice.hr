@@ -36,7 +36,8 @@ Ein halbes Jahrhundert später wird es adelig. Das **Statut der Gemeinde Rogozni
 
 Nebenan herrschten im 12. und 13. Jahrhundert die berüchtigten **Piraten von Omiš** unter den Fürsten **Kačić**. Sie kassierten von Schiffen zwischen Split und Dubrovnik eine „Maut“, bis Venedig sie in der zweiten Hälfte des 13. Jahrhunderts besiegte. Der Überlieferung nach hatten die Kačić einen Hafen genau in der Bucht **Ljuto (Juto)** (S. 23). Am Strand, an dem Sie heute liegen, legten also einst Piraten an.
 
-Und ein verbreiteter Irrtum: Mimice gehörte **nie zu Poljica**. Die Republik Poljica regierte sich vom 13. Jahrhundert bis 1807 selbst, und nach ihrem Statut von 1482 verlief ihre Grenze die Cetina hinunter bis Omiš. Alles östlich der Cetina, auch Rogoznica, lag außerhalb. Enge Nachbarn waren sie trotzdem: gleicher Dialekt, gleiche Lebensweise und natürlich derselbe Soparnik.
+> [!zanimljivost] Wussten Sie schon?
+> Und ein verbreiteter Irrtum: Mimice gehörte **nie zu Poljica**. Die Republik Poljica regierte sich vom 13. Jahrhundert bis 1807 selbst, und nach ihrem Statut von 1482 verlief ihre Grenze die Cetina hinunter bis Omiš. Alles östlich der Cetina, auch Rogoznica, lag außerhalb. Enge Nachbarn waren sie trotzdem: gleicher Dialekt, gleiche Lebensweise und natürlich derselbe Soparnik.
 
 ## Osmanen, Venezianer und ein Held aus einem Lied
 
@@ -60,7 +61,8 @@ Nach dem Untergang Venedigs kam die Gegend an **Österreich**. Von 1807 bis 1813
 
 Auch ein berühmter Reisender schaute vorbei. **Alberto Fortis** (Viaggio in Dalmazia, 1774) fuhr im Boot von Omiš Richtung Vrulja. In einer kleinen Bucht beim heutigen Ljuto legte er an, weil er Mauerreste aus dem Meer ragen zu sehen glaubte, und ließ die Bucht mit ihrer natürlichen Mauer zeichnen (S. 53, 150). Nennen wir ihn den ersten Touristen von Mimice. Statt einer Postkarte ließ er ein Bild zeichnen.
 
-Aus der französischen Zeit stammt die Geschichte von **Petar Mimica Tafra**, Mijos Enkel. Er zog einen französischen Soldaten aus einer Grube auf der Omiška Dinara und brachte ihn nach Omiš. Zum Dank bekam er, so die Überlieferung, einen Säbel und das Recht, ihn zu tragen (S. 66).
+> [!prica] Eine Geschichte
+> Aus der französischen Zeit stammt die Geschichte von **Petar Mimica Tafra**, Mijos Enkel. Er zog einen französischen Soldaten aus einer Grube auf der Omiška Dinara und brachte ihn nach Omiš. Zum Dank bekam er, so die Überlieferung, einen Säbel und das Recht, ihn zu tragen (S. 66).
 
 **1815** wütete in der Gegend die **Pest**. Der Überlieferung nach starb kein einziger Mimica daran, weil sie dem **hl. Rochus**, dem Schutzpatron gegen die Pest, ein Gelübde abgelegt hatten (S. 66, 405). Der Heilige hatte seinen Teil erledigt, und das Dorf zahlte es ihm zurück: **1857** bauten fünf Mimicas auf eigene Kosten eine Kapelle auf der Glavica, gesegnet am **15. Juni 1857**. Etwa zehn Jahre später bekam sie einen Glockenturm (S. 77). **1866** kam aus **Venedig** eine Statue des hl. Rochus, gesegnet an seinem Festtag, dem 16. August. Im selben Jahr kämpften junge Männer aus dem Dorf in der **Seeschlacht von Lissa (Vis)** (S. 78). Die ganze Geschichte der Kirche, mit einem sturen Pfarrer in der Hauptrolle, steht auf der Seite [Kirche des hl. Rochus](/de/kirche-hl-rochus/).
 
@@ -84,7 +86,8 @@ Nach dem Krieg kam die Gegend zum Königreich der Serben, Kroaten und Slowenen, 
 
 ## Touristen vor dem Tourismus und Sand für halb Split
 
-Sie glauben, der Tourismus kam mit der Küstenstraße? Falsch. In den 1930er Jahren entwickelte sich „größerer kommerzieller Tourismus“, den vor allem Pere s mora betrieb. Neben Gästen aus Belgrad, Zagreb und Varaždin kamen Österreicher und Tschechen (S. 103). Österreicher machen hier also seit mindestens den Dreißigern Urlaub.
+> [!zanimljivost] Wussten Sie schon?
+> Sie glauben, der Tourismus kam mit der Küstenstraße? Falsch. In den 1930er Jahren entwickelte sich „größerer kommerzieller Tourismus“, den vor allem Pere s mora betrieb. Neben Gästen aus Belgrad, Zagreb und Varaždin kamen Österreicher und Tschechen (S. 103). Österreicher machen hier also seit mindestens den Dreißigern Urlaub.
 
 Der Rest des Dorfes holte **Sand** aus dem Meer. Etwa fünfzehn Boote luden Sand und Kies. Man stand um drei Uhr morgens auf, belud das Boot, segelte mit dem Levante nach Split und kam mit dem Maestral zurück. Bei Flaute ruderte man einen ganzen Tag und eine Nacht (S. 103). Die Kinder sahen von der Glavica aus zu, wie die Boote anlegten, und der Vater brachte aus Split Fleisch, Nudeln und Weißbrot mit (S. 103). Später schrieben Journalisten, mit dem Sand aus Mimice sei „halb Split gebaut“ worden (S. 132). 1935 wurde eine Genossenschaft für den Export von Sand und Kies gegründet (S. 103).
 
@@ -102,7 +105,8 @@ Das Denkmal für die Gefallenen, ein Mosaik des Malers Joko Knežević, wurde im
 
 Nach dem Krieg drehte sich alles um die **Landwirtschaftsgenossenschaft Mimice**, gegründet im Frühjahr **1945**. Die Knjiga općena nennt zwei Daten, den 25. April und den 27. Mai (S. 124, 136). 1951 eröffnete die Genossenschaft in Zagreb eine Weinstube, in der es zum Wein gebratenen Fisch gab (S. 130). Strom kam **1955**: Die Genossenschaft verkaufte Boot und Fässer, und die Dorfbewohner gruben die Löcher für die Masten selbst. Auf dem Trafohäuschen stand: „Genosse für Genosse, gebaut von der Genossenschaft“ (S. 130). 1957 druckte die Genossenschaft sogar eigenes „Geld“ (S. 131). Alle Geschichten über die Genossenschaft finden Sie auf der Seite [Über Mimice](/de/ueber-mimice/#die-landwirtschaftsgenossenschaft-mimice).
 
-1963 beschrieb die Wochenzeitung Globus ein Dorf mit **206 Menschen in 65 Häusern**, „und in allen gibt es nur einen einzigen Nachnamen: Mimica“. Wie hielt man die Leute also auseinander? Mit Spitznamen: Galin, Bakonja, Škrpun, Cera, Longo… Im Dorf gab es 25 Antuns und 22 Marijas (S. 131–132). Die Dächer waren noch aus Steinplatten, weil der Denkmalschutz keine Ziegel erlaubte. Derselbe Artikel sagt, dass es in Mimice keinen einzigen Fischer gab. Die Leute waren Winzer, und 1966 verkaufte die Genossenschaft **321.721 Liter** roten „Mali plavac“ und **46.026 Liter** weiße „Zlatarica“ (S. 132, 135).
+> [!zanimljivost] Wussten Sie schon?
+> 1963 beschrieb die Wochenzeitung Globus ein Dorf mit **206 Menschen in 65 Häusern**, „und in allen gibt es nur einen einzigen Nachnamen: Mimica“. Wie hielt man die Leute also auseinander? Mit Spitznamen: Galin, Bakonja, Škrpun, Cera, Longo… Im Dorf gab es 25 Antuns und 22 Marijas (S. 131–132). Die Dächer waren noch aus Steinplatten, weil der Denkmalschutz keine Ziegel erlaubte. Derselbe Artikel sagt, dass es in Mimice keinen einzigen Fischer gab. Die Leute waren Winzer, und 1966 verkaufte die Genossenschaft **321.721 Liter** roten „Mali plavac“ und **46.026 Liter** weiße „Zlatarica“ (S. 132, 135).
 
 ## Das Ende Europas und der Anfang des Tourismus
 

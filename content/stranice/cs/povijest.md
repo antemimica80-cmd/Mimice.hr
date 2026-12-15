@@ -36,7 +36,8 @@ O půl století později to začíná být šlechtické. **Statut obce Rogoznica
 
 V sousedství vládli ve 12. a 13. století proslulí **omišští piráti** pod knížaty **Kačići**. Vybírali od lodí „mýtné“ na cestě ze Splitu do Dubrovníku, dokud je Benátky ve druhé polovině 13. století neporazily. Podle pověsti měli Kačićové přístav právě v zátoce **Ljuto (Juto)** (s. 23). Na pláži, kde se dnes opalujete, tedy kdysi kotvili piráti.
 
-A jeden častý omyl: Mimice **nikdy nepatřily k Poljici**. Poljická republika si vládla sama od 13. století do roku 1807 a podle jejího statutu z roku 1482 vedla hranice po řece Cetině až k Omiši. Všechno na východ od Cetiny, i Rogoznica, leželo mimo ni. Blízcí sousedé ovšem: stejné nářečí, stejný způsob života a samozřejmě stejný soparnik.
+> [!zanimljivost] Zajímavost
+> A jeden častý omyl: Mimice **nikdy nepatřily k Poljici**. Poljická republika si vládla sama od 13. století do roku 1807 a podle jejího statutu z roku 1482 vedla hranice po řece Cetině až k Omiši. Všechno na východ od Cetiny, i Rogoznica, leželo mimo ni. Blízcí sousedé ovšem: stejné nářečí, stejný způsob života a samozřejmě stejný soparnik.
 
 ## Turci, Benátčané a hrdina z písně
 
@@ -60,7 +61,8 @@ Po pádu Benátek připadl kraj **Rakousku**. V letech 1807–1813 patřil k Nap
 
 Zastavil se tu i slavný cestovatel. **Alberto Fortis** (Viaggio in Dalmazia, 1774) plul na loďce z Omiše k Vrulji. V malé zátoce dnešního Ljuta zastavil, protože se mu zdálo, že z moře vyčnívají zbytky zdí, a nechal zátoku s její přírodní zdí nakreslit (s. 53, 150). Říkejme mu první turista v Mimicích. Místo pohlednice si nechal nakreslit obrázek.
 
-Z francouzských časů pochází příběh **Petara Mimici Tafry**, Mijova vnuka. Vytáhl francouzského vojáka z jámy na Omišské Dinaře a dovedl ho do Omiše. Za odměnu prý dostal šavli a právo ji nosit (s. 66).
+> [!prica] Příběh
+> Z francouzských časů pochází příběh **Petara Mimici Tafry**, Mijova vnuka. Vytáhl francouzského vojáka z jámy na Omišské Dinaře a dovedl ho do Omiše. Za odměnu prý dostal šavli a právo ji nosit (s. 66).
 
 Roku **1815** kraj zasáhl **mor**. Podle pověsti na něj nezemřel ani jeden Mimica, protože se zaslíbili **sv. Rochovi**, ochránci před morem (s. 66, 405). Svatý svou práci odvedl a vesnice se mu odvděčila: roku **1857** postavilo pět Mimiců na vlastní náklady kapli na Glavici, požehnanou **15. června 1857**. Asi o deset let později dostala zvonici (s. 77). Roku **1866** dorazila z **Benátek** socha sv. Rocha, požehnaná v den jeho svátku, 16. srpna. Téhož roku bojovali mladí muži z vesnice v **bitvě u Visu** (s. 78). Celý příběh kostela, s tvrdohlavým farářem v hlavní roli, najdete na stránce [Kostel sv. Rocha](/cs/kostel-sv-rocha/).
 
@@ -84,7 +86,8 @@ Roku **1925** děvčata na střídačku zalévala čerstvě vysazené borovice k
 
 ## Turisté před turistikou a písek pro půl Splitu
 
-Myslíte, že turistika přišla s magistrálou? Omyl. Ve 30. letech se rozvíjela „větší komerční turistika“, kterou vedl hlavně Pere s mora. Kromě hostů z Bělehradu, Záhřebu a Varaždínu přijížděli Rakušané a Češi (s. 103). Češi sem tedy jezdí nejméně od třicátých let.
+> [!zanimljivost] Zajímavost
+> Myslíte, že turistika přišla s magistrálou? Omyl. Ve 30. letech se rozvíjela „větší komerční turistika“, kterou vedl hlavně Pere s mora. Kromě hostů z Bělehradu, Záhřebu a Varaždínu přijížděli Rakušané a Češi (s. 103). Češi sem tedy jezdí nejméně od třicátých let.
 
 Zbytek vesnice těžil **písek**. Asi patnáct lodí nakládalo z moře písek a štěrk. Vstávalo se ve tři ráno, naložila se loď, s větrem levante se plulo do Splitu a zpět s maestralem. Když nefoukalo, veslovalo se celý den a noc (s. 103). Děti z Glavice pozorovaly, jak lodě přistávají, a otec přivezl ze Splitu maso, těstoviny a bílý chléb (s. 103). Později novináři psali, že z mimického písku „je postavená půlka Splitu“ (s. 132). Roku 1935 vzniklo družstvo pro vývoz písku a štěrku (s. 103).
 
@@ -102,7 +105,8 @@ Pomník padlým, mozaika malíře Joko Kneževiće, byl odhalen v létě **1963*
 
 Po válce se všechno točilo kolem **Zemědělského družstva Mimice**, založeného na jaře **1945**. Knjiga općena uvádí dvě data, 25. dubna a 27. května (s. 124, 136). Roku 1951 otevřelo družstvo v Záhřebu vinárnu, kde se k vínu podávala smažená ryba (s. 130). Elektřina dorazila roku **1955**: družstvo prodalo loď a sudy a vesničané si sami vykopali jámy pro sloupy. Na trafostanici stálo: „Soudruh vedle soudruha, postavilo družstvo“ (s. 130). Roku 1957 družstvo dokonce vytisklo vlastní „peníze“ (s. 131). Všechny příběhy o družstvu najdete na stránce [O Mimicích](/cs/o-mimicich/#zemědělské-družstvo-mimice).
 
-Roku 1963 popsal týdeník Globus vesnici s **206 lidmi v 65 domech**, „a ve všech je jediné příjmení: Mimica“. Jak tedy lidi rozlišit? Přezdívkami: Galin, Bakonja, Škrpun, Cera, Longo… Ve vesnici bylo 25 Antunů a 22 Marií (s. 131–132). Střechy byly pořád z kamenných desek, protože památkáři nepovolili tašky. Týž článek píše, že v Mimicích nebyl ani jeden rybář. Lidé byli vinaři a roku 1966 družstvo prodalo **321 721 litrů** červeného „Mali plavac“ a **46 026 litrů** bílé „Zlatarice“ (s. 132, 135).
+> [!zanimljivost] Zajímavost
+> Roku 1963 popsal týdeník Globus vesnici s **206 lidmi v 65 domech**, „a ve všech je jediné příjmení: Mimica“. Jak tedy lidi rozlišit? Přezdívkami: Galin, Bakonja, Škrpun, Cera, Longo… Ve vesnici bylo 25 Antunů a 22 Marií (s. 131–132). Střechy byly pořád z kamenných desek, protože památkáři nepovolili tašky. Týž článek píše, že v Mimicích nebyl ani jeden rybář. Lidé byli vinaři a roku 1966 družstvo prodalo **321 721 litrů** červeného „Mali plavac“ a **46 026 litrů** bílé „Zlatarice“ (s. 132, 135).
 
 ## Konec Evropy a začátek turistiky
 

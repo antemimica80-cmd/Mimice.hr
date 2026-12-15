@@ -36,7 +36,8 @@ Pół wieku później robi się arystokratycznie. **Statut gminy Rogoznica z 123
 
 W sąsiedztwie, w XII i XIII wieku, rządzili osławieni **piraci z Omišu** pod wodzą książąt **Kačiciów**. Pobierali od statków „myto” na trasie od Splitu do Dubrownika, dopóki Wenecja nie pokonała ich w drugiej połowie XIII wieku. Tradycja mówi, że Kačiciowie mieli port właśnie w zatoce **Ljuto (Juto)** (s. 23). Na plaży, na której dziś leżysz, cumowali więc kiedyś piraci.
 
-I częsty błąd: Mimice **nigdy nie należały do Poljic**. Republika Poljica rządziła się sama od XIII wieku do 1807 roku, a według jej statutu z 1482 roku granica biegła wzdłuż Cetiny do Omišu. Wszystko na wschód od Cetiny, także Rogoznica, leżało poza nią. Bliscy sąsiedzi jednak: ta sama gwara, ten sam styl życia i oczywiście ten sam soparnik.
+> [!zanimljivost] Ciekawostka
+> I częsty błąd: Mimice **nigdy nie należały do Poljic**. Republika Poljica rządziła się sama od XIII wieku do 1807 roku, a według jej statutu z 1482 roku granica biegła wzdłuż Cetiny do Omišu. Wszystko na wschód od Cetiny, także Rogoznica, leżało poza nią. Bliscy sąsiedzi jednak: ta sama gwara, ten sam styl życia i oczywiście ten sam soparnik.
 
 ## Turcy, Wenecjanie i bohater z pieśni
 
@@ -60,7 +61,8 @@ Po upadku Wenecji okolica przeszła pod władzę **Austrii**. W latach 1807–18
 
 Zajrzał tu też słynny podróżnik. **Alberto Fortis** (Viaggio in Dalmazia, 1774) płynął łodzią z Omišu w stronę Vrulji. Zatrzymał się w małej zatoce dzisiejszego Ljuta, bo wydawało mu się, że z morza wystają resztki murów, i kazał narysować zatokę z jej naturalnym murem (s. 53, 150). Nazwijmy go pierwszym turystą w Mimicach. Zamiast pocztówki kazał narysować obrazek.
 
-Z czasów francuskich pochodzi opowieść o **Petarze Mimicy Tafrze**, wnuku Mija. Wyciągnął francuskiego żołnierza z jamy na Omiškiej Dinarze i zaprowadził go do Omišu. W nagrodę, jak mówi tradycja, dostał szablę i prawo do jej noszenia (s. 66).
+> [!prica] Historia
+> Z czasów francuskich pochodzi opowieść o **Petarze Mimicy Tafrze**, wnuku Mija. Wyciągnął francuskiego żołnierza z jamy na Omiškiej Dinarze i zaprowadził go do Omišu. W nagrodę, jak mówi tradycja, dostał szablę i prawo do jej noszenia (s. 66).
 
 W **1815 roku** okolicę nawiedziła **dżuma**. Tradycja mówi, że nie zmarł na nią ani jeden Mimica, bo złożyli ślub **św. Rochowi**, patronowi chroniącemu przed zarazą (s. 66, 405). Święty zrobił swoje, a wieś się odwdzięczyła: w **1857 roku** pięciu Mimiców własnym kosztem zbudowało kaplicę na Glavicy, poświęconą **15 czerwca 1857**. Jakieś dziesięć lat później dostała dzwonnicę (s. 77). W **1866 roku** z **Wenecji** przybyła figura św. Rocha, poświęcona w dniu jego święta, 16 sierpnia. W tym samym roku młodzi mężczyźni ze wsi walczyli w **bitwie pod Vis** (s. 78). Całą historię kościoła, z upartym proboszczem w roli głównej, znajdziesz na stronie [Kościół św. Rocha](/pl/kosciol-sw-rocha/).
 
@@ -84,7 +86,8 @@ W **1925 roku** dziewczęta na zmianę podlewały świeżo posadzone sosny wokó
 
 ## Turyści przed turystyką i piasek na pół Splitu
 
-Myślisz, że turystyka przyszła z magistralą? Nic z tych rzeczy. W latach 30. rozwijała się „większa turystyka komercyjna”, którą prowadził głównie Pere s mora. Oprócz gości z Belgradu, Zagrzebia i Varaždina przyjeżdżali Austriacy i Czesi (s. 103). Zagraniczni goście bywali tu więc już przed wojną.
+> [!zanimljivost] Ciekawostka
+> Myślisz, że turystyka przyszła z magistralą? Nic z tych rzeczy. W latach 30. rozwijała się „większa turystyka komercyjna”, którą prowadził głównie Pere s mora. Oprócz gości z Belgradu, Zagrzebia i Varaždina przyjeżdżali Austriacy i Czesi (s. 103). Zagraniczni goście bywali tu więc już przed wojną.
 
 Reszta wsi wydobywała **piasek**. Około piętnastu łodzi ładowało z morza piasek i żwir. Wstawano o trzeciej nad ranem, ładowano łódź, płynięto pod żaglem z wiatrem levant do Splitu, a wracano z maestralem. Gdy nie było wiatru, wiosłowano cały dzień i noc (s. 103). Dzieci z Glavicy patrzyły, jak łodzie przybijają do brzegu, a ojciec przywoził ze Splitu mięso, makaron i biały chleb (s. 103). Później dziennikarze pisali, że piaskiem z Mimic „zbudowano pół Splitu” (s. 132). W 1935 roku założono spółdzielnię do eksportu piasku i żwiru (s. 103).
 
@@ -102,7 +105,8 @@ Pomnik poległych, mozaikę malarza Joko Kneževicia, odsłonięto latem **1963 
 
 Po wojnie wszystko kręciło się wokół **Spółdzielni rolniczej Mimice**, założonej wiosną **1945 roku**. Knjiga općena podaje dwie daty, 25 kwietnia i 27 maja (s. 124, 136). W 1951 roku spółdzielnia otworzyła w Zagrzebiu winiarnię, w której do wina podawano smażoną rybę (s. 130). Prąd dotarł w **1955 roku**: spółdzielnia sprzedała łódź i beczki, a mieszkańcy sami kopali doły pod słupy. Na stacji transformatorowej napisano: „Towarzysz przy towarzyszu, zbudowała spółdzielnia” (s. 130). W 1957 roku spółdzielnia wydrukowała nawet własne „pieniądze” (s. 131). Wszystkie opowieści o spółdzielni znajdziesz na stronie [O Mimicach](/pl/o-mimicach/#spółdzielnia-rolnicza-mimice).
 
-W 1963 roku tygodnik Globus opisał wieś liczącą **206 osób w 65 domach**, „i we wszystkich jest jedno jedyne nazwisko: Mimica”. Jak więc odróżnić ludzi? Przezwiskami: Galin, Bakonja, Škrpun, Cera, Longo… We wsi było 25 Antunów i 22 Marije (s. 131–132). Dachy wciąż były z kamiennych płyt, bo konserwatorzy nie pozwalali na dachówkę. Ten sam artykuł mówi, że w Mimicach nie było ani jednego rybaka. Ludzie byli winiarzami, a w 1966 roku spółdzielnia sprzedała **321 721 litrów** czerwonego „Malego plavca” i **46 026 litrów** białej „Zlataricy” (s. 132, 135).
+> [!zanimljivost] Ciekawostka
+> W 1963 roku tygodnik Globus opisał wieś liczącą **206 osób w 65 domach**, „i we wszystkich jest jedno jedyne nazwisko: Mimica”. Jak więc odróżnić ludzi? Przezwiskami: Galin, Bakonja, Škrpun, Cera, Longo… We wsi było 25 Antunów i 22 Marije (s. 131–132). Dachy wciąż były z kamiennych płyt, bo konserwatorzy nie pozwalali na dachówkę. Ten sam artykuł mówi, że w Mimicach nie było ani jednego rybaka. Ludzie byli winiarzami, a w 1966 roku spółdzielnia sprzedała **321 721 litrów** czerwonego „Malego plavca” i **46 026 litrów** białej „Zlataricy” (s. 132, 135).
 
 ## Koniec Europy i początek turystyki
 

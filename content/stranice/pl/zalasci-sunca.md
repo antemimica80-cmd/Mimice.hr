@@ -44,7 +44,8 @@ Przybliżone godziny zachodu słońca w połowie miesiąca, czasu miejscowego:
 
 Godziny obliczyliśmy dla centrum Mimic. Jeśli na horyzoncie jest wyspa lub góra, słońce znika minutę czy dwie wcześniej. Najpóźniejszy zachód jest około 21 czerwca, około 20:37.
 
-Latem słońce zachodzi na północnym zachodzie, a zimą na południowym zachodzie. Tak w ciągu roku miejsce zachodu powoli przesuwa się po horyzoncie. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
+> [!zanimljivost] Ciekawostka
+> Latem słońce zachodzi na północnym zachodzie, a zimą na południowym zachodzie. Tak w ciągu roku miejsce zachodu powoli przesuwa się po horyzoncie. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
 
 ## Gdzie oglądać
 

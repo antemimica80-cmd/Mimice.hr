@@ -21,10 +21,10 @@ const izlet = (await getLocalized('izleti', lang)).find((i) => i.data.istaknuto)
 
 type Tekst = Record<'kicker' | 'polazak' | 'povratak' | 'ruta' | 'ukljuceno' | 'cijena' | 'rez' | 'zovi' | 'vise', string>;
 const T: Record<string, Tekst> = {
-  hr: { kicker: 'Naš savjet za jedan dan', polazak: 'Polazak', povratak: 'Povratak', ruta: 'Ruta', ukljuceno: 'Uključeno', cijena: 'Cijena', rez: 'Rezerviraj datum', zovi: 'Nazovi / WhatsApp', vise: 'Sve o izletu' },
+  hr: { kicker: 'Naš savjet za jedan dan', polazak: 'Polazak', povratak: 'Povratak', ruta: 'Ruta', ukljuceno: 'Uključeno', cijena: 'Cijena', rez: 'Rezervirajte datum', zovi: 'Nazovite / WhatsApp', vise: 'Sve o izletu' },
   en: { kicker: 'Our tip for a day out', polazak: 'Departure', povratak: 'Return', ruta: 'Route', ukljuceno: 'Included', cijena: 'Price', rez: 'Book a date', zovi: 'Call / WhatsApp', vise: 'More about the trip' },
   de: { kicker: 'Unser Tipp für einen Tag', polazak: 'Abfahrt', povratak: 'Rückkehr', ruta: 'Route', ukljuceno: 'Inklusive', cijena: 'Preis', rez: 'Termin buchen', zovi: 'Anrufen / WhatsApp', vise: 'Mehr zum Ausflug' },
-  pl: { kicker: 'Nasz pomysł na jeden dzień', polazak: 'Wypłynięcie', povratak: 'Powrót', ruta: 'Trasa', ukljuceno: 'W cenie', cijena: 'Cena', rez: 'Zarezerwuj termin', zovi: 'Zadzwoń / WhatsApp', vise: 'Więcej o wycieczce' },
+  pl: { kicker: 'Nasz pomysł na jeden dzień', polazak: 'Wypłynięcie', povratak: 'Powrót', ruta: 'Trasa', ukljuceno: 'W cenie', cijena: 'Cena', rez: 'Zarezerwujcie termin', zovi: 'Zadzwońcie / WhatsApp', vise: 'Więcej o wycieczce' },
   cs: { kicker: 'Náš tip na jeden den', polazak: 'Odjezd', povratak: 'Návrat', ruta: 'Trasa', ukljuceno: 'V ceně', cijena: 'Cena', rez: 'Rezervovat termín', zovi: 'Zavolat / WhatsApp', vise: 'Více o výletu' },
 };
 const t = T[lang] ?? T.en;

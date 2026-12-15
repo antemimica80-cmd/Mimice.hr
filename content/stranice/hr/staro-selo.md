@@ -32,13 +32,15 @@ Selo je osnovano **oko 1772.** Osnovale su ga obitelji Mimica koje su došle iz 
 
 Rodoslovlje u našoj [Knjizi općenoj](/hr/knjiga-opcena/) počinje od **Mije Tavrića Tavre, zvanog Mijo Mimica**, rođenog **1672.** Zato smo 2022. slavili 250 godina Mimica i 350 godina od rođenja prvog Mimice.
 
-U Mimicama se od početka svi prezivaju **Mimica**. Da bismo znali tko je tko, svaka obitelj ima i svoj nadimak. {{PROVJERITI: obiteljski nadimci — potvrditi s domaćima}}
+> [!zanimljivost] Zanimljivost
+> U Mimicama se od početka svi prezivaju **Mimica**. Da bismo znali tko je tko, svaka obitelj ima i svoj nadimak. {{PROVJERITI: obiteljski nadimci — potvrditi s domaćima}}
 
 ## Kako se živjelo
 
 Krajem 19. stoljeća u selu je živjelo oko **200 ljudi**. Živjelo se od vinograda i vina. Mimičani su imali **16 jedrenjaka** kojima su vino vozili do Trsta, a u Trstu su imali i svoje lokale.
 
-Kad su vinogradi oboljeli, a jedrenjake zamijenili parobrodi, nastala je neimaština. Mnogi su otišli preko oceana. Iz Mimica je u južni Čile otišlo više ljudi nego iz bilo kojeg drugog mjesta na omiškom području.
+> [!prica] Priča
+> Kad su vinogradi oboljeli, a jedrenjake zamijenili parobrodi, nastala je neimaština. Mnogi su otišli preko oceana. Iz Mimica je u južni Čile otišlo više ljudi nego iz bilo kojeg drugog mjesta na omiškom području.
 
 Kad je netko odlazio, pjevalo se:
 

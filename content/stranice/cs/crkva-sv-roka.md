@@ -18,7 +18,8 @@ Každá vesnice má svůj orientační bod. Ten náš je kamenná zvonice sv. Ro
 
 V polovině 19. století bylo Mimiců v Rogoznici stále víc a k farnímu kostelu a hřbitovu v Lokvě to bylo daleko. Chtěli něco vlastního. Roku **1857** požádalo pět z nich, Nikola, Bartul, Josip, Mate a Marijan Mimica, faráře dona Andriju Matešana, aby směli postavit kapli na Glavici, **na vlastní náklady a ze slibu sv. Rochovi**. Církevní úřady souhlasily s jedinou podmínkou: kaple nesmí farnost stát ani halíř. Mimicové ji postavili rychle. Už **15. června 1857** v ní don Andrija sloužil první mši. Asi o deset let později dostala zvonici (Knjiga općena, s. 77).
 
-Proč zrovna sv. Roch? Podle pověsti roku **1815** kraj zasáhl mor a nezemřel na něj ani jeden Mimica, protože se zaslíbili sv. Rochovi, ochránci před morem (s. 66, 405). Svatý tedy svou práci odvedl a vesnice se mu odvděčila kostelem. Roku **1866** dorazila i jeho socha, přímo z **Benátek**, požehnaná 16. srpna, v den jeho svátku (s. 78).
+> [!prica] Příběh
+> Proč zrovna sv. Roch? Podle pověsti roku **1815** kraj zasáhl mor a nezemřel na něj ani jeden Mimica, protože se zaslíbili sv. Rochovi, ochránci před morem (s. 66, 405). Svatý tedy svou práci odvedl a vesnice se mu odvděčila kostelem. Roku **1866** dorazila i jeho socha, přímo z **Benátek**, požehnaná 16. srpna, v den jeho svátku (s. 78).
 
 ## Kostel, který farář nechtěl požehnat
 
@@ -53,7 +54,8 @@ A teď to, co nikdo nečeká. Uvnitř je stálá výstava obrazů současných c
 
 Umělci dostali jedno téma: *„Co nám vypráví věčné světlo“*. Obrazy darovalo **78 autorů** a vystaveno je jich asi padesát. Mezi nimi jsou Berber, Botteri, Budiša, Pulitika, Rabuzin, Trebotić a Veža. Výstavu připravil historik umění **Joško Belamarić** a otevřena byla na svátek sv. Rocha.
 
-Odborníci napsali, že jde o vzácný, téměř ojedinělý příklad galerie současného umění v kostele, kde se slouží mše. Malý vesnický kostel s Rabuzinem na zdi. To o sobě může říct málokterá vesnice.
+> [!zanimljivost] Zajímavost
+> Odborníci napsali, že jde o vzácný, téměř ojedinělý příklad galerie současného umění v kostele, kde se slouží mše. Malý vesnický kostel s Rabuzinem na zdi. To o sobě může říct málokterá vesnice.
 
 {{PROVJERITI: godina otvaranja zbirke i kada je crkva otvorena za posjet izvan mise}}
 

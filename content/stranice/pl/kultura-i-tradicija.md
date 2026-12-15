@@ -29,7 +29,8 @@ Dalmatyńska **festa** to święto całej miejscowości: msza i procesja, a wiec
 
 **Klapa** to grupa od pięciu do ośmiu śpiewaków, którzy śpiewają wielogłosowo, **a cappella**, bez akompaniamentu instrumentów. Śpiew klapski jest od **2012 roku** na liście niematerialnego dziedzictwa kulturowego ludzkości UNESCO i jest chronionym dobrem kultury Republiki Chorwacji.
 
-W Omišu od **1967 roku** odbywa się **Festiwal Dalmatyńskich Klap**, najbardziej prestiżowy festiwal klapski. Każdego lipca niemal co wieczór wypełnia ulice Omišu. Z Mimic do Omišu jest około dwudziestu minut jazdy. Więcej w [Wydarzeniach](#dogadaji).
+> [!zanimljivost] Ciekawostka
+> W Omišu od **1967 roku** odbywa się **Festiwal Dalmatyńskich Klap**, najbardziej prestiżowy festiwal klapski. Każdego lipca niemal co wieczór wypełnia ulice Omišu. Z Mimic do Omišu jest około dwudziestu minut jazdy. Więcej w [Wydarzeniach](#dogadaji).
 
 ## Plenery artystyczne
 
@@ -45,6 +46,7 @@ Mimice i Medići goszczą też plener artystyczny. Malarzy przyciąga to samo co
 
 ## Miejscowa gwara
 
-Mowa Mimic należy do gwary **ikawskiej** (młodszy ikawizm, dialekt zachodni). Mówi się *lipo*, *bilo*, *mliko*, a nie *lijepo*, *bijelo*, *mlijeko* (pięknie, białe, mleko). Jak w całej Dalmacji, jest w niej wiele słów pochodzenia włoskiego i weneckiego.
+> [!zanimljivost] Ciekawostka
+> Mowa Mimic należy do gwary **ikawskiej** (młodszy ikawizm, dialekt zachodni). Mówi się *lipo*, *bilo*, *mliko*, a nie *lijepo*, *bijelo*, *mlijeko* (pięknie, białe, mleko). Jak w całej Dalmacji, jest w niej wiele słów pochodzenia włoskiego i weneckiego.
 
 Mały słowniczek wyrażeń znajduje się niżej na tej stronie. {{PROVJERITI: izraze iz rječnika potvrditi s mještanima Mimica}}

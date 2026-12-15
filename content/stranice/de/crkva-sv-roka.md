@@ -18,7 +18,8 @@ Jedes Dorf hat sein Wahrzeichen. Unseres ist der steinerne Glockenturm von St. R
 
 Mitte des 19. Jahrhunderts gab es in Rogoznica immer mehr Mimicas, und bis zur Pfarrkirche und zum Friedhof in Lokva war es weit. Sie wollten etwas Eigenes. **1857** baten fünf von ihnen, Nikola, Bartul, Josip, Mate und Marijan Mimica, den Pfarrer Don Andrija Matešan, auf der Glavica eine Kapelle bauen zu dürfen, **auf eigene Kosten und als Gelübde an den hl. Rochus**. Die Kirchenbehörde stimmte unter einer Bedingung zu: Die Kapelle durfte die Pfarrei keinen Groschen kosten. Die Mimicas bauten schnell. Schon am **15. Juni 1857** las Don Andrija darin die erste Messe. Etwa zehn Jahre später bekam sie einen Glockenturm (Knjiga općena, S. 77).
 
-Warum gerade der hl. Rochus? Die Überlieferung sagt, dass **1815** die Pest die Gegend traf und kein einziger Mimica daran starb, weil sie dem hl. Rochus, dem Schutzpatron gegen die Pest, ein Gelübde abgelegt hatten (S. 66, 405). Der Heilige hatte also seinen Teil erledigt, und das Dorf bedankte sich mit einer Kirche. **1866** kam auch seine Statue, direkt aus **Venedig**, gesegnet am 16. August, seinem Festtag (S. 78).
+> [!prica] Eine Geschichte
+> Warum gerade der hl. Rochus? Die Überlieferung sagt, dass **1815** die Pest die Gegend traf und kein einziger Mimica daran starb, weil sie dem hl. Rochus, dem Schutzpatron gegen die Pest, ein Gelübde abgelegt hatten (S. 66, 405). Der Heilige hatte also seinen Teil erledigt, und das Dorf bedankte sich mit einer Kirche. **1866** kam auch seine Statue, direkt aus **Venedig**, gesegnet am 16. August, seinem Festtag (S. 78).
 
 ## Die Kirche, die der Pfarrer nicht segnen wollte
 
@@ -53,7 +54,8 @@ Und jetzt das, womit niemand rechnet. Drinnen hängt eine Dauerausstellung mit B
 
 Die Künstler bekamen ein Thema: *„Was uns das ewige Licht erzählt“*. **78 Künstler** schenkten Bilder, etwa fünfzig sind ausgestellt. Darunter Berber, Botteri, Budiša, Pulitika, Rabuzin, Trebotić und Veža. Zusammengestellt hat die Ausstellung der Kunsthistoriker **Joško Belamarić**, eröffnet wurde sie am Rochustag.
 
-Fachleute schrieben, sie sei ein seltenes, fast einzigartiges Beispiel einer Galerie zeitgenössischer Kunst in einer Kirche, in der Messe gefeiert wird. Eine kleine Dorfkirche mit einem Rabuzin an der Wand. Das können nicht viele Dörfer von sich sagen.
+> [!zanimljivost] Wussten Sie schon?
+> Fachleute schrieben, sie sei ein seltenes, fast einzigartiges Beispiel einer Galerie zeitgenössischer Kunst in einer Kirche, in der Messe gefeiert wird. Eine kleine Dorfkirche mit einem Rabuzin an der Wand. Das können nicht viele Dörfer von sich sagen.
 
 {{PROVJERITI: godina otvaranja zbirke i kada je crkva otvorena za posjet izvan mise}}
 

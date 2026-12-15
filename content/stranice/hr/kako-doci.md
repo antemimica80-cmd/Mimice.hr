@@ -29,7 +29,8 @@ Druga opcija je **Zračna luka Dubrovnik** (oko 195 km do Mimica, otprilike 3 sa
 
 **Iz smjera Dubrovnika i Makarske:** cestom **D8** uz obalu kroz Makarsku i Brela. S autoceste A1 može se izaći na izlazu **Šestanovac**, pa cestom **D39** do mora i dalje D8 prema Omišu.
 
-**Autocesta** se plaća prema dionici. Ljeti su gužve najveće **subotom** (dan smjene gostiju).
+> [!savjet] Naš savjet
+> **Autocesta** se plaća prema dionici. Ljeti su gužve najveće **subotom** (dan smjene gostiju).
 
 ## Autobusom
 
@@ -58,6 +59,7 @@ Taksi službe: **+385 98 19 44 906** i **+385 92 336 1084**. Za dolazak iz zrač
 
 ## Parking u Mimicama
 
-Javni parking je **u luci Juto** i **ne plaća se**. U srpnju i kolovozu zna biti pun, pa je najbolje odabrati smještaj s vlastitim parkirnim mjestom. Od luke do Kutleše je 5–10 minuta hoda. Ne parkirajte na magistrali ni na uskim kalama, jer tako ometate promet i hitne službe.
+> [!savjet] Naš savjet
+> Javni parking je **u luci Juto** i **ne plaća se**. U srpnju i kolovozu zna biti pun, pa je najbolje odabrati smještaj s vlastitim parkirnim mjestom. Od luke do Kutleše je 5–10 minuta hoda. Ne parkirajte na magistrali ni na uskim kalama, jer tako ometate promet i hitne službe.
 
 Za parking u Omišu pogledajte [omis.hr – parking](https://omis.hr/gradska-uprava/vlastiti-pogon/parking/).

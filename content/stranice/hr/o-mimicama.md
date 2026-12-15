@@ -54,7 +54,8 @@ Prema popisima stanovništva Državnog zavoda za statistiku Mimice su imale:
 | 2011. | 216 |
 | 2021. | **241** |
 
-Mimice se kao zasebno naselje iskazuju od **1948.**, kad su izdvojene iz naselja Lokva Rogoznica. Za ranije godine podaci se odnose na bivši dio tog naselja. Ljeti je u mjestu znatno više ljudi zbog gostiju i vlasnika kuća za odmor.
+> [!zanimljivost] Zanimljivost
+> Mimice se kao zasebno naselje iskazuju od **1948.**, kad su izdvojene iz naselja Lokva Rogoznica. Za ranije godine podaci se odnose na bivši dio tog naselja. Ljeti je u mjestu znatno više ljudi zbog gostiju i vlasnika kuća za odmor.
 
 ## Priroda
 
@@ -66,7 +67,8 @@ Obala je šljunčana i kamenita, s malim uvalama, a more je čisto i bistro. Uz 
 
 Mimice imaju **mediteransku klimu**: duga, vruća i sunčana ljeta te blage i kišovitije zime. Za more i kupanje najugodniji su lipanj, srpanj, kolovoz i rujan. Svibanj i listopad su ugodni za šetnje, planinarenje i izlete.
 
-Za ovu obalu karakteristični su vjetrovi **bura** (hladan i jak, s kopna), **jugo** (vlažan, s mora, donosi valove i kišu) i ljetni **maestral** (osvježavajući vjetar s mora u popodnevnim satima).
+> [!zanimljivost] Zanimljivost
+> Za ovu obalu karakteristični su vjetrovi **bura** (hladan i jak, s kopna), **jugo** (vlažan, s mora, donosi valove i kišu) i ljetni **maestral** (osvježavajući vjetar s mora u popodnevnim satima).
 
 {{PROVJERITI: službeni klimatski podaci (DHMZ) — prosječne mjesečne temperature zraka i mora za Split ili Makarsku}}
 
@@ -92,17 +94,15 @@ Poljoprivredna zadruga Mimice osnovana je u proljeće **1945.** (str. 124, 136).
 
 Godine **1951.** zadruga je u Zagrebu, u Jurišićevoj ulici, otvorila točionicu vina **„Loza”**. Uz čašu vina dobivao se tanjur sitne pržene ribe, „po sistemu koji je kasnije nazvan samoposluživanje”. Knjiga piše da je to bilo desetak godina prije nego što su samoposluge stigle u Jugoslaviju (str. 168). „Loza” je 1971. imala petnaest radnika (str. 168).
 
-### Struja koju je selo samo iskopalo
-
-Selo dugo nije imalo struju. Novac su izborili Mimičani iz Splita, zadruga je prodala svoj brod i bačve, a mještani su sami kopali rupe za stupove. Struja je stigla **1955.** Na trafostanici je pisalo: „Drug do druga, izgradila zadruga” (str. 130).
+> [!prica] Struja koju je selo samo iskopalo
+> Selo dugo nije imalo struju. Novac su izborili Mimičani iz Splita, zadruga je prodala svoj brod i bačve, a mještani su sami kopali rupe za stupove. Struja je stigla **1955.** Na trafostanici je pisalo: „Drug do druga, izgradila zadruga” (str. 130).
 
 ### Novac samo za Mimice
 
 Od **1. svibnja 1957.** zadruga je imala svoje bonove od 100, 500, 1000 i 5000 dinara, tiskane u Splitu. Novinar Globusa 1963. piše da Mimičani „sve prodaju i kupuju samo za taj svoj novac” (str. 131, 151).
 
-### Vino cijevi ravno u brod
-
-Isti novinar opisao je plastičnu cijev dugu **270 metara**, od zadružnog podruma do luke Kutleša. Vino je teklo ravno u bačvu na brodu, a s broda se poljskim telefonom javljalo u podrum kad je dosta (str. 151).
+> [!prica] Vino cijevi ravno u brod
+> Isti novinar opisao je plastičnu cijev dugu **270 metara**, od zadružnog podruma do luke Kutleša. Vino je teklo ravno u bačvu na brodu, a s broda se poljskim telefonom javljalo u podrum kad je dosta (str. 151).
 
 ### Zadruga koja gradi selo
 

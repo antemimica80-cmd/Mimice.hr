@@ -27,7 +27,8 @@ Another option is **Dubrovnik Airport** (about 195 km to Mimice, roughly 3 hours
 
 **From Dubrovnik and Makarska:** take the **D8** along the coast through Makarska and Brela. From the A1 motorway you can leave at the **Šestanovac** exit and take the **D39** down to the sea, then the D8 towards Omiš.
 
-**Motorway** tolls are charged by section. In summer, traffic is heaviest on **Saturdays** (changeover day).
+> [!savjet] Our tip
+> **Motorway** tolls are charged by section. In summer, traffic is heaviest on **Saturdays** (changeover day).
 
 ## By bus
 
@@ -56,6 +57,7 @@ Taxi services: **+385 98 19 44 906** and **+385 92 336 1084**. If you are coming
 
 ## Parking in Mimice
 
-Public parking is **in Juto harbour** and **free of charge**. In July and August it can be full, so it is best to choose accommodation with its own parking space. From the harbour to Kutleša is a 5–10 minute walk. Don't park on the coastal road or in the narrow lanes, as this blocks traffic and the emergency services.
+> [!savjet] Our tip
+> Public parking is **in Juto harbour** and **free of charge**. In July and August it can be full, so it is best to choose accommodation with its own parking space. From the harbour to Kutleša is a 5–10 minute walk. Don't park on the coastal road or in the narrow lanes, as this blocks traffic and the emergency services.
 
 For parking in Omiš, see [omis.hr – parking](https://omis.hr/gradska-uprava/vlastiti-pogon/parking/).

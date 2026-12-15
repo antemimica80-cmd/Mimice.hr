@@ -50,7 +50,8 @@ Turistický poplatek se platí **za osobu a noc**. Obvykle ho vybírá pronajím
 | Sezóna (1. 4. – 30. 9.) | **2,00 €** | 1,80 € |
 | Mimo sezónu | **1,20 €** | 1,00 € |
 
-**Děti do 12 let** poplatek neplatí, **mládež od 12 do 18 let** platí 50 %. Neplatí ho ani osoby se zdravotním postižením 70 % a více a jeden doprovod.
+> [!zanimljivost] Zajímavost
+> **Děti do 12 let** poplatek neplatí, **mládež od 12 do 18 let** platí 50 %. Neplatí ho ani osoby se zdravotním postižením 70 % a více a jeden doprovod.
 
 ## Odpad a recyklace
 
@@ -75,6 +76,7 @@ Turistický poplatek se platí **za osobu a noc**. Obvykle ho vybírá pronajím
 
 **Vítr a moře:** bóra (z pevniny) a jugo (od moře) dokážou rychle zvednout vlny. Když fouká bóra, nevzdalujte se od břehu na nafukovací matraci, SUP nebo kajaku, protože vás vítr odnáší na otevřené moře. Pomoc na moři: **195**.
 
-**Požáry:** v létě je nebezpečí požáru velmi vysoké. **Nerozdělávejte oheň** venku, neodhazujte nedopalky a nenechávejte v přírodě láhve ani sklo. Pokud uvidíte kouř nebo oheň, okamžitě volejte **193** nebo **112**.
+> [!savjet] Náš tip
+> **Požáry:** v létě je nebezpečí požáru velmi vysoké. **Nerozdělávejte oheň** venku, neodhazujte nedopalky a nenechávejte v přírodě láhve ani sklo. Pokud uvidíte kouř nebo oheň, okamžitě volejte **193** nebo **112**.
 
 **Doprava:** magistrála přes Mimice je frekventovaná a úzká. Přecházejte opatrně a děti držte za ruku.

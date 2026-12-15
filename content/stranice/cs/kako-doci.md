@@ -27,7 +27,8 @@ Další možností je **letiště Dubrovník** (asi 195 km do Mimic, zhruba 3 ho
 
 **Od Dubrovníku a Makarské:** silnicí **D8** podél pobřeží přes Makarskou a Brela. Z dálnice A1 lze sjet na sjezdu **Šestanovac** a silnicí **D39** k moři a dál D8 směr Omiš.
 
-**Dálnice** se platí podle úseků. V létě je největší provoz v **sobotu** (den střídání hostů).
+> [!savjet] Náš tip
+> **Dálnice** se platí podle úseků. V létě je největší provoz v **sobotu** (den střídání hostů).
 
 ## Autobusem
 
@@ -56,6 +57,7 @@ Taxi služby: **+385 98 19 44 906** a **+385 92 336 1084**. Pokud přiletíte, j
 
 ## Parkování v Mimicích
 
-Veřejné parkoviště je **v přístavu Juto** a je **zdarma**. V červenci a srpnu bývá plné, proto je nejlepší vybrat si ubytování s vlastním parkovacím místem. Z přístavu na Kutleši je to 5–10 minut chůze. Neparkujte u magistrály ani v úzkých uličkách, protože blokujete provoz i záchranné složky.
+> [!savjet] Náš tip
+> Veřejné parkoviště je **v přístavu Juto** a je **zdarma**. V červenci a srpnu bývá plné, proto je nejlepší vybrat si ubytování s vlastním parkovacím místem. Z přístavu na Kutleši je to 5–10 minut chůze. Neparkujte u magistrály ani v úzkých uličkách, protože blokujete provoz i záchranné složky.
 
 O parkování v Omiši se dočtete na [omis.hr – parkování](https://omis.hr/gradska-uprava/vlastiti-pogon/parking/).

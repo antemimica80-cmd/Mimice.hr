@@ -28,7 +28,8 @@ W samych Mimicach:
 {{PROVJERITI: restoran Val i Cafe bar Tam Tam na Google Kartama su označeni kao privremeno zatvoreni (prosinac 2026.)}}
 - **wyżej w miejscowości:** restauracja Carevi Dvori.
 
-Chleb i pieczywo kupujemy w sklepie przy magistrali, w którym jest piekarnia (czynny od 7 do 22).
+> [!savjet] Nasza rada
+> Chleb i pieczywo kupujemy w sklepie przy magistrali, w którym jest piekarnia (czynny od 7 do 22).
 
 {{PROVJERITI: radno vrijeme i sezona za svaki kafić i restoran}}
 
@@ -44,6 +45,7 @@ Kuchnia dalmatyńska opiera się na **rybach, oliwie, warzywach z ogrodu i winie
 
 ## Wino i oliwa
 
-Okolice Omišu i Makarskiej słyną z czerwonego wina ze szczepu **plavac mali**, uprawianego także w sąsiednich Marušići. W średniowieczu wspomina się o „słynnym winie z Rogoznicy".
+> [!zanimljivost] Ciekawostka
+> Okolice Omišu i Makarskiej słyną z czerwonego wina ze szczepu **plavac mali**, uprawianego także w sąsiednich Marušići. W średniowieczu wspomina się o „słynnym winie z Rogoznicy".
 
 {{PROVJERITI: lokalni proizvođači vina i maslinovog ulja u Mimicama i okolici (OPG, kušaonice)}}

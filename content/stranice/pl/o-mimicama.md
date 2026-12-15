@@ -52,7 +52,8 @@ Według spisów ludności Chorwackiego Urzędu Statystycznego Mimice miały:
 | 2011 | 216 |
 | 2021 | **241** |
 
-Mimice figurują jako osobna miejscowość od **1948 roku**, kiedy wydzielono je z Lokvy Rogoznicy. Dane z wcześniejszych lat dotyczą dawnej części tamtej miejscowości. Latem ludzi jest tu znacznie więcej dzięki gościom i właścicielom domów wakacyjnych.
+> [!zanimljivost] Ciekawostka
+> Mimice figurują jako osobna miejscowość od **1948 roku**, kiedy wydzielono je z Lokvy Rogoznicy. Dane z wcześniejszych lat dotyczą dawnej części tamtej miejscowości. Latem ludzi jest tu znacznie więcej dzięki gościom i właścicielom domów wakacyjnych.
 
 ## Przyroda
 
@@ -64,7 +65,8 @@ Wybrzeże jest żwirowe i kamieniste, z małymi zatoczkami, a morze czyste i prz
 
 Mimice mają **klimat śródziemnomorski**: długie, gorące i słoneczne lata oraz łagodne, bardziej deszczowe zimy. Na morze i kąpiele najprzyjemniejsze są czerwiec, lipiec, sierpień i wrzesień. Maj i październik są dobre na spacery, wędrówki i wycieczki.
 
-Typowe wiatry tego wybrzeża to **bura** (zimna i silna, od lądu), **jugo** (wilgotne, od morza, przynosi fale i deszcz) i letni **maestral** (orzeźwiający wiatr od morza po południu).
+> [!zanimljivost] Ciekawostka
+> Typowe wiatry tego wybrzeża to **bura** (zimna i silna, od lądu), **jugo** (wilgotne, od morza, przynosi fale i deszcz) i letni **maestral** (orzeźwiający wiatr od morza po południu).
 
 {{PROVJERITI: službeni klimatski podaci (DHMZ) — prosječne mjesečne temperature zraka i mora za Split ili Makarsku}}
 
@@ -90,17 +92,15 @@ Spółdzielnia rolnicza Mimice powstała wiosną **1945 roku** (s. 124, 136). W 
 
 W **1951 roku** spółdzielnia otworzyła w Zagrzebiu, przy ulicy Jurišićevej, winiarnię **„Loza”**. Do kieliszka wina dostawało się talerz drobnej smażonej ryby, „w systemie, który później nazwano samoobsługą”. Książka pisze, że było to jakieś dziesięć lat przed tym, jak sklepy samoobsługowe dotarły do Jugosławii (s. 168). W 1971 roku „Loza” zatrudniała piętnaście osób (s. 168).
 
-### Prąd, pod który wieś sama kopała
-
-Przez długi czas wieś nie miała prądu. Pieniądze zdobyli mieszkańcy Mimic żyjący w Splicie, spółdzielnia sprzedała swoją łódź i beczki, a mieszkańcy sami kopali doły pod słupy. Prąd dotarł w **1955 roku**. Na stacji transformatorowej napisano: „Towarzysz przy towarzyszu, zbudowała spółdzielnia” (s. 130).
+> [!prica] Prąd, pod który wieś sama kopała
+> Przez długi czas wieś nie miała prądu. Pieniądze zdobyli mieszkańcy Mimic żyjący w Splicie, spółdzielnia sprzedała swoją łódź i beczki, a mieszkańcy sami kopali doły pod słupy. Prąd dotarł w **1955 roku**. Na stacji transformatorowej napisano: „Towarzysz przy towarzyszu, zbudowała spółdzielnia” (s. 130).
 
 ### Pieniądze tylko dla Mimic
 
 Od **1 maja 1957** spółdzielnia miała własne bony na 100, 500, 1000 i 5000 dinarów, drukowane w Splicie. Reporter tygodnika Globus pisał w 1963 roku, że mieszkańcy Mimic „wszystko sprzedają i kupują tylko za te swoje pieniądze” (s. 131, 151).
 
-### Wino rurą prosto do łodzi
-
-Ten sam reporter opisał plastikową rurę długości **270 metrów**, od piwnicy spółdzielni do portu Kutleša. Wino płynęło prosto do beczki na łodzi, a z łodzi dzwoniono telefonem polowym do piwnicy, gdy beczka była pełna (s. 151).
+> [!prica] Wino rurą prosto do łodzi
+> Ten sam reporter opisał plastikową rurę długości **270 metrów**, od piwnicy spółdzielni do portu Kutleša. Wino płynęło prosto do beczki na łodzi, a z łodzi dzwoniono telefonem polowym do piwnicy, gdy beczka była pełna (s. 151).
 
 ### Spółdzielnia, która buduje wieś
 

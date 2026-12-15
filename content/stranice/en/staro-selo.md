@@ -30,13 +30,15 @@ The village was founded **around 1772** by Mimica families who came from **Svini
 
 The family tree in our [Knjiga općena](/hr/knjiga-opcena/) begins with **Mijo Tavrić Tavra, known as Mijo Mimica**, born in **1672**. That is why in 2022 we celebrated 250 years of Mimice and 350 years since the birth of the first Mimica.
 
-From the very beginning, everyone in Mimice has had the surname **Mimica**. So that we know who is who, every family also has its own nickname. {{PROVJERITI: obiteljski nadimci — potvrditi s domaćima}}
+> [!zanimljivost] Did you know?
+> From the very beginning, everyone in Mimice has had the surname **Mimica**. So that we know who is who, every family also has its own nickname. {{PROVJERITI: obiteljski nadimci — potvrditi s domaćima}}
 
 ## How people lived
 
 At the end of the 19th century about **200 people** lived in the village. They lived from vineyards and wine. The people of Mimice had **16 sailing ships** that carried their wine to Trieste, and they had their own taverns in Trieste too.
 
-When the vineyards fell ill and steamships replaced the sailing ships, poverty set in. Many went across the ocean. More people left Mimice for southern Chile than any other place in the Omiš area.
+> [!prica] A story
+> When the vineyards fell ill and steamships replaced the sailing ships, poverty set in. Many went across the ocean. More people left Mimice for southern Chile than any other place in the Omiš area.
 
 When someone left, people sang:
 

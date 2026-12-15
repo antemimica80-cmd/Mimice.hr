@@ -44,7 +44,8 @@ Approximate sunset times in the middle of each month, local time:
 
 We calculated the times for the centre of Mimice. If there is an island or a hill on the horizon, the sun disappears a minute or two earlier. The latest sunset is around 21 June, at about 20:37.
 
-In summer the sun sets in the north-west, and in winter in the south-west. So over the year the sunset point slowly moves along the horizon. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
+> [!zanimljivost] Did you know?
+> In summer the sun sets in the north-west, and in winter in the south-west. So over the year the sunset point slowly moves along the horizon. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
 
 ## Where to watch
 

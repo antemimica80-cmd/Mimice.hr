@@ -20,7 +20,8 @@ Svako selo ima svoj orijentir. Naš je kameni zvonik sv. Roka. Vidi se s obje pl
 
 Sredinom 19. stoljeća Mimičana je u Rogoznici bilo sve više, a do župne crkve i groblja u Lokvi bilo je daleko. Htjeli su nešto svoje. Godine **1857.** petorica, Nikola, Bartul, Josip, Mate i Marijan Mimica, zamolila su župnika don Andriju Matešana da smiju podići kapelu na Glavici, **o svom trošku i iz zavjeta sv. Roku**. Crkvena vlast pristala je uz jedan uvjet: da kapela župu ne košta ni novčića. Mimičani su je sagradili brzo. Već **15. lipnja 1857.** don Andrija u njoj je rekao prvu misu. Desetak godina kasnije dobila je i zvonik (Knjiga općena, str. 77).
 
-Zašto baš sv. Roko? Predaja kaže da je **1815.** kraj pogodila kuga, a da od nje nije umro nijedan Mimica, jer su se zavjetovali sv. Roku, zaštitniku od kužnih bolesti (str. 66, 405). Svetac je, dakle, svoj dio posla odradio, a selo mu se odužilo crkvom. Godine **1866.** stigao je i njegov kip, ravno iz **Venecije**, blagoslovljen 16. kolovoza, na sam blagdan (str. 78).
+> [!prica] Priča
+> Zašto baš sv. Roko? Predaja kaže da je **1815.** kraj pogodila kuga, a da od nje nije umro nijedan Mimica, jer su se zavjetovali sv. Roku, zaštitniku od kužnih bolesti (str. 66, 405). Svetac je, dakle, svoj dio posla odradio, a selo mu se odužilo crkvom. Godine **1866.** stigao je i njegov kip, ravno iz **Venecije**, blagoslovljen 16. kolovoza, na sam blagdan (str. 78).
 
 ## Crkva koju župnik nije htio blagosloviti
 
@@ -55,7 +56,8 @@ E sad, ono što nitko ne očekuje. Unutra je stalna izložba slika suvremenih hr
 
 Umjetnici su dobili jednu temu: *„Što nam priča vječno svjetlo”*. Slike je darovalo **78 autora**, a izloženo ih je pedesetak. Među njima su Berber, Botteri, Budiša, Pulitika, Rabuzin, Trebotić i Veža. Postav je napravio povjesničar umjetnosti **Joško Belamarić**, a izložba je otvorena na blagdan sv. Roka.
 
-Stručnjaci su zapisali da je to rijedak, gotovo jedinstven primjer galerije suvremene umjetnosti u crkvi u kojoj se služi misa. Mala seoska crkva s Rabuzinom na zidu. Malo koje selo to može reći.
+> [!zanimljivost] Zanimljivost
+> Stručnjaci su zapisali da je to rijedak, gotovo jedinstven primjer galerije suvremene umjetnosti u crkvi u kojoj se služi misa. Mala seoska crkva s Rabuzinom na zidu. Malo koje selo to može reći.
 
 {{PROVJERITI: godina otvaranja zbirke i kada je crkva otvorena za posjet izvan mise}}
 

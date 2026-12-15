@@ -30,7 +30,8 @@ U samim Mimicama:
 {{PROVJERITI: restoran Val i Cafe bar Tam Tam na Google Kartama su označeni kao privremeno zatvoreni (prosinac 2026.)}}
 - **gore u mjestu:** restoran Carevi Dvori.
 
-Kruh i peciva kupujemo u dućanu na magistrali, u sklopu kojeg je pekara (radi od 7 do 22 sata).
+> [!savjet] Naš savjet
+> Kruh i peciva kupujemo u dućanu na magistrali, u sklopu kojeg je pekara (radi od 7 do 22 sata).
 
 {{PROVJERITI: radno vrijeme i sezona za svaki kafić i restoran}}
 
@@ -46,6 +47,7 @@ Dalmatinska kuhinja temelji se na **ribi, maslinovu ulju, povrću iz vrta i vinu
 
 ## Vino i maslinovo ulje
 
-Kraj oko Omiša i Makarske poznat je po crnom vinu od sorte **plavac mali**, koja se uzgaja i u susjednim Marušićima. U srednjem vijeku spominje se „poznato rogozničko vino”.
+> [!zanimljivost] Zanimljivost
+> Kraj oko Omiša i Makarske poznat je po crnom vinu od sorte **plavac mali**, koja se uzgaja i u susjednim Marušićima. U srednjem vijeku spominje se „poznato rogozničko vino”.
 
 {{PROVJERITI: lokalni proizvođači vina i maslinovog ulja u Mimicama i okolici (OPG, kušaonice)}}

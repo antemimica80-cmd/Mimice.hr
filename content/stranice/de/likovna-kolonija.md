@@ -29,7 +29,8 @@ Acht Bildhauer, jeder vor seinem Block aus weißem **Brač-Stein**:
 - **Niels Tofahrn**, Deutschland
 - **Hugues Brusa**, Italien
 
-Das Vorwort zum Katalog schrieb der Kunsthistoriker **Joško Belamarić**. Über Jakšićs Christus schrieb er, er sei „buchstäblich aus dem Stein auferstanden“.
+> [!prica] Eine Geschichte
+> Das Vorwort zum Katalog schrieb der Kunsthistoriker **Joško Belamarić**. Über Jakšićs Christus schrieb er, er sei „buchstäblich aus dem Stein auferstanden“.
 
 ## Licht, Liebe, Frieden
 
@@ -69,7 +70,8 @@ Am **26. Juli 2019** wurde die **Via Artistica** eröffnet, eine Straße der Sku
 
 ## Die meisten Skulpturen pro Kopf?
 
-Das hört man hier oft: Mimice habe **die meisten Kunstwerke pro Einwohner**. Ein Zeitungsartikel trug sogar diese Überschrift. Eine schöne Geschichte, und wir glauben sie gern, aber offiziell gemessen hat das niemand.
+> [!zanimljivost] Wussten Sie schon?
+> Das hört man hier oft: Mimice habe **die meisten Kunstwerke pro Einwohner**. Ein Zeitungsartikel trug sogar diese Überschrift. Eine schöne Geschichte, und wir glauben sie gern, aber offiziell gemessen hat das niemand.
 
 {{PROVJERITI: postoji li službeno mjerenje ili prijava za Guinnessovu knjigu rekorda}}
 

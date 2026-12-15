@@ -52,7 +52,8 @@ Turistička pristojba plaća se **po osobi i noćenju**. Obično je naplaćuje i
 | Sezona (1. 4. – 30. 9.) | **2,00 €** | 1,80 € |
 | Izvan sezone | **1,20 €** | 1,00 € |
 
-**Djeca do 12 godina** ne plaćaju pristojbu, a **mladi od 12 do 18 godina** plaćaju 50 %. Ne plaćaju je ni osobe s invaliditetom od 70 % i više te jedan pratitelj.
+> [!zanimljivost] Zanimljivost
+> **Djeca do 12 godina** ne plaćaju pristojbu, a **mladi od 12 do 18 godina** plaćaju 50 %. Ne plaćaju je ni osobe s invaliditetom od 70 % i više te jedan pratitelj.
 
 ## Otpad i reciklaža
 
@@ -77,6 +78,7 @@ Turistička pristojba plaća se **po osobi i noćenju**. Obično je naplaćuje i
 
 **Vjetar i more:** bura (s kopna) i jugo (s mora) mogu brzo podići valove. Kad puše bura, ne otiskujte se daleko od obale na madracu, SUP-u ili kajaku, jer vas vjetar odnosi prema pučini. Za pomoć na moru zovite **195**.
 
-**Požari:** ljeti je opasnost od požara vrlo visoka. **Ne palite vatru** na otvorenom, ne bacajte opuške i ne ostavljajte boce i staklo u prirodi. Ako vidite dim ili vatru, odmah zovite **193** ili **112**.
+> [!savjet] Naš savjet
+> **Požari:** ljeti je opasnost od požara vrlo visoka. **Ne palite vatru** na otvorenom, ne bacajte opuške i ne ostavljajte boce i staklo u prirodi. Ako vidite dim ili vatru, odmah zovite **193** ili **112**.
 
 **Promet:** magistrala kroz Mimice je prometna i uska. Prelazite oprezno, a djecu držite za ruku.

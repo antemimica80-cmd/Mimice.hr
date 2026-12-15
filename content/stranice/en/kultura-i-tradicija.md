@@ -29,7 +29,8 @@ A Dalmatian **festa** is a celebration for the whole village: mass and a process
 
 A **klapa** is a group of five to eight singers who sing in harmony, **a cappella**, without instruments. Klapa singing has been on UNESCO's list of the intangible cultural heritage of humanity since **2012** and is protected cultural heritage of the Republic of Croatia.
 
-Since **1967**, Omiš has hosted the **Festival of Dalmatian Klapa**, the most prestigious klapa festival. Every July it fills the streets of Omiš almost every evening. Omiš is about twenty minutes' drive from Mimice. More in [Events](#dogadaji).
+> [!zanimljivost] Did you know?
+> Since **1967**, Omiš has hosted the **Festival of Dalmatian Klapa**, the most prestigious klapa festival. Every July it fills the streets of Omiš almost every evening. Omiš is about twenty minutes' drive from Mimice. More in [Events](#dogadaji).
 
 ## Art colonies
 
@@ -45,6 +46,7 @@ Mimice and Medići also host an art colony. Painters are drawn by the same thing
 
 ## The local dialect
 
-The speech of Mimice belongs to the **Ikavian** dialect (Younger Ikavian, Western dialect). People say *lipo*, *bilo*, *mliko* rather than *lijepo*, *bijelo*, *mlijeko* (beautiful, white, milk). Like the rest of Dalmatia, it is full of words of Italian and Venetian origin.
+> [!zanimljivost] Did you know?
+> The speech of Mimice belongs to the **Ikavian** dialect (Younger Ikavian, Western dialect). People say *lipo*, *bilo*, *mliko* rather than *lijepo*, *bijelo*, *mlijeko* (beautiful, white, milk). Like the rest of Dalmatia, it is full of words of Italian and Venetian origin.
 
 A small glossary of expressions follows below. {{PROVJERITI: izraze iz rječnika potvrditi s mještanima Mimica}}

@@ -52,7 +52,8 @@ Laut den Volkszählungen des Kroatischen Statistikamts hatte Mimice:
 | 2011 | 216 |
 | 2021 | **241** |
 
-Mimice wird seit **1948** als eigener Ort geführt, als es von Lokva Rogoznica abgetrennt wurde. Für frühere Jahre beziehen sich die Zahlen auf den damaligen Teil dieses Ortes. Im Sommer sind wegen der Gäste und der Besitzer von Ferienhäusern deutlich mehr Menschen im Ort.
+> [!zanimljivost] Wussten Sie schon?
+> Mimice wird seit **1948** als eigener Ort geführt, als es von Lokva Rogoznica abgetrennt wurde. Für frühere Jahre beziehen sich die Zahlen auf den damaligen Teil dieses Ortes. Im Sommer sind wegen der Gäste und der Besitzer von Ferienhäusern deutlich mehr Menschen im Ort.
 
 ## Natur
 
@@ -64,7 +65,8 @@ Die Küste ist kiesig und felsig, mit kleinen Buchten, und das Meer ist sauber u
 
 Mimice hat ein **mediterranes Klima**: lange, heiße und sonnige Sommer und milde, regenreichere Winter. Zum Baden sind Juni, Juli, August und September am angenehmsten. Mai und Oktober eignen sich gut für Spaziergänge, Wanderungen und Ausflüge.
 
-Typisch für diese Küste sind die Winde **Bora** (kalt und stark, vom Land), **Jugo** (feucht, vom Meer, bringt Wellen und Regen) und der sommerliche **Maestral** (erfrischender Wind vom Meer am Nachmittag).
+> [!zanimljivost] Wussten Sie schon?
+> Typisch für diese Küste sind die Winde **Bora** (kalt und stark, vom Land), **Jugo** (feucht, vom Meer, bringt Wellen und Regen) und der sommerliche **Maestral** (erfrischender Wind vom Meer am Nachmittag).
 
 {{PROVJERITI: službeni klimatski podaci (DHMZ) — prosječne mjesečne temperature zraka i mora za Split ili Makarsku}}
 
@@ -90,17 +92,15 @@ Die Landwirtschaftsgenossenschaft Mimice wurde im Frühjahr **1945** gegründet 
 
 **1951** eröffnete die Genossenschaft in Zagreb, in der Jurišićeva-Straße, die Weinstube **„Loza“**. Zum Glas Wein gab es einen Teller kleiner gebratener Fische, „nach dem System, das später Selbstbedienung genannt wurde“. Laut dem Buch war das etwa zehn Jahre, bevor Selbstbedienungsläden nach Jugoslawien kamen (S. 168). 1971 hatte die „Loza“ fünfzehn Beschäftigte (S. 168).
 
-### Strom, für den das Dorf selbst grub
-
-Lange hatte das Dorf keinen Strom. Mimičani in Split trieben das Geld auf, die Genossenschaft verkaufte ihr Boot und ihre Fässer, und die Dorfbewohner gruben die Löcher für die Masten selbst. **1955** kam der Strom. Auf dem Trafohäuschen stand: „Genosse für Genosse, gebaut von der Genossenschaft“ (S. 130).
+> [!prica] Strom, für den das Dorf selbst grub
+> Lange hatte das Dorf keinen Strom. Mimičani in Split trieben das Geld auf, die Genossenschaft verkaufte ihr Boot und ihre Fässer, und die Dorfbewohner gruben die Löcher für die Masten selbst. **1955** kam der Strom. Auf dem Trafohäuschen stand: „Genosse für Genosse, gebaut von der Genossenschaft“ (S. 130).
 
 ### Geld nur für Mimice
 
 Ab dem **1. Mai 1957** hatte die Genossenschaft eigene Gutscheine zu 100, 500, 1000 und 5000 Dinar, gedruckt in Split. Ein Reporter des Globus schrieb 1963, die Mimičani „verkaufen und kaufen alles nur mit diesem ihrem Geld“ (S. 131, 151).
 
-### Wein per Rohr direkt ins Boot
-
-Derselbe Reporter beschrieb einen **270 Meter** langen Kunststoffschlauch vom Genossenschaftskeller bis zum Hafen Kutleša. Der Wein floss direkt in ein Fass auf dem Boot, und vom Boot aus rief man per Feldtelefon im Keller an, wenn es voll war (S. 151).
+> [!prica] Wein per Rohr direkt ins Boot
+> Derselbe Reporter beschrieb einen **270 Meter** langen Kunststoffschlauch vom Genossenschaftskeller bis zum Hafen Kutleša. Der Wein floss direkt in ein Fass auf dem Boot, und vom Boot aus rief man per Feldtelefon im Keller an, wenn es voll war (S. 151).
 
 ### Eine Genossenschaft, die das Dorf baut
 
