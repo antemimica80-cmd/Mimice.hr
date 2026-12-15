@@ -2,7 +2,7 @@
 naziv: Strand Juto
 title: "Strand Juto, Mimice – Kieselstrand bei Omiš"
 description: "Juto ist einer der zwei bekanntesten Strände in Mimice bei Omiš. Tipps von Einheimischen: wann kommen, mit Kindern, Zugang und Parken."
-kratko: "Einer der zwei Strände, die wir und unsere Gäste gleichermaßen lieben."
+kratko: "Direkt am Hafen, am Parkplatz und im Ort."
 pristup: "Von der Küstenstraße über die Straße Prilaz moru bis zum kleinen Hafen. Nach Kutleša sind es 5–10 Minuten zu Fuß."
 parking: "Im Hafen Juto, kostenlos. In der Saison kann es voll werden."
 hlad: "Etwas, aber wenig. Bringen Sie einen Sonnenschirm mit."

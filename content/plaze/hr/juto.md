@@ -2,7 +2,7 @@
 naziv: Plaža Juto
 title: "Plaža Juto, Mimice – šljunčana plaža kod Omiša"
 description: "Juto je jedna od dviju najpoznatijih plaža u Mimicama kod Omiša. Savjeti domaćih: kada doći, kako s djecom, pristup i parking."
-kratko: "Jedna od dviju plaža koje volimo i mi i naši gosti."
+kratko: "Uz luku, parking i mjesto."
 tip: sljunak
 pristup: "S magistrale cestom Prilaz moru, do same lučice. Do Kutleše je 5–10 minuta hoda."
 parking: "U luci Juto, besplatno. U sezoni zna biti gužva."
@@ -21,7 +21,7 @@ slika: /img/foto/juto-ljeto.jpg
 slikaAlt: "Plaža Juto ljeti: šljunak, tirkizno more, lučica i kuće ispod Omiške Dinare"
 istaknuto: true
 redoslijed: 1
-izvori: [4, 6, 62, 63, 65, 64]
+izvori: [4, 6, 62, 63, 65, 64, 77]
 fotografije:
   - { src: /img/foto/porat-noc-barke.jpg, opis: "Barke u portu noću, svjetla na vodi" }
   - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Jedrilice u portu, 1960." }

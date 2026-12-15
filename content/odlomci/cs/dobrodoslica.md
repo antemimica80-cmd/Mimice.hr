@@ -1,5 +1,5 @@
 ---
-naslov: Vítejte u nás
+naslov: Co vás čeká
 ---
 
-Jsme rádi, že jste tady. Mimice jsou malé místo bez velkých hotelů a hlasité hudby, se dvěma plážemi, které máme rádi (Juto a Kutleša), starou vesnicí a pohořím Omiška Dinara za zády. Sepsali jsme tu to, co bychom vám řekli u dveří.
+V Mimicích se odjakživa všichni jmenují Mimica. Máme dvě pláže, starou kamennou vesnici a horu hned za domy. Sepsali jsme tu, co bychom vám řekli na terase.

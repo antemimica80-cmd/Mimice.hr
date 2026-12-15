@@ -4,12 +4,13 @@ import { useT, pathFor, type Locale } from '@/i18n';
 interface Props {
   lang: Locale;
   image?: string;
+  mobileImage?: string;
 }
-const { lang, image = '/img/foto/kutlesa-odozgo.jpg' } = Astro.props;
+const { lang, image = '/img/foto/hero-kutlesa.jpg', mobileImage = '/img/foto/hero-kutlesa-uspravno.jpg' } = Astro.props;
 const t = useT(lang);
 ---
 <section class="hero">
-  <Photo class="hero-img" src={image} alt={t.hero.imageAlt} loading="eager" fetchpriority="high" sizes="100vw" />
+  <Photo class="hero-img" src={image} alt={t.hero.imageAlt} loading="eager" fetchpriority="high" sizes="100vw" mobileSrc={mobileImage} />
   <div class="hero-sjena" aria-hidden="true"></div>
   <div class="container hero-tekst">
     <p class="eyebrow hero-eyebrow">{t.site.tagline}</p>
@@ -69,13 +70,15 @@ const t = useT(lang);
     max-width: 14ch;
     color: #fff;
     text-wrap: balance;
+    text-shadow: 0 2px 18px rgb(0 0 0 / 0.45);
   }
   .hero-sub {
     margin-top: var(--space-4);
     font-size: clamp(1.1rem, 1rem + 0.5vw, 1.4rem);
     line-height: 1.45;
     max-width: 34rem;
-    color: rgb(255 255 255 / 0.92);
+    color: rgb(255 255 255 / 0.95);
+    text-shadow: 0 1px 10px rgb(0 0 0 / 0.5);
   }
   .hero-cta {
     display: flex;
@@ -93,15 +96,16 @@ const t = useT(lang);
     border-color: #fff;
     background: rgb(255 255 255 / 0.1);
   }
-  /* Mobitel: okvir je uzak i visok, pa fotografiju uvećavamo prema plaži (dolje lijevo). */
+  /* Mobitel: zaseban uspravni izrez (hero-kutlesa-uspravno.jpg), bez uvećavanja, da slika ostane oštra. */
   @media (max-width: 40rem) {
     .hero {
-      min-height: clamp(30rem, 82svh, 42rem);
+      min-height: clamp(32rem, 86svh, 46rem);
     }
     .hero :global(.hero-img img) {
-      object-position: 22% 100%;
-      transform: scale(1.35);
-      transform-origin: 16% 96%;
+      object-position: 50% 100%;
+    }
+    .hero-sjena {
+      background: linear-gradient(to top, rgb(6 22 32 / 0.86) 0%, rgb(6 22 32 / 0.55) 42%, rgb(6 22 32 / 0.1) 70%, rgb(6 22 32 / 0) 85%);
     }
   }
 </style>

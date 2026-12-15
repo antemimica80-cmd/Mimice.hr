@@ -2,7 +2,7 @@
 naziv: Pláž Juto
 title: "Pláž Juto, Mimice – oblázková pláž u Omiše"
 description: "Juto je jedna ze dvou nejznámějších pláží v Mimicích u Omiše. Rady místních: kdy přijít, s dětmi, přístup a parkování."
-kratko: "Jedna ze dvou pláží, které máme rádi my i naši hosté."
+kratko: "Hned u přístavu, parkoviště a vesnice."
 pristup: "Z pobřežní silnice ulicí Prilaz moru až k přístavu. Ke Kutleši je to 5–10 minut pěšky."
 parking: "V přístavu Juto, zdarma. V sezóně bývá plno."
 hlad: "Trochu ano, ale málo. Vezměte si slunečník."

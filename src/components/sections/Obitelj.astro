@@ -5,15 +5,16 @@
  * Tirkizna se ovdje koristi samo za ukrase (krugovi ikona, valić, rubovi).
  */
 import Oznaka from '@/components/art/Oznaka.astro';
-import BeachCards from './BeachCards.astro';
-import { pathFor, useT, type Locale } from '@/i18n';
+import { pathFor, type Locale } from '@/i18n';
 import { getLocalized } from '@/lib/content';
 import { obitelj } from '@/data/obitelj';
 
 interface Props {
   lang: Locale;
+  /** Koji dio bloka: kartice za obitelji, popis izleta ili praktični kutak (naslovnica ih slaže zasebno). */
+  dio: 'obitelj' | 'izleti' | 'prakticno';
 }
-const { lang } = Astro.props;
+const { lang, dio } = Astro.props;
 const o = obitelj(lang);
 const IZLETI = ['omis', 'kanjon-cetine', 'brela', 'makarska'];
 const sviIzleti = await getLocalized('izleti', lang);
@@ -21,16 +22,12 @@ const izleti = IZLETI.map((s) => sviIzleti.find((i) => i.slug === s)).filter((i)
 const jelen = sviIzleti.find((i) => i.slug === 'jelen-brac');
 const izletiUrl = pathFor('excursions', lang);
 ---
-<section class="obitelj" aria-labelledby="obitelj-h">
-  <div class="container">
+{dio === 'obitelj' && (
+  <div class="obitelj">
     <header class="obitelj-zaglavlje">
-      <svg class="valic" viewBox="0 0 120 12" width="96" height="10" aria-hidden="true">
-        <path d="M2 8 q10 -8 20 0 t20 0 t20 0 t20 0 t20 0 t16 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-      </svg>
-      <h2 id="obitelj-h" class="sekcija-naslov">{o.title}</h2>
+      <h3 id="obitelj-h" class="podnaslov">{o.title}</h3>
       <p class="obitelj-lead">{o.lead}</p>
     </header>
-
     <ul role="list" class="zasto">
       {
         o.cards.map((c) => (
@@ -51,70 +48,60 @@ const izletiUrl = pathFor('excursions', lang);
                 <Oznaka name={c.icon} size={30} />
               )}
             </span>
-            <h3>{c.title}</h3>
+            <h4>{c.title}</h4>
             <p>{c.text}</p>
           </li>
         ))
       }
     </ul>
-
-    <h3 class="podnaslov">{o.beachesTitle}</h3>
-    <BeachCards lang={lang} onlyFeatured headingLevel={3} />
-    <p class="vise"><a href={pathFor('beaches', lang)}>{useT(lang).home.beachesLink} →</a></p>
-
-    <div class="dvojac">
-      <div class="kutija">
-        <h3>{o.tripsTitle}</h3>
-        <ul role="list" class="izleti">
-          {jelen && (
-            <li>
-              <a href={`${pathFor('activities', lang)}#brod`}>{jelen.data.naziv}</a>
-              <span class="min">{o.boat}</span>
-            </li>
-          )}
-          {
-            izleti.map((i) => (
-              <li>
-                <a href={`${pathFor('activities', lang)}#${i!.slug}`}>{i!.data.naziv}</a>
-                <span class="min">{i!.data.voznja}</span>
-              </li>
-            ))
-          }
-        </ul>
-        <p class="napomena">{o.tripsNote}</p>
-        <p class="vise"><a href={izletiUrl}>{o.tripsLink} →</a></p>
-      </div>
-
-      <div class="kutija">
-        <h3>{o.practicalTitle}</h3>
-        <dl class="prakticno">
-          {
-            o.practical.map((p) => (
-              <div>
-                <dt>{p.label}</dt>
-                <dd>{p.value === '112' ? <a href="tel:112" class="hitno">112</a> : p.value}</dd>
-              </div>
-            ))
-          }
-        </dl>
-        <p class="vise"><a href={pathFor('practical', lang)}>{o.practicalLink} →</a></p>
-      </div>
-    </div>
   </div>
-</section>
+)}
+
+{dio === 'izleti' && (
+  <div class="kutija">
+    <ul role="list" class="izleti">
+      {jelen && (
+        <li>
+          <a href={`${pathFor('activities', lang)}#brod`}>{jelen.data.naziv}</a>
+          <span class="min">{o.boat}</span>
+        </li>
+      )}
+      {
+        izleti.map((i) => (
+          <li>
+            <a href={`${pathFor('activities', lang)}#${i!.slug}`}>{i!.data.naziv}</a>
+            <span class="min">{i!.data.voznja}</span>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="napomena">{o.tripsNote}</p>
+    <p class="vise"><a href={izletiUrl}>{o.tripsLink} →</a></p>
+  </div>
+)}
+
+{dio === 'prakticno' && (
+  <div class="kutija">
+    <dl class="prakticno">
+      {
+        o.practical.map((p) => (
+          <div>
+            <dt>{p.label}</dt>
+            <dd>{p.value === '112' ? <a href="tel:112" class="hitno">112</a> : p.value}</dd>
+          </div>
+        ))
+      }
+    </dl>
+    <p class="vise"><a href={pathFor('practical', lang)}>{o.practicalLink} →</a></p>
+  </div>
+)}
 
 <style>
   .obitelj {
-    padding-block: var(--space-8) var(--space-7);
-    background: linear-gradient(to bottom, var(--tirkiz-soft), transparent 22rem);
+    margin-top: var(--space-7);
   }
   .obitelj-zaglavlje {
     max-width: 40rem;
-  }
-  .valic {
-    color: var(--tirkiz);
-    display: block;
-    margin-bottom: var(--space-2);
   }
   .obitelj-lead {
     color: var(--text-muted);
@@ -124,10 +111,16 @@ const izletiUrl = pathFor('excursions', lang);
   .zasto {
     list-style: none;
     padding: 0;
-    margin: var(--space-6) 0 var(--space-7);
+    margin: var(--space-5) 0 0;
     display: grid;
-    gap: var(--space-4);
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: var(--space-3);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @media (min-width: 52rem) {
+    .zasto {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-4);
+    }
   }
   .zasto li {
     background: var(--paper);
@@ -136,6 +129,16 @@ const izletiUrl = pathFor('excursions', lang);
     border-radius: var(--radius-lg);
     padding: var(--space-4);
     box-shadow: var(--shadow);
+  }
+  @media (max-width: 40rem) {
+    .zasto li {
+      padding: var(--space-3);
+    }
+    .krug {
+      width: 2.6rem;
+      height: 2.6rem;
+      margin-bottom: var(--space-2) !important;
+    }
   }
   .krug {
     display: inline-grid;
@@ -147,7 +150,7 @@ const izletiUrl = pathFor('excursions', lang);
     color: var(--tirkiz-ink);
     margin-bottom: var(--space-3);
   }
-  .zasto h3 {
+  .zasto h4 {
     font-size: 1.1rem;
     margin: 0 0 var(--space-1);
   }

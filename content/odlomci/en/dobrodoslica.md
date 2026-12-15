@@ -1,5 +1,5 @@
 ---
-naslov: Here's the deal
+naslov: What to expect
 ---
 
-Mimice is small. No big hotels, no loud music. What you do get: two beaches we love, Juto and Kutleša, an old stone village and Omiška Dinara rising right behind you. This guide is everything you need to know. Short, accurate, zero marketing fluff.
+In Mimice, everyone has been called Mimica from the very start. We have two beaches, an old stone village and a mountain right behind the houses. Here we've written down what we'd tell you on the terrace.

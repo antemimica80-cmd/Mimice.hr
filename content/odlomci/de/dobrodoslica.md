@@ -1,5 +1,5 @@
 ---
-naslov: Willkommen bei uns
+naslov: Was Sie erwartet
 ---
 
-Schön, dass Sie da sind. Mimice ist ein kleiner Ort ohne große Hotels und laute Musik, mit zwei Stränden, die wir lieben (Juto und Kutleša), einem alten Dorf und der Omiška Dinara im Rücken. Hier haben wir aufgeschrieben, was wir Ihnen an der Tür sagen würden.
+In Mimice heißen seit jeher alle Mimica. Wir haben zwei Strände, ein altes Steindorf und den Berg direkt hinter den Häusern. Hier haben wir aufgeschrieben, was wir Ihnen auf der Terrasse erzählen würden.

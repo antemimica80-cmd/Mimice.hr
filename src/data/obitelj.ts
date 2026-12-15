@@ -25,7 +25,7 @@ export interface ObiteljTekst {
 
 const hr: ObiteljTekst = {
   title: 'Mimice za obitelji',
-  lead: 'Malo mjesto, dvije plaže s plićakom i sve na pješačkoj udaljenosti. Auto možete ostaviti na parkingu cijeli tjedan.',
+  lead: 'Malo mjesto i sve na pješačkoj udaljenosti. Auto možete ostaviti na parkingu cijeli tjedan.',
   cards: [
     { icon: 'plicak', title: 'Plićak na obje plaže', text: 'I Juto i Kutleša imaju plićak. Mali se brčkaju, vi sjedite na šljunku i gledate.' },
     { icon: 'kolica', title: 'S kolicima do mora', text: 'Do obje plaže može se s dječjim kolicima. Bez stepenica i bez nošenja.' },
@@ -33,7 +33,7 @@ const hr: ObiteljTekst = {
     { icon: 'ducan', title: 'Kruh od jutra', text: 'Dućan s pekarom radi od 7 do 22 sata. Doručak je riješen prije nego se djeca probude.' },
   ],
   beachesTitle: 'Plaže, što ima na kojoj',
-  tripsTitle: 'Izleti za pola dana',
+  tripsTitle: 'Izleti iz Mimica',
   tripsNote: 'Vožnja bez gužve. Ljeti računajte dulje.',
   boat: 'brodom iz Mimica',
   practicalTitle: 'Sve na jednom mjestu',
@@ -53,7 +53,7 @@ const hr: ObiteljTekst = {
 
 const en: ObiteljTekst = {
   title: 'Mimice for families',
-  lead: 'A small village, two beaches with shallow water and everything within walking distance. Park the car on day one and forget about it.',
+  lead: 'A small village with everything within walking distance. Park the car on day one and forget about it.',
   cards: [
     { icon: 'plicak', title: 'Shallow water at both beaches', text: 'Juto and Kutleša both have a shallow end. The little ones splash, you sit on the pebbles and watch.' },
     { icon: 'kolica', title: 'Stroller to the sea', text: 'You can push a stroller all the way to both beaches. No stairs, no carrying.' },
@@ -61,7 +61,7 @@ const en: ObiteljTekst = {
     { icon: 'ducan', title: 'Fresh bread from 7 a.m.', text: 'The grocery store with a bakery is open 7 a.m. to 10 p.m. Breakfast is handled before the kids wake up.' },
   ],
   beachesTitle: 'The beaches, and what each one has',
-  tripsTitle: 'Half-day trips',
+  tripsTitle: 'Day trips from Mimice',
   tripsNote: 'Drive times without traffic. Add more in summer.',
   boat: 'by boat from Mimice',
   practicalTitle: 'All in one place',
@@ -81,7 +81,7 @@ const en: ObiteljTekst = {
 
 const de: ObiteljTekst = {
   title: 'Mimice für Familien',
-  lead: 'Ein kleiner Ort, zwei Strände mit flachem Einstieg und alles zu Fuß erreichbar. Das Auto kann die ganze Woche stehen bleiben.',
+  lead: 'Ein kleiner Ort, in dem alles zu Fuß erreichbar ist. Das Auto kann die ganze Woche stehen bleiben.',
   cards: [
     { icon: 'plicak', title: 'Flaches Wasser an beiden Stränden', text: 'Juto und Kutleša haben beide flaches Wasser. Die Kleinen planschen, Sie sitzen auf dem Kies und schauen zu.' },
     { icon: 'kolica', title: 'Mit dem Kinderwagen ans Meer', text: 'Beide Strände sind mit dem Kinderwagen erreichbar. Keine Treppen, kein Schleppen.' },
@@ -89,7 +89,7 @@ const de: ObiteljTekst = {
     { icon: 'ducan', title: 'Brot ab 7 Uhr', text: 'Der Laden mit Bäckerei hat von 7 bis 22 Uhr geöffnet. Das Frühstück steht, bevor die Kinder wach sind.' },
   ],
   beachesTitle: 'Die Strände und was es dort gibt',
-  tripsTitle: 'Ausflüge für einen halben Tag',
+  tripsTitle: 'Ausflüge ab Mimice',
   tripsNote: 'Fahrzeit ohne Stau. Im Sommer länger einplanen.',
   boat: 'mit dem Boot ab Mimice',
   practicalTitle: 'Alles auf einen Blick',
@@ -109,7 +109,7 @@ const de: ObiteljTekst = {
 
 const pl: ObiteljTekst = {
   title: 'Mimice dla rodzin',
-  lead: 'Mała miejscowość, dwie plaże z płycizną i wszystko w zasięgu spaceru. Samochód może stać na parkingu cały tydzień.',
+  lead: 'Mała miejscowość, w której wszystko jest w zasięgu spaceru. Samochód może stać na parkingu cały tydzień.',
   cards: [
     { icon: 'plicak', title: 'Płycizna na obu plażach', text: 'I Juto, i Kutleša mają płyciznę. Maluchy się pluskają, a wy siedzicie na kamykach i patrzycie.' },
     { icon: 'kolica', title: 'Z wózkiem do morza', text: 'Na obie plaże dojedziecie z wózkiem dziecięcym. Bez schodów i bez noszenia.' },
@@ -117,7 +117,7 @@ const pl: ObiteljTekst = {
     { icon: 'ducan', title: 'Chleb od rana', text: 'Sklep z piekarnią jest otwarty od 7 do 22. Śniadanie gotowe, zanim dzieci się obudzą.' },
   ],
   beachesTitle: 'Plaże i co na nich jest',
-  tripsTitle: 'Wycieczki na pół dnia',
+  tripsTitle: 'Wycieczki z Mimic',
   tripsNote: 'Czas jazdy bez korków. Latem liczcie dłużej.',
   boat: 'statkiem z Mimic',
   practicalTitle: 'Wszystko w jednym miejscu',
@@ -137,7 +137,7 @@ const pl: ObiteljTekst = {
 
 const cs: ObiteljTekst = {
   title: 'Mimice pro rodiny',
-  lead: 'Malé místo, dvě pláže s mělčinou a všechno dosažitelné pěšky. Auto může stát na parkovišti celý týden.',
+  lead: 'Malé místo, kde je všechno dosažitelné pěšky. Auto může stát na parkovišti celý týden.',
   cards: [
     { icon: 'plicak', title: 'Mělčina na obou plážích', text: 'Juto i Kutleša mají mělčinu. Malí se cachtají, vy sedíte na oblázcích a koukáte.' },
     { icon: 'kolica', title: 'S kočárkem až k moři', text: 'K oběma plážím se dostanete s dětským kočárkem. Bez schodů a bez nošení.' },
@@ -145,7 +145,7 @@ const cs: ObiteljTekst = {
     { icon: 'ducan', title: 'Chleba od rána', text: 'Obchod s pekárnou má otevřeno od 7 do 22 hodin. Snídaně je vyřešená, než se děti probudí.' },
   ],
   beachesTitle: 'Pláže a co na nich najdete',
-  tripsTitle: 'Výlety na půl dne',
+  tripsTitle: 'Výlety z Mimic',
   tripsNote: 'Doba jízdy bez kolon. V létě počítejte s delší.',
   boat: 'lodí z Mimic',
   practicalTitle: 'Všechno na jednom místě',

@@ -2,7 +2,7 @@
 naziv: Kutleša beach
 title: "Kutleša beach, Mimice – a pebble beach near Omiš"
 description: "Together with Juto, Kutleša is the best-known beach in Mimice. Access, parking and swimming tips."
-kratko: "Our second beach. Loveliest in the late afternoon."
+kratko: "The one with the big rocks in the sea."
 pristup: "On foot from Juto, 5–10 minutes."
 parking: "The nearest is in Juto harbour (free), then a 5–10 minute walk."
 hlad: "There is some, but not much. Bring a parasol."

@@ -3,11 +3,13 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import Hero from '@/components/Hero.astro';
 import FallbackNotice from '@/components/FallbackNotice.astro';
 import Crtez, { type Motiv } from '@/components/art/Crtez.astro';
-import Valovi from '@/components/art/Valovi.astro';
 import Body from '@/components/sections/Body.astro';
 import Obitelj from '@/components/sections/Obitelj.astro';
 import Savjet from '@/components/Savjet.astro';
 import IzletBrodom from '@/components/sections/IzletBrodom.astro';
+import BeachCards from '@/components/sections/BeachCards.astro';
+import IlustriranaKarta from '@/components/sections/IlustriranaKarta.astro';
+import { obitelj } from '@/data/obitelj';
 import JadrankaBox from '@/components/sections/JadrankaBox.astro';
 import Photo from '@/components/Photo.astro';
 import Polaroid from '@/components/art/Polaroid.astro';
@@ -34,11 +36,14 @@ const nase = [
   { key: 'village', src: '/img/foto/selo-prolaz.jpg', alt: 'Uski prolaz između kamenih kuća u starom selu' },
   { key: 'book', src: '/img/foto/knjiga-opcena.jpg', alt: 'Naslovnica Knjige općene (Miro i Vid Mimica, 1972.)' },
   { key: 'association', src: '/img/foto/lucica-tamaris.jpg', alt: 'Barka u lučici ispod tamarisa' },
+  { key: 'history', src: '/img/foto/povijest-1960-vupora.jpg', alt: 'Jedrilice u portu, 1960.' },
 ] as const;
 /* Mozaik fotografija na naslovnici (autor: Ante Mimica) */
-const MOZAIK = ['zalazak-nad-molom', 'kutlesa-odozgo', 'porat-noc-mjesec', 'crkva-snijeg', 'plaza-kroz-bor', 'ribarska-noc-plaza', 'juto-i-mjesto'];
+/* Kutleša je već na naslovnoj fotografiji i na kartici plaže, pa je ovdje nema. */
+const MOZAIK = ['zalazak-nad-molom', 'porat-noc-mjesec', 'crkva-snijeg', 'plaza-kroz-bor', 'ribarska-noc-plaza', 'juto-i-mjesto', 'staro-selo-skale'];
 const galerija = await getCollection('galerija');
 const mozaik = MOZAIK.map((id) => galerija.find((g) => g.id === id)).filter((g) => !!g);
+const o = obitelj(lang);
 ---
 <BaseLayout
   lang={lang}
@@ -55,32 +60,36 @@ const mozaik = MOZAIK.map((id) => galerija.find((g) => g.id === id)).filter((g) 
     </div>
   )}
 
-  {
-    pismo && (
-      <section class="container pismo-wrap" aria-labelledby="pismo-h">
-        <div class="pismo">
-          <h2 id="pismo-h" class="hand pismo-naslov" set:html={inline(pismo.data.naslov ?? t.home.letterTitle)} />
-          <Body entry={pismo.entry} lang={lang} />
-          {pismo.data.potpis && <p class="potpis hand">{pismo.data.potpis}</p>}
+  <!-- 1. Uvod i karta (obična pozadina) -->
+  <section class="pojas" aria-labelledby="pismo-h">
+    <div class="container">
+      {pismo && (
+        <div class="pismo-wrap">
+          <div class="pismo">
+            <h2 id="pismo-h" class="sekcija-naslov" set:html={inline(pismo.data.naslov ?? t.home.letterTitle)} />
+            <Body entry={pismo.entry} lang={lang} />
+          </div>
+          <Crtez name="skure" width={170} class="pismo-skure" />
         </div>
-        <Crtez name="skure" width={190} class="pismo-skure" />
-      </section>
-    )
-  }
-
-  <Valovi class="container razdjelnik" />
-
-  <Obitelj lang={lang} />
-
-  {djeca && (
-    <div class="container djeca-savjet">
-      <Savjet lang={lang} title={djeca.data.naslov} tilt={-0.8}>
-        <Body entry={djeca.entry} lang={lang} />
-        <p class="vise"><a href={pathFor('kids', lang)}>{t.home.kidsLink} →</a></p>
-      </Savjet>
+      )}
+      <div class="karta-wrap">
+        <IlustriranaKarta lang={lang} />
+      </div>
     </div>
-  )}
+  </section>
 
+  <!-- 2. Plaže i obitelji (tirkizna) -->
+  <section class="pojas pojas--tirkiz" aria-labelledby="plaze-h">
+    <div class="container">
+      <h2 id="plaze-h" class="sekcija-naslov">{o.beachesTitle}</h2>
+      <BeachCards lang={lang} onlyFeatured headingLevel={3} />
+      <p class="vise"><a href={pathFor('beaches', lang)}>{t.home.beachesLink} →</a></p>
+      <Obitelj lang={lang} dio="obitelj" />
+      <p class="vise"><a href={pathFor('kids', lang)}>{t.home.kidsLink} →</a></p>
+    </div>
+  </section>
+
+  <!-- 3. Savršen dan (fotografija + kartica) -->
   <section class="zalazak" aria-labelledby="dan-h">
     <div class="zalazak-foto">
       <Photo src="/img/foto/zalazak-ruzicasti.jpg" alt="Ružičasti zalazak sunca nad Bračkim kanalom" sizes="100vw" />
@@ -88,7 +97,7 @@ const mozaik = MOZAIK.map((id) => galerija.find((g) => g.id === id)).filter((g) 
     <div class="container">
       <div class="dan-kartica">
         <Crtez name="sunce" width={70} class="zalazak-sunce" />
-        <h2 id="dan-h" class="hand dan-naslov">{t.home.dayTitle}</h2>
+        <h2 id="dan-h" class="sekcija-naslov">{t.home.dayTitle}</h2>
         <ol role="list" class="dan-lista">
           {
             dan.map((d) => (
@@ -108,68 +117,147 @@ const mozaik = MOZAIK.map((id) => galerija.find((g) => g.id === id)).filter((g) 
     </div>
   </section>
 
-  <div class="container">
-    <IzletBrodom lang={lang} kratko vise={`${pathFor('activities', lang)}#brod`} />
-  </div>
-
-  <section class="container section" aria-labelledby="nase-h">
-    <h2 id="nase-h" class="sekcija-naslov">{t.home.ourTitle}</h2>
-    <p class="hand nase-napomena">{t.home.ourNote}</p>
-    <ul role="list" class="nase">
-      {
-        nase.map((n) => (
-          <li>
-            <a href={pathFor(n.key, lang)}>
-              <Polaroid src={n.src} alt={n.alt} sizes="(min-width: 60rem) 22vw, (min-width: 36rem) 45vw, 90vw" />
-              <span class="nase-ime">{t.pages[n.key]}</span>
-              <span class="nase-opis hand">{t.nav.hints[n.key]}</span>
-            </a>
-          </li>
-        ))
-      }
-    </ul>
+  <!-- 4. Izleti i Jelen (maslina) -->
+  <section class="pojas pojas--maslina" aria-labelledby="izleti-h">
+    <div class="container">
+      <h2 id="izleti-h" class="sekcija-naslov">{o.tripsTitle}</h2>
+      <IzletBrodom lang={lang} kratko vise={`${pathFor('activities', lang)}#brod`} />
+      <Obitelj lang={lang} dio="izleti" />
+    </div>
   </section>
 
-  <section class="container section" aria-labelledby="foto-h">
-    <h2 id="foto-h" class="sekcija-naslov">{t.pages.gallery}</h2>
-    <ul role="list" class="mozaik">
-      {
-        mozaik.map((g) => (
-          <li>
-            <a href={pathFor('gallery', lang)}>
-              <Photo src={g.data.slika} alt={g.data.alt[lang as 'hr'] ?? g.data.alt.hr} sizes="(min-width: 60rem) 30vw, 50vw" />
-            </a>
-          </li>
-        ))
-      }
-    </ul>
-    <p class="vise"><a href={pathFor('gallery', lang)}>{t.pages.gallery} →</a></p>
+  <!-- 5. Apartmani (obična) -->
+  <section class="pojas pojas--uski">
+    <div class="container">
+      <JadrankaBox lang={lang} />
+    </div>
   </section>
 
-  <div class="container">
-    <JadrankaBox lang={lang} />
-  </div>
+  <!-- 6. Više od plaže (kamen) -->
+  <section class="pojas pojas--kamen" aria-labelledby="nase-h">
+    <div class="container">
+      <h2 id="nase-h" class="sekcija-naslov">{t.home.ourTitle}</h2>
+      <p class="hand nase-napomena">{t.home.ourNote}</p>
+      <ul role="list" class="nase">
+        {
+          nase.map((n) => (
+            <li>
+              <a href={pathFor(n.key, lang)}>
+                <Polaroid src={n.src} alt={n.alt} sizes="(min-width: 60rem) 16vw, (min-width: 36rem) 30vw, 45vw" />
+                <span class="nase-ime">{t.pages[n.key]}</span>
+                <span class="nase-opis hand">{t.nav.hints[n.key]}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7. Fotografije (obična) -->
+  <section class="pojas" aria-labelledby="foto-h">
+    <div class="container">
+      <h2 id="foto-h" class="sekcija-naslov">{t.pages.gallery}</h2>
+      <ul role="list" class="mozaik">
+        {
+          mozaik.map((g) => (
+            <li>
+              <a href={pathFor('gallery', lang)}>
+                <Photo src={g.data.slika} alt={g.data.alt[lang as 'hr'] ?? g.data.alt.hr} sizes="(min-width: 60rem) 35vw, 50vw" />
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="vise"><a href={pathFor('gallery', lang)}>{t.pages.gallery} →</a></p>
+    </div>
+  </section>
+
+  <!-- 8. Praktično (kupa) -->
+  <section class="pojas pojas--kupa" aria-labelledby="prakticno-h">
+    <div class="container">
+      <h2 id="prakticno-h" class="sekcija-naslov">{o.practicalTitle}</h2>
+      <div class="prakticno-dvojac">
+        <Obitelj lang={lang} dio="prakticno" />
+        {djeca && (
+          <div class="djeca-savjet">
+            <Savjet lang={lang} title={djeca.data.naslov} tilt={-0.8}>
+              <Body entry={djeca.entry} lang={lang} />
+            </Savjet>
+          </div>
+        )}
+      </div>
+    </div>
+  </section>
 </BaseLayout>
 <style>
+  /* Pojasevi naslovnice: obična i meka pozadina se izmjenjuju. */
+  .pojas {
+    padding-block: var(--space-8);
+  }
+  .pojas--uski {
+    padding-block: var(--space-6);
+  }
+  .pojas--tirkiz {
+    background: var(--tirkiz-soft);
+  }
+  .pojas--maslina {
+    background: var(--olive-soft);
+  }
+  .pojas--kamen {
+    background: var(--bg-alt);
+  }
+  .pojas--kupa {
+    background: var(--accent-soft);
+  }
+  @media (max-width: 40rem) {
+    .pojas {
+      padding-block: var(--space-7);
+    }
+  }
+  .karta-wrap {
+    margin-top: var(--space-6);
+  }
+  .prakticno-dvojac {
+    display: grid;
+    gap: var(--space-5);
+    align-items: start;
+    margin-top: var(--space-5);
+  }
+  @media (min-width: 52rem) {
+    .prakticno-dvojac {
+      grid-template-columns: 3fr 2fr;
+    }
+  }
+  /* Na mobitelu skraćujemo: savjeti za djecu su na posebnoj stranici. */
+  @media (max-width: 40rem) {
+    .djeca-savjet {
+      display: none;
+    }
+  }
+
+  /* Mozaik: 7 fotografija bez praznih mjesta (2 ili 4 stupca). */
   .mozaik {
     list-style: none;
     padding: 0;
+    margin-top: var(--space-5);
     display: grid;
     gap: 0.5rem;
     grid-template-columns: repeat(2, 1fr);
     grid-auto-rows: 9rem;
+    grid-auto-flow: dense;
   }
   .mozaik li:first-child {
     grid-column: span 2;
     grid-row: span 2;
   }
+  .mozaik li:nth-child(n + 6) {
+    grid-column: span 2;
+  }
   @media (min-width: 48rem) {
     .mozaik {
       grid-template-columns: repeat(4, 1fr);
       grid-auto-rows: 12rem;
-    }
-    .mozaik li:nth-child(4) {
-      grid-row: span 2;
     }
   }
   .mozaik a,
@@ -191,17 +279,13 @@ const mozaik = MOZAIK.map((id) => galerija.find((g) => g.id === id)).filter((g) 
   .mozaik a:hover :global(img) {
     transform: scale(1.03);
   }
-  .djeca-savjet {
-    max-width: 44rem;
-    margin-bottom: var(--space-7);
-  }
   .fb {
     margin-top: var(--space-5);
   }
 
   /* Zalasci sunca */
   .zalazak {
-    margin-block: var(--space-8) var(--space-6);
+    padding-bottom: var(--space-8);
   }
   .zalazak-foto {
     height: clamp(16rem, 55svh, 34rem);
@@ -228,12 +312,6 @@ const mozaik = MOZAIK.map((id) => galerija.find((g) => g.id === id)).filter((g) 
     top: -2.2rem;
     right: 1.2rem;
     color: var(--accent);
-  }
-  .dan-naslov {
-    font-size: 1.776rem;
-    font-weight: 700;
-    color: var(--accent);
-    line-height: 1.1;
   }
   .dan-lista {
     list-style: none;
@@ -296,7 +374,17 @@ const mozaik = MOZAIK.map((id) => galerija.find((g) => g.id === id)).filter((g) 
     padding: 0;
     display: grid;
     gap: var(--space-6) var(--space-5);
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @media (min-width: 36rem) {
+    .nase {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 60rem) {
+    .nase {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
   }
   .nase a {
     display: grid;
@@ -327,41 +415,21 @@ const mozaik = MOZAIK.map((id) => galerija.find((g) => g.id === id)).filter((g) 
   .vise {
     font-weight: 600;
   }
-  .razdjelnik {
-    margin-block: var(--space-4);
-  }
 
-  /* Pismo domaćina */
+  /* Uvod */
   .pismo-wrap {
     display: grid;
     gap: var(--space-6);
     align-items: center;
-    padding-block: var(--space-8) var(--space-7);
   }
   @media (min-width: 52rem) {
     .pismo-wrap {
-      grid-template-columns: minmax(0, 40rem) auto;
-      justify-content: center;
+      grid-template-columns: minmax(0, 44rem) auto;
+      justify-content: space-between;
     }
-  }
-  .pismo-naslov {
-    font-size: 1.702rem;
-    font-weight: 700;
-    color: var(--primary);
-    margin-bottom: var(--space-3);
   }
   .pismo :global(.prose) {
     font-size: 1.12rem;
-  }
-  .potpis {
-    margin-top: var(--space-4);
-    font-size: 1.776rem;
-    font-weight: 700;
-    color: var(--accent);
-    width: fit-content;
-  }
-  .potpis::before {
-    content: '— ';
   }
   .pismo-wrap :global(.pismo-skure) {
     color: var(--primary);

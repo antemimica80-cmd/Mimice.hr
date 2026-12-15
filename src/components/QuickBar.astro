@@ -12,7 +12,7 @@ const items = [
   { key: 'beaches', icon: 'beach', label: t.quick.beaches },
   { key: 'gettingHere', icon: 'route', label: t.quick.gettingHere },
   { key: 'accommodation', icon: 'bed', label: t.quick.accommodation },
-  { key: 'emergency', icon: 'sos', label: t.quick.emergency, sos: true },
+  { key: 'excursions', icon: 'boat', label: t.quick.excursions },
 ] as const;
 ---
 <nav class="quickbar" aria-label={t.ui.quickLinks}>
@@ -22,8 +22,7 @@ const items = [
         <li>
           <a
             href={pathFor(i.key, lang)}
-            class:list={{ sos: 'sos' in i }}
-            aria-current={current === i.key ? 'page' : undefined}
+                        aria-current={current === i.key ? 'page' : undefined}
           >
             <Icon name={i.icon} size={22} />
             <span>{i.label}</span>
@@ -66,9 +65,6 @@ const items = [
   }
   a[aria-current='page'] {
     color: var(--link);
-  }
-  a.sos {
-    color: var(--danger);
   }
   @media (min-width: 60rem) {
     .quickbar {

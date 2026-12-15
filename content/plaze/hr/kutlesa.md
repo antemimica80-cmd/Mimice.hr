@@ -2,7 +2,7 @@
 naziv: Plaža Kutleša
 title: "Plaža Kutleša, Mimice – šljunčana plaža kod Omiša"
 description: "Kutleša je, uz Juto, najpoznatija plaža u Mimicama. Pristup, parking i savjeti za kupanje."
-kratko: "Naša druga plaža. Najljepša je u kasno popodne."
+kratko: "Ona s velikim stijenama u moru."
 tip: sljunak
 pristup: "Pješice od Juta, 5–10 minuta."
 parking: "Najbliži je u luci Juto (besplatno), pa 5–10 minuta pješice."
@@ -21,7 +21,7 @@ slika: /img/foto/kutlesa-stijene.jpg
 slikaAlt: "Plaža Kutleša odozgo: velike stijene u tirkiznom moru, u daljini Biokovo"
 istaknuto: true
 redoslijed: 2
-izvori: [4, 6, 62, 63, 65]
+izvori: [4, 6, 62, 63, 65, 77]
 fotografije:
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša s puta iznad plaže, plavo more do Biokova" }
   - { src: /img/foto/plaza-stijene-odozgo.jpg, opis: "Stijene u moru uz šljunčanu plažu, odozgo" }

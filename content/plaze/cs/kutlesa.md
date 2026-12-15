@@ -2,7 +2,7 @@
 naziv: Pláž Kutleša
 title: "Pláž Kutleša, Mimice – oblázková pláž u Omiše"
 description: "Spolu s Jutem je Kutleša nejznámější pláží v Mimicích. Přístup, parkování a rady ke koupání."
-kratko: "Naše druhá pláž. Nejkrásnější je pozdě odpoledne."
+kratko: "Ta s velkými skalami v moři."
 pristup: "Pěšky z Juta, 5–10 minut."
 parking: "Nejbližší je v přístavu Juto (zdarma), pak 5–10 minut pěšky."
 hlad: "Trochu ano, ale málo. Vezměte si slunečník."

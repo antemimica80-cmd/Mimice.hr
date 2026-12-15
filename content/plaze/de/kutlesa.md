@@ -2,7 +2,7 @@
 naziv: Strand Kutleša
 title: "Strand Kutleša, Mimice – Kieselstrand bei Omiš"
 description: "Zusammen mit Juto ist Kutleša der bekannteste Strand in Mimice. Zugang, Parken und Badetipps."
-kratko: "Unser zweiter Strand. Am schönsten am späten Nachmittag."
+kratko: "Der mit den großen Felsen im Meer."
 pristup: "Zu Fuß von Juto, 5–10 Minuten."
 parking: "Der nächste ist im Hafen Juto (kostenlos), dann 5–10 Minuten zu Fuß."
 hlad: "Etwas, aber wenig. Bringen Sie einen Sonnenschirm mit."

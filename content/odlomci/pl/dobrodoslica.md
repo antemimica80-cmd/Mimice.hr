@@ -1,5 +1,5 @@
 ---
-naslov: Witamy u nas
+naslov: Co was czeka
 ---
 
-Cieszymy się, że jesteście. Mimice to mała miejscowość bez wielkich hoteli i głośnej muzyki, z dwiema plażami, które kochamy (Juto i Kutleša), starą wsią i Omiška Dinarą za plecami. Spisaliśmy tu to, co powiedzielibyśmy Wam w progu.
+W Mimicach od samego początku wszyscy nazywają się Mimica. Mamy dwie plaże, starą kamienną wioskę i górę tuż za domami. Spisaliśmy tu to, co powiedzielibyśmy wam na tarasie.

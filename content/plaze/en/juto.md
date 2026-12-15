@@ -2,7 +2,7 @@
 naziv: Juto beach
 title: "Juto beach, Mimice – a pebble beach near Omiš"
 description: "Juto is one of the two best-known beaches in Mimice near Omiš. Tips from locals: when to come, children, access and parking."
-kratko: "One of the two beaches loved by us and our guests alike."
+kratko: "Right by the harbour, the parking and the village."
 pristup: "From the coastal road along Prilaz moru, down to the harbour. Kutleša is a 5–10 minute walk away."
 parking: "In Juto harbour, free of charge. It can get crowded in season."
 hlad: "There is some, but not much. Bring a parasol."

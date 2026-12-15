@@ -2,7 +2,7 @@
 naziv: Plaża Kutleša
 title: "Plaża Kutleša, Mimice – żwirowa plaża koło Omišu"
 description: "Obok Juto, Kutleša to najbardziej znana plaża w Mimicach. Dojście, parking i rady na kąpiel."
-kratko: "Nasza druga plaża. Najpiękniejsza późnym popołudniem."
+kratko: "Ta z wielkimi skałami w morzu."
 pristup: "Pieszo z Juto, 5–10 minut."
 parking: "Najbliższy w porcie Juto (bezpłatny), potem 5–10 minut pieszo."
 hlad: "Jest, ale niewiele. Weźcie parasol."
