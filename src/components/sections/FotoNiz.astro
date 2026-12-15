@@ -1,5 +1,5 @@
 ---
-/** Niz fotografija u polaroid okvirima, blago zakrenutih. Klik otvara fotografiju u punoj veličini. */
+/** Niz fotografija u polaroid okvirima, blago zakrenutih. Klik otvara preglednik (lightbox) u kojem se listaju sve fotografije niza. */
 import Polaroid from '@/components/art/Polaroid.astro';
 interface Props {
   fotografije: { src: string; opis: string; alt?: string }[];
@@ -16,7 +16,7 @@ const tilts = [-1.6, 1.2, -0.6, 1.8, -1.1, 0.7];
       <ul role="list">
         {fotografije.map((f, i) => (
           <li>
-            <a href={f.src} class="foto-link">
+            <a href={f.src} class="foto-link" data-opis={f.opis}>
               <Polaroid
                 src={f.src}
                 alt={f.alt ?? f.opis}
@@ -72,5 +72,214 @@ const tilts = [-1.6, 1.2, -0.6, 1.8, -1.1, 0.7];
     .foto-link:hover :global(.polaroid) {
       transition: none;
     }
+  }
+</style>
+
+<script>
+  const T: Record<string, [string, string, string, string]> = {
+    hr: ['Zatvori', 'Prethodna fotografija', 'Sljedeća fotografija', 'Fotografija'],
+    en: ['Close', 'Previous photo', 'Next photo', 'Photo'],
+    de: ['Schließen', 'Vorheriges Foto', 'Nächstes Foto', 'Foto'],
+    pl: ['Zamknij', 'Poprzednie zdjęcie', 'Następne zdjęcie', 'Zdjęcie'],
+    cs: ['Zavřít', 'Předchozí fotografie', 'Další fotografie', 'Fotografie'],
+    sl: ['Zapri', 'Prejšnja fotografija', 'Naslednja fotografija', 'Fotografija'],
+  };
+  const lang = (document.documentElement.lang || 'hr').slice(0, 2);
+  const [tClose, tPrev, tNext, tPhoto] = T[lang] ?? T.hr;
+
+  let dlg: HTMLDialogElement | null = null;
+  let items: HTMLAnchorElement[] = [];
+  let idx = 0;
+  let pushed = false;
+
+  function build() {
+    const d = document.createElement('dialog');
+    d.className = 'lightbox';
+    d.setAttribute('aria-label', tPhoto);
+    d.innerHTML = `
+      <button type="button" class="lb-btn lb-close" aria-label="${tClose}">✕</button>
+      <button type="button" class="lb-btn lb-prev" aria-label="${tPrev}">‹</button>
+      <figure class="lb-fig">
+        <picture><source type="image/avif"><source type="image/webp"><img alt=""></picture>
+        <figcaption><span class="lb-cap"></span> <span class="lb-count"></span></figcaption>
+      </figure>
+      <button type="button" class="lb-btn lb-next" aria-label="${tNext}">›</button>`;
+    document.body.appendChild(d);
+    d.querySelector('.lb-close')!.addEventListener('click', () => close());
+    d.querySelector('.lb-prev')!.addEventListener('click', (e) => { e.stopPropagation(); go(-1); });
+    d.querySelector('.lb-next')!.addEventListener('click', (e) => { e.stopPropagation(); go(1); });
+    // klik izvan fotografije zatvara
+    d.addEventListener('click', (e) => {
+      const t = e.target as HTMLElement;
+      if (t === d || t.classList.contains('lb-fig')) close();
+    });
+    d.addEventListener('cancel', (e) => { e.preventDefault(); close(); });
+    d.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') go(-1);
+      else if (e.key === 'ArrowRight') go(1);
+    });
+    // povlačenje prstom
+    let x0: number | null = null;
+    let y0 = 0;
+    d.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    d.addEventListener('touchend', (e) => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      const dy = e.changedTouches[0].clientY - y0;
+      x0 = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) go(dx < 0 ? 1 : -1);
+      else if (dy > 90 && Math.abs(dy) > Math.abs(dx)) close();
+    });
+    return d;
+  }
+
+  function show() {
+    const a = items[idx];
+    const thumb = a.querySelector('picture');
+    const img = a.querySelector('img') as HTMLImageElement | null;
+    const d = dlg!;
+    const [sAvif, sWebp] = Array.from(d.querySelectorAll('source'));
+    const big = d.querySelector('.lb-fig img') as HTMLImageElement;
+    const avif = thumb?.querySelector('source[type="image/avif"]')?.getAttribute('srcset') ?? '';
+    const webp = thumb?.querySelector('source[type="image/webp"]')?.getAttribute('srcset') ?? '';
+    sAvif.srcset = avif; sWebp.srcset = webp;
+    sAvif.sizes = sWebp.sizes = '100vw';
+    if (!avif) sAvif.removeAttribute('srcset');
+    if (!webp) sWebp.removeAttribute('srcset');
+    big.src = a.href;
+    big.alt = img?.alt ?? '';
+    d.querySelector('.lb-cap')!.textContent = a.dataset.opis ?? '';
+    d.querySelector('.lb-count')!.textContent = items.length > 1 ? `${idx + 1} / ${items.length}` : '';
+    (d.querySelector('.lb-prev') as HTMLElement).hidden = items.length < 2;
+    (d.querySelector('.lb-next') as HTMLElement).hidden = items.length < 2;
+    // unaprijed učitaj susjedne
+    [idx - 1, idx + 1].forEach((j) => {
+      const n = items[(j + items.length) % items.length];
+      if (n) new Image().src = n.href;
+    });
+  }
+
+  function go(step: number) {
+    if (!items.length) return;
+    idx = (idx + step + items.length) % items.length;
+    show();
+  }
+
+  function open(list: HTMLAnchorElement[], i: number) {
+    dlg ??= build();
+    items = list;
+    idx = i;
+    show();
+    dlg.showModal();
+    document.documentElement.classList.add('lb-open');
+    // tipka "Natrag" u pregledniku/mobitelu zatvara fotografiju umjesto da napusti stranicu
+    history.pushState({ lightbox: true }, '');
+    pushed = true;
+  }
+
+  function hide() {
+    if (dlg?.open) dlg.close();
+    document.documentElement.classList.remove('lb-open');
+    items[idx]?.focus({ preventScroll: true });
+  }
+
+  function close() {
+    if (pushed) {
+      pushed = false;
+      history.back(); // popstate zatvara
+    } else hide();
+  }
+
+  window.addEventListener('popstate', () => {
+    if (dlg?.open) { pushed = false; hide(); }
+  });
+
+  document.addEventListener('click', (e) => {
+    const a = (e.target as HTMLElement).closest('a.foto-link') as HTMLAnchorElement | null;
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+    e.preventDefault();
+    const sec = a.closest('.foto-niz');
+    const list = Array.from((sec ?? document).querySelectorAll<HTMLAnchorElement>('a.foto-link'));
+    open(list, Math.max(0, list.indexOf(a)));
+  });
+</script>
+
+<style is:global>
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: rgb(10 14 18 / 0.94);
+    color: #fff;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
+  }
+  .lightbox[open] { display: flex; }
+  .lightbox::backdrop { background: rgb(10 14 18 / 0.94); }
+  html.lb-open { overflow: hidden; }
+  .lb-fig {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 3.5rem 0.75rem 1rem;
+    box-sizing: border-box;
+  }
+  .lb-fig picture { display: contents; }
+  .lb-fig img {
+    max-width: 100%;
+    max-height: calc(100dvh - 8rem);
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    box-shadow: 0 10px 40px rgb(0 0 0 / 0.5);
+    user-select: none;
+  }
+  .lb-fig figcaption {
+    max-width: 60rem;
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    color: rgb(255 255 255 / 0.9);
+  }
+  .lb-count { opacity: 0.65; margin-inline-start: 0.5rem; white-space: nowrap; }
+  .lb-btn {
+    position: absolute;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    border: 1px solid rgb(255 255 255 / 0.3);
+    background: rgb(0 0 0 / 0.45);
+    color: #fff;
+    font-size: 1.6rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .lb-btn:hover, .lb-btn:focus-visible { background: rgb(255 255 255 / 0.2); }
+  .lb-btn[hidden] { display: none; }
+  .lb-close { top: 0.75rem; right: 0.75rem; font-size: 1.3rem; }
+  .lb-prev, .lb-next { top: 50%; transform: translateY(-50%); font-size: 2.2rem; }
+  .lb-prev { left: 0.75rem; }
+  .lb-next { right: 0.75rem; }
+  @media (max-width: 40rem) {
+    .lb-prev, .lb-next { top: auto; bottom: 1rem; transform: none; }
+    .lb-fig { padding-bottom: 5rem; }
+    .lb-fig img { max-height: calc(100dvh - 11rem); }
   }
 </style>
