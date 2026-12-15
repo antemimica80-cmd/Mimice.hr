@@ -17,9 +17,9 @@ fotografije:
 
 ## Św. Roch — patron Mimic
 
-Kościół w Mimicach jest pod wezwaniem **św. Rocha** (sv. Roko). Marmurowy ołtarz poświęcono na jego cześć 24 sierpnia 1987 roku. W Dalmacji św. Rocha tradycyjnie świętuje się **16 sierpnia**, a dzień patrona miejscowości jest zwykle także dniem miejscowej **festy**.
+Kościół w Mimicach jest pod wezwaniem **św. Rocha** (sv. Roko). Marmurowy ołtarz poświęcono na jego cześć 24 sierpnia 1987 roku. Mimice czczą św. Rocha, a jego święto, **16 sierpnia**, jest zarazem **Dniem Mimic**. Figurę św. Rocha niesie się w **procesji wokół starej wsi**, a wieczorem jest **fešta**, wiejska zabawa.
 
-{{PROVJERITI: datum i program fešte sv. Roka u Mimicama (misa, procesija, zabava), tko organizira}}
+{{PROVJERITI: točan raspored ove godine (vrijeme mise i procesije, program fešte) i tko organizira}}
 
 ## Festa
 

@@ -38,11 +38,9 @@ Kostel dodnes patří k farnosti **Nanebevzetí Panny Marie** v Lokvě Rogoznici
 
 ## Sv. Roch, náš patron
 
-Sv. Roch je patronem Mimic a jeho svátek připadá na **16. srpna**. Tehdy je i vesnická slavnost.
+Mimice uctívají sv. Rocha a jeho svátek, **16. srpna**, je zároveň **Dnem Mimic**. Ten den jde **procesí**: socha sv. Rocha se nese kolem staré vesnice, kamennými uličkami, kudy chodili Mijovi vnuci. Večer je v Mimicích **fešta**, vesnická slavnost. Program z roku 1995 ukazuje, že oslavy dřív začínaly už večer předtím, poezií a hudbou v kostele.
 
-Jak vypadá, dobře ukazuje program z roku 1995: večer předtím poezie a hudba v kostele. V samotný svátek **slavnostní procesí se sochou sv. Rocha** a po něm **mše svatá**. Večer program před kostelem.
-
-{{PROVJERITI: program fešte sv. Roka ove godine (misa, procesija, zabava) i tko organizira}}
+{{PROVJERITI: točan raspored ove godine (vrijeme mise i procesije, program fešte) i tko organizira}}
 
 Jak důležitý sv. Roch je, je vidět i ze staré písně na rozloučenou, se kterou Mimičané odcházeli do světa: *„Zbogom Punta, zbogom sveti Roče…“* („Sbohem, Punto, sbohem, svatý Rochu…“). Vzali si ho s sebou daleko. V Chile se 15. srpna 1971 sešlo 45 Mimičanů, aby oslavili sv. Rocha (s. 185).
 

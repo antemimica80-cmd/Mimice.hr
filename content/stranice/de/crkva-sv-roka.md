@@ -38,11 +38,9 @@ Bis heute gehört die Kirche zur Pfarrei **Mariä Himmelfahrt** in Lokva Rogozni
 
 ## Der hl. Rochus, unser Schutzpatron
 
-Der hl. Rochus ist der Schutzpatron von Mimice, sein Festtag ist der **16. August**. Dann ist auch das Dorffest.
+Mimice verehrt den hl. Rochus, und sein Festtag, der **16. August**, ist zugleich der **Tag von Mimice**. An diesem Tag zieht eine **Prozession** durchs Dorf: Die Statue des hl. Rochus wird rund um das alte Dorf getragen, durch die Steingassen, in denen schon Mijos Enkel gingen. Abends gibt es eine **Fešta**, das Dorffest. Das Programm von 1995 zeigt, dass die Feier früher schon am Vorabend begann, mit Lyrik und Musik in der Kirche.
 
-Wie es aussieht, zeigt das Programm von 1995: am Vorabend Lyrik und Musik in der Kirche. Am Festtag selbst eine **feierliche Prozession mit der Statue des hl. Rochus**, danach die **heilige Messe**. Abends ein Programm vor der Kirche.
-
-{{PROVJERITI: program fešte sv. Roka ove godine (misa, procesija, zabava) i tko organizira}}
+{{PROVJERITI: točan raspored ove godine (vrijeme mise i procesije, program fešte) i tko organizira}}
 
 Wie wichtig der hl. Rochus ist, zeigt auch das alte Abschiedslied, mit dem die Mimičani in die Welt zogen: *„Zbogom Punta, zbogom sveti Roče…“* („Leb wohl, Punta, leb wohl, heiliger Rochus…“). Sie nahmen ihn weit mit. In Chile trafen sich am 15. August 1971 45 Mimičani, um den hl. Rochus zu feiern (S. 185).
 

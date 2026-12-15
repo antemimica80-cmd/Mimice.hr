@@ -38,11 +38,9 @@ Do dziś kościół należy do parafii **Wniebowzięcia NMP** w Lokvie Rogoznicy
 
 ## Św. Roch, nasz patron
 
-Św. Roch jest patronem Mimic, a jego święto przypada **16 sierpnia**. Wtedy też odbywa się wiejska fiesta.
+Mimice czczą św. Rocha, a jego święto, **16 sierpnia**, jest zarazem **Dniem Mimic**. Tego dnia idzie **procesja**: figurę św. Rocha niesie się wokół starej wsi, kamiennymi uliczkami, którymi chodzili wnukowie Mija. Wieczorem jest **fešta**, wiejska zabawa. Program z 1995 roku pokazuje, że świętowanie zaczynało się już wieczorem w przeddzień, poezją i muzyką w kościele.
 
-Dobrze pokazuje to program z 1995 roku: wieczorem w przeddzień poezja i muzyka w kościele. W samo święto **uroczysta procesja z figurą św. Rocha**, a potem **msza święta**. Wieczorem program przed kościołem.
-
-{{PROVJERITI: program fešte sv. Roka ove godine (misa, procesija, zabava) i tko organizira}}
+{{PROVJERITI: točan raspored ove godine (vrijeme mise i procesije, program fešte) i tko organizira}}
 
 Jak ważny jest św. Roch, widać też po starej pieśni pożegnalnej, z którą mieszkańcy Mimic wyruszali w świat: *„Zbogom Punta, zbogom sveti Roče…”* („Żegnaj, Punto, żegnaj, święty Rochu…”). Zabrali go daleko. W Chile 15 sierpnia 1971 roku zebrało się 45 mieszkańców Mimic, by świętować św. Rocha (s. 185).
 

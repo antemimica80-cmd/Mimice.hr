@@ -17,9 +17,9 @@ fotografije:
 
 ## Sv. Roch — patron Mimic
 
-Kostel v Mimicích je zasvěcen **sv. Rochovi** (sv. Roko). Mramorový oltář byl na jeho počest vysvěcen 24. srpna 1987. V Dalmácii se sv. Roch tradičně slaví **16. srpna** a svátek místního patrona bývá zároveň dnem obecní **slavnosti** (fešta).
+Kostel v Mimicích je zasvěcen **sv. Rochovi** (sv. Roko). Mramorový oltář byl na jeho počest vysvěcen 24. srpna 1987. Mimice uctívají sv. Rocha a jeho svátek, **16. srpna**, je zároveň **Dnem Mimic**. Socha sv. Rocha se nese v **procesí kolem staré vesnice** a večer je v Mimicích **fešta**, vesnická slavnost.
 
-{{PROVJERITI: datum i program fešte sv. Roka u Mimicama (misa, procesija, zabava), tko organizira}}
+{{PROVJERITI: točan raspored ove godine (vrijeme mise i procesije, program fešte) i tko organizira}}
 
 ## Fešta
 

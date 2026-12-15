@@ -17,9 +17,9 @@ fotografije:
 
 ## St Roch — patron saint of Mimice
 
-The church in Mimice is dedicated to **St Roch** (sv. Roko). The marble altar was consecrated in his honour on 24 August 1987. In Dalmatia, St Roch is traditionally celebrated on **16 August**, and the feast of a village's patron saint is usually also the day of the village **festa**.
+The church in Mimice is dedicated to **St Roch** (sv. Roko). The marble altar was consecrated in his honour on 24 August 1987. Mimice honors St Roch, and his feast day, **16 August**, is also **Mimice Day**. The statue of St Roch is carried in a **procession around the old village**, and in the evening there's a **fešta**, the village party.
 
-{{PROVJERITI: datum i program fešte sv. Roka u Mimicama (misa, procesija, zabava), tko organizira}}
+{{PROVJERITI: točan raspored ove godine (vrijeme mise i procesije, program fešte) i tko organizira}}
 
 ## The festa
 

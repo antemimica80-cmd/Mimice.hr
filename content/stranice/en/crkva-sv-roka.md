@@ -38,11 +38,9 @@ To this day the church belongs to the parish of the **Assumption of Mary** in Lo
 
 ## St Roch, our patron saint
 
-St Roch is the patron saint of Mimice, and his feast day is **16 August**. That's also when the village feast happens.
+Mimice honors St Roch, and his feast day, **16 August**, is also **Mimice Day**. That day there's a **procession**: the statue of St Roch is carried around the old village, through the stone lanes Mijo's grandsons once walked. In the evening there's a **fešta**, the village party. The 1995 program shows the celebrations used to start the night before, with poetry and music in the church.
 
-The 1995 program gives a good idea of what it looks like: the evening before, poetry and music in the church. On the day itself a **solemn procession with the statue of St Roch**, followed by **Mass**. In the evening, a program in front of the church.
-
-{{PROVJERITI: program fešte sv. Roka ove godine (misa, procesija, zabava) i tko organizira}}
+{{PROVJERITI: točan raspored ove godine (vrijeme mise i procesije, program fešte) i tko organizira}}
 
 How much St Roch matters shows in the old farewell song Mimice people sang when they left for the wider world: *"Zbogom Punta, zbogom sveti Roče…"* ("Farewell Punta, farewell St Roch…"). They took him a long way. In Chile, on 15 August 1971, 45 Mimice people got together to celebrate St Roch (p. 185).
 

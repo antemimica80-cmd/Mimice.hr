@@ -2,7 +2,7 @@
 title: Kultura i fešte
 description: "Fešta sv. Roka, klapsko pjevanje, običaji, rječnik lokalnog govora i kalendar događaja u Mimicama i Omišu."
 lead: "Sv. Roko, klapska pjesma, kamene kale i govor koji se čuje samo ovdje."
-izvori: [11, 14, 16, 17, 18]
+izvori: [11, 14, 16, 17, 18, 76]
 slika: /img/foto/zvonik-i-brac.jpg
 slikaAlt: "Crveni krovovi i zvonik sv. Roka, iza more i Brač"
 fotografije:
@@ -19,9 +19,9 @@ fotografije:
 
 ## Sv. Roko — zaštitnik Mimica
 
-Crkva u Mimicama posvećena je **sv. Roku**. Mramorni oltar posvećen je njemu u čast 24. kolovoza 1987. Sv. Roko se u Dalmaciji tradicionalno slavi **16. kolovoza**, a blagdan mjesnog zaštitnika obično je i dan mjesne **fešte**.
+Crkva u Mimicama posvećena je **sv. Roku**. Mramorni oltar posvećen je njemu u čast 24. kolovoza 1987. Mimice štuju sv. Roka, a njegov blagdan, **16. kolovoza**, ujedno je i **Dan Mimica**. Toga dana kip sv. Roka nosi se u **procesiji oko starog sela**, a navečer je **fešta** u Mimicama.
 
-{{PROVJERITI: datum i program fešte sv. Roka u Mimicama (misa, procesija, zabava), tko organizira}}
+{{PROVJERITI: točan raspored ove godine (vrijeme mise i procesije, program fešte) i tko organizira}}
 
 ## Fešta
 

@@ -4,7 +4,7 @@ description: "Crkva sv. Roka u Mimicama: kamena crkva iz 1912., zaštitnik mjest
 lead: "Crkva podignuta iz zavjeta, sagrađena iz inata i blagoslovljena s dvije godine zakašnjenja. Usput i mala galerija moderne umjetnosti."
 slika: /img/foto/crkva-vrata.jpg
 slikaAlt: "Ulaz u crkvu sv. Roka s godinom 1912. iznad vrata, desno mjesno groblje i more"
-izvori: [14, 51, 53, 54, 61, 63, 66, 67, 68, 70, 72]
+izvori: [14, 51, 53, 54, 61, 63, 66, 67, 68, 70, 72, 76]
 fotografije:
   - { src: /img/foto/crkva-snijeg.jpg, opis: "Crkva sv. Roka sa zvonikom pod rijetkim snijegom" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stara razglednica: crkva sv. Roka i kuće na padini" }
@@ -40,11 +40,9 @@ Crkva i danas pripada župi **Uznesenja BDM** u Lokvi Rogoznici. Da, onoj istoj.
 
 ## Sv. Roko, naš zaštitnik
 
-Sv. Roko je zaštitnik Mimica, a njegov blagdan je **16. kolovoza**. Tada je i mjesna fešta.
+Mimice štuju sv. Roka, a njegov blagdan, **16. kolovoza**, ujedno je i **Dan Mimica**. Toga dana ide **procesija**: kip sv. Roka nosi se oko starog sela, kamenim ulicama kojima su hodali Mijini unuci. Navečer je **fešta** u Mimicama. Program iz 1995. pokazuje da je slavlje počinjalo već večer prije, poezijom i glazbom u crkvi.
 
-Kako izgleda, dobro pokazuje program iz 1995.: večer prije, u crkvi, poezija i glazba. Na sam blagdan **svečana procesija s kipom sv. Roka**, a zatim **sveta misa**. Navečer program ispred crkve.
-
-{{PROVJERITI: program fešte sv. Roka ove godine (misa, procesija, zabava) i tko organizira}}
+{{PROVJERITI: točan raspored ove godine (vrijeme mise i procesije, program fešte) i tko organizira}}
 
 Koliko je sv. Roko važan, vidi se i iz stare ispraćajne pjesme kojom su Mimičani odlazili u svijet: *„Zbogom Punta, zbogom sveti Roče…”* Daleko su ga nosili. U Čileu se 15. kolovoza 1971. okupilo 45 Mimičana da proslave sv. Roka (str. 185).
 

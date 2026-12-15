@@ -1,10 +1,10 @@
 ---
 naziv: Svátek sv. Rocha v Mimicích
 kratko: "Svátek patrona Mimic, jehož kostel stojí v obci od roku 1912."
-okvirno: "16. srpna {{PROVJERITI: datum i program proslave (misa, procesija, fešta)}}"
+okvirno: "16. srpna (Den Mimic)"
 mjesto: "Kostel sv. Rocha, Mimice"
 ---
 
-Kostel v Mimicích je zasvěcen **sv. Rochovi** (sv. Rok). Byl postaven v roce 1912 na místě menšího kostela z roku 1857. Svátek sv. Rocha se slaví 16. srpna.
+Mimice uctívají **sv. Rocha** (sv. Rok) a jeho svátek, 16. srpna, je zároveň **Dnem Mimic**. Socha sv. Rocha se nese v **procesí kolem staré vesnice** a večer je **fešta**, vesnická slavnost. Kostel byl postaven v roce 1912 na místě menší kaple z roku 1857. Celý příběh najdete na stránce [Kostel sv. Rocha](/cs/kostel-sv-rocha/).
 
-{{PROVJERITI: kako se fešta u Mimicama tradicionalno slavi i tko je organizira (župa Uznesenja BDM, Lokva Rogoznica)}}
+{{PROVJERITI: točan raspored ove godine (vrijeme mise i procesije, program fešte) i tko organizira}}

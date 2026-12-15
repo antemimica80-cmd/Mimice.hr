@@ -1,11 +1,11 @@
 ---
 naziv: Blagdan sv. Roka u Mimicama
 kratko: "Blagdan zaštitnika Mimica, čija crkva stoji u mjestu od 1912."
-okvirno: "16. kolovoza {{PROVJERITI: datum i program proslave (misa, procesija, fešta)}}"
+okvirno: "16. kolovoza (Dan Mimica)"
 mjesto: "Crkva sv. Roka, Mimice"
-izvori: [14]
+izvori: [14, 76]
 ---
 
-Crkva u Mimicama posvećena je **sv. Roku**. Sagrađena je 1912. na mjestu manje crkve iz 1857. Blagdan sv. Roka slavi se 16. kolovoza.
+Mimice štuju **sv. Roka**, a njegov blagdan, 16. kolovoza, ujedno je i **Dan Mimica**. Toga dana kip sv. Roka nosi se u **procesiji oko starog sela**, a navečer je **fešta** u Mimicama. Crkva sv. Roka sagrađena je 1912. na mjestu manje kapele iz 1857. Cijela priča je na stranici [Crkva sv. Roka](/hr/crkva-sv-roka/).
 
-{{PROVJERITI: kako se fešta u Mimicama tradicionalno slavi i tko je organizira (župa Uznesenja BDM, Lokva Rogoznica)}}
+{{PROVJERITI: točan raspored ove godine (vrijeme mise i procesije, program fešte) i tko organizira}}

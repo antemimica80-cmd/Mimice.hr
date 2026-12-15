@@ -1,10 +1,10 @@
 ---
 naziv: Fest des hl. Rochus in Mimice
 kratko: "Das Fest des Schutzpatrons von Mimice, dessen Kirche seit 1912 im Ort steht."
-okvirno: "16. August {{PROVJERITI: datum i program proslave (misa, procesija, fešta)}}"
+okvirno: "16. August (Tag von Mimice)"
 mjesto: "Kirche des hl. Rochus, Mimice"
 ---
 
-Die Kirche in Mimice ist dem **hl. Rochus** (sv. Rok) geweiht. Sie wurde 1912 an der Stelle einer kleineren Kirche von 1857 erbaut. Das Fest des hl. Rochus wird am 16. August gefeiert.
+Mimice verehrt den **hl. Rochus** (sv. Rok), und sein Festtag, der 16. August, ist zugleich der **Tag von Mimice**. Die Statue des hl. Rochus wird in einer **Prozession rund um das alte Dorf** getragen, abends gibt es eine **Fešta**, das Dorffest. Die Kirche wurde 1912 an der Stelle einer kleineren Kapelle von 1857 gebaut. Die ganze Geschichte steht auf der Seite [Kirche des hl. Rochus](/de/kirche-hl-rochus/).
 
-{{PROVJERITI: kako se fešta u Mimicama tradicionalno slavi i tko je organizira (župa Uznesenja BDM, Lokva Rogoznica)}}
+{{PROVJERITI: točan raspored ove godine (vrijeme mise i procesije, program fešte) i tko organizira}}

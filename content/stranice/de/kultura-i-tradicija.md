@@ -17,9 +17,9 @@ fotografije:
 
 ## Der hl. Rochus — Schutzpatron von Mimice
 
-Die Kirche in Mimice ist dem **hl. Rochus** (sv. Roko) geweiht. Der Marmoraltar wurde ihm zu Ehren am 24. August 1987 geweiht. In Dalmatien wird der hl. Rochus traditionell am **16. August** gefeiert, und der Tag des Ortspatrons ist meist auch der Tag des Dorf**festes** (fešta).
+Die Kirche in Mimice ist dem **hl. Rochus** (sv. Roko) geweiht. Der Marmoraltar wurde ihm zu Ehren am 24. August 1987 geweiht. Mimice verehrt den hl. Rochus, und sein Festtag, der **16. August**, ist zugleich der **Tag von Mimice**. Die Statue des hl. Rochus wird in einer **Prozession rund um das alte Dorf** getragen, abends gibt es eine **Fešta**, das Dorffest.
 
-{{PROVJERITI: datum i program fešte sv. Roka u Mimicama (misa, procesija, zabava), tko organizira}}
+{{PROVJERITI: točan raspored ove godine (vrijeme mise i procesije, program fešte) i tko organizira}}
 
 ## Die Fešta
 
