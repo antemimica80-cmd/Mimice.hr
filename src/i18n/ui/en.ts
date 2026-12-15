@@ -97,7 +97,7 @@ const en: UiDict = {
     subtitle: 'A quiet seaside village on the Omiš Riviera, between Omiš and Makarska.',
     ctaBeaches: 'See the beaches',
     ctaPlan: 'Getting here',
-    imageAlt: 'Mimice from above: houses among the pines, the sea and Biokovo in the distance',
+    imageAlt: 'Mimice from above: the bell tower of St Roch, roofs and the sea, Brač across the channel',
   },
   emergency: {
     title: 'Emergency numbers',

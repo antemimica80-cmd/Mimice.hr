@@ -6,7 +6,7 @@ interface Props {
   image?: string;
   mobileImage?: string;
 }
-const { lang, image = '/img/foto/mimice-panorama.jpg', mobileImage = '/img/foto/mimice-panorama-uspravno.jpg' } = Astro.props;
+const { lang, image = '/img/foto/hero-zvonik-brac.jpg', mobileImage = '/img/foto/hero-zvonik-brac-uspravno.jpg' } = Astro.props;
 const t = useT(lang);
 ---
 <section class="hero">
@@ -44,7 +44,7 @@ const t = useT(lang);
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 50% 45%;
+    object-position: 50% 60%;
   }
   .hero-sjena {
     position: absolute;
@@ -96,23 +96,7 @@ const t = useT(lang);
     border-color: #fff;
     background: rgb(255 255 255 / 0.1);
   }
-  /* Desktop: tekst desno, da ne pokrije mjesto na lijevoj strani panorame. */
-  @media (min-width: 52rem) {
-    .hero-tekst {
-      display: grid;
-      justify-items: end;
-      text-align: right;
-    }
-    .hero-cta {
-      justify-content: flex-end;
-    }
-    .hero-sjena {
-      background:
-        linear-gradient(to top, rgb(6 22 32 / 0.7) 0%, rgb(6 22 32 / 0.25) 40%, rgb(6 22 32 / 0) 62%),
-        linear-gradient(to left, rgb(6 22 32 / 0.5), rgb(6 22 32 / 0.15) 45%, rgb(6 22 32 / 0) 65%);
-    }
-  }
-  /* Mobitel: zaseban uspravni izrez (mimice-panorama-uspravno.jpg), bez uvećavanja, da slika ostane oštra. */
+  /* Mobitel: zaseban uspravni izrez (hero-zvonik-brac-uspravno.jpg), bez uvećavanja, da slika ostane oštra. */
   @media (max-width: 40rem) {
     .hero {
       min-height: clamp(32rem, 86svh, 46rem);
@@ -120,8 +104,15 @@ const t = useT(lang);
     .hero :global(.hero-img img) {
       object-position: 50% 100%;
     }
+    /* Tekst gore na nebu, da se dolje vide zvonik i krovovi. */
+    .hero {
+      align-items: start;
+    }
+    .hero-tekst {
+      padding-block: var(--space-6) var(--space-6);
+    }
     .hero-sjena {
-      background: linear-gradient(to top, rgb(6 22 32 / 0.86) 0%, rgb(6 22 32 / 0.55) 42%, rgb(6 22 32 / 0.1) 70%, rgb(6 22 32 / 0) 85%);
+      background: linear-gradient(to bottom, rgb(6 22 32 / 0.8) 0%, rgb(6 22 32 / 0.5) 40%, rgb(6 22 32 / 0.08) 62%, rgb(6 22 32 / 0) 75%);
     }
   }
 </style>

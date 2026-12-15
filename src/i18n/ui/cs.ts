@@ -97,7 +97,7 @@ const cs: UiDict = {
     subtitle: 'Klidná přímořská obec na Omišské riviéře, mezi Omišem a Makarskou.',
     ctaBeaches: 'Prohlédněte si pláže',
     ctaPlan: 'Jak se k nám dostat',
-    imageAlt: 'Mimice shora: domy mezi borovicemi, moře a v dálce Biokovo',
+    imageAlt: 'Mimice shora: zvonice sv. Rocha, střechy a moře, za kanálem Brač',
   },
   emergency: {
     title: 'Tísňové linky',

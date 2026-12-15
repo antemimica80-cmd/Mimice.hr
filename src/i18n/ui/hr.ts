@@ -96,7 +96,7 @@ const hr = {
     subtitle: 'Mirno mjesto uz more na Omiškoj rivijeri, između Omiša i Makarske.',
     ctaBeaches: 'Pogledajte plaže',
     ctaPlan: 'Kako doći',
-    imageAlt: 'Mimice odozgo: kuće među borovima, more i u daljini Biokovo',
+    imageAlt: 'Mimice odozgo: zvonik sv. Roka, krovovi i more, preko kanala Brač',
   },
   emergency: {
     title: 'Hitni brojevi',

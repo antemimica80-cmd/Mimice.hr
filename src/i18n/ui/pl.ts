@@ -97,7 +97,7 @@ const pl: UiDict = {
     subtitle: 'Spokojna nadmorska miejscowość na Riwierze Omiškiej, między Omišem a Makarską.',
     ctaBeaches: 'Zobaczcie plaże',
     ctaPlan: 'Jak dojechać',
-    imageAlt: 'Mimice z góry: domy wśród sosen, morze, w oddali Biokovo',
+    imageAlt: 'Mimice z góry: dzwonnica św. Rocha, dachy i morze, za kanałem Brač',
   },
   emergency: {
     title: 'Numery alarmowe',

@@ -97,7 +97,7 @@ const de: UiDict = {
     subtitle: 'Ein ruhiger Ort am Meer an der Riviera von Omiš, zwischen Omiš und Makarska.',
     ctaBeaches: 'Strände ansehen',
     ctaPlan: 'Anreise',
-    imageAlt: 'Mimice von oben: Häuser zwischen Pinien, das Meer und in der Ferne das Biokovo',
+    imageAlt: 'Mimice von oben: der Glockenturm des hl. Rochus, Dächer und das Meer, gegenüber Brač',
   },
   emergency: {
     title: 'Notrufnummern',
