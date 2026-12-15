@@ -117,7 +117,7 @@ const en: UiDict = {
     help: 'Help',
   },
   home: {
-    welcome: "Mimice – a point of absolute beauty",
+    welcome: "Mimice – point of absolute beauty",
     welcomeSub: "Two pebble beaches, an old stone village and a mountain at your back. Between Omiš and Makarska, no big hotels.",
     tip: 'Our tip',
     letterTitle: "The short version",
