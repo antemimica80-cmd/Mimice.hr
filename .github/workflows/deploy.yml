@@ -31,6 +31,14 @@ jobs:
       - name: Instalacija
         run: npm ci
 
+      # Inačice slika (AVIF/WebP) se ne generiraju iznova na svakom pushu.
+      - name: Cache inačica slika
+        uses: actions/cache@v4
+        with:
+          path: public/img/_opt
+          key: img-opt-${{ hashFiles('public/img/**/*.jpg', 'public/img/**/*.png', 'scripts/optimize-images.mjs') }}
+          restore-keys: img-opt-
+
       - name: Provjera tipova i sadržaja
         run: npm run check
 
