@@ -77,6 +77,8 @@
   --font-serif: 'Literata Variable', Georgia, 'Times New Roman', serif;
   /* Jedan font za cijelu stranicu (Literata); "rukom pisani" naglasci su kurziv. */
   --font-hand: var(--font-serif);
+  /* Font za izbornik, gumbe i natpise (vidi kraj base.css). */
+  --font-ui: 'Source Sans 3 Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --fs-sm: 0.9rem;
   --fs-base: 1.0625rem;
   --fs-lg: 1.25rem;

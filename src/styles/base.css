@@ -350,7 +350,10 @@ mark.provjeriti {
   }
 }
 
-/* Usporedba fontova (pregled): drugi font za izbornik, gumbe, natpise i kartu. */
+/*
+ * Dva fonta: Literata za sve što se čita, Source Sans 3 za izbornik, gumbe, natpise i kartu.
+ * Klasa ui-sans je stalno na <html> (BaseLayout) i daje ovim pravilima prednost pred pravilima komponenti.
+ */
 html.ui-sans {
   --font-ui: 'Source Sans 3 Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
