@@ -11,8 +11,10 @@ Seznam podniků najdete níže. Pokud znáte podnik, který chybí nebo je zavř
 Přímo v Mimicích:
 
 - **u přístavu Juto:** Emi bar & restaurant, Caffe bar Pere s mora a Caffe bar Kontra;
-- **u magistrály,** u kostela a obchodu: Caffe bar Puntari;
-- **na Kutleši:** White Beach Bar a nad ním restaurace Val;
+- **u magistrály, na západním okraji vesnice:** Caffe bar Puntari, hned vedle obchodu a pošty;
+- **na Kutleši:** White Beach Bar a nad ním restaurace Val; v ulici Kutleša je i Cafe bar Tam Tam;
+
+{{PROVJERITI: restoran Val i Cafe bar Tam Tam na Google Kartama su označeni kao privremeno zatvoreni (prosinac 2026.)}}
 - **nahoře v obci:** restaurace Carevi Dvori.
 
 Chléb a pečivo kupujeme v obchodě u magistrály, jehož součástí je pekárna (otevřeno od 7 do 22 hodin).

@@ -11,8 +11,10 @@ Lista lokali znajduje się poniżej. Jeśli znacie lokal, którego brakuje albo 
 W samych Mimicach:
 
 - **przy porcie Juto:** Emi bar & restaurant, Caffe bar Pere s mora i Caffe bar Kontra;
-- **przy magistrali,** obok kościoła i sklepu: Caffe bar Puntari;
-- **na Kutleszy:** White Beach Bar, a nad nim restauracja Val;
+- **przy magistrali, na zachodnim wjeździe do wsi:** Caffe bar Puntari, tuż obok sklepu i poczty;
+- **na Kutleszy:** White Beach Bar, a nad nim restauracja Val; przy ulicy Kutleša jest też Cafe bar Tam Tam;
+
+{{PROVJERITI: restoran Val i Cafe bar Tam Tam na Google Kartama su označeni kao privremeno zatvoreni (prosinac 2026.)}}
 - **wyżej w miejscowości:** restauracja Carevi Dvori.
 
 Chleb i pieczywo kupujemy w sklepie przy magistrali, w którym jest piekarnia (czynny od 7 do 22).

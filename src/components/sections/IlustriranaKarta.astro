@@ -3,7 +3,7 @@
  * Ručno crtana, shematska karta Mimica (nije u mjerilu).
  * Raspored je prema satelitskim snimkama Google Karata koje je poslao vlasnik (izvor 63),
  * a parking, dućan i pošta prema njegovoj poruci (izvor 62).
- * Zatvoreni objekti (Restaurant „Val”, Cafe bar Tam Tam) nisu ucrtani.
+ * Restoran Val i Cafe bar Tam Tam ucrtani su uz oznaku „privremeno zatvoreno” (stanje na Google Kartama, prosinac 2026.).
  */
 import { useT, type Locale } from '@/i18n';
 
@@ -28,42 +28,55 @@ const R = {
   mak: { hr: 'Makarska 24 km →', en: 'Makarska 24 km →', de: 'Makarska 24 km →', pl: 'Makarska 24 km →', cs: 'Makarska 24 km →' },
   more: { hr: 'Jadransko more', en: 'Adriatic Sea', de: 'Adria', pl: 'Morze Adriatyckie', cs: 'Jaderské moře' },
   jelen: { hr: 'brodom Jelen na Brač', en: 'Jelen boat trip to Brač', de: 'mit dem Boot Jelen nach Brač', pl: 'statkiem Jelen na Brač', cs: 'lodí Jelen na Brač' },
+  groblje: { hr: 'groblje', en: 'cemetery', de: 'Friedhof', pl: 'cmentarz', cs: 'hřbitov' },
+  galerija: { hr: 'Galerija Mimice', en: 'Mimice Gallery', de: 'Galerie Mimice', pl: 'Galeria Mimice', cs: 'Galerie Mimice' },
+  zatvoreno: { hr: 'privremeno zatvoreno', en: 'temporarily closed', de: 'vorübergehend geschlossen', pl: 'tymczasowo zamknięte', cs: 'dočasně zavřeno' },
   jelo: { hr: 'Kafići i restorani', en: 'Cafés & restaurants', de: 'Cafés & Restaurants', pl: 'Kawiarnie i restauracje', cs: 'Kavárny a restaurace' },
 } satisfies Record<string, Rjecnik>;
 const d = (k: keyof typeof R) => (R[k] as Record<string, string>)[lang] ?? R[k].en;
 
-/** Kafići i restorani: brojevi na crtežu + legenda ispod. */
-const OBJEKTI = [
-  { n: 1, x: 352, y: 214, naziv: 'Caffe bar Puntari' },
-  { n: 2, x: 150, y: 318, naziv: 'Caffe bar Kontra' },
-  { n: 3, x: 318, y: 296, naziv: 'Emi bar & restaurant' },
-  { n: 4, x: 346, y: 320, naziv: 'Caffe bar Pere s mora' },
-  { n: 5, x: 496, y: 340, naziv: 'White Beach Bar (Kutleša)' },
-  { n: 6, x: 540, y: 176, naziv: 'Carevi Dvori' },
-  { n: 7, x: 462, y: 312, naziv: 'Restoran Val' },
+/**
+ * Kafići i restorani: brojevi na crtežu + legenda ispod.
+ * Položaji prema satelitskim snimkama Google Karata (izvor 63) i poruci vlasnika (izvori 62, 65).
+ */
+const OBJEKTI: { n: number; x: number; y: number; naziv: string; zatvoreno?: boolean }[] = [
+  { n: 1, x: 196, y: 214, naziv: 'Caffe bar Puntari' },
+  { n: 2, x: 168, y: 300, naziv: 'Caffe bar Kontra' },
+  { n: 3, x: 352, y: 312, naziv: 'Emi bar & restaurant' },
+  { n: 4, x: 384, y: 300, naziv: 'Caffe bar Pere s mora' },
+  { n: 5, x: 548, y: 168, naziv: 'Carevi Dvori' },
+  { n: 6, x: 594, y: 330, naziv: 'Restoran Val', zatvoreno: true },
+  { n: 7, x: 590, y: 372, naziv: 'White Beach Bar (Kutleša)' },
+  { n: 8, x: 648, y: 322, naziv: 'Cafe bar Tam Tam (Kutleša)', zatvoreno: true },
 ];
 const KUCE = [
-  [470, 160], [500, 174], [528, 150], [478, 196], [505, 140], [580, 172], [610, 160], [640, 186],
-  [180, 222], [210, 236], [470, 262], [520, 268], [560, 264], [700, 262], [740, 270], [790, 258],
+  [110, 232], [140, 262], [262, 214], [318, 236], [236, 290], [476, 270], [506, 236],
+  [640, 236], [700, 252], [742, 232], [790, 250], [830, 238], [470, 150], [610, 132],
+  [240, 168], [360, 176],
 ];
+/* Obala od zapada prema istoku: uvala Juto, porat s molom, rt, uvala Kutleša, obala prema istoku. */
 const obala =
-  'M0 346 C50 340 100 352 140 338 C170 326 210 316 260 318 C290 319 300 322 306 326 C330 334 360 350 392 362 C420 372 448 372 470 362 C490 352 520 348 560 346 C640 343 740 340 820 336 C850 335 880 332 900 330';
+  'M0 372 C30 380 60 392 84 386 C104 376 120 350 146 334 C178 316 222 312 258 318 C286 322 306 332 322 342 L346 348 C372 352 396 362 420 376 C446 392 470 410 494 414 C510 416 522 406 534 394 C556 376 584 360 620 356 C656 354 690 364 716 382 C730 392 744 398 762 394 C800 388 850 384 900 382';
+const cestaD8 = 'M0 296 C70 286 130 262 200 256 C280 250 360 252 430 254 C520 258 620 268 700 276 C780 284 850 286 900 284';
 ---
 <figure class="ilu-karta">
   <svg viewBox="0 0 900 520" role="img" aria-labelledby="ilu-title" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
     <title id="ilu-title">{t.home.mapTitle}. {t.home.mapNote}</title>
-    <!-- Dinara -->
-    <path class="planina" d="M0 100 L60 64 L100 82 L160 34 L220 74 L270 48 L340 90 L400 54 L460 86 L530 40 L600 80 L660 56 L730 92 L800 60 L900 88" stroke-width="2" />
-    <path class="planina" d="M160 34 l12 22 M530 40 l14 24 M400 54 l10 20" stroke-width="1.4" />
-    <text class="h" x="700" y="36">Omiška Dinara</text>
-    <!-- staza prema Kosmatici -->
-    <path class="staza" d="M300 140 C280 120 250 112 236 92 S214 70 200 58" stroke-width="2" stroke-dasharray="3 7" />
-    <text class="h small zeleno" x="212" y="122" text-anchor="end">{d('staza')}</text>
-    <!-- gornja cesta (Mije Mimice) i Svetoga Roka -->
-    <path class="ulica" d="M120 156 C220 136 330 146 420 140 S620 152 780 140" stroke-width="3" />
-    <path class="ulica" d="M300 228 C330 210 380 206 430 212 S560 214 660 206 S740 170 780 140" stroke-width="3" />
+    <!-- Omiška Dinara -->
+    <path class="planina" d="M0 92 L60 58 L100 76 L160 30 L220 68 L270 44 L340 84 L400 50 L460 80 L530 36 L600 74 L660 52 L730 86 L800 56 L900 82" stroke-width="2" />
+    <path class="planina" d="M160 30 l12 22 M530 36 l14 24 M400 50 l10 20" stroke-width="1.4" />
+    <text class="h" x="700" y="32">Omiška Dinara</text>
+    <!-- staza prema Kosmatici (s ulice Mije Mimice prema sjeveru) -->
+    <path class="staza" d="M300 128 C290 112 268 104 256 88 S236 66 224 52" stroke-width="2" stroke-dasharray="3 7" />
+    <text class="h small zeleno" x="244" y="108" text-anchor="end">{d('staza')}</text>
+    <!-- Mije Mimice (gornja ulica) -->
+    <path class="ulica" d="M110 150 C220 132 330 138 440 130 S640 126 820 112" stroke-width="3" />
+    <text class="tag" x="640" y="118">Mije Mimice</text>
+    <!-- Svetoga Roka: od magistrale kod dućana, kroz mjesto, pokraj crkve, prema istoku -->
+    <path class="ulica" d="M190 254 C230 236 290 222 360 214 C420 208 470 196 540 176 C620 154 720 142 820 136" stroke-width="3" />
+    <text class="tag" x="282" y="214">Svetoga Roka</text>
     <!-- masline -->
-    {[[90, 190], [130, 206], [700, 120], [760, 200], [830, 180], [600, 120]].map(([x, y]) => (
+    {[[60, 200], [96, 176], [760, 194], [836, 200], [580, 210], [330, 172]].map(([x, y]) => (
       <g class="maslina" stroke-width="1.6">
         <path d={`M${x} ${y + 14} v-10`} />
         <path d={`M${x} ${y} m-10 0 a10 8 0 1 0 20 0 a10 8 0 1 0 -20 0`} />
@@ -74,86 +87,97 @@ const obala =
       <path class="kuca" d={`M${x - 8} ${y} l8 -7 l8 7 v9 h-16 z`} stroke-width="1.5" />
     ))}
     <!-- magistrala D8 (Kralja Tomislava) -->
-    <path class="cesta" d="M0 300 C110 292 210 256 320 242 S560 252 900 238" stroke-width="8" />
-    <path class="cesta-crta" d="M0 300 C110 292 210 256 320 242 S560 252 900 238" stroke-width="1.5" stroke-dasharray="10 10" />
-    <text class="tag" x="640" y="236">D8</text>
-    <text class="h small" x="14" y="282">{d('omis')}</text>
-    <text class="h small" x="886" y="226" text-anchor="end">{d('mak')}</text>
-    <!-- Prilaz moru: prema Jutu, prema rtu i prema Kutleši -->
-    <path class="ulica" d="M250 258 C252 282 262 300 272 318" stroke-width="3" />
-    <path class="ulica" d="M300 246 C312 270 322 292 330 312" stroke-width="3" />
-    <path class="ulica" d="M430 244 C432 290 440 330 452 352" stroke-width="3" />
-    <path class="ulica" d="M620 248 C624 286 628 314 632 342" stroke-width="3" />
+    <path class="cesta" d={cestaD8} stroke-width="8" />
+    <path class="cesta-crta" d={cestaD8} stroke-width="1.5" stroke-dasharray="10 10" />
+    <text class="tag" x="540" y="250">D8 · Kralja Tomislava</text>
+    <text class="h small" x="14" y="280">{d('omis')}</text>
+    <text class="h small" x="886" y="306" text-anchor="end">{d('mak')}</text>
+    <!-- Prilaz moru: do porta, na rt i do Kutleše -->
+    <path class="ulica" d="M300 252 C306 280 318 312 330 338" stroke-width="3" />
+    <path class="ulica" d="M470 256 C474 300 486 352 496 398" stroke-width="3" />
+    <path class="ulica" d="M640 270 C642 300 640 330 634 352" stroke-width="3" />
+    <text class="tag" x="630" y="300" text-anchor="end">Kutleša</text>
     <!-- more i obala -->
     <path class="more-fill" d={`${obala} V520 H0 Z`} stroke="none" />
     <path class="obala" d={obala} stroke-width="2" />
-    <!-- stijene na rtu -->
-    {[[402, 376, 7], [420, 384, 5], [440, 380, 8], [386, 368, 4]].map(([x, y, r]) => (
+    <!-- stijene na rtu i u moru na Kutleši -->
+    {[[478, 426, 6], [500, 432, 8], [522, 424, 5], [604, 380, 6], [646, 388, 8], [688, 384, 5], [670, 400, 4]].map(([x, y, r]) => (
       <circle class="stijena" cx={x} cy={y} r={r} stroke-width="1.5" />
     ))}
-    <!-- lukobran i barke u luci Juto -->
-    <path class="lukobran" d="M300 326 L300 360 L262 360" stroke-width="5" />
-    {[[262, 336], [282, 344], [246, 348]].map(([x, y]) => (
+    <!-- mol s zelenim svjetlom i barke u portu -->
+    <path class="lukobran" d="M340 348 L344 410" stroke-width="6" />
+    <circle class="svjetlo" cx="344" cy="414" r="5" stroke-width="1.5" />
+    {[[300, 352], [318, 366], [362, 372], [288, 370]].map(([x, y]) => (
       <path class="barka" d={`M${x} ${y} h18 l-3 4 q-6 2 -12 0 z`} stroke-width="1.5" />
     ))}
-    <text class="h small plavo" x="292" y="390" text-anchor="end">{d('luka')}</text>
+    <text class="h small plavo" x="330" y="446" text-anchor="end">{d('luka')}</text>
     <!-- valovi -->
-    {[440, 470, 500].map((y) => (
-      <path class="val" d={`M${(y % 50) + 40} ${y} q15 -8 30 0 t30 0 M${(y % 50) + 560} ${y + 4} q15 -8 30 0 t30 0 M${(y % 50) + 760} ${y - 6} q15 -8 30 0 t30 0`} stroke-width="1.5" />
+    {[456, 480, 504].map((y) => (
+      <path class="val" d={`M${(y % 50) + 40} ${y} q15 -8 30 0 t30 0 M${(y % 50) + 600} ${y + 4} q15 -8 30 0 t30 0 M${(y % 50) + 780} ${y - 6} q15 -8 30 0 t30 0`} stroke-width="1.5" />
     ))}
-    <!-- brod Jelen iz luke Juto prema Braču -->
-    <path class="ruta" d="M300 362 C318 410 340 450 376 512" stroke-width="2.2" stroke-dasharray="8 7" />
-    <path class="ruta" d="M368 500 l8 12 l3 -14" stroke-width="2.2" />
-    <text class="h small plavo jak" x="300" y="452" text-anchor="end">{d('jelen')} ↓</text>
-    <text class="h more" x="560" y="492" text-anchor="middle">{d('more')}</text>
+    <!-- brod Jelen iz porta prema Braču -->
+    <path class="ruta" d="M346 420 C350 450 360 480 372 512" stroke-width="2.2" stroke-dasharray="8 7" />
+    <path class="ruta" d="M364 500 l8 12 l3 -14" stroke-width="2.2" />
+    <text class="h small plavo jak" x="334" y="474" text-anchor="end">{d('jelen')} ↓</text>
+    <text class="h more" x="600" y="494" text-anchor="middle">{d('more')}</text>
     <!-- pješice uz more od Juta do Kutleše -->
-    <path class="pjesice" d="M200 332 C260 330 300 336 330 344 C380 360 420 396 470 372 C520 352 600 352 680 348" stroke-width="2.2" stroke-dasharray="2 7" />
-    <text class="h small crveno" x="560" y="388" text-anchor="middle">{d('pjesice')}</text>
+    <path class="pjesice" d="M200 330 C260 326 300 334 326 344 C380 352 420 368 452 388 C480 404 506 400 530 384 C560 366 600 362 640 364" stroke-width="2.2" stroke-dasharray="2 7" />
+    <text class="h small crveno" x="452" y="352" text-anchor="middle">{d('pjesice')}</text>
     <!-- sjever -->
     <g class="sjever" stroke-width="1.8">
-      <path d="M860 120 l8 -22 l8 22 l-8 -6 z" />
-      <text class="h small" x="868" y="140" text-anchor="middle">N</text>
+      <path d="M868 160 l8 -22 l8 22 l-8 -6 z" />
+      <text class="h small" x="876" y="180" text-anchor="middle">N</text>
     </g>
 
     <!-- plaže -->
     <g class="tocka plaza">
-      <circle cx="196" cy="332" r="14" stroke-width="2" />
-      <path d="M189 333 a7 6 0 0 1 14 0 z M196 333 v7" stroke-width="1.6" />
-      <text class="h lbl" x="176" y="420" text-anchor="middle">{d('juto')}</text>
-      <path class="crtica" d="M190 348 L180 398" stroke-width="1.2" />
+      <circle cx="206" cy="336" r="14" stroke-width="2" />
+      <path d="M199 337 a7 6 0 0 1 14 0 z M206 337 v7" stroke-width="1.6" />
+      <text class="h lbl" x="196" y="414" text-anchor="middle">{d('juto')}</text>
+      <path class="crtica" d="M204 352 L198 392" stroke-width="1.2" />
     </g>
     <g class="tocka plaza">
-      <circle cx="700" cy="346" r="14" stroke-width="2" />
-      <path d="M693 347 a7 6 0 0 1 14 0 z M700 347 v7" stroke-width="1.6" />
-      <text class="h lbl" x="720" y="410" text-anchor="middle">{d('kutlesa')}</text>
-      <path class="crtica" d="M704 362 L716 388" stroke-width="1.2" />
+      <circle cx="660" cy="362" r="14" stroke-width="2" />
+      <path d="M653 363 a7 6 0 0 1 14 0 z M660 363 v7" stroke-width="1.6" />
+      <text class="h lbl" x="740" y="440" text-anchor="middle">{d('kutlesa')}</text>
+      <path class="crtica" d="M670 376 L728 420" stroke-width="1.2" />
     </g>
-    <!-- parking u luci -->
+    <!-- parking u luci Juto -->
     <g class="tocka parking">
-      <rect x="216" y="300" width="24" height="24" rx="5" stroke-width="2" />
-      <text class="p" x="228" y="318" text-anchor="middle">P</text>
-      <text class="h mini" x="206" y="296" text-anchor="middle">{d('parking')}</text>
+      <rect x="272" y="292" width="24" height="24" rx="5" stroke-width="2" />
+      <text class="p" x="284" y="310" text-anchor="middle">P</text>
+      <text class="h mini" x="284" y="286" text-anchor="middle">{d('parking')}</text>
     </g>
-    <!-- crkva -->
-    <g class="tocka crkva">
-      <circle cx="290" cy="196" r="14" stroke-width="2" />
-      <path d="M285 203 v-8 l5 -5 l5 5 v8 z M290 189 v-4 M288 187 h4" stroke-width="1.6" />
-      <text class="h lbl" x="270" y="170" text-anchor="middle">{d('crkva')}</text>
-    </g>
-    <!-- dućan i pošta -->
+    <!-- dućan i pošta: zapadni dio mjesta, uz magistralu, na spoju sa Svetoga Roka -->
     <g class="tocka ducan">
-      <circle cx="394" cy="208" r="14" stroke-width="2" />
-      <path d="M388 206 h12 l-2 8 h-8 z M391 206 q3 -7 6 0" stroke-width="1.6" />
-      <text class="h lbl" x="400" y="180" text-anchor="middle">{d('ducan')}</text>
+      <circle cx="160" cy="228" r="14" stroke-width="2" />
+      <path d="M154 226 h12 l-2 8 h-8 z M157 226 q3 -7 6 0" stroke-width="1.6" />
+      <text class="h lbl" x="136" y="198" text-anchor="middle">{d('ducan')}</text>
     </g>
-    <!-- autobus na magistrali -->
-    <g class="tocka bus">
-      <circle cx="366" cy="242" r="11" stroke-width="2" />
-      <path d="M361 237 h10 v8 h-10 z M361 242 h10" stroke-width="1.4" />
+    <!-- autobusna stajališta na magistrali -->
+    {[[236, 254], [430, 254]].map(([x, y]) => (
+      <g class="tocka bus">
+        <circle cx={x} cy={y} r="11" stroke-width="2" />
+        <path d={`M${x - 5} ${y - 5} h10 v8 h-10 z M${x - 5} ${y} h10`} stroke-width="1.4" />
+      </g>
+    ))}
+    <!-- crkva sv. Roka i groblje: istočno, iznad magistrale -->
+    <g class="tocka crkva">
+      <circle cx="430" cy="202" r="16" stroke-width="2" />
+      <path d="M425 210 v-9 l5 -5 l5 5 v9 z M430 194 v-5 M427.5 191.5 h5" stroke-width="1.6" />
+      <text class="h lbl" x="430" y="172" text-anchor="middle">{d('crkva')}</text>
+      <path class="groblje" d="M458 196 v10 M454 200 h8 M472 200 v10 M468 204 h8" stroke-width="1.4" />
+      <text class="h mini" x="466" y="226" text-anchor="middle">{d('groblje')}</text>
+    </g>
+    <!-- Galerija Mimice (stara škola), gornji dio sela -->
+    <g class="tocka galerija">
+      <rect x="716" y="128" width="22" height="18" rx="2" stroke-width="2" />
+      <path d="M720 142 l5 -6 l4 4 l3 -3 l3 5" stroke-width="1.4" />
+      <text class="h small" x="746" y="182" text-anchor="middle">{d('galerija')}</text>
     </g>
     <!-- kafići i restorani -->
     {OBJEKTI.map((o) => (
-      <g class="objekt">
+      <g class:list={['objekt', { zatvoreno: o.zatvoreno }]}>
         <circle cx={o.x} cy={o.y} r="11" stroke-width="2" />
         <text x={o.x} y={o.y + 5} text-anchor="middle">{o.n}</text>
       </g>
@@ -163,7 +187,12 @@ const obala =
     <div class="legenda">
       <p class="hand">{d('jelo')}</p>
       <ol>
-        {OBJEKTI.map((o) => <li><span class="br">{o.n}</span>{o.naziv}</li>)}
+        {OBJEKTI.map((o) => (
+          <li class:list={{ zatvoreno: o.zatvoreno }}>
+            <span class="br">{o.n}</span>{o.naziv}
+            {o.zatvoreno && <span class="status"> · {d('zatvoreno')}</span>}
+          </li>
+        ))}
       </ol>
       <p class="mala"><span class="bus-ikona" aria-hidden="true"></span>{d('bus')}</p>
     </div>
@@ -303,6 +332,24 @@ const obala =
     font-weight: 800;
     fill: var(--paper);
   }
+  .objekt.zatvoreno circle {
+    fill: var(--paper);
+    color: var(--text-muted);
+    stroke-dasharray: 3 3;
+  }
+  .objekt.zatvoreno text {
+    fill: var(--text-muted);
+  }
+  .svjetlo {
+    fill: #2f9e5b;
+    color: var(--paper);
+  }
+  .groblje {
+    color: var(--text-muted);
+  }
+  .tocka.galerija rect {
+    color: var(--accent);
+  }
   figcaption {
     display: flex;
     flex-wrap: wrap;
@@ -340,6 +387,15 @@ const obala =
     color: var(--paper);
     font-size: 0.75rem;
     font-weight: 800;
+  }
+  li.zatvoreno {
+    color: var(--text-muted);
+  }
+  li.zatvoreno .br {
+    background: var(--text-muted);
+  }
+  .status {
+    font-style: italic;
   }
   .mala {
     margin-top: 0.5rem;

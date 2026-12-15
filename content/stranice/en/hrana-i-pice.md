@@ -11,8 +11,10 @@ The list of places is below. If you know of a place that is missing or has close
 In Mimice itself:
 
 - **by Juto harbour:** Emi bar & restaurant, Caffe bar Pere s mora and Caffe bar Kontra;
-- **on the coastal road,** by the church and the shop: Caffe bar Puntari;
-- **at Kutleša:** White Beach Bar, with Restoran Val above it;
+- **on the coastal road, at the west end of the village:** Caffe bar Puntari, right next to the shop and the post office;
+- **at Kutleša:** White Beach Bar, with Restoran Val above it; Cafe bar Tam Tam is on Kutleša street;
+
+{{PROVJERITI: restoran Val i Cafe bar Tam Tam na Google Kartama su označeni kao privremeno zatvoreni (prosinac 2026.)}}
 - **up in the village:** Carevi Dvori restaurant.
 
 We buy bread and pastries at the shop on the coastal road, which has a bakery inside (open from 7 am to 10 pm).

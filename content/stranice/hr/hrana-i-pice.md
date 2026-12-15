@@ -12,8 +12,10 @@ Popis lokala nalazi se u nastavku. Ako znate lokal koji nedostaje ili je zatvore
 U samim Mimicama:
 
 - **uz lučicu Juto:** Emi bar & restaurant, Caffe bar Pere s mora i Caffe bar Kontra;
-- **na magistrali,** kod crkve i dućana: Caffe bar Puntari;
-- **na Kutleši:** White Beach Bar, a povrh njega restoran Val;
+- **na magistrali, na zapadnom ulazu u mjesto:** Caffe bar Puntari, odmah do dućana i pošte;
+- **na Kutleši:** White Beach Bar, a povrh njega restoran Val; u ulici Kutleša je i Cafe bar Tam Tam;
+
+{{PROVJERITI: restoran Val i Cafe bar Tam Tam na Google Kartama su označeni kao privremeno zatvoreni (prosinac 2026.)}}
 - **gore u mjestu:** restoran Carevi Dvori.
 
 Kruh i peciva kupujemo u dućanu na magistrali, u sklopu kojeg je pekara (radi od 7 do 22 sata).

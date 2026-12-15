@@ -11,8 +11,10 @@ Die Liste der Lokale finden Sie unten. Wenn Sie ein Lokal kennen, das fehlt oder
 In Mimice selbst:
 
 - **am Hafen Juto:** Emi bar & restaurant, Caffe bar Pere s mora und Caffe bar Kontra;
-- **an der Küstenstraße,** bei der Kirche und dem Laden: Caffe bar Puntari;
-- **in Kutleša:** White Beach Bar und darüber das Restaurant Val;
+- **an der Küstenstraße, am westlichen Ortseingang:** Caffe bar Puntari, direkt neben dem Laden und der Post;
+- **in Kutleša:** White Beach Bar und darüber das Restaurant Val; in der Straße Kutleša liegt auch das Cafe bar Tam Tam;
+
+{{PROVJERITI: restoran Val i Cafe bar Tam Tam na Google Kartama su označeni kao privremeno zatvoreni (prosinac 2026.)}}
 - **oben im Ort:** Restaurant Carevi Dvori.
 
 Brot und Gebäck kaufen wir im Laden an der Küstenstraße, zu dem eine Bäckerei gehört (geöffnet von 7 bis 22 Uhr).
