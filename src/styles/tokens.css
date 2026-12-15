@@ -24,6 +24,10 @@
   --more-100: #dcebf1;
   --more-600: #1d5e7e;
   --more-700: #164a64;
+  /* Tirkiz (plićak) – samo za ukrase i ikone, ne za sitni tekst na svijetloj podlozi */
+  --tirkiz-100: #e0f1f5;
+  --tirkiz-400: #62b6cb;
+  --tirkiz-700: #1f6f82;
   /* Oleandar */
   --oleandar-100: #f8e1ea;
   --oleandar-600: #a83a66;
@@ -58,6 +62,9 @@
   --olive: var(--maslina-600);
   --olive-soft: var(--maslina-100);
   --sea-soft: var(--more-100);
+  --tirkiz: var(--tirkiz-400);
+  --tirkiz-ink: var(--tirkiz-700);
+  --tirkiz-soft: var(--tirkiz-100);
   --green-soft: var(--skure-100);
   --note-bg: #fff6d9;
   --note-text: #3b2f1c;
@@ -133,6 +140,9 @@
   --olive: #c3cd8a;
   --olive-soft: #2c2f1b;
   --sea-soft: #16313e;
+  --tirkiz: #62b6cb;
+  --tirkiz-ink: #8fd3e3;
+  --tirkiz-soft: #13343c;
   --green-soft: #1c2f25;
   --note-bg: #332c1c;
   --note-text: #f6e9c8;
@@ -174,6 +184,9 @@
     --olive: #c3cd8a;
     --olive-soft: #2c2f1b;
     --sea-soft: #16313e;
+    --tirkiz: #62b6cb;
+    --tirkiz-ink: #8fd3e3;
+    --tirkiz-soft: #13343c;
     --green-soft: #1c2f25;
     --note-bg: #332c1c;
     --note-text: #f6e9c8;

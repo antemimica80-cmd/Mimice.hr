@@ -5,7 +5,7 @@ import FallbackNotice from '@/components/FallbackNotice.astro';
 import Crtez, { type Motiv } from '@/components/art/Crtez.astro';
 import Valovi from '@/components/art/Valovi.astro';
 import Body from '@/components/sections/Body.astro';
-import BeachCards from '@/components/sections/BeachCards.astro';
+import Obitelj from '@/components/sections/Obitelj.astro';
 import Savjet from '@/components/Savjet.astro';
 import IzletBrodom from '@/components/sections/IzletBrodom.astro';
 import JadrankaBox from '@/components/sections/JadrankaBox.astro';
@@ -70,19 +70,16 @@ const mozaik = MOZAIK.map((id) => galerija.find((g) => g.id === id)).filter((g) 
 
   <Valovi class="container razdjelnik" />
 
-  <section class="container section" aria-labelledby="plaze-h">
-    <h2 id="plaze-h" class="sekcija-naslov">{t.home.beachesTitle}</h2>
-    <BeachCards lang={lang} onlyFeatured headingLevel={3} />
-    <div class="plaze-dno">
-      {djeca && (
-        <Savjet lang={lang} title={djeca.data.naslov} tilt={-0.8}>
-          <Body entry={djeca.entry} lang={lang} />
-          <p class="vise"><a href={pathFor('kids', lang)}>{t.home.kidsLink} →</a></p>
-        </Savjet>
-      )}
-      <p class="vise"><a href={pathFor('beaches', lang)}>{t.home.beachesLink} →</a></p>
+  <Obitelj lang={lang} />
+
+  {djeca && (
+    <div class="container djeca-savjet">
+      <Savjet lang={lang} title={djeca.data.naslov} tilt={-0.8}>
+        <Body entry={djeca.entry} lang={lang} />
+        <p class="vise"><a href={pathFor('kids', lang)}>{t.home.kidsLink} →</a></p>
+      </Savjet>
     </div>
-  </section>
+  )}
 
   <section class="zalazak" aria-labelledby="dan-h">
     <div class="zalazak-foto">
@@ -193,6 +190,10 @@ const mozaik = MOZAIK.map((id) => galerija.find((g) => g.id === id)).filter((g) 
   }
   .mozaik a:hover :global(img) {
     transform: scale(1.03);
+  }
+  .djeca-savjet {
+    max-width: 44rem;
+    margin-bottom: var(--space-7);
   }
   .fb {
     margin-top: var(--space-5);

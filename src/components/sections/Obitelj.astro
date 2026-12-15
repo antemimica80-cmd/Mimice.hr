@@ -1,0 +1,236 @@
+---
+/**
+ * Obiteljski blok na naslovnici: zašto Mimice za obitelji, plaže s oznakama,
+ * izleti s vremenom vožnje i praktični kutak. Tekstovi: src/data/obitelj.ts.
+ * Tirkizna se ovdje koristi samo za ukrase (krugovi ikona, valić, rubovi).
+ */
+import Oznaka from '@/components/art/Oznaka.astro';
+import BeachCards from './BeachCards.astro';
+import { pathFor, useT, type Locale } from '@/i18n';
+import { getLocalized } from '@/lib/content';
+import { obitelj } from '@/data/obitelj';
+
+interface Props {
+  lang: Locale;
+}
+const { lang } = Astro.props;
+const o = obitelj(lang);
+const IZLETI = ['omis', 'kanjon-cetine', 'brela', 'makarska'];
+const sviIzleti = await getLocalized('izleti', lang);
+const izleti = IZLETI.map((s) => sviIzleti.find((i) => i.slug === s)).filter((i) => !!i && i.data.voznja);
+const jelen = sviIzleti.find((i) => i.slug === 'jelen-brac');
+const izletiUrl = pathFor('excursions', lang);
+---
+<section class="obitelj" aria-labelledby="obitelj-h">
+  <div class="container">
+    <header class="obitelj-zaglavlje">
+      <svg class="valic" viewBox="0 0 120 12" width="96" height="10" aria-hidden="true">
+        <path d="M2 8 q10 -8 20 0 t20 0 t20 0 t20 0 t20 0 t16 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </svg>
+      <h2 id="obitelj-h" class="sekcija-naslov">{o.title}</h2>
+      <p class="obitelj-lead">{o.lead}</p>
+    </header>
+
+    <ul role="list" class="zasto">
+      {
+        o.cards.map((c) => (
+          <li>
+            <span class="krug" aria-hidden="true">
+              {c.icon === 'hod' ? (
+                <svg viewBox="0 0 48 48" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="26" cy="8" r="4" />
+                  <path d="M24 14 L20 28 L26 34 L28 44 M20 28 L14 44 M22 18 L14 24 M24 16 L32 22" />
+                </svg>
+              ) : c.icon === 'ducan' ? (
+                <svg viewBox="0 0 48 48" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 30 C8 18 40 18 40 30 C40 36 8 36 8 30 Z" />
+                  <path d="M16 23 l3 6 M24 22 v7 M32 23 l-3 6" />
+                  <path d="M6 40 H42" />
+                </svg>
+              ) : (
+                <Oznaka name={c.icon} size={30} />
+              )}
+            </span>
+            <h3>{c.title}</h3>
+            <p>{c.text}</p>
+          </li>
+        ))
+      }
+    </ul>
+
+    <h3 class="podnaslov">{o.beachesTitle}</h3>
+    <BeachCards lang={lang} onlyFeatured headingLevel={3} />
+    <p class="vise"><a href={pathFor('beaches', lang)}>{useT(lang).home.beachesLink} →</a></p>
+
+    <div class="dvojac">
+      <div class="kutija">
+        <h3>{o.tripsTitle}</h3>
+        <ul role="list" class="izleti">
+          {jelen && (
+            <li>
+              <a href={`${pathFor('activities', lang)}#brod`}>{jelen.data.naziv}</a>
+              <span class="min">{o.boat}</span>
+            </li>
+          )}
+          {
+            izleti.map((i) => (
+              <li>
+                <a href={`${pathFor('activities', lang)}#${i!.slug}`}>{i!.data.naziv}</a>
+                <span class="min">{i!.data.voznja}</span>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="napomena">{o.tripsNote}</p>
+        <p class="vise"><a href={izletiUrl}>{o.tripsLink} →</a></p>
+      </div>
+
+      <div class="kutija">
+        <h3>{o.practicalTitle}</h3>
+        <dl class="prakticno">
+          {
+            o.practical.map((p) => (
+              <div>
+                <dt>{p.label}</dt>
+                <dd>{p.value === '112' ? <a href="tel:112" class="hitno">112</a> : p.value}</dd>
+              </div>
+            ))
+          }
+        </dl>
+        <p class="vise"><a href={pathFor('practical', lang)}>{o.practicalLink} →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .obitelj {
+    padding-block: var(--space-8) var(--space-7);
+    background: linear-gradient(to bottom, var(--tirkiz-soft), transparent 22rem);
+  }
+  .obitelj-zaglavlje {
+    max-width: 40rem;
+  }
+  .valic {
+    color: var(--tirkiz);
+    display: block;
+    margin-bottom: var(--space-2);
+  }
+  .obitelj-lead {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-top: var(--space-2);
+  }
+  .zasto {
+    list-style: none;
+    padding: 0;
+    margin: var(--space-6) 0 var(--space-7);
+    display: grid;
+    gap: var(--space-4);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  }
+  .zasto li {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--tirkiz);
+    border-radius: var(--radius-lg);
+    padding: var(--space-4);
+    box-shadow: var(--shadow);
+  }
+  .krug {
+    display: inline-grid;
+    place-items: center;
+    width: 3.25rem;
+    height: 3.25rem;
+    border-radius: 50%;
+    background: var(--tirkiz-soft);
+    color: var(--tirkiz-ink);
+    margin-bottom: var(--space-3);
+  }
+  .zasto h3 {
+    font-size: 1.1rem;
+    margin: 0 0 var(--space-1);
+  }
+  .zasto p {
+    margin: 0;
+    color: var(--text-muted);
+  }
+  .podnaslov {
+    font-size: 1.35rem;
+    margin: 0;
+  }
+  .dvojac {
+    display: grid;
+    gap: var(--space-5);
+    margin-top: var(--space-7);
+  }
+  @media (min-width: 48rem) {
+    .dvojac {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .kutija {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-5);
+  }
+  .kutija h3 {
+    margin-top: 0;
+    font-size: 1.25rem;
+  }
+  .izleti {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .izleti li {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--space-3);
+    padding: var(--space-2) 0;
+    border-bottom: 1px dashed var(--border-strong);
+  }
+  .min {
+    flex: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--tirkiz-ink);
+    background: var(--tirkiz-soft);
+    padding: 0.1rem 0.55rem;
+    border-radius: 999px;
+  }
+  .napomena {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin: var(--space-3) 0 0;
+  }
+  .prakticno {
+    margin: 0;
+  }
+  .prakticno div {
+    display: grid;
+    grid-template-columns: 9.5rem 1fr;
+    gap: var(--space-3);
+    padding: var(--space-2) 0;
+    border-bottom: 1px dashed var(--border-strong);
+  }
+  .prakticno dt {
+    font-weight: 600;
+  }
+  .prakticno dd {
+    margin: 0;
+    color: var(--text-muted);
+  }
+  .hitno {
+    font-weight: 700;
+    color: var(--danger, #b42318);
+  }
+  @media (max-width: 30rem) {
+    .prakticno div {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  }
+</style>
