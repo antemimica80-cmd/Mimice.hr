@@ -9,7 +9,7 @@ slikaAlt: "Kameni mol, bistro more i Mimice ispod stijena"
 
 ## Trgovine i usluge u Mimicama
 
-U Mimicama i Medićima ima nekoliko restorana i trgovina. Veće trgovine, ljekarne, banke i pošta su u **Omišu** (oko 13 km) i **Makarskoj** (oko 24 km).
+U Mimicama i Medićima ima nekoliko restorana i trgovina. Pošta je u Mimicama, uz supermarket. Veće trgovine, ljekarne i banke su u **Omišu** (oko 13 km) i **Makarskoj** (oko 24 km).
 
 | Usluga | Gdje | Napomena |
 |---|---|---|

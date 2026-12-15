@@ -7,7 +7,7 @@ slikaAlt: "Kamenné molo, průzračné moře a Mimice pod skalami"
 
 ## Obchody a služby v Mimicích
 
-V Mimicích a Medići je několik restaurací a obchodů. Větší obchody, lékárny, banky a pošty jsou v **Omiši** (asi 13 km) a **Makarské** (asi 24 km).
+V Mimicích a Medići je několik restaurací a obchodů. Pošta je v Mimicích, vedle supermarketu. Větší obchody, lékárny a banky jsou v **Omiši** (asi 13 km) a **Makarské** (asi 24 km).
 
 | Služba | Kde | Poznámka |
 |---|---|---|

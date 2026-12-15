@@ -7,7 +7,7 @@ slikaAlt: "Steinmole, klares Meer und Mimice unter den Felsen"
 
 ## Geschäfte und Dienstleistungen in Mimice
 
-In Mimice und Medići gibt es einige Restaurants und Geschäfte. Größere Geschäfte, Apotheken, Banken und Postämter gibt es in **Omiš** (etwa 13 km) und **Makarska** (etwa 24 km).
+In Mimice und Medići gibt es einige Restaurants und Geschäfte. Die Post ist in Mimice, neben dem Supermarkt. Größere Geschäfte, Apotheken und Banken gibt es in **Omiš** (etwa 13 km) und **Makarska** (etwa 24 km).
 
 | Dienst | Wo | Hinweis |
 |---|---|---|

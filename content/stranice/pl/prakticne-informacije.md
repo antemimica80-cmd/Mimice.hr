@@ -7,7 +7,7 @@ slikaAlt: "Kamienne molo, przejrzyste morze i Mimice pod skałami"
 
 ## Sklepy i usługi w Mimicach
 
-W Mimicach i Medići jest kilka restauracji i sklepów. Większe sklepy, apteki, banki i urzędy pocztowe są w **Omišu** (około 13 km) i **Makarskiej** (około 24 km).
+W Mimicach i Medići jest kilka restauracji i sklepów. Poczta jest w Mimicach, obok supermarketu. Większe sklepy, apteki i banki są w **Omišu** (około 13 km) i **Makarskiej** (około 24 km).
 
 | Usługa | Gdzie | Uwagi |
 |---|---|---|

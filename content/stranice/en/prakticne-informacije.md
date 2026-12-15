@@ -7,7 +7,7 @@ slikaAlt: "Stone pier, clear sea and Mimice below the cliffs"
 
 ## Shops and services in Mimice
 
-In Mimice and Medići there are a few restaurants and shops. Larger shops, pharmacies, banks and post offices are in **Omiš** (about 13 km) and **Makarska** (about 24 km).
+In Mimice and Medići there are a few restaurants and shops. The post office is right here in Mimice, next to the supermarket. Larger shops, pharmacies and banks are in **Omiš** (about 13 km) and **Makarska** (about 24 km).
 
 | Service | Where | Note |
 |---|---|---|
