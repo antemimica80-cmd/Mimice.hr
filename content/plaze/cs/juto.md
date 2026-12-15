@@ -11,6 +11,8 @@ psi: "Ano, na zvláštní, označené části pláže."
 savjet: "Přijďte po páté odpoledne. Slunce je pak mírnější a oblázky už nepálí."
 slikaAlt: "Pláž Juto v létě: oblázky, tyrkysové moře, malý přístav a domy pod Omiškou Dinarou"
 fotografije:
+  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Juto od západu, za ní přístav a Biokovo" }
+  - { src: /img/foto/juto-zima.jpg, opis: "Juto v zimě" }
   - { src: /img/foto/juto-odozgo.jpg, opis: "Juto shora, z cesty nad vesnicí" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Pod skalami Omišské Dinary" }
   - { src: /img/foto/lucica-barke.jpg, opis: "Malý přístav u pláže" }

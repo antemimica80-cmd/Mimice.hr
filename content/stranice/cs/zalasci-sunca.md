@@ -4,6 +4,9 @@ description: "Západy slunce v Mimicích: kdy slunce v jednotlivých měsících
 lead: "Říkáme, že jsou nejkrásnější na světě. Přijeďte a řekněte nám, jestli máme pravdu."
 slikaAlt: "Růžové a oranžové nebe nad Bračským kanálem při západu slunce, v popředí borovice a střecha domu"
 fotografije:
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fialový soumrak nad Bračem" }
+  - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Západ slunce nad molem" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "I východ slunce stojí za to: růžové Biokovo" }
   - src: /img/foto/zalazak-zlatni.jpg
     opis: "Zlatý západ, moře hladké jako olej"
   - src: /img/foto/spomenik-iseljenicima.jpg

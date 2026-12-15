@@ -20,6 +20,8 @@ savjet: "Dođite poslije pet popodne. Sunce je tada blaže, a šljunak više ne 
 slika: /img/foto/juto-ljeto.jpg
 slikaAlt: "Plaža Juto ljeti: šljunak, tirkizno more, lučica i kuće ispod Omiške Dinare"
 fotografije:
+  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Juto sa zapadnog kraja, iza porat i Biokovo" }
+  - { src: /img/foto/juto-zima.jpg, opis: "Juto zimi" }
   - { src: /img/foto/juto-odozgo.jpg, opis: "Juto odozgo, s puta iznad mjesta" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Ispod stijena Omiške Dinare" }
   - { src: /img/foto/lucica-barke.jpg, opis: "Lučica uz plažu" }

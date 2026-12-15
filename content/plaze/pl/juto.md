@@ -11,6 +11,8 @@ psi: "Tak, na osobnej, oznaczonej części plaży."
 savjet: "Przyjdźcie po piątej po południu. Słońce jest wtedy łagodniejsze, a kamyki już nie parzą."
 slikaAlt: "Plaża Juto latem: żwir, turkusowe morze, mały port i domy pod Omiška Dinarą"
 fotografije:
+  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Juto od zachodu, za nią port i Biokovo" }
+  - { src: /img/foto/juto-zima.jpg, opis: "Juto zimą" }
   - { src: /img/foto/juto-odozgo.jpg, opis: "Juto z góry, ze ścieżki nad wsią" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Pod skałami Omiškiej Dinary" }
   - { src: /img/foto/lucica-barke.jpg, opis: "Mały port przy plaży" }

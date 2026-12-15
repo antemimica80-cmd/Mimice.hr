@@ -1,9 +1,12 @@
 ---
 title: Sunsets
 description: "Sunsets in Mimice: what time the sun sets each month, where to watch, and why we think they are the most beautiful in the world."
-lead: "We say they are the most beautiful in the world. Come and tell us whether we're right."
+lead: "We say they're the best on the planet. Come and check for yourself."
 slikaAlt: "A pink and orange sky over the Brač channel at sunset, with pines and a house roof in the foreground"
 fotografije:
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Violet dusk over Brač" }
+  - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Sunset over the pier" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Sunrise is not bad either: Biokovo turning pink" }
   - src: /img/foto/zalazak-zlatni.jpg
     opis: "A golden sunset, the sea as smooth as oil"
   - src: /img/foto/spomenik-iseljenicima.jpg

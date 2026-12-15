@@ -4,6 +4,9 @@ description: "Sonnenuntergänge in Mimice: wann die Sonne in jedem Monat unterge
 lead: "Wir sagen, sie sind die schönsten der Welt. Kommen Sie und sagen Sie uns, ob wir recht haben."
 slikaAlt: "Rosa und orangefarbener Himmel über dem Kanal von Brač bei Sonnenuntergang, im Vordergrund Pinien und ein Hausdach"
 fotografije:
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Violette Dämmerung über Brač" }
+  - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Sonnenuntergang über der Mole" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Auch der Sonnenaufgang ist schön: Biokovo in Rosa" }
   - src: /img/foto/zalazak-zlatni.jpg
     opis: "Goldener Sonnenuntergang, das Meer glatt wie Öl"
   - src: /img/foto/spomenik-iseljenicima.jpg

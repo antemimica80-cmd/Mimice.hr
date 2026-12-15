@@ -1,10 +1,13 @@
 ---
 title: Zalasci sunca
 description: "Zalasci sunca u Mimicama: u koliko sati sunce zalazi po mjesecima, gdje gledati i zašto su, po nama, najljepši na svijetu."
-lead: "Mi kažemo da su najljepši na svijetu. Dođite pa nam recite jesmo li u pravu."
+lead: "Kažemo da su najljepši na svijetu. Dođite i provjerite."
 slika: /img/foto/zalazak-ruzicasti.jpg
 slikaAlt: "Ružičasto i narančasto nebo nad Bračkim kanalom u zalazak sunca, u prvom planu borovi i krov kuće"
 fotografije:
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Ljubičasti sumrak nad Bračem" }
+  - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Zalazak nad molom" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "I svitanje je lijepo: Biokovo u ružičastom" }
   - src: /img/foto/zalazak-zlatni.jpg
     opis: "Zlatni zalazak, more mirno kao ulje"
   - src: /img/foto/spomenik-iseljenicima.jpg

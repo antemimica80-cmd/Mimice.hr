@@ -4,6 +4,9 @@ description: "Zachody słońca w Mimicach: o której słońce zachodzi w poszcze
 lead: "Mówimy, że są najpiękniejsze na świecie. Przyjedźcie i powiedzcie nam, czy mamy rację."
 slikaAlt: "Różowe i pomarańczowe niebo nad kanałem Brački o zachodzie słońca, na pierwszym planie sosny i dach domu"
 fotografije:
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fioletowy zmierzch nad Bračem" }
+  - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Zachód słońca nad molo" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Wschód też jest piękny: różowe Biokovo" }
   - src: /img/foto/zalazak-zlatni.jpg
     opis: "Złoty zachód, morze gładkie jak oliwa"
   - src: /img/foto/spomenik-iseljenicima.jpg

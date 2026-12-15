@@ -11,6 +11,8 @@ psi: "Ja, in einem eigenen, gekennzeichneten Strandabschnitt."
 savjet: "Kommen Sie nach fünf Uhr nachmittags. Dann ist die Sonne milder und die Kiesel brennen nicht mehr."
 slikaAlt: "Strand Juto im Sommer: Kiesel, türkises Meer, der kleine Hafen und Häuser unter der Omiška Dinara"
 fotografije:
+  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Juto vom Westende, dahinter Hafen und Biokovo" }
+  - { src: /img/foto/juto-zima.jpg, opis: "Juto im Winter" }
   - { src: /img/foto/juto-odozgo.jpg, opis: "Juto von oben, vom Weg über dem Ort" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Unter den Felsen der Omiška Dinara" }
   - { src: /img/foto/lucica-barke.jpg, opis: "Der kleine Hafen am Strand" }

@@ -11,6 +11,8 @@ psi: "Yes, in a separate, marked part of the beach."
 savjet: "Come after five in the afternoon. The sun is gentler then and the pebbles no longer burn."
 slikaAlt: "Juto beach in summer: pebbles, turquoise sea, the little harbour and houses below Omiška Dinara"
 fotografije:
+  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Juto from the west end, the harbour and Biokovo behind" }
+  - { src: /img/foto/juto-zima.jpg, opis: "Juto in winter" }
   - { src: /img/foto/juto-odozgo.jpg, opis: "Juto from above, from the path over the village" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Below the cliffs of Omiška Dinara" }
   - { src: /img/foto/lucica-barke.jpg, opis: "The little harbour by the beach" }

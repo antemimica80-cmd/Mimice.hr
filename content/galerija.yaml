@@ -75,3 +75,123 @@
 - id: snijeg-cesta
   slika: /img/foto/snijeg-cesta.jpg
   alt: { hr: "Rijetki snijeg iznad Mimica, sunce i pogled na more", en: "Rare snow above Mimice, sunshine and a view of the sea", de: "Seltener Schnee über Mimice, Sonne und Blick aufs Meer", pl: "Rzadki śnieg nad Mimicami, słońce i widok na morze", cs: "Vzácný sníh nad Mimicemi, slunce a výhled na moře" }
+- id: crkva-snijeg
+  slika: /img/foto/crkva-snijeg.jpg
+  alt: { hr: "Crkva sv. Roka sa zvonikom pod rijetkim snijegom", en: "The church of St Roch and its bell tower under a rare snowfall", de: "Die Kirche des hl. Rochus mit Glockenturm unter seltenem Schnee", pl: "Kościół św. Rocha z dzwonnicą pod rzadkim śniegiem", cs: "Kostel sv. Rocha se zvonicí pod vzácným sněhem" }
+- id: suhozid-crkva
+  slika: /img/foto/suhozid-crkva.jpg
+  alt: { hr: "Suhozid iznad mjesta, dolje crkva sv. Roka i more", en: "A dry-stone wall above the village, St Roch's church and the sea below", de: "Eine Trockenmauer über dem Ort, unten die Kirche des hl. Rochus und das Meer", pl: "Suchy mur nad wsią, poniżej kościół św. Rocha i morze", cs: "Suchá zídka nad vesnicí, dole kostel sv. Rocha a moře" }
+- id: ruine-starog-sela
+  slika: /img/foto/ruine-starog-sela.jpg
+  alt: { hr: "Ruševine starog sela u zalazak sunca, ispod crkva i more", en: "Ruins of the old village at sunset, the church and the sea below", de: "Ruinen des alten Dorfes bei Sonnenuntergang, unten Kirche und Meer", pl: "Ruiny starej wsi o zachodzie słońca, poniżej kościół i morze", cs: "Zříceniny staré vesnice při západu slunce, dole kostel a moře" }
+- id: selo-zelena-vrata
+  slika: /img/foto/selo-zelena-vrata.jpg
+  alt: { hr: "Kamena kuća sa zelenim drvenim vratima u starom selu", en: "A stone house with a green wooden door in the old village", de: "Ein Steinhaus mit grüner Holztür im alten Dorf", pl: "Kamienny dom z zielonymi drewnianymi drzwiami w starej wsi", cs: "Kamenný dům se zelenými dřevěnými dveřmi ve staré vesnici" }
+- id: selo-dvoriste
+  slika: /img/foto/selo-dvoriste.jpg
+  alt: { hr: "Dvorište među kamenim kućama s kamenim pločama na krovu", en: "A courtyard between stone houses with stone-slab roofs", de: "Ein Hof zwischen Steinhäusern mit Steinplattendächern", pl: "Podwórze między kamiennymi domami z dachami z kamiennych płyt", cs: "Dvůr mezi kamennými domy se střechami z kamenných desek" }
+- id: selo-prolaz
+  slika: /img/foto/selo-prolaz.jpg
+  alt: { hr: "Uski prolaz između kamenih kuća, na kraju more", en: "A narrow lane between stone houses, the sea at the end", de: "Eine enge Gasse zwischen Steinhäusern, am Ende das Meer", pl: "Wąskie przejście między kamiennymi domami, na końcu morze", cs: "Úzká ulička mezi kamennými domy, na konci moře" }
+- id: zelena-skura
+  slika: /img/foto/zelena-skura.jpg
+  alt: { hr: "Zelene škure na kamenoj kući", en: "Green shutters on a stone house", de: "Grüne Fensterläden an einem Steinhaus", pl: "Zielone okiennice na kamiennym domu", cs: "Zelené okenice na kamenném domě" }
+- id: juto-i-mjesto
+  slika: /img/foto/juto-i-mjesto.jpg
+  alt: { hr: "Plaža Juto, iza nje mjesto, porat i Biokovo", en: "Juto beach with the village, the harbour and Biokovo behind it", de: "Strand Juto, dahinter der Ort, der Hafen und das Biokovo", pl: "Plaża Juto, za nią wieś, port i Biokovo", cs: "Pláž Juto, za ní vesnice, přístav a Biokovo" }
+- id: juto-zima
+  slika: /img/foto/juto-zima.jpg
+  alt: { hr: "Plaža Juto zimi, prazna i mirna", en: "Juto beach in winter, empty and calm", de: "Strand Juto im Winter, leer und ruhig", pl: "Plaża Juto zimą, pusta i spokojna", cs: "Pláž Juto v zimě, prázdná a klidná" }
+- id: plaza-kroz-bor
+  slika: /img/foto/plaza-kroz-bor.jpg
+  alt: { hr: "Pogled na plažu kroz grane bora, u daljini Biokovo", en: "The beach through pine branches, Biokovo in the distance", de: "Blick auf den Strand durch Kiefernzweige, in der Ferne Biokovo", pl: "Widok na plażę przez gałęzie sosny, w oddali Biokovo", cs: "Pohled na pláž skrz větve borovice, v dálce Biokovo" }
+- id: plaza-stijene-tirkiz
+  slika: /img/foto/plaza-stijene-tirkiz.jpg
+  alt: { hr: "Plaža sa stijenama i tirkiznim morem, odozgo", en: "A beach with rocks and turquoise water, seen from above", de: "Ein Strand mit Felsen und türkisfarbenem Wasser, von oben", pl: "Plaża ze skałami i turkusową wodą, z góry", cs: "Pláž se skalami a tyrkysovou vodou, shora" }
+- id: plaza-stijene-odozgo
+  slika: /img/foto/plaza-stijene-odozgo.jpg
+  alt: { hr: "Stijene u moru uz šljunčanu plažu, odozgo", en: "Rocks in the sea beside a pebble beach, from above", de: "Felsen im Meer neben einem Kiesstrand, von oben", pl: "Skały w morzu przy żwirowej plaży, z góry", cs: "Skály v moři u oblázkové pláže, shora" }
+- id: stijene-tirkiz
+  slika: /img/foto/stijene-tirkiz.jpg
+  alt: { hr: "Bijele stijene u tirkiznom moru", en: "White rocks in turquoise water", de: "Weiße Felsen im türkisfarbenen Meer", pl: "Białe skały w turkusowym morzu", cs: "Bílé skály v tyrkysovém moři" }
+- id: plicak
+  slika: /img/foto/plicak.jpg
+  alt: { hr: "Plićak toliko bistar da se vidi svaki kamen", en: "Shallows so clear you can see every pebble", de: "Flachwasser, so klar, dass man jeden Kiesel sieht", pl: "Płycizna tak przejrzysta, że widać każdy kamyk", cs: "Mělčina tak průzračná, že je vidět každý kamínek" }
+- id: prolaz-stijene
+  slika: /img/foto/prolaz-stijene.jpg
+  alt: { hr: "Prolaz između velikih stijena na plaži", en: "A passage between big rocks on the beach", de: "Ein Durchgang zwischen großen Felsen am Strand", pl: "Przejście między dużymi skałami na plaży", cs: "Průchod mezi velkými skalami na pláži" }
+- id: stijena-kriz
+  slika: /img/foto/stijena-kriz.jpg
+  alt: { hr: "Velika stijena s križem uz more", en: "A big rock topped with a cross by the sea", de: "Ein großer Felsen mit einem Kreuz am Meer", pl: "Duża skała z krzyżem nad morzem", cs: "Velká skála s křížem u moře" }
+- id: plaza-masline
+  slika: /img/foto/plaza-masline.jpg
+  alt: { hr: "Plaža i tirkizno more između maslina", en: "The beach and turquoise sea framed by olive trees", de: "Strand und türkisfarbenes Meer zwischen Olivenbäumen", pl: "Plaża i turkusowe morze między drzewami oliwnymi", cs: "Pláž a tyrkysové moře mezi olivovníky" }
+- id: jutro-plaza
+  slika: /img/foto/jutro-plaza.jpg
+  alt: { hr: "Prazna plaža rano ujutro, more mirno kao ulje", en: "An empty beach early in the morning, the sea flat as glass", de: "Ein leerer Strand am frühen Morgen, das Meer spiegelglatt", pl: "Pusta plaża wcześnie rano, morze gładkie jak lustro", cs: "Prázdná pláž časně ráno, moře hladké jako zrcadlo" }
+- id: izlazak-sunca-plaza
+  slika: /img/foto/izlazak-sunca-plaza.jpg
+  alt: { hr: "Izlazak sunca na plaži", en: "Sunrise on the beach", de: "Sonnenaufgang am Strand", pl: "Wschód słońca na plaży", cs: "Východ slunce na pláži" }
+- id: svitanje-biokovo
+  slika: /img/foto/svitanje-biokovo.jpg
+  alt: { hr: "Svitanje, Biokovo se zarumenilo", en: "Dawn, with Biokovo turning pink", de: "Morgendämmerung, das Biokovo färbt sich rosa", pl: "Świt, Biokovo nabiera różu", cs: "Svítání, Biokovo zrůžovělo" }
+- id: plaza-nevera
+  slika: /img/foto/plaza-nevera.jpg
+  alt: { hr: "Olujni oblaci nad plažom", en: "Storm clouds rolling over the beach", de: "Gewitterwolken über dem Strand", pl: "Burzowe chmury nad plażą", cs: "Bouřkové mraky nad pláží" }
+- id: mjesto-duga
+  slika: /img/foto/mjesto-duga.jpg
+  alt: { hr: "Duga nad Mimicama i Bračkim kanalom", en: "A rainbow over Mimice and the Brač channel", de: "Ein Regenbogen über Mimice und dem Kanal von Brač", pl: "Tęcza nad Mimicami i kanałem Brački", cs: "Duha nad Mimicemi a Bračským kanálem" }
+- id: zaljev-odozgo
+  slika: /img/foto/zaljev-odozgo.jpg
+  alt: { hr: "Obala Mimica odozgo, borovi i bistro more", en: "The Mimice coastline from above, pines and clear water", de: "Die Küste von Mimice von oben, Kiefern und klares Wasser", pl: "Wybrzeże Mimic z góry, sosny i czysta woda", cs: "Pobřeží Mimic shora, borovice a čistá voda" }
+- id: porat-odozgo
+  slika: /img/foto/porat-odozgo.jpg
+  alt: { hr: "Porat i kuće uz more odozgo, iza Biokovo", en: "The harbour and waterfront houses from above, Biokovo behind", de: "Der Hafen und die Häuser am Wasser von oben, dahinter Biokovo", pl: "Port i domy nad morzem z góry, za nimi Biokovo", cs: "Přístav a domy u moře shora, za nimi Biokovo" }
+- id: mol-zeleno-svjetlo
+  slika: /img/foto/mol-zeleno-svjetlo.jpg
+  alt: { hr: "Mol s malim zelenim svjetionikom", en: "The pier with its little green harbour light", de: "Die Mole mit dem kleinen grünen Leuchtfeuer", pl: "Molo z małym zielonym światłem", cs: "Molo s malým zeleným majákem" }
+- id: mreze-na-molu
+  slika: /img/foto/mreze-na-molu.jpg
+  alt: { hr: "Ribarske mreže na molu", en: "Fishing nets laid out on the pier", de: "Fischernetze auf der Mole", pl: "Sieci rybackie na molo", cs: "Rybářské sítě na molu" }
+- id: porat-pergola
+  slika: /img/foto/porat-pergola.jpg
+  alt: { hr: "Porat ispod pergole, barke na vezu", en: "The harbour seen from under a pergola, boats on their moorings", de: "Der Hafen unter einer Pergola, Boote an ihren Liegeplätzen", pl: "Port spod pergoli, łodzie przy cumach", cs: "Přístav zpod pergoly, loďky u mol" }
+- id: porat-bura
+  slika: /img/foto/porat-bura.jpg
+  alt: { hr: "Porat odozgo dok puše bura", en: "The harbour from above while the bura blows", de: "Der Hafen von oben bei Bora", pl: "Port z góry, gdy wieje bura", cs: "Přístav shora, když fouká bóra" }
+- id: emi-terasa
+  slika: /img/foto/emi-terasa.jpg
+  alt: { hr: "Terasa konobe uz porat, u pozadini plaža Juto", en: "A harbourside terrace with Juto beach in the background", de: "Eine Terrasse am Hafen, im Hintergrund der Strand Juto", pl: "Taras przy porcie, w tle plaża Juto", cs: "Terasa u přístavu, v pozadí pláž Juto" }
+- id: zalazak-nad-molom
+  slika: /img/foto/zalazak-nad-molom.jpg
+  alt: { hr: "Zalazak sunca nad molom", en: "Sunset over the pier", de: "Sonnenuntergang über der Mole", pl: "Zachód słońca nad molo", cs: "Západ slunce nad molem" }
+- id: zalazak-ljubicasti
+  slika: /img/foto/zalazak-ljubicasti.jpg
+  alt: { hr: "Ljubičasti zalazak nad Bračem, kroz grane bora", en: "A violet sunset over Brač, through pine branches", de: "Violetter Sonnenuntergang über Brač, durch Kiefernzweige", pl: "Fioletowy zachód nad Bračem, przez gałęzie sosny", cs: "Fialový západ nad Bračem, skrz větve borovice" }
+- id: stijene-zalazak
+  slika: /img/foto/stijene-zalazak.jpg
+  alt: { hr: "Stijene na obali pred zalazak", en: "Rocks on the shore just before sunset", de: "Felsen am Ufer kurz vor Sonnenuntergang", pl: "Skały na brzegu przed zachodem słońca", cs: "Skály na břehu před západem slunce" }
+- id: porat-noc-mjesec
+  slika: /img/foto/porat-noc-mjesec.jpg
+  alt: { hr: "Porat noću pod mjesecom", en: "The harbour at night under the moon", de: "Der Hafen nachts unter dem Mond", pl: "Port nocą pod księżycem", cs: "Přístav v noci pod měsícem" }
+- id: mjesecina-more
+  slika: /img/foto/mjesecina-more.jpg
+  alt: { hr: "Mjesečina na moru, svjetla uz obalu", en: "Moonlight on the sea, lights along the coast", de: "Mondlicht auf dem Meer, Lichter entlang der Küste", pl: "Światło księżyca na morzu, światła wzdłuż wybrzeża", cs: "Měsíční světlo na moři, světla podél pobřeží" }
+- id: plaza-noc-valovi
+  slika: /img/foto/plaza-noc-valovi.jpg
+  alt: { hr: "Valovi na plaži noću, iza svjetla mjesta", en: "Waves on the beach at night, the village lights behind", de: "Wellen am Strand bei Nacht, dahinter die Lichter des Ortes", pl: "Fale na plaży nocą, za nimi światła wsi", cs: "Vlny na pláži v noci, za nimi světla vesnice" }
+- id: kamena-kuca-noc
+  slika: /img/foto/kamena-kuca-noc.jpg
+  alt: { hr: "Kamena kuća noću", en: "A stone house at night", de: "Ein Steinhaus bei Nacht", pl: "Kamienny dom nocą", cs: "Kamenný dům v noci" }
+- id: vecera-pod-maslinom
+  slika: /img/foto/vecera-pod-maslinom.jpg
+  alt: { hr: "Večera pod maslinom među kamenim kućama", en: "Dinner under an olive tree among the stone houses", de: "Abendessen unter einem Olivenbaum zwischen Steinhäusern", pl: "Kolacja pod drzewem oliwnym wśród kamiennych domów", cs: "Večeře pod olivovníkem mezi kamennými domy" }
+- id: bugenvilija-mjesec
+  slika: /img/foto/bugenvilija-mjesec.jpg
+  alt: { hr: "Bugenvilija u cvatu, iza mjesec", en: "Bougainvillea in bloom, the moon behind it", de: "Blühende Bougainvillea, dahinter der Mond", pl: "Kwitnąca bugenwilla, za nią księżyc", cs: "Kvetoucí bugénvilea, za ní měsíc" }
+- id: staza-pogled
+  slika: /img/foto/staza-pogled.jpg
+  alt: { hr: "Pogled sa staze iznad mjesta", en: "The view from a trail above the village", de: "Blick von einem Pfad über dem Ort", pl: "Widok ze ścieżki nad wsią", cs: "Výhled ze stezky nad vesnicí" }
+- id: cesta-dinara
+  slika: /img/foto/cesta-dinara.jpg
+  alt: { hr: "Cesta između suhozida, iznad stijene Omiške Dinare", en: "A lane between dry-stone walls, the cliffs of Omiška Dinara above", de: "Ein Weg zwischen Trockenmauern, darüber die Felsen der Omiška Dinara", pl: "Droga między suchymi murami, nad nią skały Omiškiej Dinary", cs: "Cesta mezi suchými zídkami, nad ní skály Omišské Dinary" }
