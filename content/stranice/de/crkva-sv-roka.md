@@ -2,9 +2,9 @@
 title: Kirche des hl. Rochus
 description: "Die Kirche des hl. Rochus in Mimice: Steinkirche von 1913, Schutzpatron des Ortes, Fest am 16. August, die Bildersammlung „Svevidno svjetlo“ und die Skulpturen der Kunstkolonie rund um die Kirche."
 lead: "Der Glockenturm, den man vom Strand, von der Straße und vom Boot aus sieht. Eine Kirche von 1913, der Schutzpatron des Ortes und nebenbei eine kleine Galerie moderner Kunst."
-slikaAlt: "Die Kirche des hl. Rochus mit Glockenturm unter seltenem Schnee"
+slikaAlt: "Eingang der Kirche St. Rochus mit der Jahreszahl 1912 über der Tür, rechts der Friedhof und das Meer"
 fotografije:
-  - { src: /img/foto/crkva-vrata.jpg, opis: "Eingang der Kirche St. Rochus mit der Jahreszahl 1912 über der Tür, rechts der Friedhof und das Meer" }
+  - { src: /img/foto/crkva-snijeg.jpg, opis: "Die Kirche des hl. Rochus mit Glockenturm unter seltenem Schnee" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Alte Postkarte: die Kirche St. Rochus und Häuser am Hang" }
   - { src: /img/foto/suhozid-crkva.jpg, opis: "Eine Trockenmauer über dem Ort, unten die Kirche des hl. Rochus und das Meer" }
   - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruinen des alten Dorfes bei Sonnenuntergang, unten Kirche und Meer" }

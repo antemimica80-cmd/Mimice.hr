@@ -2,9 +2,9 @@
 title: St Roch's Church
 description: "St Roch's Church in Mimice: a stone church from 1913, the village's patron saint, the feast on 16 August, the \"Svevidno svjetlo\" painting collection and the art-colony sculptures around it."
 lead: "The bell tower you can see from the beach, the road and the boat. A church from 1913, the village's patron saint and, on the side, a small gallery of modern art."
-slikaAlt: "St Roch's Church and its bell tower under a rare snowfall"
+slikaAlt: "Entrance to St Roch’s church with the year 1912 above the door, the village cemetery and the sea to the right"
 fotografije:
-  - { src: /img/foto/crkva-vrata.jpg, opis: "Entrance to St Roch’s church with the year 1912 above the door, the village cemetery and the sea to the right" }
+  - { src: /img/foto/crkva-snijeg.jpg, opis: "St Roch's Church and its bell tower under a rare snowfall" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Old postcard: St Roch’s church and houses on the slope" }
   - { src: /img/foto/suhozid-crkva.jpg, opis: "A dry-stone wall above the village, St Roch's church and the sea below" }
   - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruins of the old village at sunset, the church and the sea below" }
