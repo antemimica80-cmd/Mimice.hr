@@ -1,5 +1,5 @@
 ---
-razdoblje: "1912–1914"
+razdoblje: "1912"
 naslov: "The church of St Roch"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Crkva sv. Roka
-description: "Crkva sv. Roka u Mimicama: kamena crkva iz 1913., zaštitnik mjesta, fešta 16. kolovoza, zbirka slika „Svevidno svjetlo” i skulpture s likovne kolonije oko crkve."
-lead: "Zvonik koji vidite s plaže, s ceste i s broda. Crkva iz 1913., zaštitnik Mimica i, usput, mala galerija moderne umjetnosti."
+description: "Crkva sv. Roka u Mimicama: kamena crkva iz 1912., zaštitnik mjesta, fešta 16. kolovoza, zbirka slika „Svevidno svjetlo” i skulpture s likovne kolonije oko crkve."
+lead: "Zvonik koji vidite s plaže, s ceste i s broda. Crkva iz 1912., zaštitnik Mimica i, usput, mala galerija moderne umjetnosti."
 slika: /img/foto/crkva-vrata.jpg
 slikaAlt: "Ulaz u crkvu sv. Roka s godinom 1912. iznad vrata, desno mjesno groblje i more"
 izvori: [14, 51, 53, 54, 61, 63, 66, 67, 68, 70, 72]
@@ -18,13 +18,17 @@ Ako u Mimicama tražite orijentir, to je ovo. Kameni zvonik sv. Roka vidi se s o
 
 ## Kratka povijest
 
-Prva, manja crkvica stajala je ovdje od **1857.** Današnja **crkva sv. Roka** sagrađena je na njenom mjestu **1913.** Prema Knjizi općenoj (1972.), nova je crkva građena oko stare kapele od 1912. i blagoslovljena 1914. Godinu 1912. i danas možete pročitati uklesanu iznad ulaznih vrata. Kapelu su srušili tek kad je nova crkva bila gotova.
+Prva, manja kapela stajala je ovdje od **1857.** Petorica Mimica zamolila su župnika da je smiju podići o svom trošku, iz zavjeta sv. Roku, a blagoslovljena je 15. lipnja 1857. Današnja **crkva sv. Roka** sagrađena je na njenom mjestu **1912.** Iznad ulaznih vrata i danas su uklesane obje godine: **1857.** za staru kapelu i **1912.** za novu crkvu. Nova je crkva građena oko stare kapele, a kapelu su srušili tek kad je nova bila gotova. Od njezina kamenja složen je novi prednji zid (Knjiga općena, str. 77, 89).
 
 Gradnja je jednostavna i lijepa: jedan brod, pravokutna apsida od klesanog kamena, kameni križ nad vratima i rozeta na pročelju. Uz apsidu stoji kameni zvonik.
 
 **Potres 1962.** oštetio je crkvu, pa je obnovljena. Mramorni oltar posvećen je sv. Roku **24. kolovoza 1987.** Za stotu obljetnicu crkve uređen je i kameni zid koji danas zatvara crkveno dvorište.
 
 Crkva pripada župi **Uznesenja BDM** u Lokvi Rogoznici.
+
+### Crkva koju župnik nije htio blagosloviti
+
+Gradnju je potaknuo umirovljeni svećenik **don Nikola Mimica**. Lokvarski župnik don Mome Frančeški nije se slagao s gradnjom i novu crkvu nije htio blagosloviti. Mimičani su je ipak dovršili. Na blagoslov su čekali dvije godine, dok ga 1914. nije obavio novi upravitelj župe don Gjuro Vilović, uz dozvolu biskupa (str. 89). Ni tu nije bio kraj nevoljama. U listopadu 1916. vojska je skinula zvona za rat, a nova su stigla tek 1925. Jedno su platila braća Totavci iz Amerike (str. 90, 98).
 
 ## Sv. Roko, naš zaštitnik
 

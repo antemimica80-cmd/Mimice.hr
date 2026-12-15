@@ -1,7 +1,7 @@
 ---
 title: St Roch's Church
-description: "St Roch's Church in Mimice: a stone church from 1913, the village's patron saint, the feast on 16 August, the \"Svevidno svjetlo\" painting collection and the art-colony sculptures around it."
-lead: "The bell tower you can see from the beach, the road and the boat. A church from 1913, the village's patron saint and, on the side, a small gallery of modern art."
+description: "St Roch's Church in Mimice: a stone church from 1912, the village's patron saint, the feast on 16 August, the \"Svevidno svjetlo\" painting collection and the art-colony sculptures around it."
+lead: "The bell tower you can see from the beach, the road and the boat. A church from 1912, the village's patron saint and, on the side, a small gallery of modern art."
 slikaAlt: "Entrance to St Roch’s church with the year 1912 above the door, the village cemetery and the sea to the right"
 fotografije:
   - { src: /img/foto/crkva-snijeg.jpg, opis: "St Roch's Church and its bell tower under a rare snowfall" }
@@ -16,13 +16,17 @@ Need a landmark in Mimice? This is it. You can see the stone bell tower of St Ro
 
 ## A short history
 
-A smaller chapel stood here from **1857**. Today's **St Roch's Church** went up in its place in **1913**. According to the Knjiga općena (1972), the new church went up around the old chapel from 1912 and was blessed in 1914. You can still read the year 1912 carved above the entrance door. The chapel was only torn down once the new church was finished.
+A smaller chapel stood here from **1857**. Five Mimica men asked the parish priest for permission to build it at their own expense, as a vow to St Roch, and it was blessed on 15 June 1857. Today's **St Roch's Church** went up in its place in **1912**. Both years are still carved above the entrance: **1857** for the old chapel and **1912** for the new church. The new church was built around the old chapel, which was only torn down once the new one was finished. Its stones went into the new front wall (Knjiga općena, pp. 77, 89).
 
 It's simple and beautiful: a single nave, a rectangular apse of dressed stone, a stone cross over the door and a rose window in the façade. A stone bell tower stands next to the apse.
 
 The **1962 earthquake** damaged the church, and it was restored. The marble altar was consecrated to St Roch on **24 August 1987**. For the church's 100th anniversary, a stone wall was built around the churchyard.
 
 The church belongs to the parish of the **Assumption of the Blessed Virgin Mary** in Lokva Rogoznica.
+
+### The church the priest wouldn't bless
+
+The building was pushed by a retired priest, **Father Nikola Mimica**. The parish priest in Lokva, Father Mome Frančeški, was against it and refused to bless the new church. The villagers finished it anyway. They waited two years for a blessing, until the new parish administrator, Father Gjuro Vilović, gave it in 1914 with the bishop's permission (p. 89). The trouble didn't end there. In October 1916 the army took the bells down for the war, and new ones only arrived in 1925. One was paid for by the Totavci brothers in America (pp. 90, 98).
 
 ## St Roch, our patron saint
 

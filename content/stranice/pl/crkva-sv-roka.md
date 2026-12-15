@@ -1,7 +1,7 @@
 ---
 title: Kościół św. Rocha
-description: "Kościół św. Rocha w Mimicach: kamienny kościół z 1913 roku, patron wsi, święto 16 sierpnia, kolekcja obrazów „Svevidno svjetlo” i rzeźby kolonii artystycznej wokół kościoła."
-lead: "Dzwonnica, którą widać z plaży, z drogi i z łodzi. Kościół z 1913 roku, patron wsi, a przy okazji mała galeria sztuki współczesnej."
+description: "Kościół św. Rocha w Mimicach: kamienny kościół z 1912 roku, patron wsi, święto 16 sierpnia, kolekcja obrazów „Svevidno svjetlo” i rzeźby kolonii artystycznej wokół kościoła."
+lead: "Dzwonnica, którą widać z plaży, z drogi i z łodzi. Kościół z 1912 roku, patron wsi, a przy okazji mała galeria sztuki współczesnej."
 slikaAlt: "Wejście do kościoła św. Rocha z rokiem 1912 nad drzwiami, po prawej cmentarz i morze"
 fotografije:
   - { src: /img/foto/crkva-snijeg.jpg, opis: "Kościół św. Rocha z dzwonnicą pod rzadkim śniegiem" }
@@ -16,13 +16,17 @@ Szukasz punktu orientacyjnego w Mimicach? To właśnie on. Kamienną dzwonnicę 
 
 ## Krótka historia
 
-Od **1857** roku stała tu mniejsza kaplica. Na jej miejscu w **1913** roku zbudowano dzisiejszy **kościół św. Rocha**. Według Knjigi općenej (1972) nowy kościół budowano od 1912 roku wokół starej kaplicy i poświęcono go w 1914. Rok 1912 do dziś widnieje wykuty nad drzwiami wejściowymi. Kaplicę rozebrano dopiero, gdy nowy kościół był gotowy.
+Od **1857** roku stała tu mniejsza kaplica. Pięciu mężczyzn z rodu Mimica poprosiło proboszcza o zgodę na zbudowanie jej własnym kosztem, jako wotum dla św. Rocha; poświęcono ją 15 czerwca 1857. Na jej miejscu w **1912** roku zbudowano dzisiejszy **kościół św. Rocha**. Nad wejściem do dziś wykute są obie daty: **1857** dla starej kaplicy i **1912** dla nowego kościoła. Nowy kościół budowano wokół starej kaplicy, którą rozebrano dopiero, gdy był gotowy. Z jej kamieni ułożono nową ścianę frontową (Knjiga općena, s. 77, 89).
 
 Prosty i piękny: jedna nawa, prostokątna absyda z ciosanego kamienia, kamienny krzyż nad drzwiami i rozeta na fasadzie. Obok absydy stoi kamienna dzwonnica.
 
 **Trzęsienie ziemi w 1962** roku uszkodziło kościół, który następnie odnowiono. Marmurowy ołtarz poświęcono św. Rochowi **24 sierpnia 1987** roku. Na stulecie kościoła wokół przykościelnego dziedzińca zbudowano kamienny mur.
 
 Kościół należy do parafii **Wniebowzięcia NMP** w Lokvie Rogoznicy.
+
+### Kościół, którego proboszcz nie chciał poświęcić
+
+Budowę zainicjował ksiądz emeryt **don Nikola Mimica**. Proboszcz z Lokvy, don Mome Frančeški, był temu przeciwny i nie chciał poświęcić nowego kościoła. Mieszkańcy i tak go dokończyli. Na poświęcenie czekali dwa lata, aż w 1914 roku dokonał go nowy administrator parafii, don Gjuro Vilović, za zgodą biskupa (s. 89). Na tym kłopoty się nie skończyły. W październiku 1916 wojsko zdjęło dzwony na potrzeby wojny, a nowe dotarły dopiero w 1925 roku. Jeden z nich opłacili bracia Totavci z Ameryki (s. 90, 98).
 
 ## Św. Roch, nasz patron
 

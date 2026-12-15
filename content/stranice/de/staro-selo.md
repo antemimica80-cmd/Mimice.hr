@@ -46,7 +46,7 @@ Wenn jemand fortging, sang man:
 
 - **Steinhäuser** mit Mönch-Nonne-Ziegeln; auf manchen liegen noch alte Dächer aus Steinplatten.
 - **Gassen und Treppen** (Kale und Skaline), die von Haus zu Haus führen, an Trockenmauern und Feigenbäumen vorbei.
-- **Die Kirche des hl. Rochus**, 1913 an der Stelle einer kleineren Kirche von 1857 erbaut. Ihr Glockenturm ist im ganzen Ort zu sehen. In der Kirche befindet sich auch eine [Sammlung von Bildern zeitgenössischer Künstler](/hr/likovna-kolonija/).
+- **Die Kirche des hl. Rochus**, 1912 an der Stelle einer kleineren Kirche von 1857 erbaut. Ihr Glockenturm ist im ganzen Ort zu sehen. In der Kirche befindet sich auch eine [Sammlung von Bildern zeitgenössischer Künstler](/hr/likovna-kolonija/).
 - **Das Auswandererdenkmal**, das am 16. November 2019 von Nachkommen der Mimičani aus Feuerland und dem Kroatischen Haus aus Punta Arenas errichtet wurde. Darauf steht: *„Zum Gedenken und zu Ehren unserer Vorfahren, die diesen Ort verließen und in die weite Welt zogen."* {{PROVJERITI: točna lokacija spomenika}}
 - **Der Blick** auf den Kanal von Brač und auf Brač, besonders schön beim [Sonnenuntergang](/hr/zalasci-sunca/).
 

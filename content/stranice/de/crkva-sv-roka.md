@@ -1,7 +1,7 @@
 ---
 title: Kirche des hl. Rochus
-description: "Die Kirche des hl. Rochus in Mimice: Steinkirche von 1913, Schutzpatron des Ortes, Fest am 16. August, die Bildersammlung „Svevidno svjetlo“ und die Skulpturen der Kunstkolonie rund um die Kirche."
-lead: "Der Glockenturm, den man vom Strand, von der Straße und vom Boot aus sieht. Eine Kirche von 1913, der Schutzpatron des Ortes und nebenbei eine kleine Galerie moderner Kunst."
+description: "Die Kirche des hl. Rochus in Mimice: Steinkirche von 1912, Schutzpatron des Ortes, Fest am 16. August, die Bildersammlung „Svevidno svjetlo“ und die Skulpturen der Kunstkolonie rund um die Kirche."
+lead: "Der Glockenturm, den man vom Strand, von der Straße und vom Boot aus sieht. Eine Kirche von 1912, der Schutzpatron des Ortes und nebenbei eine kleine Galerie moderner Kunst."
 slikaAlt: "Eingang der Kirche St. Rochus mit der Jahreszahl 1912 über der Tür, rechts der Friedhof und das Meer"
 fotografije:
   - { src: /img/foto/crkva-snijeg.jpg, opis: "Die Kirche des hl. Rochus mit Glockenturm unter seltenem Schnee" }
@@ -16,13 +16,17 @@ Sie suchen in Mimice einen Orientierungspunkt? Das ist er. Den steinernen Glocke
 
 ## Kurze Geschichte
 
-Seit **1857** stand hier eine kleinere Kapelle. An ihrer Stelle wurde **1913** die heutige **Kirche des hl. Rochus** gebaut. Laut der Knjiga općena (1972) wurde die neue Kirche ab 1912 um die alte Kapelle herum gebaut und 1914 geweiht. Die Jahreszahl 1912 ist bis heute über dem Eingangstor eingemeißelt. Die Kapelle riss man erst ab, als die neue Kirche fertig war.
+Seit **1857** stand hier eine kleinere Kapelle. Fünf Männer der Familie Mimica baten den Pfarrer, sie auf eigene Kosten bauen zu dürfen, als Gelübde an den hl. Rochus; gesegnet wurde sie am 15. Juni 1857. An ihrer Stelle wurde **1912** die heutige **Kirche des hl. Rochus** gebaut. Über dem Eingang sind bis heute beide Jahreszahlen eingemeißelt: **1857** für die alte Kapelle und **1912** für die neue Kirche. Die neue Kirche entstand um die alte Kapelle herum, die man erst abriss, als der Neubau fertig war. Aus ihren Steinen wurde die neue Vorderwand gebaut (Knjiga općena, S. 77, 89).
 
 Schlicht und schön: ein Schiff, eine rechteckige Apsis aus behauenem Stein, ein Steinkreuz über der Tür und eine Rosette an der Fassade. Neben der Apsis steht ein steinerner Glockenturm.
 
 Das **Erdbeben von 1962** beschädigte die Kirche, sie wurde wiederhergestellt. Der Marmoraltar wurde am **24. August 1987** dem hl. Rochus geweiht. Zum 100-jährigen Bestehen der Kirche wurde eine Steinmauer rund um den Kirchhof errichtet.
 
 Die Kirche gehört zur Pfarrei **Mariä Himmelfahrt** in Lokva Rogoznica.
+
+### Die Kirche, die der Pfarrer nicht segnen wollte
+
+Angestoßen hatte den Bau ein Priester im Ruhestand, **Don Nikola Mimica**. Der Pfarrer von Lokva, Don Mome Frančeški, war dagegen und wollte die neue Kirche nicht segnen. Die Dorfbewohner bauten sie trotzdem fertig. Auf den Segen warteten sie zwei Jahre, bis ihn 1914 der neue Pfarrverwalter Don Gjuro Vilović mit Erlaubnis des Bischofs spendete (S. 89). Damit war der Ärger nicht vorbei. Im Oktober 1916 holte das Militär die Glocken für den Krieg herunter, neue kamen erst 1925. Eine davon bezahlten die Brüder Totavci in Amerika (S. 90, 98).
 
 ## Der hl. Rochus, unser Schutzpatron
 

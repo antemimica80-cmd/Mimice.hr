@@ -48,7 +48,7 @@ Kad je netko odlazio, pjevalo se:
 
 - **Kamene kuće** s kupama kanalicama, a na nekima su još stari krovovi od kamenih ploča.
 - **Kale i skaline** koje vode od kuće do kuće, uz suhozide i smokve.
-- **Crkvu sv. Roka**, sagrađenu 1913. na mjestu manje crkve iz 1857. Zvonik se vidi iz cijelog mjesta. U crkvi je i [zbirka slika suvremenih umjetnika](/hr/likovna-kolonija/).
+- **Crkvu sv. Roka**, sagrađenu 1912. na mjestu manje crkve iz 1857. Zvonik se vidi iz cijelog mjesta. U crkvi je i [zbirka slika suvremenih umjetnika](/hr/likovna-kolonija/).
 - **Spomenik iseljenicima**, koji su 16. studenoga 2019. postavili potomci Mimičana iz Ognjene zemlje i Hrvatski dom iz Punta Arenasa. Na njemu piše: *„U spomen i čast našim precima koji su napustili ovo mjesto odlazeći u daleki svijet.”* {{PROVJERITI: točna lokacija spomenika}}
 - **Pogled** na Brački kanal i Brač, osobito lijep u [zalazak sunca](/hr/zalasci-sunca/).
 

@@ -1,7 +1,7 @@
 ---
 title: Kostel sv. Rocha
-description: "Kostel sv. Rocha v Mimicích: kamenný kostel z roku 1913, patron vesnice, svátek 16. srpna, sbírka obrazů „Svevidno svjetlo“ a sochy umělecké kolonie kolem kostela."
-lead: "Zvonice, kterou vidíte z pláže, ze silnice i z lodi. Kostel z roku 1913, patron vesnice a mimochodem i malá galerie moderního umění."
+description: "Kostel sv. Rocha v Mimicích: kamenný kostel z roku 1912, patron vesnice, svátek 16. srpna, sbírka obrazů „Svevidno svjetlo“ a sochy umělecké kolonie kolem kostela."
+lead: "Zvonice, kterou vidíte z pláže, ze silnice i z lodi. Kostel z roku 1912, patron vesnice a mimochodem i malá galerie moderního umění."
 slikaAlt: "Vchod do kostela sv. Rocha s letopočtem 1912 nad dveřmi, vpravo hřbitov a moře"
 fotografije:
   - { src: /img/foto/crkva-snijeg.jpg, opis: "Kostel sv. Rocha se zvonicí pod vzácným sněhem" }
@@ -16,13 +16,17 @@ Hledáte v Mimicích orientační bod? Tady je. Kamennou zvonici sv. Rocha uvid�
 
 ## Krátká historie
 
-Od roku **1857** tu stála menší kaple. Na jejím místě byl v roce **1913** postaven dnešní **kostel sv. Rocha**. Podle Knjigy općeny (1972) se nový kostel stavěl od roku 1912 kolem staré kaple a vysvěcen byl v roce 1914. Letopočet 1912 je dodnes vytesaný nad vstupními dveřmi. Kapli zbořili, až když byl nový kostel hotový.
+Od roku **1857** tu stála menší kaple. Pět mužů z rodu Mimica požádalo faráře, aby ji směli postavit na vlastní náklady, ze slibu sv. Rochovi; požehnána byla 15. června 1857. Na jejím místě byl v roce **1912** postaven dnešní **kostel sv. Rocha**. Nad vchodem jsou dodnes vytesané oba letopočty: **1857** za starou kapli a **1912** za nový kostel. Nový kostel se stavěl kolem staré kaple, kterou zbořili, až když byl hotový. Z jejích kamenů vznikla nová přední zeď (Knjiga općena, s. 77, 89).
 
 Prostý a krásný: jedna loď, obdélníková apsida z tesaného kamene, kamenný kříž nad dveřmi a rozeta v průčelí. Vedle apsidy stojí kamenná zvonice.
 
 **Zemětřesení v roce 1962** kostel poškodilo a byl obnoven. Mramorový oltář byl zasvěcen sv. Rochovi **24. srpna 1987**. Ke stému výročí kostela vznikla kolem kostelního dvora kamenná zeď.
 
 Kostel patří k farnosti **Nanebevzetí Panny Marie** v Lokvě Rogoznici.
+
+### Kostel, který farář nechtěl požehnat
+
+Stavbu prosadil kněz na odpočinku **don Nikola Mimica**. Farář z Lokvy don Mome Frančeški s ní nesouhlasil a nový kostel odmítl požehnat. Vesničané ho přesto dostavěli. Na požehnání čekali dva roky, než ho v roce 1914 se svolením biskupa udělil nový správce farnosti don Gjuro Vilović (s. 89). Tím trápení neskončilo. V říjnu 1916 armáda sundala zvony pro válku a nové dorazily až v roce 1925. Jeden zaplatili bratři Totavci z Ameriky (s. 90, 98).
 
 ## Sv. Roch, náš patron
 

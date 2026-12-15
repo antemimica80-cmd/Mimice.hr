@@ -1,5 +1,5 @@
 ---
-razdoblje: "1912. – 1914."
+razdoblje: "1912."
 naslov: "Crkva sv. Roka"
 redoslijed: 9
 izvori: [14, 50, 72]

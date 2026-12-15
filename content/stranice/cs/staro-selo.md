@@ -46,7 +46,7 @@ Když někdo odcházel, zpívalo se:
 
 - **Kamenné domy** s prejzovými taškami; na některých jsou ještě staré střechy z kamenných desek.
 - **Uličky a schody** (kale a skaline), které vedou od domu k domu, kolem suchých zídek a fíkovníků.
-- **Kostel sv. Rocha**, postavený v roce 1913 na místě menšího kostela z roku 1857. Jeho zvonice je vidět z celé obce. V kostele je i [sbírka obrazů současných umělců](/hr/likovna-kolonija/).
+- **Kostel sv. Rocha**, postavený v roce 1912 na místě menšího kostela z roku 1857. Jeho zvonice je vidět z celé obce. V kostele je i [sbírka obrazů současných umělců](/hr/likovna-kolonija/).
 - **Pomník vystěhovalcům**, který 16. listopadu 2019 postavili potomci Mimičanů z Ohňové země a Chorvatský dům z Punta Arenas. Stojí na něm: *„Na památku a počest našich předků, kteří opustili toto místo a odešli do dalekého světa."* {{PROVJERITI: točna lokacija spomenika}}
 - **Výhled** na Bračský kanál a Brač, obzvlášť krásný při [západu slunce](/hr/zalasci-sunca/).
 

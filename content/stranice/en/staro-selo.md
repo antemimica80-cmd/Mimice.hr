@@ -46,7 +46,7 @@ When someone left, people sang:
 
 - **Stone houses** with curved clay roof tiles; some still have old roofs of stone slabs.
 - **Lanes and steps** (kale and skaline) leading from house to house, past dry-stone walls and fig trees.
-- **The church of St Roch**, built in 1913 on the site of a smaller church from 1857. Its bell tower can be seen from all over the village. The church also holds a [collection of paintings by contemporary artists](/hr/likovna-kolonija/).
+- **The church of St Roch**, built in 1912 on the site of a smaller church from 1857. Its bell tower can be seen from all over the village. The church also holds a [collection of paintings by contemporary artists](/hr/likovna-kolonija/).
 - **The emigrants' monument**, put up on 16 November 2019 by descendants of Mimice people in Tierra del Fuego and the Croatian Home of Punta Arenas. The inscription reads: *"In memory and honour of our ancestors who left this place for the wide world."* {{PROVJERITI: točna lokacija spomenika}}
 - **The view** of the Brač channel and Brač, especially beautiful at [sunset](/hr/zalasci-sunca/).
 
