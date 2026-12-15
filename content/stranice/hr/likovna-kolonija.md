@@ -2,8 +2,8 @@
 title: Likovna kolonija
 description: "Likovna kolonija Mimice: od 1997. kipari iz cijele Europe klešu brački kamen u Mimicama. Skulpture uz crkvu sv. Roka, Galerija Mimice u staroj školi i cesta skulptura Via Artistica."
 lead: "Selo od dvjestotinjak ljudi i kipovi na svakom koraku. Sve je počelo 1997. s osam kipara i blokovima bračkog kamena."
-slika: /img/foto/suhozid-crkva.jpg
-slikaAlt: "Suhozid iznad Mimica, dolje crkva sv. Roka i more"
+slika: /img/foto/skulptura-mjesec.jpg
+slikaAlt: "Kamena skulptura s likovne kolonije pod punim mjesecom"
 fotografije:
   - src: /img/foto/crkva-snijeg.jpg
     opis: "Crkva sv. Roka. Oko nje stoje skulpture s kolonija"

@@ -2,7 +2,7 @@
 title: Art colony
 description: "The Mimice art colony: since 1997, sculptors from across Europe have carved Brač stone here. Sculptures around St Roch's Church, the Mimice Gallery in the old school and the Via Artistica sculpture road."
 lead: "A village of about 240 people, and sculptures everywhere you look. It all started in 1997 with eight sculptors and a pile of Brač stone."
-slikaAlt: "A dry-stone wall above Mimice, St Roch's Church and the sea below"
+slikaAlt: "A stone sculpture from the art colony under a full moon"
 fotografije:
   - src: /img/foto/crkva-snijeg.jpg
     opis: "St Roch's Church. The colony's sculptures stand all around it"

@@ -387,3 +387,6 @@
   slika: /img/foto/jelen-piknik.jpg
   alt: { hr: "Riblji piknik na brodu: lokarda s gradela, salata i kruh", en: "Fish picnic on board: grilled mackerel, salad and bread", de: "Fischpicknick an Bord: gegrillte Makrele, Salat und Brot", pl: "Rybny piknik na pokładzie: grillowana makrela, sałatka i chleb", cs: "Rybí piknik na palubě: grilovaná makrela, salát a chléb" }
   autor: "Brod Jelen (s dopuštenjem)"
+- id: skulptura-mjesec
+  slika: /img/foto/skulptura-mjesec.jpg
+  alt: { hr: "Kamena skulptura s likovne kolonije pod punim mjesecom", en: "A stone sculpture from the art colony under a full moon", de: "Eine Steinskulptur der Künstlerkolonie unter dem Vollmond", pl: "Kamienna rzeźba z kolonii artystycznej w świetle pełni księżyca", cs: "Kamenná socha z výtvarné kolonie pod úplňkem" }

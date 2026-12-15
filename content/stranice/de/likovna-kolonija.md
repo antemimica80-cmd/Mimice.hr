@@ -2,7 +2,7 @@
 title: Kunstkolonie
 description: "Die Kunstkolonie Mimice: Seit 1997 bearbeiten Bildhauer aus ganz Europa hier Brač-Stein. Skulpturen an der Kirche des hl. Rochus, die Galerie Mimice in der alten Schule und die Skulpturenstraße Via Artistica."
 lead: "Ein Dorf mit rund 240 Einwohnern und Skulpturen an jeder Ecke. Angefangen hat alles 1997 mit acht Bildhauern und Blöcken aus Brač-Stein."
-slikaAlt: "Eine Trockenmauer über Mimice, unten die Kirche des hl. Rochus und das Meer"
+slikaAlt: "Eine Steinskulptur der Künstlerkolonie unter dem Vollmond"
 fotografije:
   - src: /img/foto/crkva-snijeg.jpg
     opis: "Die Kirche des hl. Rochus. Rundherum stehen Skulpturen der Kolonien"

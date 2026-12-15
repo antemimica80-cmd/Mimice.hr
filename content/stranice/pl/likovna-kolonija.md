@@ -2,7 +2,7 @@
 title: Kolonia artystyczna
 description: "Kolonia artystyczna Mimice: od 1997 roku rzeźbiarze z całej Europy rzeźbią tu w kamieniu z Braču. Rzeźby przy kościele św. Rocha, Galeria Mimice w dawnej szkole i droga rzeźb Via Artistica."
 lead: "Wieś licząca około 240 mieszkańców i rzeźby na każdym kroku. Wszystko zaczęło się w 1997 roku od ośmiu rzeźbiarzy i bloków kamienia z Braču."
-slikaAlt: "Suchy mur nad Mimicami, poniżej kościół św. Rocha i morze"
+slikaAlt: "Kamienna rzeźba z kolonii artystycznej w świetle pełni księżyca"
 fotografije:
   - src: /img/foto/crkva-snijeg.jpg
     opis: "Kościół św. Rocha. Wokół stoją rzeźby z kolonii"

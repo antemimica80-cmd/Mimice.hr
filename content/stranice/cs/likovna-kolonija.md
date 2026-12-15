@@ -2,7 +2,7 @@
 title: Umělecká kolonie
 description: "Umělecká kolonie Mimice: od roku 1997 tu sochaři z celé Evropy tesají bračský kámen. Sochy u kostela sv. Rocha, Galerie Mimice ve staré škole a cesta soch Via Artistica."
 lead: "Vesnice s asi 240 obyvateli a sochy na každém kroku. Všechno začalo v roce 1997 s osmi sochaři a bloky bračského kamene."
-slikaAlt: "Suchá zídka nad Mimicemi, dole kostel sv. Rocha a moře"
+slikaAlt: "Kamenná socha z výtvarné kolonie pod úplňkem"
 fotografije:
   - src: /img/foto/crkva-snijeg.jpg
     opis: "Kostel sv. Rocha. Kolem stojí sochy z kolonií"
