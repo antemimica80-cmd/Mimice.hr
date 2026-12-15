@@ -28,9 +28,7 @@ const MOTIVI: Partial<Record<RouteKey, 'skure' | 'kupe' | 'maslina' | 'smokva' |
   association: 'pasara', culture: 'oleandar', events: 'oleandar', gallery: 'smokva', gettingHere: 'pasara',
   map: 'kuca', weather: 'sunce', practical: 'skure', faq: 'maslina', hosts: 'kuca', contact: 'smokva',
 };
-/* Redizajn: rukom crtani motivi u zaglavlju više se ne prikazuju. */
-const motiv = undefined as (typeof MOTIVI)[RouteKey];
-void MOTIVI;
+const motiv = MOTIVI[routeKey];
 const imaSadrzaj = Astro.slots.has('default') || Astro.slots.has('before') || !!page?.data.fotografije;
 ---
 <BaseLayout
@@ -47,7 +45,7 @@ const imaSadrzaj = Astro.slots.has('default') || Astro.slots.has('before') || !!
   <article class="page">
     <header class:list={['page-header container', { 's-fotografijom': page?.data.slika, 's-motivom': !page?.data.slika && motiv }]}>
       <div>
-        {grupa && <p class="hand nadnaslov">{t.nav.groups[grupa.id]}</p>}
+        {grupa && <p class="hand nadnaslov">{motiv && page?.data.slika && <Crtez name={motiv} width={30} class="nadnaslov-crtez" />}{t.nav.groups[grupa.id]}</p>}
         <h1 set:html={inline(title)} />
         {page?.data.lead && <p class="lead" set:html={inline(page.data.lead)} />}
       </div>

@@ -11,7 +11,7 @@ const tilts = [-1.6, 1.2, -0.6, 1.8, -1.1, 0.7];
 ---
 {
   fotografije.length > 0 && (
-    <section class:list={['foto-niz', { wide }]} aria-label={title}>
+    <section class:list={['foto-niz', { wide, mozaik: fotografije.length >= 5 }]} aria-label={title}>
       {title && <h2>{title}</h2>}
       <ul role="list">
         {fotografije.map((f, i) => (
@@ -41,6 +41,21 @@ const tilts = [-1.6, 1.2, -0.6, 1.8, -1.1, 0.7];
     display: grid;
     gap: var(--space-6) var(--space-5);
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  }
+  @media (min-width: 48rem) {
+    .mozaik ul {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-auto-flow: dense;
+    }
+    .mozaik li:first-child,
+    .mozaik li:nth-child(7n) {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+    .mozaik li:first-child :global(img),
+    .mozaik li:nth-child(7n) :global(img) {
+      aspect-ratio: 4 / 3;
+    }
   }
   .wide ul {
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
