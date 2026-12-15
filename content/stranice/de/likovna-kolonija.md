@@ -1,42 +1,78 @@
 ---
-title: Galerie Mimice
-description: "Kunst in Mimice: die Galerie Mimice mit Werken der Künstlerkolonie, die Bildersammlung „Svevidno svjetlo\" in der Kirche des hl. Rochus und die Skulpturenstraße Via Artistica."
-lead: "Ein kleiner Ort mit viel Kunst. Bilder in der Kirche, eine Galerie im alten Ortsteil und Skulpturen an der Straße."
-slikaAlt: "Galerie Mimice (vorläufiges Bild)"
+title: Kunstkolonie
+description: "Die Kunstkolonie Mimice: Seit 1997 bearbeiten Bildhauer aus ganz Europa hier Brač-Stein. Skulpturen an der Kirche des hl. Rochus, die Galerie Mimice in der alten Schule und die Skulpturenstraße Via Artistica."
+lead: "Ein Dorf mit rund 240 Einwohnern und Skulpturen an jeder Ecke. Angefangen hat alles 1997 mit acht Bildhauern und Blöcken aus Brač-Stein."
+slikaAlt: "Eine Trockenmauer über Mimice, unten die Kirche des hl. Rochus und das Meer"
+fotografije:
+  - src: /img/foto/crkva-snijeg.jpg
+    opis: "Die Kirche des hl. Rochus. Rundherum stehen Skulpturen der Kolonien"
+  - src: /img/foto/zvonik-i-brac.jpg
+    opis: "Der Glockenturm und Brač, die Insel, von der der Stein stammt"
+  - src: /img/foto/selo-zelena-vrata.jpg
+    opis: "Das alte Dorf, auf dem Weg zur Galerie"
 ---
 
-Mimice ist ein Ort mit einem einzigen Nachnamen und, wie man sagt, den meisten Kunstwerken pro Einwohner. Das ist vor allem einer Frau zu verdanken und den Künstlern, die sie über Jahre zu uns gebracht hat.
+Wer durch Mimice läuft, merkt es schnell: Steinfiguren vor der Kirche, ein Engel mit Blick aufs Meer, Skulpturen an der Straße. Das ist kein Zufall. Dieser Ort empfängt seit Jahrzehnten Künstler, und das sieht man.
 
-## Die Künstlerkolonie
+## Wie alles begann
 
-Mimice und Medići sind Gastgeber von **Künstlerkolonien**. Die Seele des Ganzen ist **Mladenka Mimica**, eine Keramikerin aus Mimice, die in Stuttgart lebt und arbeitet. Jahrzehntelang lud sie Maler und Bildhauer ein, zu kommen, zu arbeiten und dem Ort etwas zu hinterlassen.
+Sommer **1997.** Vom **25. Juli bis 20. August** findet in Mimice das **Erste internationale Bildhauersymposium** statt. Idee und Antrieb: **Mladenka Mimica**, Keramikerin aus Mimice, die in Stuttgart lebt und arbeitet.
+
+Acht Bildhauer, jeder vor seinem Block aus weißem **Brač-Stein**:
+
+- **Pero Jakšić**, Kroatien
+- **Dražen Prlić**, Kroatien
+- **Laurent Darlot**, Frankreich
+- **Harald Oredam**, Norwegen
+- **Marcos Dominguez**, Spanien
+- **Mirza Morić**, Bosnien und Herzegowina
+- **Niels Tofahrn**, Deutschland
+- **Hugues Brusa**, Italien
+
+Das Vorwort zum Katalog schrieb der Kunsthistoriker **Joško Belamarić**. Über Jakšićs Christus schrieb er, er sei „buchstäblich aus dem Stein auferstanden“.
+
+## Licht, Liebe, Frieden
+
+Einige Jahre später folgte das **Zweite internationale Bildhauersymposium**. Sieben Bildhauer aus Deutschland, Norwegen, Slowenien und Kroatien arbeiteten auf dem kleinen Platz rund um die Kirche des hl. Rochus, zum Thema **Licht, Liebe, Frieden**. Das Ergebnis: sieben große Skulpturen.
+
+{{PROVJERITI: točna godina II. simpozija (katalog iz 2012. kaže „prije cijelog desetljeća”)}}
+
+Vor der Kirche stehen Pero Jakšićs steinerner **gekreuzigter Christus** und **hl. Rochus**, aufgestellt **1997** und **2001**. Ein Detail, das man kennen sollte: Morgens fällt das Licht vom Biokovo durch einen Spalt in Jakšićs Christus. Auf der Südseite, dem Meer zugewandt, steht ein weißer Steinengel, gewidmet dem verstorbenen Bobo Mimica.
+
+> [!savjet] Unser Tipp
+> Kommen Sie früh, wenn die Sonne über dem Biokovo aufgeht. Dann sieht man, warum Jakšić diesen Spalt im Stein gelassen hat.
+
+## Stein, Ton, Leinwand
+
+Die Kolonie ist nicht nur Stein. Über die Jahre entstanden in Mimice auch **Gemälde** und **Keramik**. **2017** fand die Keramikkolonie **„Garden Eden – Paradiesgarten“** statt, vorgestellt vor der Kirche des hl. Rochus.
+
+Die meisten Künstler kommen aus europäischen Ländern, viele auch aus der näheren Umgebung. Heute bedecken Keramikwandbilder die Mauern des Hauses von Mladenka Mimica.
+
+{{PROVJERITI: ukupan broj održanih kolonija i popis godina}}
 
 ## Die Galerie Mimice
 
-Im oberen Teil des Dorfes liegt die **Galerie Mimice** (Galerija Mimice), im Gebäude der früheren Schule. Sie hat zwei Sammlungen:
+All das brauchte einen Platz. So entstand im oberen Teil des Dorfes, im Gebäude der **ehemaligen Schule**, die **Galerie Mimice**. Darin zwei Sammlungen:
 
-- eine Sammlung von **Skulpturen und Keramik**
-- die Bildersammlung **„Mimice u slici"** (Mimice im Bild), in der jeder Künstler sein eigenes Mimice gemalt hat
+- **Skulpturen und Keramik** aus den Kolonien
+- die Gemäldesammlung **„Mimice u slici“** (Mimice im Bild), in der jeder Künstler sein eigenes Mimice gemalt hat
 
-Eröffnet hat die Galerie der damalige Bürgermeister von Omiš, Ivan Kovačić. In der Galerie finden auch Ausstellungen statt, zum Beispiel „Troje iz plemena" (Drei aus dem Stamm) im November 2019.
+Den Galeriekatalog von 2015 gab die Kunstkolonie Mimice selbst heraus, in 700 Exemplaren. In der Galerie finden auch Ausstellungen statt, zum Beispiel „Troje iz plemena“ im November 2019.
 
 {{PROVJERITI: točna adresa galerije, radno vrijeme, ulaznica i kome se javiti za posjet}}
 
-> [!savjet] Unser Tipp
-> Verbinden Sie die Galerie, die Kirche des hl. Rochus und das [alte Dorf](/hr/staro-selo/) zu einem Spaziergang am frühen Abend. Alles liegt nah beieinander.
+## Via Artistica, die Skulpturenstraße
+
+Am **26. Juli 2019** wurde die **Via Artistica** eröffnet, eine Straße der Skulpturen. Werke aus den Kolonien von Mimice stehen in Mimice, Medići und Lokva Rogoznica.
+
+{{PROVJERITI: broj skulptura na Via Artistici (izvori navode 15, „dvadesetak” i 33) i kojim putem ide}}
+
+## Die meisten Skulpturen pro Kopf?
+
+Das hört man hier oft: Mimice habe **die meisten Kunstwerke pro Einwohner**. Ein Zeitungsartikel trug sogar diese Überschrift. Eine schöne Geschichte, und wir glauben sie gern, aber offiziell gemessen hat das niemand.
+
+{{PROVJERITI: postoji li službeno mjerenje ili prijava za Guinnessovu knjigu rekorda}}
 
 ## Bilder in der Kirche des hl. Rochus
 
-Unsere Kirche des hl. Rochus ist nicht nur eine Kirche. In ihr befindet sich eine Dauerausstellung von Bildern zeitgenössischer kroatischer und ausländischer Maler, die Sammlung **„Svevidno svjetlo"** (Allsehendes Licht).
-
-Die Künstler bekamen ein Thema: *„Was uns das ewige Licht erzählt"*. **78 Künstler** schenkten ein Bild, etwa fünfzig davon sind in der Kirche ausgestellt. Darunter sind Berber, Botteri, Budiša, Pulitika, Rabuzin, Trebotić und Veža. Die Ausstellung gestaltete der Kunsthistoriker **Joško Belamarić**, eröffnet wurde sie am Fest des hl. Rochus.
-
-Fachleute schrieben, es sei ein seltenes, fast einzigartiges Beispiel einer Galerie zeitgenössischer Kunst in einer Kirche, in der Messe gefeiert wird.
-
-{{PROVJERITI: godina otvaranja zbirke u crkvi i kada je crkva otvorena za posjet izvan mise}}
-
-## Via Artistica, die Skulpturenstraße
-
-Am 26. Juli 2019 wurde die Skulpturenstraße **Via Artistica** eröffnet. Am Weg stehen Skulpturen von Künstlern, die an den Künstlerkolonien in Mimice teilgenommen haben. Skulpturen gibt es in Mimice, Medići und Lokva Rogoznica.
-
-{{PROVJERITI: broj skulptura i kojim putem ide Via Artistica}}
+Die Kolonie hat auch einen eigenen „Saal“ in der Kirche. In der [Kirche des hl. Rochus](/hr/crkva-sv-roka/) hängt die ständige Sammlung **„Svevidno svjetlo“** (Allsehendes Licht): rund fünfzig Bilder zeitgenössischer Maler, von Rabuzin bis Veža. Mehr dazu auf der Seite über die Kirche.

@@ -152,7 +152,7 @@ const groups = NAV_GROUPS.map((g) => ({ ...g, items: g.items.filter((k) => route
     text-decoration: none;
   }
   .dropdown-panel li + li a {
-    border-top: 1px dashed var(--border);
+    border-top: 1px solid var(--border);
     border-radius: 0;
   }
   .nav-name {
@@ -299,7 +299,7 @@ const groups = NAV_GROUPS.map((g) => ({ ...g, items: g.items.filter((k) => route
     display: flex;
     flex-direction: column;
     padding: 0.6rem 0.1rem;
-    border-bottom: 1px dashed var(--border-strong, var(--border));
+    border-bottom: 1px solid var(--border-strong, var(--border));
     color: var(--text);
     text-decoration: none;
   }

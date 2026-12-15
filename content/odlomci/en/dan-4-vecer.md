@@ -2,4 +2,4 @@
 naslov: Evening
 ---
 
-The sunset, then a walk through the old village. In July, klapa singers perform in Omiš every evening.
+Sunset, then a stroll through the old village. In July, klapa groups sing in Omiš every night.

@@ -1,7 +1,7 @@
 ---
 title: Beaches in Mimice
 description: "The Juto and Kutleša beaches in Mimice: pebbles, crystal-clear sea, access, parking and tips. Plus beaches in neighbouring Medići, Marušići and Pisak."
-lead: "Pebble beaches by a crystal-clear sea. The best known are Juto and Kutleša."
+lead: "Two pebble beaches and water so clear you can see the bottom. Meet Juto and Kutleša."
 ---
 
 Our two beaches are **Juto** and **Kutleša**. We locals go there too, not just guests. They are at their loveliest in the **late afternoon**, when the sun eases off.

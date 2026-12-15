@@ -1,7 +1,7 @@
 ---
-naslov: Dobro došli kod nas
+naslov: Što vas čeka
 redoslijed: 1
 izvori: [1, 2, 4, 5]
 ---
 
-Drago nam je da ste tu. Mimice su malo mjesto bez velikih hotela i glasne glazbe, s dvije plaže koje volimo (Juto i Kutleša), starim selom i Omiškom Dinarom iza leđa. Ovdje smo zapisali ono što bismo vam rekli na vratima.
+Mimice su malo mjesto. Nema velikih hotela, nema glasne glazbe. Ima dvije plaže koje volimo, Juto i Kutlešu, staro kameno selo i Omišku Dinaru odmah iza leđa. Ovdje je sve što trebate znati: kratko, točno i bez marketinga.

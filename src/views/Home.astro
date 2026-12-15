@@ -28,10 +28,11 @@ const dan = odlomci.filter((o) => o.slug.startsWith('dan-'));
 const djeca = get('djeca');
 const anyFallback = odlomci.some((o) => o.fallback);
 const nase = [
-  { key: 'village', src: '/img/foto/staro-selo-skale.jpg', alt: 'Kamene skaline u starom selu Mimice', tilt: -1.5 },
-  { key: 'book', src: '/img/placeholder-knjiga-opcena.jpg', alt: 'Knjiga općena (privremena slika)', tilt: 1.2 },
-  { key: 'artGallery', src: '/img/foto/zvonik-i-brac.jpg', alt: 'Zvonik crkve sv. Roka nad krovovima', tilt: -0.8 },
-  { key: 'association', src: '/img/foto/lucica-tamaris.jpg', alt: 'Barka u lučici ispod tamarisa', tilt: 1.6 },
+  { key: 'church', src: '/img/foto/crkva-snijeg.jpg', alt: 'Crkva sv. Roka sa zvonikom pod snijegom' },
+  { key: 'artGallery', src: '/img/foto/suhozid-crkva.jpg', alt: 'Suhozid iznad Mimica, dolje crkva sv. Roka i more' },
+  { key: 'village', src: '/img/foto/selo-prolaz.jpg', alt: 'Uski prolaz između kamenih kuća u starom selu' },
+  { key: 'book', src: '/img/placeholder-knjiga-opcena.jpg', alt: 'Knjiga općena (privremena slika)' },
+  { key: 'association', src: '/img/foto/lucica-tamaris.jpg', alt: 'Barka u lučici ispod tamarisa' },
 ] as const;
 ---
 <BaseLayout
@@ -117,7 +118,7 @@ const nase = [
         nase.map((n) => (
           <li>
             <a href={pathFor(n.key, lang)}>
-              <Polaroid src={n.src} alt={n.alt} tilt={n.tilt} sizes="(min-width: 60rem) 22vw, (min-width: 36rem) 45vw, 90vw" />
+              <Polaroid src={n.src} alt={n.alt} sizes="(min-width: 60rem) 22vw, (min-width: 36rem) 45vw, 90vw" />
               <span class="nase-ime">{t.pages[n.key]}</span>
               <span class="nase-opis hand">{t.nav.hints[n.key]}</span>
             </a>
@@ -159,7 +160,6 @@ const nase = [
     background-image: var(--grain);
     border: 1px solid var(--border);
     box-shadow: var(--shadow-lg);
-    rotate: -0.5deg;
   }
   .dan-kartica :global(.zalazak-sunce) {
     position: absolute;
@@ -182,7 +182,7 @@ const nase = [
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
   }
   .dan-lista li {
-    border-top: 1.5px dashed var(--border-strong);
+    border-top: 1.5px solid var(--border-strong);
     padding-top: var(--space-3);
   }
   .dan-lista :global(.prose p) {
@@ -296,7 +296,6 @@ const nase = [
     font-size: 1.776rem;
     font-weight: 700;
     color: var(--accent);
-    rotate: -3deg;
     width: fit-content;
   }
   .potpis::before {

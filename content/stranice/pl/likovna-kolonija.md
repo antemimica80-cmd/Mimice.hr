@@ -1,42 +1,78 @@
 ---
-title: Galeria Mimice
-description: "Sztuka w Mimicach: Galeria Mimice z pracami z pleneru, kolekcja obrazów „Svevidno svjetlo\" w kościele św. Rocha i droga rzeźb Via Artistica."
-lead: "Mała miejscowość z dużą ilością sztuki. Obrazy w kościele, galeria w starej części wsi i rzeźby przy drodze."
-slikaAlt: "Galeria Mimice (zdjęcie tymczasowe)"
+title: Kolonia artystyczna
+description: "Kolonia artystyczna Mimice: od 1997 roku rzeźbiarze z całej Europy rzeźbią tu w kamieniu z Braču. Rzeźby przy kościele św. Rocha, Galeria Mimice w dawnej szkole i droga rzeźb Via Artistica."
+lead: "Wieś licząca około 240 mieszkańców i rzeźby na każdym kroku. Wszystko zaczęło się w 1997 roku od ośmiu rzeźbiarzy i bloków kamienia z Braču."
+slikaAlt: "Suchy mur nad Mimicami, poniżej kościół św. Rocha i morze"
+fotografije:
+  - src: /img/foto/crkva-snijeg.jpg
+    opis: "Kościół św. Rocha. Wokół stoją rzeźby z kolonii"
+  - src: /img/foto/zvonik-i-brac.jpg
+    opis: "Dzwonnica i Brač, wyspa, z której pochodzi kamień"
+  - src: /img/foto/selo-zelena-vrata.jpg
+    opis: "Stara wieś, po drodze do galerii"
 ---
 
-Mimice to miejscowość z jednym nazwiskiem i, jak mówią, z największą liczbą dzieł sztuki na mieszkańca. Zasługa w tym przede wszystkim jednej kobiety i artystów, których latami do nas sprowadzała.
+Spacerując po Mimicach, szybko to zauważysz: kamienne postacie przed kościołem, anioł zwrócony ku morzu, rzeźby przy drodze. To nie przypadek. Ta wieś od dziesięcioleci gości artystów i to widać.
 
-## Plener artystyczny
+## Jak to się zaczęło
 
-Mimice i Medići goszczą **plenery artystyczne**. Duszą wszystkiego jest **Mladenka Mimica**, ceramiczka z Mimic, która mieszka i pracuje w Stuttgarcie. Przez dziesięciolecia zapraszała malarzy i rzeźbiarzy, by przyjechali, tworzyli i zostawili coś miejscowości.
+Lato **1997.** Od **25 lipca do 20 sierpnia** w Mimicach odbywa się **Pierwsze Międzynarodowe Sympozjum Rzeźby**. Pomysł i energia: **Mladenka Mimica**, ceramiczka z Mimic, która mieszka i pracuje w Stuttgarcie.
+
+Ośmiu rzeźbiarzy, każdy przed swoim blokiem białego **kamienia z Braču**:
+
+- **Pero Jakšić**, Chorwacja
+- **Dražen Prlić**, Chorwacja
+- **Laurent Darlot**, Francja
+- **Harald Oredam**, Norwegia
+- **Marcos Dominguez**, Hiszpania
+- **Mirza Morić**, Bośnia i Hercegowina
+- **Niels Tofahrn**, Niemcy
+- **Hugues Brusa**, Włochy
+
+Wstęp do katalogu napisał historyk sztuki **Joško Belamarić**. O Chrystusie Jakšicia napisał, że „dosłownie zmartwychwstał z kamienia”.
+
+## Światło, Miłość, Pokój
+
+Kilka lat później odbyło się **II Międzynarodowe Sympozjum Rzeźby**. Siedmiu rzeźbiarzy z Niemiec, Norwegii, Słowenii i Chorwacji pracowało na niewielkim placu wokół kościoła św. Rocha, na temat **Światło, Miłość, Pokój**. Efekt: siedem dużych rzeźb.
+
+{{PROVJERITI: točna godina II. simpozija (katalog iz 2012. kaže „prije cijelog desetljeća”)}}
+
+Przed kościołem stoją kamienne rzeźby **Chrystusa ukrzyżowanego** i **św. Rocha** autorstwa Pera Jakšicia, ustawione w **1997** i **2001** roku. Szczegół, który warto znać: rano światło znad Biokova przechodzi przez szczelinę w Chrystusie Jakšicia. Od południa, twarzą do morza, stoi biały kamienny anioł, poświęcony zmarłemu Bobie Mimicy.
+
+> [!savjet] Nasza rada
+> Przyjdź wcześnie rano, gdy słońce wychodzi zza Biokova. Wtedy widać, dlaczego Jakšić zostawił tę szczelinę w kamieniu.
+
+## Kamień, glina, płótno
+
+Kolonia to nie tylko kamień. Przez lata powstawały w Mimicach także **obrazy** i **ceramika**. W **2017** roku odbyła się kolonia ceramiki **„Garden Eden – Rajski ogród”**, zaprezentowana przed kościołem św. Rocha.
+
+Większość artystów przyjeżdża z krajów europejskich, wielu także z najbliższej okolicy. Dziś ściany domu Mladenki Mimicy pokrywają ceramiczne murale.
+
+{{PROVJERITI: ukupan broj održanih kolonija i popis godina}}
 
 ## Galeria Mimice
 
-W górnej części wsi jest **Galeria Mimice** (Galerija Mimice), w budynku dawnej szkoły. Ma dwie kolekcje:
+Wszystko to musiało gdzieś się zmieścić. Tak w górnej części wsi, w budynku **dawnej szkoły**, powstała **Galeria Mimice**. W środku są dwie kolekcje:
 
-- kolekcję **rzeźby i ceramiki**
-- kolekcję malarstwa **„Mimice u slici"** (Mimice na obrazie), w której każdy artysta namalował swoje Mimice
+- **rzeźby i ceramika** z kolonii
+- kolekcja malarstwa **„Mimice u slici”** (Mimice na obrazach), w której każdy artysta namalował swoje Mimice
 
-Galerię otworzył ówczesny burmistrz Omišu Ivan Kovačić. W galerii odbywają się też wystawy, na przykład „Troje iz plemena" (Troje z plemienia) w listopadzie 2019 roku.
+Katalog galerii z 2015 roku wydała sama Kolonia Artystyczna Mimice, w nakładzie 700 egzemplarzy. W galerii odbywają się też wystawy, na przykład „Troje iz plemena” w listopadzie 2019 roku.
 
 {{PROVJERITI: točna adresa galerije, radno vrijeme, ulaznica i kome se javiti za posjet}}
 
-> [!savjet] Nasza rada
-> Połączcie galerię, kościół św. Rocha i [starą wieś](/hr/staro-selo/) w jeden wieczorny spacer. Wszystko jest blisko.
+## Via Artistica, droga rzeźb
+
+**26 lipca 2019** roku otwarto **Via Artistica**, drogę rzeźb. Prace z kolonii w Mimicach stoją w Mimicach, Medići i Lokvie Rogoznicy.
+
+{{PROVJERITI: broj skulptura na Via Artistici (izvori navode 15, „dvadesetak” i 33) i kojim putem ide}}
+
+## Najwięcej rzeźb na mieszkańca?
+
+Słyszy się to tu często: Mimice mają **najwięcej dzieł sztuki na mieszkańca**. Jeden z artykułów prasowych miał nawet taki tytuł. Piękna historia i chętnie w nią wierzymy, ale oficjalnie nikt tego nie zmierzył.
+
+{{PROVJERITI: postoji li službeno mjerenje ili prijava za Guinnessovu knjigu rekorda}}
 
 ## Obrazy w kościele św. Rocha
 
-Nasz kościół św. Rocha to nie tylko kościół. Mieści się w nim stała wystawa obrazów współczesnych malarzy chorwackich i zagranicznych, kolekcja **„Svevidno svjetlo"** (Wszechwidzące światło).
-
-Artyści dostali jeden temat: *„Co mówi nam wieczne światło"*. Obraz podarowało **78 autorów**, a w kościele wystawiono około pięćdziesięciu. Są wśród nich Berber, Botteri, Budiša, Pulitika, Rabuzin, Trebotić i Veža. Wystawę przygotował historyk sztuki **Joško Belamarić**, a otwarto ją w święto św. Rocha.
-
-Specjaliści napisali, że to rzadki, niemal wyjątkowy przykład galerii sztuki współczesnej w kościele, w którym odprawia się msze.
-
-{{PROVJERITI: godina otvaranja zbirke u crkvi i kada je crkva otvorena za posjet izvan mise}}
-
-## Via Artistica, droga rzeźb
-
-26 lipca 2019 roku otwarto drogę rzeźb **Via Artistica**. Przy drodze stoją rzeźby artystów, którzy brali udział w plenerach w Mimicach. Rzeźby są w Mimicach, Medići i Lokvie Rogoznicy.
-
-{{PROVJERITI: broj skulptura i kojim putem ide Via Artistica}}
+Kolonia ma też własną „salę” w kościele. W [kościele św. Rocha](/hr/crkva-sv-roka/) znajduje się stała kolekcja **„Svevidno svjetlo”** (Wszystkowidzące światło): około pięćdziesięciu obrazów współczesnych malarzy, od Rabuzina po Vežę. Więcej na stronie o kościele.

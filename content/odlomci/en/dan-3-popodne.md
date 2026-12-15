@@ -2,4 +2,4 @@
 naslov: Afternoon
 ---
 
-Back to the sea. The sun is gentler, the pebbles no longer burn, and the children swim until the last ray of light.
+Round two at the beach. The sun eases off, the pebbles cool down and the kids stay in until the last light.

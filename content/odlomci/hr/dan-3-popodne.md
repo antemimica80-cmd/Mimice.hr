@@ -6,4 +6,4 @@ redoslijed: 12
 izvori: [4]
 ---
 
-Opet na more. Sunce je blaže, šljunak više ne peče, a djeca se kupaju do zadnje zrake.
+Druga runda na moru. Sunce je blaže, šljunak više ne peče, a klinci ne izlaze iz vode do zadnje zrake.

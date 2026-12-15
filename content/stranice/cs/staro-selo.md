@@ -4,6 +4,9 @@ description: "Stará vesnice Mimice: kamenné domy, uličky a schody nad magistr
 lead: "Nad silnicí, mezi kamennými domy, uličkami a fíkovníky. Tady žili naši předkové."
 slikaAlt: "Kamenný dům porostlý červeným břečťanem ve staré vesnici, za ním zvonice kostela sv. Rocha a moře s Bračem"
 fotografije:
+  - { src: /img/foto/selo-prolaz.jpg, opis: "Úzká ulička mezi kamennými domy" }
+  - { src: /img/foto/selo-zelena-vrata.jpg, opis: "Zelené dveře a kamenná zeď" }
+  - { src: /img/foto/selo-dvoriste.jpg, opis: "Dvůr a střechy z kamenných desek" }
   - src: /img/foto/staro-selo-skale.jpg
     opis: "Kamenné schody ve staré vesnici"
   - src: /img/foto/zvonik-i-brac.jpg
@@ -43,7 +46,7 @@ Když někdo odcházel, zpívalo se:
 
 - **Kamenné domy** s prejzovými taškami; na některých jsou ještě staré střechy z kamenných desek.
 - **Uličky a schody** (kale a skaline), které vedou od domu k domu, kolem suchých zídek a fíkovníků.
-- **Kostel sv. Rocha**, postavený v roce 1913 na místě menšího kostela z roku 1857. Jeho zvonice je vidět z celé obce. V kostele je i [sbírka obrazů současných umělců](/hr/galerija-mimice/).
+- **Kostel sv. Rocha**, postavený v roce 1913 na místě menšího kostela z roku 1857. Jeho zvonice je vidět z celé obce. V kostele je i [sbírka obrazů současných umělců](/hr/likovna-kolonija/).
 - **Pomník vystěhovalcům**, který 16. listopadu 2019 postavili potomci Mimičanů z Ohňové země a Chorvatský dům z Punta Arenas. Stojí na něm: *„Na památku a počest našich předků, kteří opustili toto místo a odešli do dalekého světa."* {{PROVJERITI: točna lokacija spomenika}}
 - **Výhled** na Bračský kanál a Brač, obzvlášť krásný při [západu slunce](/hr/zalasci-sunca/).
 

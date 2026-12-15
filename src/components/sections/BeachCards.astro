@@ -28,7 +28,6 @@ const tilts = [-2, 1.5, -1, 2];
             <Polaroid
               src={b.data.slika ?? '/img/placeholder-plaza-juto.jpg'}
               alt=""
-              caption={b.data.naziv}
               tilt={tilts[i % tilts.length]}
               sizes="(min-width: 60rem) 28rem, 90vw"
             />
@@ -54,7 +53,7 @@ const tilts = [-2, 1.5, -1, 2];
     margin: var(--space-6) 0;
     display: grid;
     gap: var(--space-7) var(--space-6);
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
   }
   .photo-link {
     display: block;

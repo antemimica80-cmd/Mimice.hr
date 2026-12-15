@@ -1,7 +1,7 @@
 ---
 title: Weather and sea
 description: "Weather forecast for Mimice, sea temperature and the best time to visit, month by month."
-lead: "The forecast for Mimice, the sea temperature and when it's best to come."
+lead: "The forecast, the sea temperature and the best time to come."
 slikaAlt: "Clouds over the sea before a storm"
 ---
 

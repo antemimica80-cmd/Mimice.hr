@@ -24,12 +24,11 @@ const { src, alt, caption, tilt = 0, sizes, loading, fetchpriority, variant = 'p
     background: var(--paper);
     padding: 0.6rem 0.6rem 0.4rem;
     box-shadow: var(--shadow-lg);
-    rotate: var(--tilt);
     border: 1px solid var(--border);
   }
   .razglednica {
     padding: 0.5rem;
-    outline: 1px dashed var(--border-strong);
+    outline: 1px solid var(--border-strong);
     outline-offset: -0.3rem;
   }
   .polaroid :global(img) {
@@ -49,11 +48,9 @@ const { src, alt, caption, tilt = 0, sizes, loading, fetchpriority, variant = 'p
   }
   @media (prefers-reduced-motion: no-preference) {
     .polaroid {
-      transition: rotate 0.25s ease;
     }
     :global(a:hover) > .polaroid,
     :global(a:focus-visible) > .polaroid {
-      rotate: 0deg;
     }
   }
 </style>

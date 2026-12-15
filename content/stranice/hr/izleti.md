@@ -1,7 +1,7 @@
 ---
 title: Izleti iz Mimica
 description: "Izleti iz Mimica: Omiš i tvrđave Mirabela i Fortica, kanjon Cetine, Makarska, Brela, Split, Trogir, Brač, Hvar, Biokovo Skywalk, Imotska jezera i Mostar."
-lead: "Mimice su odlično polazište: Split, Makarska, otoci i Biokovo su na dohvat ruke."
+lead: "Split, Makarska, otoci i Biokovo. Sve je blizu, a navečer se vraćate na mirnu plažu."
 izvori: [28]
 ---
 

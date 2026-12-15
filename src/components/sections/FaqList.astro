@@ -79,14 +79,13 @@ for (const it of items) {
     line-height: 1;
     color: var(--accent);
     border: 1.5px solid currentColor;
-    border-radius: 48% 52% 45% 55%;
-    rotate: -6deg;
+    border-radius: 50%;
   }
   details[open] > summary::after {
     content: '−';
   }
   details[open] > summary {
-    border-bottom: 1.5px dashed var(--border-strong);
+    border-bottom: 1.5px solid var(--border-strong);
   }
   summary:hover {
     color: var(--link-hover);

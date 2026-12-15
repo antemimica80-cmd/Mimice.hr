@@ -287,7 +287,6 @@ mark.provjeriti {
   color: var(--note-text);
   border: 0;
   font-style: normal;
-  rotate: var(--tilt, -1deg);
   box-shadow: var(--shadow-lg);
   background-image: repeating-linear-gradient(transparent 0 1.95rem, rgb(120 100 60 / 0.12) 1.95rem 2rem);
 }
@@ -300,7 +299,6 @@ mark.provjeriti {
   width: 5.5rem;
   height: 1.4rem;
   translate: -50% 0;
-  rotate: 2deg;
   background: rgb(214 196 166 / 0.75);
 }
 .savjet-naslov {
@@ -377,4 +375,112 @@ html.ui-sans .facts dt {
 }
 html.ui-sans :is(.btn, .nav-summary, .quickbar) {
   font-weight: 600;
+}
+
+/*
+ * ===== Redizajn (prosinac 2026.): mirniji, odrasliji izgled =====
+ * Bez zakrenutih kartica, papirnate teksture, ljepljive trake i rukom crtanih ukrasa.
+ * Tanke linije umjesto valova, natpisi u Source Sans 3 (velika slova), naslovi u Literati.
+ * Prefiks html.ui-sans daje ovim pravilima prednost pred pravilima unutar komponenti.
+ */
+body {
+  background-image: none;
+}
+h1,
+h2,
+h3 {
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+html.ui-sans .hand {
+  font-style: normal;
+}
+/* Rukom crtani motivi: samo još na karti */
+html.ui-sans :is(.page-motiv, .pismo-skure, .zalazak-sunce, .dan-crtez, .hero-kupe, .footer-art) {
+  display: none !important;
+}
+/* Valovita linija → tanka crta */
+html.ui-sans .valovi {
+  height: 1px;
+  -webkit-mask: none;
+  mask: none;
+  background: var(--border);
+  color: var(--border);
+  opacity: 1;
+}
+/* Fotografije: bez okvira polaroida */
+html.ui-sans .polaroid {
+  background: none;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  outline: 0;
+}
+html.ui-sans .polaroid img {
+  border-radius: var(--radius-sm);
+}
+html.ui-sans .polaroid figcaption {
+  font-family: var(--font-ui);
+  font-style: normal;
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  text-align: left;
+  padding: 0.5rem 0 0;
+}
+/* "Naš savjet": diskretna bilješka s crtom lijevo */
+html.ui-sans .savjet {
+  margin: var(--space-6) 0;
+  padding: var(--space-4) var(--space-5);
+  background: var(--bg-alt);
+  background-image: none;
+  color: var(--text);
+  border-left: 3px solid var(--accent);
+  box-shadow: none;
+}
+html.ui-sans .savjet::before {
+  display: none;
+}
+html.ui-sans .savjet-naslov {
+  font-family: var(--font-ui);
+  font-style: normal;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+}
+html.ui-sans :is(.savjet > :not(.savjet-naslov), .savjet-tekst) {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: var(--fs-base);
+  line-height: 1.6;
+}
+html.ui-sans .prose .savjet {
+  color: var(--text);
+}
+/* Natpisi iznad naslova */
+html.ui-sans .nadnaslov {
+  font-family: var(--font-ui);
+  font-style: normal;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: var(--space-2);
+}
+.eyebrow {
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+/* Kartice bez papira */
+html.ui-sans :is(.dan-kartica, .razglednica-box) {
+  background-image: none;
+}
+.btn {
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.01em;
 }

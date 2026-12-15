@@ -1,7 +1,7 @@
 ---
 title: Smještaj u Mimicama
 description: "Apartmani, kuće za odmor i sobe u Mimicama te kampovi u okolici. Savjeti za rezervaciju i na što pripaziti."
-lead: "Većina smještaja u Mimicama su obiteljski apartmani i kuće za odmor uz more."
+lead: "Obiteljski apartmani i kuće za odmor uz more. Bez velikih hotela."
 izvori: [37, 40]
 ---
 

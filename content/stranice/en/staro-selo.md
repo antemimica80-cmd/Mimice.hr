@@ -4,6 +4,9 @@ description: "The old village of Mimice: stone houses, lanes and steps above the
 lead: "Above the road, among stone houses, lanes and fig trees. This is where our grandparents lived."
 slikaAlt: "A stone house covered in red ivy in the old village, behind it the bell tower of St Roch and the sea with Brač"
 fotografije:
+  - { src: /img/foto/selo-prolaz.jpg, opis: "A narrow lane between stone houses" }
+  - { src: /img/foto/selo-zelena-vrata.jpg, opis: "A green door and a stone wall" }
+  - { src: /img/foto/selo-dvoriste.jpg, opis: "A courtyard and stone-slab roofs" }
   - src: /img/foto/staro-selo-skale.jpg
     opis: "Stone steps in the old village"
   - src: /img/foto/zvonik-i-brac.jpg
@@ -43,7 +46,7 @@ When someone left, people sang:
 
 - **Stone houses** with curved clay roof tiles; some still have old roofs of stone slabs.
 - **Lanes and steps** (kale and skaline) leading from house to house, past dry-stone walls and fig trees.
-- **The church of St Roch**, built in 1913 on the site of a smaller church from 1857. Its bell tower can be seen from all over the village. The church also holds a [collection of paintings by contemporary artists](/hr/galerija-mimice/).
+- **The church of St Roch**, built in 1913 on the site of a smaller church from 1857. Its bell tower can be seen from all over the village. The church also holds a [collection of paintings by contemporary artists](/hr/likovna-kolonija/).
 - **The emigrants' monument**, put up on 16 November 2019 by descendants of Mimice people in Tierra del Fuego and the Croatian Home of Punta Arenas. The inscription reads: *"In memory and honour of our ancestors who left this place for the wide world."* {{PROVJERITI: točna lokacija spomenika}}
 - **The view** of the Brač channel and Brač, especially beautiful at [sunset](/hr/zalasci-sunca/).
 

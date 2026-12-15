@@ -4,6 +4,9 @@ description: "Das alte Dorf Mimice: Steinhäuser, Gassen und Treppen oberhalb de
 lead: "Oberhalb der Straße, zwischen Steinhäusern, Gassen und Feigenbäumen. Hier haben unsere Vorfahren gelebt."
 slikaAlt: "Ein mit rotem Efeu bewachsenes Steinhaus im alten Dorf, dahinter der Glockenturm des hl. Rochus und das Meer mit Brač"
 fotografije:
+  - { src: /img/foto/selo-prolaz.jpg, opis: "Eine enge Gasse zwischen Steinhäusern" }
+  - { src: /img/foto/selo-zelena-vrata.jpg, opis: "Eine grüne Tür und eine Steinmauer" }
+  - { src: /img/foto/selo-dvoriste.jpg, opis: "Ein Hof und Dächer aus Steinplatten" }
   - src: /img/foto/staro-selo-skale.jpg
     opis: "Steintreppen im alten Dorf"
   - src: /img/foto/zvonik-i-brac.jpg
@@ -43,7 +46,7 @@ Wenn jemand fortging, sang man:
 
 - **Steinhäuser** mit Mönch-Nonne-Ziegeln; auf manchen liegen noch alte Dächer aus Steinplatten.
 - **Gassen und Treppen** (Kale und Skaline), die von Haus zu Haus führen, an Trockenmauern und Feigenbäumen vorbei.
-- **Die Kirche des hl. Rochus**, 1913 an der Stelle einer kleineren Kirche von 1857 erbaut. Ihr Glockenturm ist im ganzen Ort zu sehen. In der Kirche befindet sich auch eine [Sammlung von Bildern zeitgenössischer Künstler](/hr/galerija-mimice/).
+- **Die Kirche des hl. Rochus**, 1913 an der Stelle einer kleineren Kirche von 1857 erbaut. Ihr Glockenturm ist im ganzen Ort zu sehen. In der Kirche befindet sich auch eine [Sammlung von Bildern zeitgenössischer Künstler](/hr/likovna-kolonija/).
 - **Das Auswandererdenkmal**, das am 16. November 2019 von Nachkommen der Mimičani aus Feuerland und dem Kroatischen Haus aus Punta Arenas errichtet wurde. Darauf steht: *„Zum Gedenken und zu Ehren unserer Vorfahren, die diesen Ort verließen und in die weite Welt zogen."* {{PROVJERITI: točna lokacija spomenika}}
 - **Der Blick** auf den Kanal von Brač und auf Brač, besonders schön beim [Sonnenuntergang](/hr/zalasci-sunca/).
 

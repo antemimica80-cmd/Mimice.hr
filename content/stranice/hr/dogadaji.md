@@ -1,7 +1,7 @@
 ---
 title: Događaji
 description: "Kalendar događaja u Mimicama i Omišu: fešta sv. Roka, Festival dalmatinskih klapa, Gusarski dan, Omiš Summer Frei, Omiški polumaraton, Omiška božićna bajka."
-lead: "Fešta u mjestu, klapske večeri u Omišu i ljetna događanja na rivijeri."
+lead: "Fešta u mjestu, klape u Omišu i ljeto puno događanja na rivijeri."
 izvori: [16]
 ---
 

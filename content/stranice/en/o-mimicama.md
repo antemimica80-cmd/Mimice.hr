@@ -1,7 +1,7 @@
 ---
 title: About Mimice
 description: "Where Mimice is, how many people live here, what the nature and climate are like. Basic facts about the village of Mimice on the Omiš Riviera."
-lead: "A small seaside village at the foot of Omiška Dinara, between Omiš and Makarska."
+lead: "A small seaside village with Omiška Dinara at its back. Between Omiš and Makarska."
 slikaAlt: "Mimice from above: rooftops, the bell tower of St Roch and the sea"
 ---
 

@@ -1,5 +1,5 @@
 ---
-naslov: Welcome to our village
+naslov: Here's the deal
 ---
 
-We are glad you are here. Mimice is a small village without big hotels or loud music, with two beaches we love (Juto and Kutleša), an old village and Omiška Dinara behind us. Here we have written down what we would tell you at the door.
+Mimice is small. No big hotels, no loud music. What you do get: two beaches we love, Juto and Kutleša, an old stone village and Omiška Dinara rising right behind you. This guide is everything you need to know. Short, accurate, zero marketing fluff.

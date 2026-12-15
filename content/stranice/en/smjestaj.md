@@ -1,7 +1,7 @@
 ---
 title: Accommodation in Mimice
 description: "Apartments, holiday homes and rooms in Mimice, and campsites nearby. Booking tips and what to look out for."
-lead: "Most accommodation in Mimice is family-run apartments and holiday homes by the sea."
+lead: "Family-run apartments and holiday homes by the sea. No big hotels."
 ---
 
 There are no large hotels in Mimice. Accommodation is mostly **private apartments, rooms and holiday homes** let by local families, often with a sea view and a few minutes' walk from the beach.

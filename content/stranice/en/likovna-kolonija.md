@@ -1,42 +1,78 @@
 ---
-title: Mimice Gallery
-description: "Art in Mimice: the Mimice Gallery with works from the art colony, the \"Svevidno svjetlo\" collection of paintings in the church of St Roch and the Via Artistica sculpture road."
-lead: "A small village with a lot of art. Paintings in the church, a gallery in the old part of the village and sculptures along the road."
-slikaAlt: "Mimice Gallery (temporary image)"
+title: Art colony
+description: "The Mimice art colony: since 1997, sculptors from across Europe have carved Brač stone here. Sculptures around St Roch's Church, the Mimice Gallery in the old school and the Via Artistica sculpture road."
+lead: "A village of about 240 people, and sculptures everywhere you look. It all started in 1997 with eight sculptors and a pile of Brač stone."
+slikaAlt: "A dry-stone wall above Mimice, St Roch's Church and the sea below"
+fotografije:
+  - src: /img/foto/crkva-snijeg.jpg
+    opis: "St Roch's Church. The colony's sculptures stand all around it"
+  - src: /img/foto/zvonik-i-brac.jpg
+    opis: "St Roch's bell tower and Brač, the island the stone comes from"
+  - src: /img/foto/selo-zelena-vrata.jpg
+    opis: "The old village, on the walk up to the gallery"
 ---
 
-Mimice is a village with one surname and, they say, the most works of art per inhabitant. The credit goes mostly to one woman and the artists she brought to us over the years.
+Walk through Mimice and you'll notice it fast: stone figures outside the church, an angel facing the sea, sculptures by the road. That's no accident. This village has been hosting artists for decades, and it shows.
 
-## The art colony
+## How it started
 
-Mimice and Medići host **art colonies**. The heart and soul of it all is **Mladenka Mimica**, a ceramicist from Mimice who lives and works in Stuttgart. For decades she invited painters and sculptors to come, work and leave something for the village.
+Summer **1997.** From **25 July to 20 August**, Mimice hosts the **First International Sculpture Symposium**. The idea and the drive behind it: **Mladenka Mimica**, a ceramic artist from Mimice who lives and works in Stuttgart.
+
+Eight sculptors, each with a block of white **Brač stone**:
+
+- **Pero Jakšić**, Croatia
+- **Dražen Prlić**, Croatia
+- **Laurent Darlot**, France
+- **Harald Oredam**, Norway
+- **Marcos Dominguez**, Spain
+- **Mirza Morić**, Bosnia and Herzegovina
+- **Niels Tofahrn**, Germany
+- **Hugues Brusa**, Italy
+
+Art historian **Joško Belamarić** wrote the catalogue foreword. Of Jakšić's Christ, he said it had "literally risen from the stone".
+
+## Light, Love, Peace
+
+A few years later came the **Second International Sculpture Symposium**. Seven sculptors from Germany, Norway, Slovenia and Croatia worked in the small space around St Roch's Church, on one theme: **Light, Love, Peace**. The result: seven large sculptures.
+
+{{PROVJERITI: točna godina II. simpozija (katalog iz 2012. kaže „prije cijelog desetljeća”)}}
+
+Outside the church stand Pero Jakšić's stone **Crucified Christ** and **St Roch**, put up in **1997** and **2001**. Here's the detail worth knowing: in the morning, light from Biokovo passes through a split in Jakšić's Christ. On the south side, facing the sea, stands a white stone **angel**, dedicated to the late Bobo Mimica.
+
+> [!savjet] Our tip
+> Come early, right as the sun clears Biokovo. That's when you see why Jakšić left that split in the stone.
+
+## Stone, clay, canvas
+
+The colony isn't just about stone. Over the years, Mimice has also turned out **paintings** and **ceramics**. In **2017** there was a ceramics colony called **"Garden Eden"**, presented outside St Roch's Church.
+
+Most of the artists come from across Europe, plenty of them from right around here. These days, ceramic murals cover the walls of Mladenka Mimica's house.
+
+{{PROVJERITI: ukupan broj održanih kolonija i popis godina}}
 
 ## The Mimice Gallery
 
-In the upper part of the village is the **Mimice Gallery** (Galerija Mimice), in the building that was once the school. It has two collections:
+All that art needed a home. So in the upper part of the village, in what used to be the **school**, the **Mimice Gallery** (Galerija Mimice) was born. Inside are two collections:
 
-- a collection of **sculpture and ceramics**
-- the painting collection **"Mimice u slici"** (Mimice in pictures), in which each artist painted their own Mimice
+- **sculpture and ceramics** from the colonies
+- the painting collection **"Mimice u slici"** (Mimice in Pictures), where every artist painted their own take on Mimice
 
-The gallery was opened by the then mayor of Omiš, Ivan Kovačić. Exhibitions are held there too, for example "Troje iz plemena" (Three from the clan) in November 2019.
+The colony itself published the gallery's catalogue in 2015, in a run of 700 copies. The gallery also hosts exhibitions, like "Troje iz plemena" in November 2019.
 
 {{PROVJERITI: točna adresa galerije, radno vrijeme, ulaznica i kome se javiti za posjet}}
 
-> [!savjet] Our tip
-> Combine the gallery, the church of St Roch and the [old village](/hr/staro-selo/) in one early-evening walk. Everything is close together.
-
-## Paintings in the church of St Roch
-
-Our church of St Roch is not just a church. It holds a permanent exhibition of paintings by contemporary Croatian and foreign painters, the **"Svevidno svjetlo"** (All-seeing light) collection.
-
-The artists were given one theme: *"What the eternal light tells us"*. **78 artists** donated a painting, and about fifty are on display in the church. Among them are Berber, Botteri, Budiša, Pulitika, Rabuzin, Trebotić and Veža. The exhibition was put together by art historian **Joško Belamarić** and opened on the feast of St Roch.
-
-Experts have written that it is a rare, almost unique example of a gallery of contemporary art in a church that is used for mass.
-
-{{PROVJERITI: godina otvaranja zbirke u crkvi i kada je crkva otvorena za posjet izvan mise}}
-
 ## Via Artistica, the sculpture road
 
-On 26 July 2019 the **Via Artistica** sculpture road was opened. Along the way stand sculptures by artists who took part in the art colonies in Mimice. There are sculptures in Mimice, Medići and Lokva Rogoznica.
+On **26 July 2019**, the **Via Artistica** sculpture road opened. Works from the Mimice colonies stand in Mimice, Medići and Lokva Rogoznica.
 
-{{PROVJERITI: broj skulptura i kojim putem ide Via Artistica}}
+{{PROVJERITI: broj skulptura na Via Artistici (izvori navode 15, „dvadesetak” i 33) i kojim putem ide}}
+
+## The most sculptures per person?
+
+You'll hear it a lot around here: Mimice has **more art per person than anywhere else**. One newspaper even ran a headline saying so. It's a great story and we believe it, but nobody has officially measured it.
+
+{{PROVJERITI: postoji li službeno mjerenje ili prijava za Guinnessovu knjigu rekorda}}
+
+## Paintings in St Roch's Church
+
+The colony has a room of its own inside the church, too. [St Roch's Church](/hr/crkva-sv-roka/) houses a permanent collection called **"Svevidno svjetlo"** (All-Seeing Light): about fifty paintings by contemporary artists, from Rabuzin to Veža. More on the church page.

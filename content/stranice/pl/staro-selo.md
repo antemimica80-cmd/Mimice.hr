@@ -4,6 +4,9 @@ description: "Stara wieś Mimice: kamienne domy, uliczki i schody nad magistral�
 lead: "Nad drogą, wśród kamiennych domów, uliczek i drzew figowych. Tu mieszkali nasi przodkowie."
 slikaAlt: "Kamienny dom porośnięty czerwonym bluszczem w starej wsi, za nim dzwonnica kościoła św. Rocha i morze z Bračem"
 fotografije:
+  - { src: /img/foto/selo-prolaz.jpg, opis: "Wąskie przejście między kamiennymi domami" }
+  - { src: /img/foto/selo-zelena-vrata.jpg, opis: "Zielone drzwi i kamienny mur" }
+  - { src: /img/foto/selo-dvoriste.jpg, opis: "Podwórze i dachy z kamiennych płyt" }
   - src: /img/foto/staro-selo-skale.jpg
     opis: "Kamienne schody w starej wsi"
   - src: /img/foto/zvonik-i-brac.jpg
@@ -43,7 +46,7 @@ Gdy ktoś wyjeżdżał, śpiewano:
 
 - **Kamienne domy** kryte dachówką mnich-mniszka; na niektórych zachowały się jeszcze stare dachy z kamiennych płyt.
 - **Uliczki i schody** (kale i skaline) prowadzące od domu do domu, wzdłuż suchych murków i drzew figowych.
-- **Kościół św. Rocha**, zbudowany w 1913 roku na miejscu mniejszego kościoła z 1857 roku. Jego dzwonnicę widać z całej miejscowości. W kościele jest też [kolekcja obrazów współczesnych artystów](/hr/galerija-mimice/).
+- **Kościół św. Rocha**, zbudowany w 1913 roku na miejscu mniejszego kościoła z 1857 roku. Jego dzwonnicę widać z całej miejscowości. W kościele jest też [kolekcja obrazów współczesnych artystów](/hr/likovna-kolonija/).
 - **Pomnik emigrantów**, postawiony 16 listopada 2019 roku przez potomków mieszkańców Mimic z Ziemi Ognistej i Dom Chorwacki z Punta Arenas. Napis głosi: *„Na pamiątkę i cześć naszych przodków, którzy opuścili to miejsce, wyruszając w daleki świat."* {{PROVJERITI: točna lokacija spomenika}}
 - **Widok** na kanał Brački i Brač, szczególnie piękny o [zachodzie słońca](/hr/zalasci-sunca/).
 

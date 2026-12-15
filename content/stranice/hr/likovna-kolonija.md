@@ -1,44 +1,80 @@
 ---
-title: Galerija Mimice
-description: "Umjetnost u Mimicama: Galerija Mimice s djelima likovne kolonije, zbirka slika „Svevidno svjetlo” u crkvi sv. Roka i cesta skulptura Via Artistica."
-lead: "Malo mjesto s puno umjetnosti. Slike u crkvi, galerija u starom dijelu sela i skulpture uz cestu."
-slika: /img/placeholder-galerija-mimice.jpg
-slikaAlt: "Galerija Mimice (privremena slika)"
-izvori: [5, 14, 51, 54, 55, 56, 58]
+title: Likovna kolonija
+description: "Likovna kolonija Mimice: od 1997. kipari iz cijele Europe klešu brački kamen u Mimicama. Skulpture uz crkvu sv. Roka, Galerija Mimice u staroj školi i cesta skulptura Via Artistica."
+lead: "Selo od dvjestotinjak ljudi i kipovi na svakom koraku. Sve je počelo 1997. s osam kipara i blokovima bračkog kamena."
+slika: /img/foto/suhozid-crkva.jpg
+slikaAlt: "Suhozid iznad Mimica, dolje crkva sv. Roka i more"
+fotografije:
+  - src: /img/foto/crkva-snijeg.jpg
+    opis: "Crkva sv. Roka. Oko nje stoje skulpture s kolonija"
+  - src: /img/foto/zvonik-i-brac.jpg
+    opis: "Zvonik sv. Roka i Brač, otok s kojeg dolazi kamen"
+  - src: /img/foto/selo-zelena-vrata.jpg
+    opis: "Staro selo, kamo vodi šetnja do galerije"
+izvori: [5, 14, 54, 55, 56, 58, 66, 67, 68, 69, 71]
 ---
 
-Mimice su mjesto s jednim prezimenom i, kažu, s najviše umjetnina po stanovniku. Za to je najviše zaslužna jedna žena i umjetnici koje je godinama dovodila k nama.
+Prošećite Mimicama i brzo ćete primijetiti: kamene figure ispred crkve, anđeo okrenut moru, skulpture uz cestu. Nije slučajno. Ovo je mjesto koje već desetljećima ugošćuje umjetnike, i to se vidi.
 
-## Likovna kolonija
+## Kako je počelo
 
-Mimice i Medići domaćini su **likovnih kolonija**. Dušu svemu dala je **Mladenka Mimica**, keramičarka iz Mimica koja živi i radi u Stuttgartu. Ona je desetljećima pozivala slikare i kipare da dođu, rade i ostave nešto mjestu.
+Ljeto **1997.** U Mimicama se od **25. srpnja do 20. kolovoza** održava **Prvi internacionalni simpozij skulpture**. Ideja i energija: **Mladenka Mimica**, keramičarka iz Mimica koja živi i radi u Stuttgartu.
+
+Osam kipara, svaki pred svojim blokom bijelog **bračkog kamena**:
+
+- **Pero Jakšić**, Hrvatska
+- **Dražen Prlić**, Hrvatska
+- **Laurent Darlot**, Francuska
+- **Harald Oredam**, Norveška
+- **Marcos Dominguez**, Španjolska
+- **Mirza Morić**, Bosna i Hercegovina
+- **Niels Tofahrn**, Njemačka
+- **Hugues Brusa**, Italija
+
+Predgovor katalogu napisao je povjesničar umjetnosti **Joško Belamarić**. O Jakšićevu Kristu zapisao je da je „doslovce uskrsao iz kamena”.
+
+## Svjetlo, Ljubav, Mir
+
+Nekoliko godina kasnije došao je **II. međunarodni simpozij skulpture**. Sedam kipara iz Njemačke, Norveške, Slovenije i Hrvatske radilo je na malom prostoru oko crkve sv. Roka, na temu **Svjetlo, Ljubav, Mir**. Rezultat: sedam velikih skulptura.
+
+{{PROVJERITI: točna godina II. simpozija (katalog iz 2012. kaže „prije cijelog desetljeća”)}}
+
+Ispred crkve stoje kameni **raspeti Isus** i **sv. Roko** Pere Jakšića, postavljeni **1997.** i **2001.** Detalj koji vrijedi znati: ujutro svjetlo s Biokova prolazi kroz rascjep u Jakšićevu Kristu. Na južnoj strani, okrenut moru, stoji bijeli kameni **anđeo**, posvećen pokojnom Bobi Mimici.
+
+> [!savjet] Naš savjet
+> Dođite rano ujutro, kad sunce izađe iznad Biokova. Tada se vidi zašto je Jakšić ostavio taj rascjep u kamenu.
+
+## Kamen, glina, platno
+
+Kolonija nije samo kamen. Tijekom godina u Mimicama su nastajale i **slike** i **keramika**. Godine **2017.** održana je kolonija keramike **„Garden Eden – Rajski vrt”**, predstavljena ispred crkve sv. Roka.
+
+Veći dio umjetnika dolazi iz europskih zemalja, mnogi i iz bliže okolice. Zidove kuće Mladenke Mimice danas pokrivaju keramički murali.
+
+{{PROVJERITI: ukupan broj održanih kolonija i popis godina}}
 
 ## Galerija Mimice
 
-U gornjem dijelu sela je **Galerija Mimice**, u zgradi u kojoj je nekad bila škola. U njoj su dvije zbirke:
+Sve to trebalo je negdje stati. Tako je u gornjem dijelu sela, u zgradi **nekadašnje škole**, nastala **Galerija Mimice**. Unutra su dvije zbirke:
 
-- zbirka **skulptura i keramike**
+- **skulpture i keramika** s kolonija
 - slikarska zbirka **„Mimice u slici”**, u kojoj je svaki umjetnik naslikao svoje Mimice
 
-Galeriju je otvorio tadašnji gradonačelnik Omiša Ivan Kovačić. U galeriji se održavaju i izložbe, primjerice „Troje iz plemena” u studenome 2019.
+Katalog galerije iz 2015. izdala je sama Likovna kolonija Mimice, u 700 primjeraka. U galeriji se održavaju i izložbe, primjerice „Troje iz plemena” u studenome 2019.
 
 {{PROVJERITI: točna adresa galerije, radno vrijeme, ulaznica i kome se javiti za posjet}}
 
-> [!savjet] Naš savjet
-> Galeriju, crkvu sv. Roka i [staro selo](/hr/staro-selo/) spojite u jednu predvečernju šetnju. Sve je blizu.
+## Via Artistica, cesta skulptura
+
+**26. srpnja 2019.** otvorena je **Via Artistica**, cesta skulptura. Kipovi s mimičkih kolonija stoje u Mimicama, Medićima i Lokvi Rogoznici.
+
+{{PROVJERITI: broj skulptura na Via Artistici (izvori navode 15, „dvadesetak” i 33) i kojim putem ide}}
+
+## Najviše kipova po stanovniku?
+
+Ovdje to čujete često: Mimice imaju **najviše umjetnina po stanovniku**. Tako je naslovljen i jedan novinski članak o galeriji. Lijepa je to priča i mi joj vjerujemo, ali službeno je nitko nije izmjerio.
+
+{{PROVJERITI: postoji li službeno mjerenje ili prijava za Guinnessovu knjigu rekorda}}
 
 ## Slike u crkvi sv. Roka
 
-Naša crkva sv. Roka nije samo crkva. U njoj je stalna izložba slika suvremenih hrvatskih i stranih slikara, zbirka **„Svevidno svjetlo”**.
-
-Umjetnici su dobili jednu temu: *„Što nam priča vječno svjetlo”*. Sliku je darovalo **78 autora**, a u crkvi ih je izloženo pedesetak. Među njima su Berber, Botteri, Budiša, Pulitika, Rabuzin, Trebotić i Veža. Izložbu je postavio povjesničar umjetnosti **Joško Belamarić**, a otvorena je na blagdan sv. Roka.
-
-Stručnjaci su zapisali da je to rijedak, gotovo jedinstven primjer galerije suvremene umjetnosti u crkvi koja se koristi za misu.
-
-{{PROVJERITI: godina otvaranja zbirke u crkvi i kada je crkva otvorena za posjet izvan mise}}
-
-## Via Artistica, cesta skulptura
-
-Dana 26. srpnja 2019. otvorena je **Via Artistica**, cesta skulptura. Uz put stoje kipovi umjetnika koji su sudjelovali na likovnim kolonijama u Mimicama. Skulptura ima u Mimicama, Medićima i Lokvi Rogoznici.
-
-{{PROVJERITI: broj skulptura i kojim putem ide Via Artistica}}
+Kolonija ima i svoju "dvoranu" u crkvi. U [crkvi sv. Roka](/hr/crkva-sv-roka/) je stalna zbirka **„Svevidno svjetlo”**: pedesetak slika suvremenih slikara, od Rabuzina do Veže. Više o tome na stranici o crkvi.

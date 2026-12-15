@@ -27,7 +27,8 @@ export const ROUTES = {
   gallery: { slugs: { hr: 'fotografije', en: 'photos', de: 'fotos', pl: 'zdjecia', cs: 'fotografie', sl: 'fotografije' } },
   sunsets: { slugs: { hr: 'zalasci-sunca', en: 'sunsets', de: 'sonnenuntergaenge', pl: 'zachody-slonca', cs: 'zapady-slunce', sl: 'soncni-zahodi' } },
   village: { slugs: { hr: 'staro-selo', en: 'old-village', de: 'altes-dorf', pl: 'stara-wies', cs: 'stara-vesnice', sl: 'stara-vas' } },
-  artGallery: { slugs: { hr: 'galerija-mimice', en: 'mimice-art-gallery', de: 'galerie-mimice', pl: 'galeria-mimice', cs: 'galerie-mimice', sl: 'galerija-mimice' } },
+  artGallery: { slugs: { hr: 'likovna-kolonija', en: 'art-colony', de: 'kunstkolonie', pl: 'kolonia-artystyczna', cs: 'umelecka-kolonie', sl: 'likovna-kolonija' } },
+  church: { slugs: { hr: 'crkva-sv-roka', en: 'st-roch-church', de: 'kirche-hl-rochus', pl: 'kosciol-sw-rocha', cs: 'kostel-sv-rocha', sl: 'cerkev-sv-roka' } },
   book: { slugs: { hr: 'knjiga-opcena', en: 'knjiga-opcena', de: 'knjiga-opcena', pl: 'knjiga-opcena', cs: 'knjiga-opcena', sl: 'knjiga-opcena' } },
   association: { slugs: { hr: 'udruga-nase-vale', en: 'nase-vale-association', de: 'verein-nase-vale', pl: 'stowarzyszenie-nase-vale', cs: 'spolek-nase-vale', sl: 'drustvo-nase-vale' } },
   hosts: {

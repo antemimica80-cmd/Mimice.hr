@@ -1,7 +1,7 @@
 ---
 title: Plaže u Mimicama
 description: "Plaže Juto i Kutleša u Mimicama: šljunak, kristalno more, pristup, parking i savjeti. Plus plaže u susjednim Medićima, Marušićima i Pisku."
-lead: "Šljunčane plaže uz kristalno čisto more. Najpoznatije su Juto i Kutleša."
+lead: "Dvije šljunčane plaže i more koje se vidi do dna. Juto i Kutleša."
 izvori: [4, 5, 6, 62]
 ---
 

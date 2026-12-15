@@ -1,42 +1,78 @@
 ---
-title: Galerie Mimice
-description: "Umění v Mimicích: Galerie Mimice s díly z výtvarné kolonie, sbírka obrazů „Svevidno svjetlo\" v kostele sv. Rocha a cesta soch Via Artistica."
-lead: "Malá obec s množstvím umění. Obrazy v kostele, galerie ve staré části vesnice a sochy u silnice."
-slikaAlt: "Galerie Mimice (dočasný obrázek)"
+title: Umělecká kolonie
+description: "Umělecká kolonie Mimice: od roku 1997 tu sochaři z celé Evropy tesají bračský kámen. Sochy u kostela sv. Rocha, Galerie Mimice ve staré škole a cesta soch Via Artistica."
+lead: "Vesnice s asi 240 obyvateli a sochy na každém kroku. Všechno začalo v roce 1997 s osmi sochaři a bloky bračského kamene."
+slikaAlt: "Suchá zídka nad Mimicemi, dole kostel sv. Rocha a moře"
+fotografije:
+  - src: /img/foto/crkva-snijeg.jpg
+    opis: "Kostel sv. Rocha. Kolem stojí sochy z kolonií"
+  - src: /img/foto/zvonik-i-brac.jpg
+    opis: "Zvonice a Brač, ostrov, odkud pochází kámen"
+  - src: /img/foto/selo-zelena-vrata.jpg
+    opis: "Stará vesnice, cestou ke galerii"
 ---
 
-Mimice jsou obec s jediným příjmením a prý s největším počtem uměleckých děl na obyvatele. Zaslouží se o to hlavně jedna žena a umělci, které k nám po léta přiváděla.
+Projděte se Mimicemi a hned si všimnete: kamenné postavy před kostelem, anděl hledící na moře, sochy u cesty. Není to náhoda. Tahle vesnice už desítky let hostí umělce a je to vidět.
 
-## Výtvarná kolonie
+## Jak to začalo
 
-Mimice a Medići hostí **výtvarné kolonie**. Duší toho všeho je **Mladenka Mimica**, keramička z Mimic, která žije a pracuje ve Stuttgartu. Po desetiletí zvala malíře a sochaře, aby přijeli, tvořili a něco obci zanechali.
+Léto **1997.** Od **25. července do 20. srpna** se v Mimicích koná **První mezinárodní sochařské sympozium**. Nápad a hnací síla: **Mladenka Mimica**, keramička z Mimic, která žije a pracuje ve Stuttgartu.
+
+Osm sochařů, každý před svým blokem bílého **bračského kamene**:
+
+- **Pero Jakšić**, Chorvatsko
+- **Dražen Prlić**, Chorvatsko
+- **Laurent Darlot**, Francie
+- **Harald Oredam**, Norsko
+- **Marcos Dominguez**, Španělsko
+- **Mirza Morić**, Bosna a Hercegovina
+- **Niels Tofahrn**, Německo
+- **Hugues Brusa**, Itálie
+
+Předmluvu ke katalogu napsal historik umění **Joško Belamarić**. O Jakšićově Kristu napsal, že „doslova vstal z kamene“.
+
+## Světlo, Láska, Mír
+
+O několik let později přišlo **II. mezinárodní sochařské sympozium**. Sedm sochařů z Německa, Norska, Slovinska a Chorvatska pracovalo na malém prostoru kolem kostela sv. Rocha na téma **Světlo, Láska, Mír**. Výsledek: sedm velkých soch.
+
+{{PROVJERITI: točna godina II. simpozija (katalog iz 2012. kaže „prije cijelog desetljeća”)}}
+
+Před kostelem stojí kamenný **ukřižovaný Kristus** a **sv. Roch** od Pera Jakšiće, postavené v letech **1997** a **2001**. Detail, který stojí za to znát: ráno prochází světlo od Biokova trhlinou v Jakšićově Kristu. Na jižní straně, čelem k moři, stojí bílý kamenný anděl, věnovaný zesnulému Bobovi Mimicovi.
+
+> [!savjet] Náš tip
+> Přijďte brzy ráno, když slunce vychází nad Biokovem. Pak pochopíte, proč Jakšić nechal v kameni tu trhlinu.
+
+## Kámen, hlína, plátno
+
+Kolonie není jen kámen. Během let v Mimicích vznikaly i **obrazy** a **keramika**. V roce **2017** se konala keramická kolonie **„Garden Eden – Rajská zahrada“**, představená před kostelem sv. Rocha.
+
+Většina umělců přijíždí z evropských zemí, mnozí i z blízkého okolí. Dnes zdi domu Mladenky Mimicy pokrývají keramické nástěnné malby.
+
+{{PROVJERITI: ukupan broj održanih kolonija i popis godina}}
 
 ## Galerie Mimice
 
-V horní části vesnice je **Galerie Mimice** (Galerija Mimice), v budově bývalé školy. Má dvě sbírky:
+To všechno se muselo někam vejít. Tak v horní části vesnice, v budově **bývalé školy**, vznikla **Galerie Mimice**. Uvnitř jsou dvě sbírky:
 
-- sbírku **soch a keramiky**
-- malířskou sbírku **„Mimice u slici"** (Mimice v obraze), v níž každý umělec namaloval své Mimice
+- **sochy a keramika** z kolonií
+- sbírka obrazů **„Mimice u slici“** (Mimice v obrazech), v níž každý umělec namaloval své Mimice
 
-Galerii otevřel tehdejší starosta Omiše Ivan Kovačić. V galerii se konají i výstavy, například „Troje iz plemena" (Tři z kmene) v listopadu 2019.
+Katalog galerie z roku 2015 vydala sama Umělecká kolonie Mimice v nákladu 700 výtisků. V galerii se konají i výstavy, například „Troje iz plemena“ v listopadu 2019.
 
 {{PROVJERITI: točna adresa galerije, radno vrijeme, ulaznica i kome se javiti za posjet}}
 
-> [!savjet] Náš tip
-> Spojte galerii, kostel sv. Rocha a [starou vesnici](/hr/staro-selo/) do jedné podvečerní procházky. Všechno je blízko.
+## Via Artistica, cesta soch
+
+**26. července 2019** byla otevřena **Via Artistica**, cesta soch. Díla z kolonií v Mimicích stojí v Mimicích, Medići a Lokvě Rogoznici.
+
+{{PROVJERITI: broj skulptura na Via Artistici (izvori navode 15, „dvadesetak” i 33) i kojim putem ide}}
+
+## Nejvíc soch na obyvatele?
+
+Uslyšíte to tu často: Mimice mají **nejvíc uměleckých děl na obyvatele**. Jeden novinový článek měl dokonce takový titulek. Je to krásný příběh a rádi mu věříme, ale oficiálně to nikdo nezměřil.
+
+{{PROVJERITI: postoji li službeno mjerenje ili prijava za Guinnessovu knjigu rekorda}}
 
 ## Obrazy v kostele sv. Rocha
 
-Náš kostel sv. Rocha není jen kostel. Je v něm stálá výstava obrazů současných chorvatských i zahraničních malířů, sbírka **„Svevidno svjetlo"** (Vševidoucí světlo).
-
-Umělci dostali jedno téma: *„Co nám vypráví věčné světlo"*. Obraz darovalo **78 autorů** a v kostele jich je vystaveno kolem padesáti. Jsou mezi nimi Berber, Botteri, Budiša, Pulitika, Rabuzin, Trebotić a Veža. Výstavu připravil historik umění **Joško Belamarić** a otevřena byla na svátek sv. Rocha.
-
-Odborníci napsali, že jde o vzácný, téměř ojedinělý příklad galerie současného umění v kostele, ve kterém se slouží mše.
-
-{{PROVJERITI: godina otvaranja zbirke u crkvi i kada je crkva otvorena za posjet izvan mise}}
-
-## Via Artistica, cesta soch
-
-26. července 2019 byla otevřena cesta soch **Via Artistica**. Podél cesty stojí sochy umělců, kteří se účastnili výtvarných kolonií v Mimicích. Sochy jsou v Mimicích, Medići a Lokvě Rogoznici.
-
-{{PROVJERITI: broj skulptura i kojim putem ide Via Artistica}}
+Kolonie má i vlastní „sál“ v kostele. V [kostele sv. Rocha](/hr/crkva-sv-roka/) je stálá sbírka **„Svevidno svjetlo“** (Vševidoucí světlo): asi padesát obrazů současných malířů, od Rabuzina po Vežu. Víc na stránce o kostele.

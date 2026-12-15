@@ -1,7 +1,7 @@
 ---
 title: Mimice with children
 description: "Mimice with children: shallow water and shade on the beach, water shoes and sea urchins, ice cream, what to do when it rains, doctor and pharmacy. Locals' tips for families."
-lead: "Mimice is a place for family holidays. Here is what we tell parents who come to us for the first time."
+lead: "Shallow water, pebbles and hardly any traffic. Here's what we tell first-time parents."
 slikaAlt: "Families under parasols on Kutleša beach, the sea shallow and clear"
 ---
 
