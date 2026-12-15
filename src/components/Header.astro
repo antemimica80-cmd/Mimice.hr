@@ -190,9 +190,8 @@ const groups = NAV_GROUPS.map((g) => ({ ...g, items: g.items.filter((k) => route
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: color-mix(in srgb, var(--bg) 92%, transparent);
-    backdrop-filter: saturate(1.4) blur(10px);
-    -webkit-backdrop-filter: saturate(1.4) blur(10px);
+    /* Neprozirna traka (osvrt: tekst ispod se ne smije nazirati). */
+    background: var(--bg);
   }
   .header-inner {
     display: flex;

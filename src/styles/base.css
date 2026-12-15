@@ -368,7 +368,7 @@ html.ui-sans :is(
 }
 html.ui-sans .izlet-cinjenice dt,
 html.ui-sans .facts dt {
-  font-size: 0.78rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -462,7 +462,7 @@ html.ui-sans .savjet::before {
 html.ui-sans .savjet-naslov {
   font-family: var(--font-ui);
   font-style: normal;
-  font-size: 0.78rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -482,7 +482,7 @@ html.ui-sans .prose .savjet {
 html.ui-sans .nadnaslov {
   font-family: var(--font-ui);
   font-style: normal;
-  font-size: 0.8rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -491,7 +491,7 @@ html.ui-sans .nadnaslov {
 }
 .eyebrow {
   font-family: var(--font-ui);
-  font-size: 0.8rem;
+  font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.14em;
 }
@@ -502,4 +502,47 @@ html.ui-sans :is(.dan-kartica, .razglednica-box) {
 .btn {
   border-radius: var(--radius-sm);
   letter-spacing: 0.01em;
+}
+
+/*
+ * ===== Osvrt (prosinac 2026.): jedna paleta za cijelu stranicu =====
+ * Naslovi tamnosmeđi, poveznice plave, cigla samo na glavnim gumbima.
+ * Svi naslovi odjeljaka (h2) iste veličine; najmanji tekst 13 px.
+ */
+:root {
+  --heading: var(--kamen-900);
+  --fs-h2: clamp(1.75rem, 1.4rem + 1.5vw, 2.35rem);
+}
+:root[data-theme='dark'] {
+  --heading: var(--text);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --heading: var(--text);
+  }
+}
+html.ui-sans body :is(h1, h2, h3, h4):not(.hero-title) {
+  color: var(--heading);
+}
+html.ui-sans body main h2:not(.savjet-naslov),
+html.ui-sans body .sekcija-naslov {
+  font-size: var(--fs-h2);
+  font-style: normal;
+  font-weight: 560;
+}
+/* Male oznake i godine: smeđe umjesto cigle */
+html.ui-sans body :is(
+    .nadnaslov, .savjet-naslov, .eyebrow:not(.hero-eyebrow), .footer-h, .legenda .hand, .mini-savjet, .short,
+    .izlet-cinjenice dt, .when, .kada, .panel-hint, .mobile-home
+  ) {
+  color: var(--text-muted);
+}
+html.ui-sans body .mini-savjet {
+  color: var(--text);
+}
+html.ui-sans body .love {
+  color: var(--text-muted);
+}
+html.ui-sans body .nase a:hover .nase-ime {
+  text-decoration-color: var(--link);
 }
