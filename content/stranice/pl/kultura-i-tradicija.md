@@ -1,0 +1,40 @@
+---
+title: Kultura i święta
+description: "Święto św. Rocha, śpiew klapski, zwyczaje, słowniczek miejscowej gwary i kalendarz wydarzeń w Mimicach i Omišu."
+lead: "Św. Roch, pieśń klapska, kamienne uliczki i mowa, którą usłyszycie tylko tutaj."
+slikaAlt: "Czerwone dachy i dzwonnica św. Rocha, za nimi morze i Brač"
+---
+
+## Św. Roch — patron Mimic
+
+Kościół w Mimicach jest pod wezwaniem **św. Rocha** (sv. Roko). Marmurowy ołtarz poświęcono na jego cześć 24 sierpnia 1987 roku. W Dalmacji św. Rocha tradycyjnie świętuje się **16 sierpnia**, a dzień patrona miejscowości jest zwykle także dniem miejscowej **festy**.
+
+{{PROVJERITI: datum i program fešte sv. Roka u Mimicama (misa, procesija, zabava), tko organizira}}
+
+## Festa
+
+Dalmatyńska **festa** to święto całej miejscowości: msza i procesja, a wieczorem muzyka, tańce, jedzenie i picie pod gołym niebem. Na festę przyjeżdżają też miejscowi, którzy mieszkają gdzie indziej, więc to okazja, by poznać ludzi i zwyczaje miejsca.
+
+## Śpiew klapski
+
+**Klapa** to grupa od pięciu do ośmiu śpiewaków, którzy śpiewają wielogłosowo, **a cappella**, bez akompaniamentu instrumentów. Śpiew klapski jest od **2012 roku** na liście niematerialnego dziedzictwa kulturowego ludzkości UNESCO i jest chronionym dobrem kultury Republiki Chorwacji.
+
+W Omišu od **1967 roku** odbywa się **Festiwal Dalmatyńskich Klap**, najbardziej prestiżowy festiwal klapski. Każdego lipca niemal co wieczór wypełnia ulice Omišu. Z Mimic do Omišu jest około dwudziestu minut jazdy. Więcej w [Wydarzeniach](#dogadaji).
+
+## Plenery artystyczne
+
+Mimice i Medići goszczą też plener artystyczny. Malarzy przyciąga to samo co nas: morze, kamień i Omiška Dinara.
+
+{{PROVJERITI: naziv, godina početka i termin likovne kolonije u Mimicama/Medićima}}
+
+## Zwyczaje w ciągu roku
+
+- **Boże Narodzenie i Nowy Rok:** w grudniu w Omišu odbywa się Omiska Bożonarodzeniowa Bajka.
+- **Wielkanoc:** {{PROVJERITI: lokalni uskrsni običaji u Mimicama}}
+- **Lato:** święto św. Rocha, wieczory klapskie i wydarzenia w Omišu.
+
+## Miejscowa gwara
+
+Mowa Mimic należy do gwary **ikawskiej** (młodszy ikawizm, dialekt zachodni). Mówi się *lipo*, *bilo*, *mliko*, a nie *lijepo*, *bijelo*, *mlijeko* (pięknie, białe, mleko). Jak w całej Dalmacji, jest w niej wiele słów pochodzenia włoskiego i weneckiego.
+
+Mały słowniczek wyrażeń znajduje się niżej na tej stronie. {{PROVJERITI: izraze iz rječnika potvrditi s mještanima Mimica}}

@@ -1,0 +1,55 @@
+---
+title: Sunsets
+description: "Sunsets in Mimice: what time the sun sets each month, where to watch, and why we think they are the most beautiful in the world."
+lead: "We say they are the most beautiful in the world. Come and tell us whether we're right."
+slikaAlt: "A pink and orange sky over the Brač channel at sunset, with pines and a house roof in the foreground"
+fotografije:
+  - src: /img/foto/zalazak-zlatni.jpg
+    opis: "A golden sunset, the sea as smooth as oil"
+  - src: /img/foto/spomenik-iseljenicima.jpg
+    opis: "The blue hour above the village"
+  - src: /img/foto/nevera.jpg
+    opis: "A storm has its own beauty too"
+---
+
+The same scene every evening, yet never the same. One night the sky is pink, the next it is golden, and after the bura everything is so clear you feel you could reach out and touch Brač.
+
+Mimice looks out to sea towards the west and south-west, across the Brač channel. That is why the sun sets into the sea and behind the island here, not behind a hill.
+
+> [!savjet] Our tip
+> Sit down half an hour before sunset. And don't leave as soon as the sun disappears: the most beautiful colours come afterwards.
+
+## When the sun sets
+
+Approximate sunset times in the middle of each month, local time:
+
+| Month | Sunset |
+|---|---|
+| January | 16:41 |
+| February | 17:22 |
+| March | 17:58 |
+| April | 19:35 |
+| May | 20:09 |
+| June | 20:35 |
+| July | 20:32 |
+| August | 19:58 |
+| September | 19:04 |
+| October | 18:11 |
+| November | 16:29 |
+| December | 16:18 |
+
+We calculated the times for the centre of Mimice. If there is an island or a hill on the horizon, the sun disappears a minute or two earlier. The latest sunset is around 21 June, at about 20:37.
+
+In summer the sun sets in the north-west, and in winter in the south-west. So over the year the sunset point slowly moves along the horizon. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
+
+## Where to watch
+
+{{PROVJERITI: najljepša mjesta za zalazak sunca u Mimicama — npr. iz starog sela, s plaže, s lučice — i kako do njih doći}}
+
+## The blue hour
+
+After the sun has set, the sky keeps glowing for a while. First it is orange, then pink, and then deep blue. That is when the lights come on in the [old village](/hr/staro-selo/) and the bell tower of St Roch lights up above the rooftops.
+
+## Send us your sunset
+
+If you have taken a beautiful sunset photo in Mimice, [send it to us](/hr/kontakt/). We will publish the best ones in [photos](/hr/fotografije/), with your name.

@@ -1,0 +1,40 @@
+---
+title: Culture and festas
+description: "The feast of St Roch, klapa singing, customs, a glossary of the local dialect and a calendar of events in Mimice and Omiš."
+lead: "St Roch, klapa song, stone lanes and a way of speaking you'll only hear here."
+slikaAlt: "Red roofs and the bell tower of St Roch, with the sea and Brač behind"
+---
+
+## St Roch — patron saint of Mimice
+
+The church in Mimice is dedicated to **St Roch** (sv. Roko). The marble altar was consecrated in his honour on 24 August 1987. In Dalmatia, St Roch is traditionally celebrated on **16 August**, and the feast of a village's patron saint is usually also the day of the village **festa**.
+
+{{PROVJERITI: datum i program fešte sv. Roka u Mimicama (misa, procesija, zabava), tko organizira}}
+
+## The festa
+
+A Dalmatian **festa** is a celebration for the whole village: mass and a procession, then in the evening music, dancing, food and drink in the open air. Locals who live elsewhere come home for the festa, so it is a chance to meet the people and customs of the place.
+
+## Klapa singing
+
+A **klapa** is a group of five to eight singers who sing in harmony, **a cappella**, without instruments. Klapa singing has been on UNESCO's list of the intangible cultural heritage of humanity since **2012** and is protected cultural heritage of the Republic of Croatia.
+
+Since **1967**, Omiš has hosted the **Festival of Dalmatian Klapa**, the most prestigious klapa festival. Every July it fills the streets of Omiš almost every evening. Omiš is about twenty minutes' drive from Mimice. More in [Events](#dogadaji).
+
+## Art colonies
+
+Mimice and Medići also host an art colony. Painters are drawn by the same things we are: the sea, the stone and Omiška Dinara.
+
+{{PROVJERITI: naziv, godina početka i termin likovne kolonije u Mimicama/Medićima}}
+
+## Customs through the year
+
+- **Christmas and New Year:** in December Omiš holds the Omiš Christmas Tale.
+- **Easter:** {{PROVJERITI: lokalni uskrsni običaji u Mimicama}}
+- **Summer:** the feast of St Roch, klapa evenings and events in Omiš.
+
+## The local dialect
+
+The speech of Mimice belongs to the **Ikavian** dialect (Younger Ikavian, Western dialect). People say *lipo*, *bilo*, *mliko* rather than *lijepo*, *bijelo*, *mlijeko* (beautiful, white, milk). Like the rest of Dalmatia, it is full of words of Italian and Venetian origin.
+
+A small glossary of expressions follows below. {{PROVJERITI: izraze iz rječnika potvrditi s mještanima Mimica}}

@@ -1,0 +1,36 @@
+---
+title: Jedzenie i picie
+description: "Gdzie zjeść w Mimicach i okolicy: konoby, restauracje, kawiarnie i piekarnie. Lokalne dania (pašticada, soparnik, brudet), wino i oliwa."
+lead: "Ryba z grilla, pašticada, soparnik i kieliszek miejscowego wina z widokiem na Brač."
+---
+
+W Mimicach i Medići jest **kilka restauracji i sklepów**. Po większy wybór restauracji, kawiarni i cukierni trzeba pojechać do Omišu (około dwudziestu minut jazdy) albo do Makarskiej.
+
+Lista lokali znajduje się poniżej. Jeśli znacie lokal, którego brakuje albo który jest zamknięty, [dajcie nam znać](/hr/kontakt/).
+
+W samych Mimicach:
+
+- **przy porcie Juto:** Emi bar & restaurant, Caffe bar Pere s mora i Caffe bar Kontra;
+- **przy magistrali,** obok kościoła i sklepu: Caffe bar Puntari;
+- **na Kutleszy:** White Beach Bar, a nad nim restauracja Val;
+- **wyżej w miejscowości:** restauracja Carevi Dvori.
+
+Chleb i pieczywo kupujemy w sklepie przy magistrali, w którym jest piekarnia (czynny od 7 do 22).
+
+{{PROVJERITI: radno vrijeme i sezona za svaki kafić i restoran}}
+
+## Kuchnia lokalna
+
+Kuchnia dalmatyńska opiera się na **rybach, oliwie, warzywach z ogrodu i winie**. Czego spróbować:
+
+- **Ryba z grilla (na gradele):** świeża ryba pieczona na ruszcie, z botwiną z ziemniakami i oliwą.
+- **Brudet (brujet):** gulasz rybny z kilku gatunków ryb, gotowany z pomidorami, cebulą i winem, podawany z polentą.
+- **Pašticada:** wołowina w słodko-kwaśnym sosie z suszonych śliwek, proszeku i wina, z gnocchi.
+- **Soparnik:** cienki placek z botwiną i cebulą, pieczony na otwartym palenisku, z sąsiednich Poljic.
+- **Fritule:** małe słodkie smażone kulki z ciasta, zwłaszcza na Boże Narodzenie.
+
+## Wino i oliwa
+
+Okolice Omišu i Makarskiej słyną z czerwonego wina ze szczepu **plavac mali**, uprawianego także w sąsiednich Marušići. W średniowieczu wspomina się o „słynnym winie z Rogoznicy".
+
+{{PROVJERITI: lokalni proizvođači vina i maslinovog ulja u Mimicama i okolici (OPG, kušaonice)}}

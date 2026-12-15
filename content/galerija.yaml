@@ -2,76 +2,76 @@
 # Autor svih fotografija: Ante Mimica (izvor 61).
 - id: lucica-barke
   slika: /img/foto/lucica-barke.jpg
-  alt: { hr: "Barke u lučici na Jutu, more prozirno do dna", en: "Boats in the small harbour at Juto, water clear to the bottom" }
+  alt: { hr: "Barke u lučici na Jutu, more prozirno do dna", en: "Boats in the small harbour at Juto, water clear to the bottom", de: "Boote im kleinen Hafen von Juto, das Wasser klar bis zum Grund", pl: "Łodzie w małym porcie na Juto, woda przejrzysta do dna", cs: "Loďky v přístavu na Jutu, voda průzračná až na dno" }
 - id: lucica-tamaris
   slika: /img/foto/lucica-tamaris.jpg
-  alt: { hr: "Barka na vezu ispod grana tamarisa, u pozadini Brač", en: "A boat moored under tamarisk branches, Brač in the background" }
+  alt: { hr: "Barka na vezu ispod grana tamarisa, u pozadini Brač", en: "A boat moored under tamarisk branches, Brač in the background", de: "Ein Boot unter Tamariskenzweigen, im Hintergrund Brač", pl: "Łódź przycumowana pod gałęziami tamaryszku, w tle Brač", cs: "Loďka uvázaná pod větvemi tamarišku, v pozadí Brač" }
 - id: mjesto-odozgo
   slika: /img/foto/mjesto-odozgo.jpg
-  alt: { hr: "Mimice odozgo: krovovi, zvonik sv. Roka i more, iznad oblaci", en: "Mimice from above: roofs, the bell tower of St Roch and the sea" }
+  alt: { hr: "Mimice odozgo: krovovi, zvonik sv. Roka i more, iznad oblaci", en: "Mimice from above: roofs, the bell tower of St Roch and the sea", de: "Mimice von oben: Dächer, der Glockenturm des hl. Rochus und das Meer", pl: "Mimice z góry: dachy, dzwonnica św. Rocha i morze", cs: "Mimice shora: střechy, zvonice sv. Rocha a moře" }
 - id: plaza-pod-dinarom
   slika: /img/foto/plaza-pod-dinarom.jpg
-  alt: { hr: "Plaža Juto: šljunak i tirkizno more ispod stijena Omiške Dinare", en: "Juto beach: pebbles and turquoise sea below the cliffs of Omiška Dinara" }
+  alt: { hr: "Plaža Juto: šljunak i tirkizno more ispod stijena Omiške Dinare", en: "Juto beach: pebbles and turquoise sea below the cliffs of Omiška Dinara", de: "Strand Juto: Kiesel und türkisfarbenes Meer unter den Felsen der Omiška Dinara", pl: "Plaża Juto: żwir i turkusowe morze pod skałami Omiškiej Dinary", cs: "Pláž Juto: oblázky a tyrkysové moře pod skalami Omišské Dinary" }
 - id: staro-selo-skale
   slika: /img/foto/staro-selo-skale.jpg
-  alt: { hr: "Kamene skaline i kuće u starom selu, uz zid raste smokva", en: "Stone steps and houses in the old village, a fig tree by the wall" }
+  alt: { hr: "Kamene skaline i kuće u starom selu, uz zid raste smokva", en: "Stone steps and houses in the old village, a fig tree by the wall", de: "Steintreppen und Häuser im alten Dorf, an der Mauer wächst ein Feigenbaum", pl: "Kamienne schody i domy w starej wsi, przy murze rośnie figowiec", cs: "Kamenné schody a domy ve staré vesnici, u zdi roste fíkovník" }
 - id: zalazak-ruzicasti
   slika: /img/foto/zalazak-ruzicasti.jpg
-  alt: { hr: "Ružičasti zalazak sunca nad Bračkim kanalom", en: "Pink sunset over the Brač channel" }
+  alt: { hr: "Ružičasti zalazak sunca nad Bračkim kanalom", en: "Pink sunset over the Brač channel", de: "Rosa Sonnenuntergang über dem Kanal von Brač", pl: "Różowy zachód słońca nad kanałem Brački", cs: "Růžový západ slunce nad Bračským kanálem" }
 - id: plaza-stijene-ljeto
   slika: /img/foto/plaza-stijene-ljeto.jpg
-  alt: { hr: "Plaža Kutleša sa stijenama u moru, ljeti puna kupača, u daljini Biokovo", en: "Kutleša beach with rocks in the sea, busy in summer, Biokovo in the distance" }
+  alt: { hr: "Plaža Kutleša sa stijenama u moru, ljeti puna kupača, u daljini Biokovo", en: "Kutleša beach with rocks in the sea, busy in summer, Biokovo in the distance", de: "Strand Kutleša mit Felsen im Meer, im Sommer voller Badegäste, in der Ferne Biokovo", pl: "Plaża Kutleša ze skałami w morzu, latem pełna plażowiczów, w oddali Biokovo", cs: "Pláž Kutleša se skalami v moři, v létě plná koupajících se, v dálce Biokovo" }
 - id: zvonik-i-brac
   slika: /img/foto/zvonik-i-brac.jpg
-  alt: { hr: "Crveni krovovi i zvonik sv. Roka, iza more i Brač", en: "Red roofs and the bell tower of St Roch, the sea and Brač behind" }
+  alt: { hr: "Crveni krovovi i zvonik sv. Roka, iza more i Brač", en: "Red roofs and the bell tower of St Roch, the sea and Brač behind", de: "Rote Dächer und der Glockenturm des hl. Rochus, dahinter das Meer und Brač", pl: "Czerwone dachy i dzwonnica św. Rocha, za nimi morze i Brač", cs: "Červené střechy a zvonice sv. Rocha, za nimi moře a Brač" }
 - id: plaza-stijena-biokovo
   slika: /img/foto/plaza-stijena-biokovo.jpg
-  alt: { hr: "Kutleša: velika stijena u plićaku, Biokovo u daljini", en: "Kutleša: a large rock in the shallows, Biokovo in the distance" }
+  alt: { hr: "Kutleša: velika stijena u plićaku, Biokovo u daljini", en: "Kutleša: a large rock in the shallows, Biokovo in the distance", de: "Kutleša: ein großer Felsen im flachen Wasser, in der Ferne Biokovo", pl: "Kutleša: duża skała na płyciźnie, w oddali Biokovo", cs: "Kutleša: velká skála na mělčině, v dálce Biokovo" }
 - id: staro-selo-jesen
   slika: /img/foto/staro-selo-jesen.jpg
-  alt: { hr: "Kamena kuća obrasla crvenim bršljanom, zvonik i more", en: "Stone house covered in red ivy, the bell tower and the sea" }
+  alt: { hr: "Kamena kuća obrasla crvenim bršljanom, zvonik i more", en: "Stone house covered in red ivy, the bell tower and the sea", de: "Steinhaus mit rotem Efeu, Glockenturm und Meer", pl: "Kamienny dom porośnięty czerwonym bluszczem, dzwonnica i morze", cs: "Kamenný dům porostlý červeným břečťanem, zvonice a moře" }
 - id: spomenik-iseljenicima
   slika: /img/foto/spomenik-iseljenicima.jpg
-  alt: { hr: "Spomenik iseljenicima u sumrak, ispod osvijetljena crkva i selo", en: "Monument to the emigrants at dusk, the lit church and village below" }
+  alt: { hr: "Spomenik iseljenicima u sumrak, ispod osvijetljena crkva i selo", en: "Monument to the emigrants at dusk, the lit church and village below", de: "Das Auswandererdenkmal in der Dämmerung, darunter die beleuchtete Kirche und das Dorf", pl: "Pomnik emigrantów o zmierzchu, poniżej oświetlony kościół i wieś", cs: "Pomník vystěhovalcům za soumraku, pod ním osvětlený kostel a vesnice" }
 - id: plaza-pod-dinarom-2
   slika: /img/foto/plaza-pod-dinarom-2.jpg
-  alt: { hr: "Juto: kamenita obala ispod Omiške Dinare, more bistro", en: "Juto: rocky shore below Omiška Dinara, clear sea" }
+  alt: { hr: "Juto: kamenita obala ispod Omiške Dinare, more bistro", en: "Juto: rocky shore below Omiška Dinara, clear sea", de: "Juto: felsige Küste unter der Omiška Dinara, klares Meer", pl: "Juto: kamieniste wybrzeże u stóp Omiškiej Dinary, przejrzyste morze", cs: "Juto: kamenité pobřeží pod Omišskou Dinarou, průzračné moře" }
 - id: nevera
   slika: /img/foto/nevera.jpg
-  alt: { hr: "Tmurni oblaci nad morem i stijene na plaži prije nevere", en: "Dark clouds over the sea and rocks on the beach before a storm" }
+  alt: { hr: "Tmurni oblaci nad morem i stijene na plaži prije nevere", en: "Dark clouds over the sea and rocks on the beach before a storm", de: "Dunkle Wolken über dem Meer und Felsen am Strand vor einem Gewitter", pl: "Ciemne chmury nad morzem i skały na plaży przed burzą", cs: "Tmavé mraky nad mořem a skály na pláži před bouřkou" }
 - id: zalazak-zlatni
   slika: /img/foto/zalazak-zlatni.jpg
-  alt: { hr: "Zlatni zalazak sunca, mirno more i silueta Brača", en: "Golden sunset, calm sea and the silhouette of Brač" }
+  alt: { hr: "Zlatni zalazak sunca, mirno more i silueta Brača", en: "Golden sunset, calm sea and the silhouette of Brač", de: "Goldener Sonnenuntergang, ruhiges Meer und die Silhouette von Brač", pl: "Złoty zachód słońca, spokojne morze i sylwetka Braču", cs: "Zlatý západ slunce, klidné moře a silueta Brače" }
 - id: juto-ljeto
   slika: /img/foto/juto-ljeto.jpg
-  alt: { hr: "Plaža Juto ljeti, iza nje lučica i kuće ispod Omiške Dinare", en: "Juto beach in summer, the harbour and houses below Omiška Dinara behind" }
+  alt: { hr: "Plaža Juto ljeti, iza nje lučica i kuće ispod Omiške Dinare", en: "Juto beach in summer, the harbour and houses below Omiška Dinara behind", de: "Strand Juto im Sommer, dahinter der kleine Hafen und Häuser unter der Omiška Dinara", pl: "Plaża Juto latem, za nią port i domy u stóp Omiškiej Dinary", cs: "Pláž Juto v létě, za ní přístav a domy pod Omišskou Dinarou" }
 - id: kutlesa-stijene
   slika: /img/foto/kutlesa-stijene.jpg
-  alt: { hr: "Kutleša odozgo: stijene u tirkiznom moru, Biokovo u daljini", en: "Kutleša from above: rocks in turquoise water, Biokovo in the distance" }
+  alt: { hr: "Kutleša odozgo: stijene u tirkiznom moru, Biokovo u daljini", en: "Kutleša from above: rocks in turquoise water, Biokovo in the distance", de: "Kutleša von oben: Felsen im türkisfarbenen Meer, in der Ferne Biokovo", pl: "Kutleša z góry: skały w turkusowym morzu, w oddali Biokovo", cs: "Kutleša shora: skály v tyrkysovém moři, v dálce Biokovo" }
 - id: mol-i-mjesto
   slika: /img/foto/mol-i-mjesto.jpg
-  alt: { hr: "Kameni mol, bistro more i Mimice ispod stijena", en: "Stone pier, clear sea and Mimice below the cliffs" }
+  alt: { hr: "Kameni mol, bistro more i Mimice ispod stijena", en: "Stone pier, clear sea and Mimice below the cliffs", de: "Steinmole, klares Meer und Mimice unter den Felsen", pl: "Kamienne molo, przejrzyste morze i Mimice pod skałami", cs: "Kamenné molo, průzračné moře a Mimice pod skalami" }
 - id: juto-odozgo
   slika: /img/foto/juto-odozgo.jpg
-  alt: { hr: "Juto odozgo kroz zelenilo, iznad oblaci i Omiška Dinara", en: "Juto from above through the greenery, clouds and Omiška Dinara overhead" }
+  alt: { hr: "Juto odozgo kroz zelenilo, iznad oblaci i Omiška Dinara", en: "Juto from above through the greenery, clouds and Omiška Dinara overhead", de: "Juto von oben durch das Grün, darüber Wolken und die Omiška Dinara", pl: "Juto z góry przez zieleń, nad nim chmury i Omiška Dinara", cs: "Juto shora mezi zelení, nad ním mraky a Omiška Dinara" }
 - id: kutlesa-odozgo
   slika: /img/foto/kutlesa-odozgo.jpg
-  alt: { hr: "Kutleša s puta iznad plaže, plavo more do Biokova", en: "Kutleša from the path above, blue sea all the way to Biokovo" }
+  alt: { hr: "Kutleša s puta iznad plaže, plavo more do Biokova", en: "Kutleša from the path above, blue sea all the way to Biokovo", de: "Kutleša vom Weg oberhalb des Strandes, blaues Meer bis zum Biokovo", pl: "Kutleša ze ścieżki nad plażą, błękitne morze aż po Biokovo", cs: "Kutleša z cesty nad pláží, modré moře až k Biokovu" }
 - id: plaza-obitelji
   slika: /img/foto/plaza-obitelji.jpg
-  alt: { hr: "Kutleša ljeti: suncobrani, obitelji i plitko more", en: "Kutleša in summer: umbrellas, families and shallow water" }
+  alt: { hr: "Kutleša ljeti: suncobrani, obitelji i plitko more", en: "Kutleša in summer: umbrellas, families and shallow water", de: "Kutleša im Sommer: Sonnenschirme, Familien und flaches Wasser", pl: "Kutleša latem: parasole, rodziny i płytkie morze", cs: "Kutleša v létě: slunečníky, rodiny a mělké moře" }
 - id: zaljev-borovi
   slika: /img/foto/zaljev-borovi.jpg
-  alt: { hr: "Kutleša kroz borove, preko mora Brač", en: "Kutleša through the pines, Brač across the sea" }
+  alt: { hr: "Kutleša kroz borove, preko mora Brač", en: "Kutleša through the pines, Brač across the sea", de: "Kutleša durch die Pinien, über dem Meer Brač", pl: "Kutleša przez sosny, za morzem Brač", cs: "Kutleša mezi borovicemi, za mořem Brač" }
 - id: juto-vecer
   slika: /img/foto/juto-vecer.jpg
-  alt: { hr: "Večer na mulu, svjetla mjesta odražavaju se u moru", en: "Evening on the pier, village lights reflected in the sea" }
+  alt: { hr: "Večer na mulu, svjetla mjesta odražavaju se u moru", en: "Evening on the pier, village lights reflected in the sea", de: "Abend an der Mole, die Lichter des Ortes spiegeln sich im Meer", pl: "Wieczór na molo, światła miejscowości odbijają się w morzu", cs: "Večer na molu, světla obce se odrážejí v moři" }
 - id: kamene-kuce
   slika: /img/foto/kamene-kuce.jpg
-  alt: { hr: "Kršćani: stare kamene kuće ispod brda, obrasle bršljanom", en: "Kršćani: old stone houses below the hill, overgrown with ivy" }
+  alt: { hr: "Kršćani: stare kamene kuće ispod brda, obrasle bršljanom", en: "Kršćani: old stone houses below the hill, overgrown with ivy", de: "Kršćani: alte Steinhäuser unter dem Hügel, mit Efeu bewachsen", pl: "Kršćani: stare kamienne domy pod wzgórzem, porośnięte bluszczem", cs: "Kršćani: staré kamenné domy pod kopcem, porostlé břečťanem" }
 - id: kamene-skale
   slika: /img/foto/kamene-skale.jpg
-  alt: { hr: "Kamene skaline i trava među kamenjem u selu", en: "Stone steps with grass growing between the stones in the village" }
+  alt: { hr: "Kamene skaline i trava među kamenjem u selu", en: "Stone steps with grass growing between the stones in the village", de: "Steintreppen mit Gras zwischen den Steinen im Dorf", pl: "Kamienne schody z trawą między kamieniami we wsi", cs: "Kamenné schody s trávou mezi kameny ve vesnici" }
 - id: snijeg-cesta
   slika: /img/foto/snijeg-cesta.jpg
-  alt: { hr: "Rijetki snijeg iznad Mimica, sunce i pogled na more", en: "Rare snow above Mimice, sunshine and a view of the sea" }
+  alt: { hr: "Rijetki snijeg iznad Mimica, sunce i pogled na more", en: "Rare snow above Mimice, sunshine and a view of the sea", de: "Seltener Schnee über Mimice, Sonne und Blick aufs Meer", pl: "Rzadki śnieg nad Mimicami, słońce i widok na morze", cs: "Vzácný sníh nad Mimicemi, slunce a výhled na moře" }
