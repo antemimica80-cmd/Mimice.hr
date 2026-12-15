@@ -3,6 +3,16 @@ title: Kultur und Feste
 description: "Das Fest des hl. Rochus, Klapa-Gesang, Bräuche, ein Wörterbuch der örtlichen Mundart und ein Veranstaltungskalender für Mimice und Omiš."
 lead: "Der hl. Rochus, Klapa-Gesang, steinerne Gassen und eine Mundart, die man nur hier hört."
 slikaAlt: "Rote Dächer und der Glockenturm des hl. Rochus, dahinter das Meer und Brač"
+fotografije:
+  - { src: /img/foto/povijest-festa-zastavice.jpg, opis: "Mit Flaggen geschmückte Boote im Hafen, altes Foto" }
+  - { src: /img/foto/ribarska-kotao.jpg, opis: "Kochen im großen Kessel am Strand, Helfer von Naše vale" }
+  - { src: /img/foto/klapa-pozornica.jpg, opis: "Sänger in Ringelshirts auf der Bühne" }
+  - { src: /img/foto/povijest-izlet-brodom.jpg, opis: "Ein Bootsausflug, altes Foto" }
+  - { src: /img/foto/povijest-mjestani-zima.jpg, opis: "Dorfbewohner im Winter an einer Trockenmauer, altes Foto" }
+  - { src: /img/foto/mreze-na-molu.jpg, opis: "Fischernetze auf der Mole" }
+  - { src: /img/foto/kamene-skale.jpg, opis: "Steintreppen mit Gras zwischen den Steinen im Dorf" }
+  - { src: /img/foto/staro-selo-skale.jpg, opis: "Steintreppen und Häuser im alten Dorf, an der Mauer wächst ein Feigenbaum" }
+  - { src: /img/foto/vecera-pod-maslinom.jpg, opis: "Abendessen unter einem Olivenbaum zwischen Steinhäusern" }
 ---
 
 ## Der hl. Rochus — Schutzpatron von Mimice

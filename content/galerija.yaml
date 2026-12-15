@@ -195,3 +195,183 @@
 - id: cesta-dinara
   slika: /img/foto/cesta-dinara.jpg
   alt: { hr: "Cesta između suhozida, iznad stijene Omiške Dinare", en: "A lane between dry-stone walls, the cliffs of Omiška Dinara above", de: "Ein Weg zwischen Trockenmauern, darüber die Felsen der Omiška Dinara", pl: "Droga między suchymi murami, nad nią skały Omiškiej Dinary", cs: "Cesta mezi suchými zídkami, nad ní skály Omišské Dinary" }
+- id: zalazak-bor
+  slika: /img/foto/zalazak-bor.jpg
+  alt: { hr: "Sumrak kroz krošnju bora, dolje svjetla mjesta", en: "Dusk through a pine canopy, village lights below", de: "Dämmerung durch eine Kiefernkrone, unten die Lichter des Ortes", pl: "Zmierzch przez koronę sosny, w dole światła wioski", cs: "Soumrak korunou borovice, dole světla vesnice" }
+- id: noc-stijene-mjesec
+  slika: /img/foto/noc-stijene-mjesec.jpg
+  alt: { hr: "Mjesečina nad stijenama i mirnim morem", en: "Moonlight over the rocks and a glassy sea", de: "Mondlicht über den Felsen und dem stillen Meer", pl: "Księżyc nad skałami i spokojnym morzem", cs: "Měsíční svit nad skalami a klidným mořem" }
+- id: olujni-oblaci-plaza
+  slika: /img/foto/olujni-oblaci-plaza.jpg
+  alt: { hr: "Oblaci nad kanalom prije nevere", en: "Storm clouds rolling over the channel", de: "Gewitterwolken über dem Kanal", pl: "Burzowe chmury nad kanałem", cs: "Bouřkové mraky nad kanálem" }
+- id: duga-cempres
+  slika: /img/foto/duga-cempres.jpg
+  alt: { hr: "Duga nad mjestom, čempres i krovovi", en: "A rainbow over the village, a cypress and the roofs", de: "Ein Regenbogen über dem Ort, Zypresse und Dächer", pl: "Tęcza nad wioską, cyprys i dachy", cs: "Duha nad vesnicí, cypřiš a střechy" }
+- id: kafic-na-plazi
+  slika: /img/foto/kafic-na-plazi.jpg
+  alt: { hr: "Kafić na plaži: hlad pod trstikom, more na dva koraka", en: "A beach café: shade under the reeds, the sea two steps away", de: "Ein Strandcafé: Schatten unter dem Schilfdach, das Meer zwei Schritte entfernt", pl: "Kawiarnia na plaży: cień pod trzciną, morze dwa kroki dalej", cs: "Kavárna na pláži: stín pod rákosem, moře dva kroky odtud" }
+- id: kuce-iznad-mora
+  slika: /img/foto/kuce-iznad-mora.jpg
+  alt: { hr: "Kuće za odmor na padini iznad mora", en: "Holiday homes on the slope above the sea", de: "Ferienhäuser am Hang über dem Meer", pl: "Domy wakacyjne na zboczu nad morzem", cs: "Prázdninové domy na svahu nad mořem" }
+- id: pogled-s-terase
+  slika: /img/foto/pogled-s-terase.jpg
+  alt: { hr: "Pogled s terase: krovovi, masline i Brač", en: "The view from a terrace: roofs, olive trees and Brač", de: "Blick von einer Terrasse: Dächer, Olivenbäume und Brač", pl: "Widok z tarasu: dachy, oliwki i Brač", cs: "Výhled z terasy: střechy, olivovníky a Brač" }
+- id: obala-kaktusi
+  slika: /img/foto/obala-kaktusi.jpg
+  alt: { hr: "Obala prema Omišu, u prvom planu opuncije", en: "The coast toward Omiš, prickly pears in front", de: "Die Küste Richtung Omiš, vorne Feigenkakteen", pl: "Wybrzeże w stronę Omiša, na pierwszym planie opuncje", cs: "Pobřeží směrem k Omiši, v popředí opuncie" }
+- id: porat-noc-barke
+  slika: /img/foto/porat-noc-barke.jpg
+  alt: { hr: "Barke u portu noću, svjetla na vodi", en: "Boats in the harbor at night, lights on the water", de: "Boote nachts im Hafen, Lichter auf dem Wasser", pl: "Łodzie w porcie nocą, światła na wodzie", cs: "Lodě v přístavu v noci, světla na vodě" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: ribarska-red
+  slika: /img/foto/ribarska-red.jpg
+  alt: { hr: "Ribarska večer: red za ribu, volonteri Naših vala dijele porcije", en: "Fishermen’s night: the line for fish, Naše vale volunteers serving", de: "Fischerabend: Schlange am Fischstand, Helfer von Naše vale teilen aus", pl: "Wieczór rybacki: kolejka po rybę, wolontariusze Naše vale wydają porcje", cs: "Rybářský večer: fronta na rybu, dobrovolníci Naše vale vydávají porce" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: ribarska-noc-plaza
+  slika: /img/foto/ribarska-noc-plaza.jpg
+  alt: { hr: "Ribarska večer: puna plaža pod svjetlima", en: "Fishermen’s night: a packed beach under the lights", de: "Fischerabend: voller Strand unter den Lichtern", pl: "Wieczór rybacki: pełna plaża w światłach", cs: "Rybářský večer: plná pláž pod světly" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: festa-brod-jelen
+  slika: /img/foto/festa-brod-jelen.jpg
+  alt: { hr: "Brod Jelen pun ljudi, okićen zastavicama", en: "The boat Jelen packed with people, dressed in flags", de: "Das Boot Jelen voller Menschen, mit Flaggen geschmückt", pl: "Statek Jelen pełen ludzi, przystrojony flagami", cs: "Loď Jelen plná lidí, ozdobená vlajkami" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: festa-ples
+  slika: /img/foto/festa-ples.jpg
+  alt: { hr: "Ples do kasno u noć ispred kafića", en: "Dancing late into the night outside a bar", de: "Tanzen bis spät in die Nacht vor einer Bar", pl: "Tańce do późnej nocy przed barem", cs: "Tanec do pozdní noci před barem" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: ribarska-kotao
+  slika: /img/foto/ribarska-kotao.jpg
+  alt: { hr: "Kuhanje u kotlu na plaži, volonteri Naših vala", en: "Cooking in a big pot on the beach, Naše vale volunteers", de: "Kochen im großen Kessel am Strand, Helfer von Naše vale", pl: "Gotowanie w kotle na plaży, wolontariusze Naše vale", cs: "Vaření v kotli na pláži, dobrovolníci Naše vale" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: ribarska-brudet
+  slika: /img/foto/ribarska-brudet.jpg
+  alt: { hr: "Brudet s palentom ide na tanjure", en: "Brudet fish stew with polenta, going onto plates", de: "Brudet-Fischeintopf mit Polenta wird ausgeteilt", pl: "Brudet z polentą trafia na talerze", cs: "Brudet s polentou se nandává na talíře" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: ribarska-ulov
+  slika: /img/foto/ribarska-ulov.jpg
+  alt: { hr: "Ulov u sanduku na žalu", en: "The catch in a crate on the pebbles", de: "Der Fang in einer Kiste auf den Kieseln", pl: "Połów w skrzynce na kamykach", cs: "Úlovek v bedně na oblázcích" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: mimice-s-mora
+  slika: /img/foto/mimice-s-mora.jpg
+  alt: { hr: "Mimice s mora: mol, jedrilica i kuće na padini", en: "Mimice from the sea: the pier, a sailboat and houses on the slope", de: "Mimice vom Meer aus: Mole, Segelboot und Häuser am Hang", pl: "Mimice od strony morza: molo, żaglówka i domy na zboczu", cs: "Mimice z moře: molo, plachetnice a domy na svahu" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: ribarska-vaganje
+  slika: /img/foto/ribarska-vaganje.jpg
+  alt: { hr: "Vaganje ulova", en: "Weighing the catch", de: "Der Fang wird gewogen", pl: "Ważenie połowu", cs: "Vážení úlovku" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: ciscenje-ribe
+  slika: /img/foto/ciscenje-ribe.jpg
+  alt: { hr: "Čišćenje ribe u moru", en: "Cleaning fish in the sea", de: "Fische werden im Meer ausgenommen", pl: "Czyszczenie ryb w morzu", cs: "Čištění ryb v moři" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: ribolov-barka
+  slika: /img/foto/ribolov-barka.jpg
+  alt: { hr: "Ribarska barka na moru, iza Biokovo", en: "A fishing boat at sea, Biokovo behind", de: "Ein Fischerboot auf dem Meer, dahinter das Biokovo", pl: "Łódź rybacka na morzu, w tle Biokovo", cs: "Rybářská loď na moři, za ní Biokovo" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: ribolov-brac
+  slika: /img/foto/ribolov-brac.jpg
+  alt: { hr: "Barka ispred Brača", en: "A boat off Brač", de: "Ein Boot vor Brač", pl: "Łódź przed Bračem", cs: "Loď před Bračem" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: vatromet-porat
+  slika: /img/foto/vatromet-porat.jpg
+  alt: { hr: "Vatromet nad portom", en: "Fireworks over the harbor", de: "Feuerwerk über dem Hafen", pl: "Fajerwerki nad portem", cs: "Ohňostroj nad přístavem" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: festa-terasa-glazba
+  slika: /img/foto/festa-terasa-glazba.jpg
+  alt: { hr: "Glazba uživo na terasi uz port", en: "Live music on a terrace by the harbor", de: "Livemusik auf einer Terrasse am Hafen", pl: "Muzyka na żywo na tarasie przy porcie", cs: "Živá hudba na terase u přístavu" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: ribarska-glazba
+  slika: /img/foto/ribarska-glazba.jpg
+  alt: { hr: "Bend u prugastim majicama svira na ribarskoj", en: "A band in striped shirts playing the fishermen’s night", de: "Eine Band in Ringelshirts spielt beim Fischerabend", pl: "Zespół w koszulkach w paski gra na wieczorze rybackim", cs: "Kapela v pruhovaných tričkách hraje na rybářském večeru" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: brudet-kotao
+  slika: /img/foto/brudet-kotao.jpg
+  alt: { hr: "Brudet u kotlu, izbliza", en: "Brudet in the pot, up close", de: "Brudet im Kessel, ganz nah", pl: "Brudet w kotle, z bliska", cs: "Brudet v kotli, zblízka" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: klapa-pozornica
+  slika: /img/foto/klapa-pozornica.jpg
+  alt: { hr: "Pjevači u prugastim majicama na pozornici", en: "Singers in striped shirts on stage", de: "Sänger in Ringelshirts auf der Bühne", pl: "Śpiewacy w koszulkach w paski na scenie", cs: "Zpěváci v pruhovaných tričkách na pódiu" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: ciscenje-srdela
+  slika: /img/foto/ciscenje-srdela.jpg
+  alt: { hr: "Čišćenje srdela škarama", en: "Cleaning sardines with scissors", de: "Sardinen werden mit der Schere geputzt", pl: "Czyszczenie sardynek nożyczkami", cs: "Čištění sardinek nůžkami" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-festa-zastavice
+  slika: /img/foto/povijest-festa-zastavice.jpg
+  alt: { hr: "Brodovi okićeni zastavicama u portu, stara fotografija", en: "Boats dressed in flags in the harbor, old photo", de: "Mit Flaggen geschmückte Boote im Hafen, altes Foto", pl: "Łodzie przystrojone flagami w porcie, stare zdjęcie", cs: "Lodě ozdobené vlajkami v přístavu, stará fotografie" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-izlet-brodom
+  slika: /img/foto/povijest-izlet-brodom.jpg
+  alt: { hr: "Izlet brodom, stara fotografija", en: "A boat trip, old photo", de: "Ein Bootsausflug, altes Foto", pl: "Wycieczka statkiem, stare zdjęcie", cs: "Výlet lodí, stará fotografie" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-mjestani-zima
+  slika: /img/foto/povijest-mjestani-zima.jpg
+  alt: { hr: "Mještani zimi ispred suhozida, stara fotografija", en: "Villagers in winter by a dry-stone wall, old photo", de: "Dorfbewohner im Winter an einer Trockenmauer, altes Foto", pl: "Mieszkańcy zimą przy suchym murku, stare zdjęcie", cs: "Vesničané v zimě u suché zídky, stará fotografie" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-1918-kupaliste
+  slika: /img/foto/povijest-1918-kupaliste.jpg
+  alt: { hr: "Razglednica „Kupalište Mimice”, oko 1918.", en: "Postcard “Kupalište Mimice” (Mimice bathing resort), c. 1918", de: "Postkarte „Kupalište Mimice“ (Seebad Mimice), um 1918", pl: "Pocztówka „Kupalište Mimice” (kąpielisko Mimice), ok. 1918", cs: "Pohlednice „Kupalište Mimice“ (koupaliště Mimice), kolem 1918" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-razglednica-crkva
+  slika: /img/foto/povijest-razglednica-crkva.jpg
+  alt: { hr: "Stara razglednica: crkva sv. Roka i kuće na padini", en: "Old postcard: St Roch’s church and houses on the slope", de: "Alte Postkarte: die Kirche St. Rochus und Häuser am Hang", pl: "Stara pocztówka: kościół św. Rocha i domy na zboczu", cs: "Stará pohlednice: kostel sv. Rocha a domy na svahu" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-1946-selo
+  slika: /img/foto/povijest-1946-selo.jpg
+  alt: { hr: "Mještani ispred kamene kuće, 1946.", en: "Villagers in front of a stone house, 1946", de: "Dorfbewohner vor einem Steinhaus, 1946", pl: "Mieszkańcy przed kamiennym domem, 1946", cs: "Vesničané před kamenným domem, 1946" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-djeca-ulica
+  slika: /img/foto/povijest-djeca-ulica.jpg
+  alt: { hr: "Djeca u kamenoj ulici starog sela", en: "Kids in a stone lane of the old village", de: "Kinder in einer Steingasse des alten Dorfes", pl: "Dzieci w kamiennej uliczce starej wsi", cs: "Děti v kamenné uličce staré vesnice" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-kuca-balkon
+  slika: /img/foto/povijest-kuca-balkon.jpg
+  alt: { hr: "Kamena kuća s balkonom uz more, stara fotografija", en: "A stone house with a balcony by the sea, old photo", de: "Ein Steinhaus mit Balkon am Meer, altes Foto", pl: "Kamienny dom z balkonem nad morzem, stare zdjęcie", cs: "Kamenný dům s balkonem u moře, stará fotografie" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-1951-posjet
+  slika: /img/foto/povijest-1951-posjet.jpg
+  alt: { hr: "Posjet rodbine iz Čilea, 1951.", en: "Relatives visiting from Chile, 1951", de: "Besuch von Verwandten aus Chile, 1951", pl: "Wizyta krewnych z Chile, 1951", cs: "Návštěva příbuzných z Chile, 1951" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-1958-skola
+  slika: /img/foto/povijest-1958-skola.jpg
+  alt: { hr: "Mimička školska generacija, 1958.", en: "A Mimice school class, 1958", de: "Ein Schuljahrgang aus Mimice, 1958", pl: "Rocznik szkolny z Mimic, 1958", cs: "Školní ročník z Mimic, 1958" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-zadruga-kamion
+  slika: /img/foto/povijest-zadruga-kamion.jpg
+  alt: { hr: "Kamion Poljoprivredne zadruge Mimice i sanduci voća", en: "The Mimice farming co-op truck and crates of fruit", de: "Der Lastwagen der Landwirtschaftsgenossenschaft Mimice und Obstkisten", pl: "Ciężarówka spółdzielni rolniczej Mimice i skrzynki owoców", cs: "Nákladní auto zemědělského družstva Mimice a bedny ovoce" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-izlet-autobus
+  slika: /img/foto/povijest-izlet-autobus.jpg
+  alt: { hr: "Izlet autobusom, stara fotografija", en: "A bus trip, old photo", de: "Ein Busausflug, altes Foto", pl: "Wycieczka autobusowa, stare zdjęcie", cs: "Výlet autobusem, stará fotografie" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-1960-vupora
+  slika: /img/foto/povijest-1960-vupora.jpg
+  alt: { hr: "Jedrilice u portu, 1960.", en: "Sailing boats in the harbor, 1960", de: "Segelboote im Hafen, 1960", pl: "Żaglówki w porcie, 1960", cs: "Plachetnice v přístavu, 1960" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-1964-radnici
+  slika: /img/foto/povijest-1964-radnici.jpg
+  alt: { hr: "Gradnja propusta, 1964.", en: "Building a culvert, 1964", de: "Bau eines Durchlasses, 1964", pl: "Budowa przepustu, 1964", cs: "Stavba propustku, 1964" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-1966-gradnja
+  slika: /img/foto/povijest-1966-gradnja.jpg
+  alt: { hr: "Na gradilištu, 1966.", en: "On the building site, 1966", de: "Auf der Baustelle, 1966", pl: "Na budowie, 1966", cs: "Na stavbě, 1966" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-buffet
+  slika: /img/foto/povijest-buffet.jpg
+  alt: { hr: "Buffet Mimice, stara fotografija", en: "The Buffet Mimice, old photo", de: "Das Buffet Mimice, altes Foto", pl: "Bufet Mimice, stare zdjęcie", cs: "Bufet Mimice, stará fotografie" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-mladi-lavovi
+  slika: /img/foto/povijest-mladi-lavovi.jpg
+  alt: { hr: "Malonogometna ekipa „Mladi lavovi”", en: "Five-a-side team “Mladi lavovi” (Young Lions)", de: "Kleinfeld-Fußballteam „Mladi lavovi“ (Junge Löwen)", pl: "Drużyna piłkarska „Mladi lavovi” (Młode Lwy)", cs: "Fotbalový tým „Mladi lavovi“ (Mladí lvi)" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-1972-prva-ribarska
+  slika: /img/foto/povijest-1972-prva-ribarska.jpg
+  alt: { hr: "Prva ribarska večer, 1972.", en: "The first fishermen’s night, 1972", de: "Der erste Fischerabend, 1972", pl: "Pierwszy wieczór rybacki, 1972", cs: "První rybářský večer, 1972" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-1981-kafic
+  slika: /img/foto/povijest-1981-kafic.jpg
+  alt: { hr: "Kava pod tamarisom, 1981.", en: "Coffee under the tamarisk, 1981", de: "Kaffee unter der Tamariske, 1981", pl: "Kawa pod tamaryszkiem, 1981", cs: "Káva pod tamaryškem, 1981" }
+  autor: "{{PROVJERITI: autor fotografije}}"
+- id: povijest-1946-djeca
+  slika: /img/foto/povijest-1946-djeca.jpg
+  alt: { hr: "Velika skupina djece ispred terasa, 1946.", en: "A big group of kids in front of the terraces, 1946", de: "Eine große Kindergruppe vor den Terrassen, 1946", pl: "Duża grupa dzieci przed tarasami, 1946", cs: "Velká skupina dětí před terasami, 1946" }
+  autor: "{{PROVJERITI: autor fotografije}}"

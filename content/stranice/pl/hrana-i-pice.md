@@ -2,6 +2,17 @@
 title: Jedzenie i picie
 description: "Gdzie zjeść w Mimicach i okolicy: konoby, restauracje, kawiarnie i piekarnie. Lokalne dania (pašticada, soparnik, brudet), wino i oliwa."
 lead: "Ryba z grilla, pašticada, soparnik i kieliszek miejscowego wina z widokiem na Brač."
+slikaAlt: "Kolacja pod drzewem oliwnym wśród kamiennych domów"
+fotografije:
+  - { src: /img/foto/brudet-kotao.jpg, opis: "Brudet w kotle, z bliska" }
+  - { src: /img/foto/ribarska-brudet.jpg, opis: "Brudet z polentą trafia na talerze" }
+  - { src: /img/foto/ribarska-ulov.jpg, opis: "Połów w skrzynce na kamykach" }
+  - { src: /img/foto/ciscenje-srdela.jpg, opis: "Czyszczenie sardynek nożyczkami" }
+  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Ciężarówka spółdzielni rolniczej Mimice i skrzynki owoców" }
+  - { src: /img/foto/emi-terasa.jpg, opis: "Taras przy porcie, w tle plaża Juto" }
+  - { src: /img/foto/porat-pergola.jpg, opis: "Port spod pergoli, łodzie przy cumach" }
+  - { src: /img/foto/kafic-na-plazi.jpg, opis: "Kawiarnia na plaży: cień pod trzciną, morze dwa kroki dalej" }
+  - { src: /img/foto/kamena-kuca-noc.jpg, opis: "Kamienny dom nocą" }
 ---
 
 W Mimicach i Medići jest **kilka restauracji i sklepów**. Po większy wybór restauracji, kawiarni i cukierni trzeba pojechać do Omišu (około dwudziestu minut jazdy) albo do Makarskiej.

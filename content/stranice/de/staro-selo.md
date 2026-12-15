@@ -4,17 +4,17 @@ description: "Das alte Dorf Mimice: Steinhäuser, Gassen und Treppen oberhalb de
 lead: "Oberhalb der Straße, zwischen Steinhäusern, Gassen und Feigenbäumen. Hier haben unsere Vorfahren gelebt."
 slikaAlt: "Ein mit rotem Efeu bewachsenes Steinhaus im alten Dorf, dahinter der Glockenturm des hl. Rochus und das Meer mit Brač"
 fotografije:
-  - { src: /img/foto/selo-prolaz.jpg, opis: "Eine enge Gasse zwischen Steinhäusern" }
-  - { src: /img/foto/selo-zelena-vrata.jpg, opis: "Eine grüne Tür und eine Steinmauer" }
-  - { src: /img/foto/selo-dvoriste.jpg, opis: "Ein Hof und Dächer aus Steinplatten" }
-  - src: /img/foto/staro-selo-skale.jpg
-    opis: "Steintreppen im alten Dorf"
-  - src: /img/foto/zvonik-i-brac.jpg
-    opis: "Dächer und der Glockenturm des hl. Rochus, über dem Kanal Brač"
-  - src: /img/foto/spomenik-iseljenicima.jpg
-    opis: "Das Denkmal für unsere Auswanderer, in der Dämmerung"
-  - src: /img/foto/mjesto-odozgo.jpg
-    opis: "Mimice von oben an einem Sommernachmittag"
+  - { src: /img/foto/povijest-djeca-ulica.jpg, opis: "Kinder in einer Steingasse des alten Dorfes" }
+  - { src: /img/foto/povijest-1946-selo.jpg, opis: "Dorfbewohner vor einem Steinhaus, 1946" }
+  - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Alte Postkarte: die Kirche St. Rochus und Häuser am Hang" }
+  - { src: /img/foto/povijest-kuca-balkon.jpg, opis: "Ein Steinhaus mit Balkon am Meer, altes Foto" }
+  - { src: /img/foto/selo-prolaz.jpg, opis: "Eine enge Gasse zwischen Steinhäusern, am Ende das Meer" }
+  - { src: /img/foto/selo-zelena-vrata.jpg, opis: "Ein Steinhaus mit grüner Holztür im alten Dorf" }
+  - { src: /img/foto/selo-dvoriste.jpg, opis: "Ein Hof zwischen Steinhäusern mit Steinplattendächern" }
+  - { src: /img/foto/staro-selo-skale.jpg, opis: "Steintreppen und Häuser im alten Dorf, an der Mauer wächst ein Feigenbaum" }
+  - { src: /img/foto/zvonik-i-brac.jpg, opis: "Rote Dächer und der Glockenturm des hl. Rochus, dahinter das Meer und Brač" }
+  - { src: /img/foto/spomenik-iseljenicima.jpg, opis: "Das Auswandererdenkmal in der Dämmerung, darunter die beleuchtete Kirche und das Dorf" }
+  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice von oben: Dächer, der Glockenturm des hl. Rochus und das Meer" }
 ---
 
 Wenn Sie von der Küstenstraße ein paar Stufen hinaufsteigen, ändert sich alles. Keine Autos mehr, keine Handtücher auf den Balkonen. Nur Stein, enge Gassen (Kale) und der Blick über die Dächer aufs Meer.

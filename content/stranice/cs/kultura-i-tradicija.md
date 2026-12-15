@@ -3,6 +3,16 @@ title: Kultura a slavnosti
 description: "Svátek sv. Rocha, klapový zpěv, zvyky, slovníček místního nářečí a kalendář akcí v Mimicích a Omiši."
 lead: "Sv. Roch, klapová píseň, kamenné uličky a mluva, kterou uslyšíte jen tady."
 slikaAlt: "Červené střechy a zvonice sv. Rocha, za nimi moře a Brač"
+fotografije:
+  - { src: /img/foto/povijest-festa-zastavice.jpg, opis: "Lodě ozdobené vlajkami v přístavu, stará fotografie" }
+  - { src: /img/foto/ribarska-kotao.jpg, opis: "Vaření v kotli na pláži, dobrovolníci Naše vale" }
+  - { src: /img/foto/klapa-pozornica.jpg, opis: "Zpěváci v pruhovaných tričkách na pódiu" }
+  - { src: /img/foto/povijest-izlet-brodom.jpg, opis: "Výlet lodí, stará fotografie" }
+  - { src: /img/foto/povijest-mjestani-zima.jpg, opis: "Vesničané v zimě u suché zídky, stará fotografie" }
+  - { src: /img/foto/mreze-na-molu.jpg, opis: "Rybářské sítě na molu" }
+  - { src: /img/foto/kamene-skale.jpg, opis: "Kamenné schody s trávou mezi kameny ve vesnici" }
+  - { src: /img/foto/staro-selo-skale.jpg, opis: "Kamenné schody a domy ve staré vesnici, u zdi roste fíkovník" }
+  - { src: /img/foto/vecera-pod-maslinom.jpg, opis: "Večeře pod olivovníkem mezi kamennými domy" }
 ---
 
 ## Sv. Roch — patron Mimic

@@ -5,6 +5,16 @@ lead: "Sv. Roko, klapska pjesma, kamene kale i govor koji se čuje samo ovdje."
 izvori: [11, 14, 16, 17, 18]
 slika: /img/foto/zvonik-i-brac.jpg
 slikaAlt: "Crveni krovovi i zvonik sv. Roka, iza more i Brač"
+fotografije:
+  - { src: /img/foto/povijest-festa-zastavice.jpg, opis: "Brodovi okićeni zastavicama u portu, stara fotografija" }
+  - { src: /img/foto/ribarska-kotao.jpg, opis: "Kuhanje u kotlu na plaži, volonteri Naših vala" }
+  - { src: /img/foto/klapa-pozornica.jpg, opis: "Pjevači u prugastim majicama na pozornici" }
+  - { src: /img/foto/povijest-izlet-brodom.jpg, opis: "Izlet brodom, stara fotografija" }
+  - { src: /img/foto/povijest-mjestani-zima.jpg, opis: "Mještani zimi ispred suhozida, stara fotografija" }
+  - { src: /img/foto/mreze-na-molu.jpg, opis: "Ribarske mreže na molu" }
+  - { src: /img/foto/kamene-skale.jpg, opis: "Kamene skaline i trava među kamenjem u selu" }
+  - { src: /img/foto/staro-selo-skale.jpg, opis: "Kamene skaline i kuće u starom selu, uz zid raste smokva" }
+  - { src: /img/foto/vecera-pod-maslinom.jpg, opis: "Večera pod maslinom među kamenim kućama" }
 ---
 
 ## Sv. Roko — zaštitnik Mimica

@@ -4,17 +4,17 @@ description: "Stará vesnice Mimice: kamenné domy, uličky a schody nad magistr
 lead: "Nad silnicí, mezi kamennými domy, uličkami a fíkovníky. Tady žili naši předkové."
 slikaAlt: "Kamenný dům porostlý červeným břečťanem ve staré vesnici, za ním zvonice kostela sv. Rocha a moře s Bračem"
 fotografije:
-  - { src: /img/foto/selo-prolaz.jpg, opis: "Úzká ulička mezi kamennými domy" }
-  - { src: /img/foto/selo-zelena-vrata.jpg, opis: "Zelené dveře a kamenná zeď" }
-  - { src: /img/foto/selo-dvoriste.jpg, opis: "Dvůr a střechy z kamenných desek" }
-  - src: /img/foto/staro-selo-skale.jpg
-    opis: "Kamenné schody ve staré vesnici"
-  - src: /img/foto/zvonik-i-brac.jpg
-    opis: "Střechy a zvonice sv. Rocha, za kanálem Brač"
-  - src: /img/foto/spomenik-iseljenicima.jpg
-    opis: "Pomník našim vystěhovalcům za soumraku"
-  - src: /img/foto/mjesto-odozgo.jpg
-    opis: "Mimice shora, letní odpoledne"
+  - { src: /img/foto/povijest-djeca-ulica.jpg, opis: "Děti v kamenné uličce staré vesnice" }
+  - { src: /img/foto/povijest-1946-selo.jpg, opis: "Vesničané před kamenným domem, 1946" }
+  - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stará pohlednice: kostel sv. Rocha a domy na svahu" }
+  - { src: /img/foto/povijest-kuca-balkon.jpg, opis: "Kamenný dům s balkonem u moře, stará fotografie" }
+  - { src: /img/foto/selo-prolaz.jpg, opis: "Úzká ulička mezi kamennými domy, na konci moře" }
+  - { src: /img/foto/selo-zelena-vrata.jpg, opis: "Kamenný dům se zelenými dřevěnými dveřmi ve staré vesnici" }
+  - { src: /img/foto/selo-dvoriste.jpg, opis: "Dvůr mezi kamennými domy se střechami z kamenných desek" }
+  - { src: /img/foto/staro-selo-skale.jpg, opis: "Kamenné schody a domy ve staré vesnici, u zdi roste fíkovník" }
+  - { src: /img/foto/zvonik-i-brac.jpg, opis: "Červené střechy a zvonice sv. Rocha, za nimi moře a Brač" }
+  - { src: /img/foto/spomenik-iseljenicima.jpg, opis: "Pomník vystěhovalcům za soumraku, pod ním osvětlený kostel a vesnice" }
+  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice shora: střechy, zvonice sv. Rocha a moře" }
 ---
 
 Stačí vystoupat od magistrály pár schodů a všechno se změní. Žádná auta, žádné ručníky na balkonech. Jen kámen, úzké uličky (kale) a výhled na moře přes střechy.

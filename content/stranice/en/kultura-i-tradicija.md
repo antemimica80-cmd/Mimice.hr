@@ -3,6 +3,16 @@ title: Culture and festas
 description: "The feast of St Roch, klapa singing, customs, a glossary of the local dialect and a calendar of events in Mimice and Omiš."
 lead: "St Roch, klapa song, stone lanes and a way of speaking you'll only hear here."
 slikaAlt: "Red roofs and the bell tower of St Roch, with the sea and Brač behind"
+fotografije:
+  - { src: /img/foto/povijest-festa-zastavice.jpg, opis: "Boats dressed in flags in the harbor, old photo" }
+  - { src: /img/foto/ribarska-kotao.jpg, opis: "Cooking in a big pot on the beach, Naše vale volunteers" }
+  - { src: /img/foto/klapa-pozornica.jpg, opis: "Singers in striped shirts on stage" }
+  - { src: /img/foto/povijest-izlet-brodom.jpg, opis: "A boat trip, old photo" }
+  - { src: /img/foto/povijest-mjestani-zima.jpg, opis: "Villagers in winter by a dry-stone wall, old photo" }
+  - { src: /img/foto/mreze-na-molu.jpg, opis: "Fishing nets laid out on the pier" }
+  - { src: /img/foto/kamene-skale.jpg, opis: "Stone steps with grass growing between the stones in the village" }
+  - { src: /img/foto/staro-selo-skale.jpg, opis: "Stone steps and houses in the old village, a fig tree by the wall" }
+  - { src: /img/foto/vecera-pod-maslinom.jpg, opis: "Dinner under an olive tree among the stone houses" }
 ---
 
 ## St Roch — patron saint of Mimice

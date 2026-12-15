@@ -2,9 +2,23 @@
 title: Udruga Naše vale
 description: "Udruga privatnih iznajmljivača Mimice-Medići „Naše Vale”: ribarske večeri, fešte i akcije za mjesto. Kontakt i kako se učlaniti."
 lead: "Iznajmljivači iz Mimica i Medića koji se brinu da nam mjesto bude ljepše. I da ljeti bude fešte."
-slika: /img/foto/lucica-tamaris.jpg
-slikaAlt: "Barka privezana u lučici u Mimicama, ispod grana tamarisa"
+slika: /img/foto/ribarska-red.jpg
+slikaAlt: "Ribarska večer: red za ribu, volonteri Naših vala dijele porcije"
 izvori: [49, 57]
+fotografije:
+  - { src: /img/foto/ribarska-kotao.jpg, opis: "Kuhanje u kotlu na plaži, volonteri Naših vala" }
+  - { src: /img/foto/ribarska-brudet.jpg, opis: "Brudet s palentom ide na tanjure" }
+  - { src: /img/foto/ribarska-ulov.jpg, opis: "Ulov u sanduku na žalu" }
+  - { src: /img/foto/ribarska-vaganje.jpg, opis: "Vaganje ulova" }
+  - { src: /img/foto/ciscenje-ribe.jpg, opis: "Čišćenje ribe u moru" }
+  - { src: /img/foto/ciscenje-srdela.jpg, opis: "Čišćenje srdela škarama" }
+  - { src: /img/foto/ribarska-noc-plaza.jpg, opis: "Ribarska večer: puna plaža pod svjetlima" }
+  - { src: /img/foto/ribarska-glazba.jpg, opis: "Bend u prugastim majicama svira na ribarskoj" }
+  - { src: /img/foto/klapa-pozornica.jpg, opis: "Pjevači u prugastim majicama na pozornici" }
+  - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "Prva ribarska večer, 1972." }
+  - { src: /img/foto/lucica-barke.jpg, opis: "Barke u lučici na Jutu, more prozirno do dna" }
+  - { src: /img/foto/mreze-na-molu.jpg, opis: "Ribarske mreže na molu" }
+  - { src: /img/foto/porat-noc-mjesec.jpg, opis: "Porat noću pod mjesecom" }
 ---
 
 Vala je naša riječ za uvalu. „Naše vale” su Mimice i Medići, mjesta u kojima živimo i u koja vas zovemo na odmor.

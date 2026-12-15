@@ -4,17 +4,17 @@ description: "The old village of Mimice: stone houses, lanes and steps above the
 lead: "Above the road, among stone houses, lanes and fig trees. This is where our grandparents lived."
 slikaAlt: "A stone house covered in red ivy in the old village, behind it the bell tower of St Roch and the sea with Brač"
 fotografije:
-  - { src: /img/foto/selo-prolaz.jpg, opis: "A narrow lane between stone houses" }
-  - { src: /img/foto/selo-zelena-vrata.jpg, opis: "A green door and a stone wall" }
-  - { src: /img/foto/selo-dvoriste.jpg, opis: "A courtyard and stone-slab roofs" }
-  - src: /img/foto/staro-selo-skale.jpg
-    opis: "Stone steps in the old village"
-  - src: /img/foto/zvonik-i-brac.jpg
-    opis: "Rooftops and the bell tower of St Roch, with Brač across the channel"
-  - src: /img/foto/spomenik-iseljenicima.jpg
-    opis: "The monument to our emigrants, at dusk"
-  - src: /img/foto/mjesto-odozgo.jpg
-    opis: "Mimice from above, on a summer afternoon"
+  - { src: /img/foto/povijest-djeca-ulica.jpg, opis: "Kids in a stone lane of the old village" }
+  - { src: /img/foto/povijest-1946-selo.jpg, opis: "Villagers in front of a stone house, 1946" }
+  - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Old postcard: St Roch’s church and houses on the slope" }
+  - { src: /img/foto/povijest-kuca-balkon.jpg, opis: "A stone house with a balcony by the sea, old photo" }
+  - { src: /img/foto/selo-prolaz.jpg, opis: "A narrow lane between stone houses, the sea at the end" }
+  - { src: /img/foto/selo-zelena-vrata.jpg, opis: "A stone house with a green wooden door in the old village" }
+  - { src: /img/foto/selo-dvoriste.jpg, opis: "A courtyard between stone houses with stone-slab roofs" }
+  - { src: /img/foto/staro-selo-skale.jpg, opis: "Stone steps and houses in the old village, a fig tree by the wall" }
+  - { src: /img/foto/zvonik-i-brac.jpg, opis: "Red roofs and the bell tower of St Roch, the sea and Brač behind" }
+  - { src: /img/foto/spomenik-iseljenicima.jpg, opis: "Monument to the emigrants at dusk, the lit church and village below" }
+  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice from above: roofs, the bell tower of St Roch and the sea" }
 ---
 
 Climb a few steps up from the coastal road and everything changes. No more cars, no more towels on the balconies. Just stone, narrow lanes (kale) and a view of the sea over the rooftops.

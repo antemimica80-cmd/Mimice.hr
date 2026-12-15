@@ -4,21 +4,18 @@ description: "Kostel sv. Rocha v Mimicích: kamenný kostel z roku 1913, patron 
 lead: "Zvonice, kterou vidíte z pláže, ze silnice i z lodi. Kostel z roku 1913, patron vesnice a mimochodem i malá galerie moderního umění."
 slikaAlt: "Kostel sv. Rocha se zvonicí pod vzácným sněhem"
 fotografije:
-  - src: /img/foto/suhozid-crkva.jpg
-    opis: "Pohled na kostel shora, ze staré vesnice"
-  - src: /img/foto/ruine-starog-sela.jpg
-    opis: "Zříceniny staré vesnice, dole kostel a moře"
-  - src: /img/foto/zvonik-i-brac.jpg
-    opis: "Zvonice sv. Rocha, za ní Brač"
-  - src: /img/foto/mjesto-odozgo.jpg
-    opis: "Mimice shora, zvonice uprostřed"
+  - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stará pohlednice: kostel sv. Rocha a domy na svahu" }
+  - { src: /img/foto/suhozid-crkva.jpg, opis: "Suchá zídka nad vesnicí, dole kostel sv. Rocha a moře" }
+  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Zříceniny staré vesnice při západu slunce, dole kostel a moře" }
+  - { src: /img/foto/zvonik-i-brac.jpg, opis: "Červené střechy a zvonice sv. Rocha, za nimi moře a Brač" }
+  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice shora: střechy, zvonice sv. Rocha a moře" }
 ---
 
 Hledáte v Mimicích orientační bod? Tady je. Kamennou zvonici sv. Rocha uvidíte z obou pláží, z pobřežní silnice i z moře. Stojí nad silnicí, východně od přístavu, vedle hřbitova.
 
 ## Krátká historie
 
-Od roku **1857** tu stála menší kaple. Na jejím místě byl v roce **1913** postaven dnešní **kostel sv. Rocha**.
+Od roku **1857** tu stála menší kaple. Na jejím místě byl v roce **1913** postaven dnešní **kostel sv. Rocha**. Podle Knjigy općeny (1972) se nový kostel stavěl od roku 1912 kolem staré kaple a vysvěcen byl v roce 1914. Kapli zbořili, až když byl nový kostel hotový.
 
 Prostý a krásný: jedna loď, obdélníková apsida z tesaného kamene, kamenný kříž nad dveřmi a rozeta v průčelí. Vedle apsidy stojí kamenná zvonice.
 

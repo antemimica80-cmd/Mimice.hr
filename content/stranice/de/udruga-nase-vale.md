@@ -2,7 +2,21 @@
 title: Verein Naše Vale
 description: "Der Verein der Privatvermieter Mimice-Medići „Naše Vale\": Fischerabende, Feste und Aktionen für den Ort. Kontakt und Mitgliedschaft."
 lead: "Vermieter aus Mimice und Medići, die dafür sorgen, dass unser Ort schöner wird. Und dass es im Sommer Feste gibt."
-slikaAlt: "Ein Boot im kleinen Hafen von Mimice, unter den Zweigen einer Tamariske"
+slikaAlt: "Fischerabend: Schlange am Fischstand, Helfer von Naše vale teilen aus"
+fotografije:
+  - { src: /img/foto/ribarska-kotao.jpg, opis: "Kochen im großen Kessel am Strand, Helfer von Naše vale" }
+  - { src: /img/foto/ribarska-brudet.jpg, opis: "Brudet-Fischeintopf mit Polenta wird ausgeteilt" }
+  - { src: /img/foto/ribarska-ulov.jpg, opis: "Der Fang in einer Kiste auf den Kieseln" }
+  - { src: /img/foto/ribarska-vaganje.jpg, opis: "Der Fang wird gewogen" }
+  - { src: /img/foto/ciscenje-ribe.jpg, opis: "Fische werden im Meer ausgenommen" }
+  - { src: /img/foto/ciscenje-srdela.jpg, opis: "Sardinen werden mit der Schere geputzt" }
+  - { src: /img/foto/ribarska-noc-plaza.jpg, opis: "Fischerabend: voller Strand unter den Lichtern" }
+  - { src: /img/foto/ribarska-glazba.jpg, opis: "Eine Band in Ringelshirts spielt beim Fischerabend" }
+  - { src: /img/foto/klapa-pozornica.jpg, opis: "Sänger in Ringelshirts auf der Bühne" }
+  - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "Der erste Fischerabend, 1972" }
+  - { src: /img/foto/lucica-barke.jpg, opis: "Boote im kleinen Hafen von Juto, das Wasser klar bis zum Grund" }
+  - { src: /img/foto/mreze-na-molu.jpg, opis: "Fischernetze auf der Mole" }
+  - { src: /img/foto/porat-noc-mjesec.jpg, opis: "Der Hafen nachts unter dem Mond" }
 ---
 
 Vala ist unser Wort für Bucht. „Naše vale" (unsere Buchten) sind Mimice und Medići, die Orte, in denen wir leben und in die wir Sie in den Urlaub einladen.

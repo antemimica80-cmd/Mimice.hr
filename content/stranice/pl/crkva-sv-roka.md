@@ -4,21 +4,18 @@ description: "Kościół św. Rocha w Mimicach: kamienny kościół z 1913 roku,
 lead: "Dzwonnica, którą widać z plaży, z drogi i z łodzi. Kościół z 1913 roku, patron wsi, a przy okazji mała galeria sztuki współczesnej."
 slikaAlt: "Kościół św. Rocha z dzwonnicą pod rzadkim śniegiem"
 fotografije:
-  - src: /img/foto/suhozid-crkva.jpg
-    opis: "Widok na kościół z góry, ze starej wsi"
-  - src: /img/foto/ruine-starog-sela.jpg
-    opis: "Ruiny starej wsi, poniżej kościół i morze"
-  - src: /img/foto/zvonik-i-brac.jpg
-    opis: "Dzwonnica św. Rocha, za nią Brač"
-  - src: /img/foto/mjesto-odozgo.jpg
-    opis: "Mimice z góry, dzwonnica pośrodku"
+  - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stara pocztówka: kościół św. Rocha i domy na zboczu" }
+  - { src: /img/foto/suhozid-crkva.jpg, opis: "Suchy mur nad wsią, poniżej kościół św. Rocha i morze" }
+  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruiny starej wsi o zachodzie słońca, poniżej kościół i morze" }
+  - { src: /img/foto/zvonik-i-brac.jpg, opis: "Czerwone dachy i dzwonnica św. Rocha, za nimi morze i Brač" }
+  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice z góry: dachy, dzwonnica św. Rocha i morze" }
 ---
 
 Szukasz punktu orientacyjnego w Mimicach? To właśnie on. Kamienną dzwonnicę św. Rocha widać z obu plaż, z drogi nadmorskiej i z morza. Stoi nad drogą, na wschód od portu, obok cmentarza.
 
 ## Krótka historia
 
-Od **1857** roku stała tu mniejsza kaplica. Na jej miejscu w **1913** roku zbudowano dzisiejszy **kościół św. Rocha**.
+Od **1857** roku stała tu mniejsza kaplica. Na jej miejscu w **1913** roku zbudowano dzisiejszy **kościół św. Rocha**. Według Knjigi općenej (1972) nowy kościół budowano od 1912 roku wokół starej kaplicy i poświęcono go w 1914. Kaplicę rozebrano dopiero, gdy nowy kościół był gotowy.
 
 Prosty i piękny: jedna nawa, prostokątna absyda z ciosanego kamienia, kamienny krzyż nad drzwiami i rozeta na fasadzie. Obok absydy stoi kamienna dzwonnica.
 

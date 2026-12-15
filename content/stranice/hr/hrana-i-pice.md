@@ -3,6 +3,18 @@ title: Hrana i piće
 description: "Gdje jesti u Mimicama i okolici: konobe, restorani, kafići i pekare. Lokalna jela (pašticada, soparnik, brudet), vino i maslinovo ulje."
 lead: "Riba s gradela, pašticada, soparnik i čaša domaćeg vina uz pogled na Brač."
 izvori: [5, 19, 20, 42, 43, 63, 65]
+slika: /img/foto/vecera-pod-maslinom.jpg
+slikaAlt: "Večera pod maslinom među kamenim kućama"
+fotografije:
+  - { src: /img/foto/brudet-kotao.jpg, opis: "Brudet u kotlu, izbliza" }
+  - { src: /img/foto/ribarska-brudet.jpg, opis: "Brudet s palentom ide na tanjure" }
+  - { src: /img/foto/ribarska-ulov.jpg, opis: "Ulov u sanduku na žalu" }
+  - { src: /img/foto/ciscenje-srdela.jpg, opis: "Čišćenje srdela škarama" }
+  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Kamion Poljoprivredne zadruge Mimice i sanduci voća" }
+  - { src: /img/foto/emi-terasa.jpg, opis: "Terasa konobe uz porat, u pozadini plaža Juto" }
+  - { src: /img/foto/porat-pergola.jpg, opis: "Porat ispod pergole, barke na vezu" }
+  - { src: /img/foto/kafic-na-plazi.jpg, opis: "Kafić na plaži: hlad pod trstikom, more na dva koraka" }
+  - { src: /img/foto/kamena-kuca-noc.jpg, opis: "Kamena kuća noću" }
 ---
 
 U Mimicama i Medićima ima **nekoliko restorana i trgovina**. Za veći izbor restorana, kafića i slastičarnica treba otići u Omiš (dvadesetak minuta vožnje) ili Makarsku.

@@ -2,7 +2,21 @@
 title: Stowarzyszenie Naše Vale
 description: "Stowarzyszenie prywatnych gospodarzy Mimice-Medići „Naše Vale\": wieczory rybackie, festy i akcje na rzecz miejscowości. Kontakt i jak zostać członkiem."
 lead: "Gospodarze z Mimic i Medići, którzy dbają o to, by nasza miejscowość była piękniejsza. I żeby latem były festy."
-slikaAlt: "Łódź przycumowana w małym porcie w Mimicach, pod gałęziami tamaryszku"
+slikaAlt: "Wieczór rybacki: kolejka po rybę, wolontariusze Naše vale wydają porcje"
+fotografije:
+  - { src: /img/foto/ribarska-kotao.jpg, opis: "Gotowanie w kotle na plaży, wolontariusze Naše vale" }
+  - { src: /img/foto/ribarska-brudet.jpg, opis: "Brudet z polentą trafia na talerze" }
+  - { src: /img/foto/ribarska-ulov.jpg, opis: "Połów w skrzynce na kamykach" }
+  - { src: /img/foto/ribarska-vaganje.jpg, opis: "Ważenie połowu" }
+  - { src: /img/foto/ciscenje-ribe.jpg, opis: "Czyszczenie ryb w morzu" }
+  - { src: /img/foto/ciscenje-srdela.jpg, opis: "Czyszczenie sardynek nożyczkami" }
+  - { src: /img/foto/ribarska-noc-plaza.jpg, opis: "Wieczór rybacki: pełna plaża w światłach" }
+  - { src: /img/foto/ribarska-glazba.jpg, opis: "Zespół w koszulkach w paski gra na wieczorze rybackim" }
+  - { src: /img/foto/klapa-pozornica.jpg, opis: "Śpiewacy w koszulkach w paski na scenie" }
+  - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "Pierwszy wieczór rybacki, 1972" }
+  - { src: /img/foto/lucica-barke.jpg, opis: "Łodzie w małym porcie na Juto, woda przejrzysta do dna" }
+  - { src: /img/foto/mreze-na-molu.jpg, opis: "Sieci rybackie na molo" }
+  - { src: /img/foto/porat-noc-mjesec.jpg, opis: "Port nocą pod księżycem" }
 ---
 
 Vala to nasze słowo na zatokę. „Naše vale" (nasze zatoki) to Mimice i Medići, miejscowości, w których mieszkamy i do których zapraszamy Was na wypoczynek.
