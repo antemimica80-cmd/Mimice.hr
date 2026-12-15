@@ -1,6 +1,6 @@
 ---
-razdoblje: "1913"
+razdoblje: "1912–1914"
 naslov: "Die Kirche des hl. Rochus"
 ---
 
-Die heutige einschiffige Kirche des hl. Rochus mit steinernem Glockenturm wird erbaut.
+Um die alte Kapelle herum entsteht eine größere Kirche mit steinernem Glockenturm, geweiht 1914. Andere Quellen nennen 1913 als Baujahr.
