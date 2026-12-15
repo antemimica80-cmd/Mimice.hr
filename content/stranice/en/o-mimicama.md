@@ -11,6 +11,7 @@ fotografije:
   - { src: /img/foto/zvonik-i-brac.jpg, opis: "Red roofs and the bell tower of St Roch, the sea and Brač behind" }
   - { src: /img/foto/staro-selo-jesen.jpg, opis: "Stone house covered in red ivy, the bell tower and the sea" }
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša from the path above, blue sea all the way to Biokovo" }
+  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Mimice farming co-op truck with crates of fruit" }
 ---
 
 ## Location
@@ -72,3 +73,41 @@ The current forecast and sea temperature are on the [Weather and sea](/hr/prakti
 ## Economy
 
 People here once lived from farming (olives, vines) and fishing. Today most live from **tourism and hospitality**: letting apartments and holiday homes, and running restaurants and cafés.
+
+## The Mimice farming co-op
+
+For decades, life in Mimice revolved around one co-op. It built things, gave people jobs, paid for the electricity and the school, and in 1972 it published **Knjiga općena**, the village's own history book. Here are a few stories from it (page numbers in brackets).
+
+### Before the co-op: the savings bank in the “Kulica”
+
+The co-op spirit is older than the co-op. As early as **1901** a **village savings co-op** was set up, based in a Mimice house called the “Kulica”. By 1909 it had 136 members (p. 85). In 1935 another co-op was founded to export sand and gravel, the sand that built Split (p. 103).
+
+### Every village a co-op
+
+The Mimice farming co-op was founded in spring **1945** (pp. 124, 136). In 1948 twelve families tried a collective farm: shared land, pay by “work days” and a fishing crew with a motor boat. It folded after four years. What it left behind was a house by the sea (pp. 129–130). The co-op later sold it to Belgrade's Stari Grad municipality as a **children's holiday home**. So every summer several thousand kids from Belgrade spent their holidays in Mimice (pp. 131, 170).
+
+### Wine and fish in Zagreb, before self-service
+
+In **1951** the co-op opened the **“Loza”** wine bar on Jurišićeva Street in Zagreb. With your glass of wine came a plate of small fried fish, “in the system that was later called self-service”. The book says this was about ten years before self-service shops reached Yugoslavia (p. 168). By 1971 “Loza” had fifteen staff (p. 168).
+
+### Power lines the village dug itself
+
+For years the village had no electricity. Mimice people living in Split raised the money, the co-op sold its boat and barrels, and the villagers dug the holes for the poles themselves. Power arrived in **1955**. The transformer station read: “Comrade by comrade, the co-op built it” (p. 130).
+
+### Money that only worked in Mimice
+
+From **1 May 1957** the co-op had its own vouchers, for 100, 500, 1,000 and 5,000 dinars, printed in Split. A Globus reporter wrote in 1963 that Mimice people “sell and buy everything only with that money of theirs” (pp. 131, 151).
+
+### Wine piped straight into the boat
+
+The same reporter described a plastic pipe **270 meters** long, running from the co-op cellar down to Kutleša harbor. The wine flowed straight into a barrel on the boat, and the boat called the cellar on a field telephone when it was full (p. 151).
+
+### A co-op that built the village
+
+From 1958 to 1960 the co-op built the **Co-op Hall**, with a floor for the school and a flat for the teacher. It paid for scholarships, a public cistern, a water supply and a road through the village (pp. 130–131). In 1967 it had 132 members from Mimice, Marušići, Pisak and Medići, and nine business units: a 40-wagon wine cellar in Mimice, buffets in Omiš (“Gusar”), Dugi Rat and Zagreb (“Loza” and “Trešnjevka”) and a wine shop in Sinj (pp. 135–136). In 1966 it sold 321,721 liters of “Mali plavac” red wine (p. 135).
+
+## The first Punta Ball
+
+On Saturday **17 August 1968** “Punta”, the Mimice newsletter, threw the first “Punta Ball”, by the Rudina house on the old road. Seats were booked for 3 dinars at the co-op office. 160 seats were sold, but 400 people and 58 cars showed up. Locals ate “off their knees” for two days, because they had lent all their tables to the ball. The top lottery prize was a 12-kilo piglet (pp. 137–139). Two years later the ball on Glavica drew about 500 people (p. 141).
+
+More on the village's past is on the [History](/en/history/) page.

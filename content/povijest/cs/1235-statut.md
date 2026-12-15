@@ -3,4 +3,4 @@ razdoblje: "1235"
 naslov: "Statut obce Rogoznica"
 ---
 
-Nejstarší písemná zmínka o kraji, kde dnes leží Mimice.
+Statut středověké obce, kde dnes leží Mimice. Samotná Rogoznica je zmiňována už roku 1184 (Knjiga općena, s. 23).

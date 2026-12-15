@@ -2,7 +2,7 @@
 title: O Mimicama
 description: "Gdje su Mimice, koliko imaju stanovnika, kakva je priroda i klima. Osnovni podaci o mjestu Mimice na Omiškoj rivijeri."
 lead: "Malo mjesto na moru, s Omiškom Dinarom za leđima. Između Omiša i Makarske."
-izvori: [1, 2, 3, 5, 7, 8, 22, 28]
+izvori: [1, 2, 3, 5, 7, 8, 22, 28, 72]
 slika: /img/foto/mjesto-odozgo.jpg
 slikaAlt: "Mimice odozgo: krovovi, zvonik sv. Roka i more"
 fotografije:
@@ -13,6 +13,7 @@ fotografije:
   - { src: /img/foto/zvonik-i-brac.jpg, opis: "Crveni krovovi i zvonik sv. Roka, iza more i Brač" }
   - { src: /img/foto/staro-selo-jesen.jpg, opis: "Kamena kuća obrasla crvenim bršljanom, zvonik i more" }
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša s puta iznad plaže, plavo more do Biokova" }
+  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Kamion Poljoprivredne zadruge Mimice i sanduci voća" }
 ---
 
 ## Položaj
@@ -74,3 +75,41 @@ Aktualna prognoza i temperatura mora nalaze se na stranici [Vrijeme i more](/hr/
 ## Gospodarstvo
 
 Stanovnici su se nekad bavili poljodjelstvom (masline, vinova loza) i ribarstvom. Danas većina živi od **turizma i ugostiteljstva**: iznajmljivanja apartmana i kuća za odmor, restorana i kafića.
+
+## Poljoprivredna zadruga Mimice
+
+Desetljećima se život u Mimicama vrtio oko jedne zadruge. Ona je gradila, zapošljavala, plaćala struju i školu, a 1972. izdala je i **Knjigu općenu**, monografiju sela. Evo nekoliko priča iz te knjige (brojevi stranica su u zagradi).
+
+### Prije zadruge: blagajna u „Kulici”
+
+Zadružni duh stariji je od zadruge. Već **1901.** osnovana je **Zadružna seoska blagajna**, sa sjedištem u Mimicama u kući zvanoj „Kulica”. Godine 1909. imala je 136 članova (str. 85). Godine 1935. osnovana je i zadruga za izvoz pržine i žala, pijeska kojim se gradio Split (str. 103).
+
+### Svako selo – zadruga
+
+Poljoprivredna zadruga Mimice osnovana je u proljeće **1945.** (str. 124, 136). Godine 1948. dvanaest obitelji pokušalo je sa seljačkom radnom zadrugom: zajednička zemlja, rad na „trudodane” i ribarska ekipa s motornim leutom. Propala je nakon četiri godine. Iza nje ostala je kuća na moru (str. 129–130). Zadruga ju je kasnije prodala beogradskoj općini Stari grad za **dječje odmaralište**. Tako je svako ljeto u Mimicama ljetovalo i nekoliko tisuća djece iz Beograda (str. 131, 170).
+
+### Vino i riba u Zagrebu, prije samoposluga
+
+Godine **1951.** zadruga je u Zagrebu, u Jurišićevoj ulici, otvorila točionicu vina **„Loza”**. Uz čašu vina dobivao se tanjur sitne pržene ribe, „po sistemu koji je kasnije nazvan samoposluživanje”. Knjiga piše da je to bilo desetak godina prije nego što su samoposluge stigle u Jugoslaviju (str. 168). „Loza” je 1971. imala petnaest radnika (str. 168).
+
+### Struja koju je selo samo iskopalo
+
+Selo dugo nije imalo struju. Novac su izborili Mimičani iz Splita, zadruga je prodala svoj brod i bačve, a mještani su sami kopali rupe za stupove. Struja je stigla **1955.** Na trafostanici je pisalo: „Drug do druga, izgradila zadruga” (str. 130).
+
+### Novac samo za Mimice
+
+Od **1. svibnja 1957.** zadruga je imala svoje bonove od 100, 500, 1000 i 5000 dinara, tiskane u Splitu. Novinar Globusa 1963. piše da Mimičani „sve prodaju i kupuju samo za taj svoj novac” (str. 131, 151).
+
+### Vino cijevi ravno u brod
+
+Isti novinar opisao je plastičnu cijev dugu **270 metara**, od zadružnog podruma do luke Kutleša. Vino je teklo ravno u bačvu na brodu, a s broda se poljskim telefonom javljalo u podrum kad je dosta (str. 151).
+
+### Zadruga koja gradi selo
+
+Od 1958. do 1960. zadruga je gradila **Zadružni dom**, s katom za školu i stanom za učitelja. Plaćala je stipendije, javnu čatrnju, vodovod i put kroz selo (str. 130–131). Godine 1967. imala je 132 zadrugara iz Mimica, Marušića, Piska i Medića i devet poslovnih jedinica: vinski podrum od 40 vagona u Mimicama, buffete u Omišu („Gusar”), Dugom Ratu i Zagrebu („Loza” i „Trešnjevka”) i prodavaonicu vina u Sinju (str. 135–136). Godine 1966. prodala je 321.721 litru crnog vina „Mali plavac” (str. 135).
+
+## Prvi Puntin bal
+
+Mimički list „Punta” u subotu **17. kolovoza 1968.** priredio je prvi „Puntin bal”, kod Rudine kuće na staroj cesti. Mjesta su se za 3 dinara rezervirala u uredu zadruge. Prodano je 160 mjesta, a došlo je 400 ljudi i 58 automobila. Mještani su dva dana jeli „s koljena” jer su sve stolove posudili za bal. Glavni zgoditak na lutriji bilo je prase od 12 kilograma (str. 137–139). Dvije godine kasnije bal na Glavici okupio je oko 500 ljudi (str. 141).
+
+Više o povijesti sela pročitajte na stranici [Povijest](/hr/povijest/).

@@ -11,6 +11,7 @@ fotografije:
   - { src: /img/foto/zvonik-i-brac.jpg, opis: "Rote Dächer und der Glockenturm des hl. Rochus, dahinter das Meer und Brač" }
   - { src: /img/foto/staro-selo-jesen.jpg, opis: "Steinhaus mit rotem Efeu, Glockenturm und Meer" }
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša vom Weg oberhalb des Strandes, blaues Meer bis zum Biokovo" }
+  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Lastwagen der Landwirtschaftsgenossenschaft Mimice mit Obstkisten" }
 ---
 
 ## Lage
@@ -72,3 +73,41 @@ Die aktuelle Vorhersage und die Wassertemperatur finden Sie auf der Seite [Wette
 ## Wirtschaft
 
 Früher lebten die Menschen von der Landwirtschaft (Oliven, Wein) und dem Fischfang. Heute leben die meisten vom **Tourismus und der Gastronomie**: Vermietung von Apartments und Ferienhäusern, Restaurants und Cafés.
+
+## Die Landwirtschaftsgenossenschaft Mimice
+
+Jahrzehntelang drehte sich das Leben in Mimice um eine Genossenschaft. Sie baute, gab Arbeit, bezahlte Strom und Schule und gab 1972 auch die **Knjiga općena** heraus, die Chronik des Dorfes. Hier einige Geschichten daraus (Seitenzahlen in Klammern).
+
+### Vor der Genossenschaft: die Kasse in der „Kulica“
+
+Der Genossenschaftsgeist ist älter als die Genossenschaft. Schon **1901** wurde eine **dörfliche Genossenschaftskasse** gegründet, mit Sitz in einem Haus in Mimice, das „Kulica“ hieß. 1909 hatte sie 136 Mitglieder (S. 85). 1935 entstand außerdem eine Genossenschaft für den Export von Sand und Kies, dem Sand, mit dem Split gebaut wurde (S. 103).
+
+### Jedes Dorf eine Genossenschaft
+
+Die Landwirtschaftsgenossenschaft Mimice wurde im Frühjahr **1945** gegründet (S. 124, 136). 1948 versuchten es zwölf Familien mit einer bäuerlichen Arbeitsgenossenschaft: gemeinsames Land, Lohn nach „Arbeitstagen“ und eine Fischertruppe mit Motorboot. Nach vier Jahren war sie am Ende. Übrig blieb ein Haus am Meer (S. 129–130). Die Genossenschaft verkaufte es später an die Belgrader Gemeinde Stari Grad als **Kinderferienheim**. So verbrachten jeden Sommer mehrere tausend Kinder aus Belgrad ihre Ferien in Mimice (S. 131, 170).
+
+### Wein und Fisch in Zagreb, vor der Selbstbedienung
+
+**1951** eröffnete die Genossenschaft in Zagreb, in der Jurišićeva-Straße, die Weinstube **„Loza“**. Zum Glas Wein gab es einen Teller kleiner gebratener Fische, „nach dem System, das später Selbstbedienung genannt wurde“. Laut dem Buch war das etwa zehn Jahre, bevor Selbstbedienungsläden nach Jugoslawien kamen (S. 168). 1971 hatte die „Loza“ fünfzehn Beschäftigte (S. 168).
+
+### Strom, für den das Dorf selbst grub
+
+Lange hatte das Dorf keinen Strom. Mimičani in Split trieben das Geld auf, die Genossenschaft verkaufte ihr Boot und ihre Fässer, und die Dorfbewohner gruben die Löcher für die Masten selbst. **1955** kam der Strom. Auf dem Trafohäuschen stand: „Genosse für Genosse, gebaut von der Genossenschaft“ (S. 130).
+
+### Geld nur für Mimice
+
+Ab dem **1. Mai 1957** hatte die Genossenschaft eigene Gutscheine zu 100, 500, 1000 und 5000 Dinar, gedruckt in Split. Ein Reporter des Globus schrieb 1963, die Mimičani „verkaufen und kaufen alles nur mit diesem ihrem Geld“ (S. 131, 151).
+
+### Wein per Rohr direkt ins Boot
+
+Derselbe Reporter beschrieb einen **270 Meter** langen Kunststoffschlauch vom Genossenschaftskeller bis zum Hafen Kutleša. Der Wein floss direkt in ein Fass auf dem Boot, und vom Boot aus rief man per Feldtelefon im Keller an, wenn es voll war (S. 151).
+
+### Eine Genossenschaft, die das Dorf baut
+
+Von 1958 bis 1960 baute die Genossenschaft das **Genossenschaftshaus**, mit einem Stockwerk für die Schule und einer Wohnung für den Lehrer. Sie bezahlte Stipendien, eine öffentliche Zisterne, die Wasserleitung und einen Weg durchs Dorf (S. 130–131). 1967 hatte sie 132 Mitglieder aus Mimice, Marušići, Pisak und Medići und neun Betriebseinheiten: einen Weinkeller für 40 Waggons in Mimice, Buffets in Omiš („Gusar“), Dugi Rat und Zagreb („Loza“ und „Trešnjevka“) und eine Weinhandlung in Sinj (S. 135–136). 1966 verkaufte sie 321.721 Liter Rotwein „Mali plavac“ (S. 135).
+
+## Der erste Punta-Ball
+
+Am Samstag, dem **17. August 1968**, veranstaltete „Punta“, das Blatt der Mimičani, den ersten „Punta-Ball“, beim Haus Rudina an der alten Straße. Plätze reservierte man für 3 Dinar im Büro der Genossenschaft. Verkauft wurden 160 Plätze, gekommen sind 400 Leute und 58 Autos. Die Einheimischen aßen zwei Tage lang „auf den Knien“, weil sie alle Tische für den Ball verliehen hatten. Hauptgewinn der Tombola war ein 12 Kilo schweres Ferkel (S. 137–139). Zwei Jahre später kamen zum Ball auf der Glavica etwa 500 Menschen (S. 141).
+
+Mehr über die Vergangenheit des Dorfes lesen Sie auf der Seite [Geschichte](/de/geschichte/).

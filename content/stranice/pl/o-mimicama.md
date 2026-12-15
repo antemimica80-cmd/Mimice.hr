@@ -11,6 +11,7 @@ fotografije:
   - { src: /img/foto/zvonik-i-brac.jpg, opis: "Czerwone dachy i dzwonnica św. Rocha, za nimi morze i Brač" }
   - { src: /img/foto/staro-selo-jesen.jpg, opis: "Kamienny dom porośnięty czerwonym bluszczem, dzwonnica i morze" }
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša ze ścieżki nad plażą, błękitne morze aż po Biokovo" }
+  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Ciężarówka Spółdzielni rolniczej Mimice i skrzynki z owocami" }
 ---
 
 ## Położenie
@@ -72,3 +73,41 @@ Aktualną prognozę i temperaturę morza znajdziecie na stronie [Pogoda i morze]
 ## Gospodarka
 
 Dawniej mieszkańcy zajmowali się rolnictwem (oliwki, winorośl) i rybołówstwem. Dziś większość żyje z **turystyki i gastronomii**: wynajmu apartamentów i domów wakacyjnych, restauracji i kawiarni.
+
+## Spółdzielnia rolnicza Mimice
+
+Przez dziesięciolecia życie w Mimicach kręciło się wokół jednej spółdzielni. Budowała, dawała pracę, płaciła za prąd i szkołę, a w 1972 roku wydała też **Knjigę općeną**, kronikę wsi. Oto kilka opowieści z tej książki (numery stron w nawiasach).
+
+### Przed spółdzielnią: kasa w „Kulicy”
+
+Duch spółdzielczy jest starszy od spółdzielni. Już w **1901 roku** założono **wiejską kasę spółdzielczą** z siedzibą w domu w Mimicach zwanym „Kulica”. W 1909 roku miała 136 członków (s. 85). W 1935 roku powstała też spółdzielnia do eksportu piasku i żwiru, z którego budowano Split (s. 103).
+
+### Każda wieś – spółdzielnia
+
+Spółdzielnia rolnicza Mimice powstała wiosną **1945 roku** (s. 124, 136). W 1948 roku dwanaście rodzin spróbowało chłopskiej spółdzielni produkcyjnej: wspólna ziemia, praca za „dniówki obrachunkowe” i ekipa rybacka z łodzią motorową. Po czterech latach upadła. Został po niej dom nad morzem (s. 129–130). Spółdzielnia sprzedała go później belgradzkiej gminie Stari Grad na **kolonie dla dzieci**. Tak co lato w Mimicach wypoczywało kilka tysięcy dzieci z Belgradu (s. 131, 170).
+
+### Wino i ryba w Zagrzebiu, zanim pojawiły się samoobsługi
+
+W **1951 roku** spółdzielnia otworzyła w Zagrzebiu, przy ulicy Jurišićevej, winiarnię **„Loza”**. Do kieliszka wina dostawało się talerz drobnej smażonej ryby, „w systemie, który później nazwano samoobsługą”. Książka pisze, że było to jakieś dziesięć lat przed tym, jak sklepy samoobsługowe dotarły do Jugosławii (s. 168). W 1971 roku „Loza” zatrudniała piętnaście osób (s. 168).
+
+### Prąd, pod który wieś sama kopała
+
+Przez długi czas wieś nie miała prądu. Pieniądze zdobyli mieszkańcy Mimic żyjący w Splicie, spółdzielnia sprzedała swoją łódź i beczki, a mieszkańcy sami kopali doły pod słupy. Prąd dotarł w **1955 roku**. Na stacji transformatorowej napisano: „Towarzysz przy towarzyszu, zbudowała spółdzielnia” (s. 130).
+
+### Pieniądze tylko dla Mimic
+
+Od **1 maja 1957** spółdzielnia miała własne bony na 100, 500, 1000 i 5000 dinarów, drukowane w Splicie. Reporter tygodnika Globus pisał w 1963 roku, że mieszkańcy Mimic „wszystko sprzedają i kupują tylko za te swoje pieniądze” (s. 131, 151).
+
+### Wino rurą prosto do łodzi
+
+Ten sam reporter opisał plastikową rurę długości **270 metrów**, od piwnicy spółdzielni do portu Kutleša. Wino płynęło prosto do beczki na łodzi, a z łodzi dzwoniono telefonem polowym do piwnicy, gdy beczka była pełna (s. 151).
+
+### Spółdzielnia, która buduje wieś
+
+W latach 1958–1960 spółdzielnia zbudowała **Dom Spółdzielczy**, z piętrem na szkołę i mieszkaniem dla nauczyciela. Płaciła za stypendia, publiczną cysternę, wodociąg i drogę przez wieś (s. 130–131). W 1967 roku miała 132 członków z Mimic, Marušići, Pisaka i Medići oraz dziewięć jednostek: piwnicę na 40 wagonów wina w Mimicach, bufety w Omišu („Gusar”), Dugim Racie i Zagrzebiu („Loza” i „Trešnjevka”) oraz sklep z winem w Sinju (s. 135–136). W 1966 roku sprzedała 321 721 litrów czerwonego wina „Mali plavac” (s. 135).
+
+## Pierwszy Bal Punty
+
+W sobotę **17 sierpnia 1968** „Punta”, gazetka mieszkańców Mimic, urządziła pierwszy „Bal Punty”, przy domu Rudina przy starej drodze. Miejsca rezerwowało się za 3 dinary w biurze spółdzielni. Sprzedano 160 miejsc, a przyszło 400 osób i przyjechało 58 samochodów. Mieszkańcy przez dwa dni jedli „na kolanach”, bo wszystkie stoły pożyczyli na bal. Główną wygraną na loterii było prosię ważące 12 kilogramów (s. 137–139). Dwa lata później bal na Glavicy zgromadził około 500 osób (s. 141).
+
+Więcej o przeszłości wsi przeczytasz na stronie [Historia](/pl/historia/).
