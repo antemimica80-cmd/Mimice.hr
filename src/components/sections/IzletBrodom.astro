@@ -28,6 +28,15 @@ const T: Record<string, Tekst> = {
   cs: { kicker: 'Náš tip na jeden den', polazak: 'Odjezd', povratak: 'Návrat', ruta: 'Trasa', ukljuceno: 'V ceně', cijena: 'Cena', rez: 'Rezervovat termín', zovi: 'Zavolat / WhatsApp', vise: 'Více o výletu' },
 };
 const t = T[lang] ?? T.en;
+/* Dodatne fotografije broda (izvor 75, s dopuštenjem), samo na stranici izleta. */
+const DODATNE: Record<string, [string, string]> = {
+  hr: ['Kapetan za drvenim kormilom Jelena', 'Riblji piknik na brodu: lokarda s gradela, salata i kruh'],
+  en: ['The skipper at Jelen’s wooden wheel', 'Fish picnic on board: grilled mackerel, salad and bread'],
+  de: ['Der Kapitän am hölzernen Steuerrad der Jelen', 'Fischpicknick an Bord: gegrillte Makrele, Salat und Brot'],
+  pl: ['Kapitan przy drewnianym sterze Jelena', 'Rybny piknik na pokładzie: grillowana makrela, sałatka i chleb'],
+  cs: ['Kapitán u dřevěného kormidla Jelenu', 'Rybí piknik na palubě: grilovaná makrela, salát a chléb'],
+};
+const dod = DODATNE[lang] ?? DODATNE.en;
 const d = izlet?.data;
 const tel = d?.rezervacija?.telefon?.replace(/[^\d+]/g, '');
 const wa = tel ? `https://wa.me/${tel.replace('+', '')}` : undefined;
@@ -45,7 +54,15 @@ const cinjenice: [string, string | undefined][] = d
   izlet && d && (
     <aside class="izlet" id="brod" aria-labelledby="brod-h">
       {d.slika && (
-        <Polaroid src={d.slika} alt={d.slikaAlt ?? ''} tilt={-2} sizes="(min-width: 52rem) 20rem, 90vw" class="izlet-foto" />
+        <div class="izlet-fotke">
+          <Polaroid src={d.slika} alt={d.slikaAlt ?? ''} tilt={-2} sizes="(min-width: 52rem) 20rem, 90vw" class="izlet-foto" />
+          {!kratko && (
+            <div class="izlet-dodatne">
+              <Polaroid src="/img/foto/jelen-kormilo.jpg" alt={dod[0]} tilt={1.5} sizes="(min-width: 52rem) 12rem, 45vw" />
+              <Polaroid src="/img/foto/jelen-piknik.jpg" alt={dod[1]} tilt={-1} sizes="(min-width: 52rem) 8rem, 30vw" />
+            </div>
+          )}
+        </div>
       )}
       <div class="izlet-txt">
         <p class="hand izlet-kicker">
@@ -77,6 +94,14 @@ const cinjenice: [string, string | undefined][] = d
   )
 }
 <style>
+  .izlet-dodatne {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
+    align-items: start;
+    margin-top: var(--space-4);
+    max-width: 20rem;
+  }
   .izlet {
     position: relative;
     display: grid;

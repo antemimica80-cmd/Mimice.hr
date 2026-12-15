@@ -11,10 +11,10 @@ rezervacija:
   web: "https://jelenmimice.com/"
   telefon: "+385 92 500 6254"
   email: "jelenmimice@gmail.com"
-slika: /img/foto/lucica-barke.jpg
-slikaAlt: "Barke u lučici Juto u Mimicama"
+slika: /img/foto/jelen-ispred-plaze.jpg
+slikaAlt: "Brod Jelen usidren ispred plaže u Mimicama"
 redoslijed: 0
-izvori: [63, 64]
+izvori: [63, 64, 75]
 ---
 
 **Jelen** je brod iz Mimica: počeo je kao ribarski brod **1950.**, a danas vozi goste na Brač. Polazi u 10 sati iz luke Juto, gdje je i besplatan parking.

@@ -375,3 +375,15 @@
   slika: /img/foto/povijest-1946-djeca.jpg
   alt: { hr: "Velika skupina djece ispred terasa, 1946.", en: "A big group of kids in front of the terraces, 1946", de: "Eine große Kindergruppe vor den Terrassen, 1946", pl: "Duża grupa dzieci przed tarasami, 1946", cs: "Velká skupina dětí před terasami, 1946" }
   autor: "{{PROVJERITI: autor fotografije}}"
+- id: jelen-ispred-plaze
+  slika: /img/foto/jelen-ispred-plaze.jpg
+  alt: { hr: "Brod Jelen usidren ispred plaže u Mimicama", en: "The Jelen boat anchored off the beach in Mimice", de: "Das Boot Jelen vor dem Strand von Mimice vor Anker", pl: "Statek Jelen zakotwiczony przed plażą w Mimicach", cs: "Loď Jelen kotví před pláží v Mimicích" }
+  autor: "Brod Jelen (s dopuštenjem)"
+- id: jelen-kormilo
+  slika: /img/foto/jelen-kormilo.jpg
+  alt: { hr: "Kapetan za drvenim kormilom Jelena", en: "The skipper at Jelen’s wooden wheel", de: "Der Kapitän am hölzernen Steuerrad der Jelen", pl: "Kapitan przy drewnianym sterze Jelena", cs: "Kapitán u dřevěného kormidla Jelenu" }
+  autor: "Brod Jelen (s dopuštenjem)"
+- id: jelen-piknik
+  slika: /img/foto/jelen-piknik.jpg
+  alt: { hr: "Riblji piknik na brodu: lokarda s gradela, salata i kruh", en: "Fish picnic on board: grilled mackerel, salad and bread", de: "Fischpicknick an Bord: gegrillte Makrele, Salat und Brot", pl: "Rybny piknik na pokładzie: grillowana makrela, sałatka i chleb", cs: "Rybí piknik na palubě: grilovaná makrela, salát a chléb" }
+  autor: "Brod Jelen (s dopuštenjem)"

@@ -6,7 +6,7 @@ povratak: "około 16:00"
 ruta: "Mimice · Pučišća · rybny piknik · Povlja · Mimice"
 ukljuceno: "Ostrobok (lokarda) z grilla z oliwą, czosnkiem i natką pietruszki, sałatka, chleb, czerwone wino i sok. Jest też posiłek wegetariański."
 cijena: "dorośli 50 €, dzieci od 6 do 10 lat 25 €, dzieci do 6 lat bezpłatnie"
-slikaAlt: "Łodzie w małym porcie Juto w Mimicach"
+slikaAlt: "Statek Jelen zakotwiczony przed plażą w Mimicach"
 ---
 
 **Jelen** to statek z Mimic: zaczynał w **1950 roku** jako łódź rybacka, a dziś wozi gości na Brač. Wypływa o 10:00 z portu Juto, gdzie jest też bezpłatny parking.

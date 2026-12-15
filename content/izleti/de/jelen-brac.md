@@ -6,7 +6,7 @@ povratak: "gegen 16:00"
 ruta: "Mimice · Pučišća · Fischpicknick · Povlja · Mimice"
 ukljuceno: "Gegrillte Stöcker (Lokarda) mit Olivenöl, Knoblauch und Petersilie, Salat, Brot, Rotwein und Saft. Es gibt auch ein vegetarisches Essen."
 cijena: "Erwachsene 50 €, Kinder von 6 bis 10 Jahren 25 €, Kinder unter 6 Jahren kostenlos"
-slikaAlt: "Boote im kleinen Hafen Juto in Mimice"
+slikaAlt: "Das Boot Jelen vor dem Strand von Mimice vor Anker"
 ---
 
 **Jelen** ist ein Boot aus Mimice: Es begann **1950** als Fischerboot, heute bringt es Gäste nach Brač. Abfahrt ist um 10 Uhr im Hafen Juto, wo man auch kostenlos parkt.

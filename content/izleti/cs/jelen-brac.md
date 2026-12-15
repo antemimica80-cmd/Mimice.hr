@@ -6,7 +6,7 @@ povratak: "kolem 16:00"
 ruta: "Mimice · Pučišća · rybí piknik · Povlja · Mimice"
 ukljuceno: "Kranas (lokarda) z grilu s olivovým olejem, česnekem a petrželkou, salát, chléb, červené víno a džus. Je k dispozici i vegetariánské jídlo."
 cijena: "dospělí 50 €, děti od 6 do 10 let 25 €, děti do 6 let zdarma"
-slikaAlt: "Loďky v přístavu Juto v Mimicích"
+slikaAlt: "Loď Jelen kotví před pláží v Mimicích"
 ---
 
 **Jelen** je loď z Mimic: začínala v roce **1950** jako rybářská loď a dnes vozí hosty na Brač. Vyplouvá v 10 hodin z přístavu Juto, kde je i bezplatné parkoviště.

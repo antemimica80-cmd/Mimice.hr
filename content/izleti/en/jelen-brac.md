@@ -6,7 +6,7 @@ povratak: "around 16:00"
 ruta: "Mimice · Pučišća · fish picnic · Povlja · Mimice"
 ukljuceno: "Grilled horse mackerel (lokarda) with olive oil, garlic and parsley, salad, bread, red wine and juice. A vegetarian meal is also available."
 cijena: "adults €50, children aged 6 to 10 €25, children under 6 free"
-slikaAlt: "Boats in the little harbour of Juto in Mimice"
+slikaAlt: "The Jelen boat anchored off the beach in Mimice"
 ---
 
 **Jelen** is a boat from Mimice: it started out as a fishing boat in **1950**, and today it takes guests to Brač. It leaves at 10 am from Juto harbour, where parking is free.
