@@ -3,7 +3,7 @@
  * Sve činjenice potvrdio je vlasnik stranice (izvori 62 i 65 u content/_izvori.md):
  * plićak i pristup kolicima na obje plaže, 5–10 min hoda Juto–Kutleša,
  * dućan s pekarom 7–22, pošta 7–11, besplatan parking u luci Juto,
- * nema javnog WC-a na plažama, hlad je ograničen.
+ * nema javnog WC-a na plažama, hlad je ograničen; najbliža ljekarna je u Omišu (izvor 74).
  */
 import type { Locale } from '@/i18n';
 import type { OznakaIme } from '@/components/art/Oznaka.astro';
@@ -40,6 +40,7 @@ const hr: ObiteljTekst = {
   practical: [
     { label: 'Dućan i pekara', value: '7–22 h, na magistrali, uz Caffe bar Puntari' },
     { label: 'Pošta', value: '7–11 h, uz dućan' },
+    { label: 'Ljekarna', value: 'U Omišu, oko 20 min vožnje' },
     { label: 'Parking', value: 'Luka Juto, besplatno (u sezoni zna biti gužva)' },
     { label: 'WC na plaži', value: 'Javnog nema, gosti mogu koristiti onaj u kafiću' },
     { label: 'Hlad', value: 'Ima ga malo. Ponesite suncobran.' },
@@ -67,6 +68,7 @@ const en: ObiteljTekst = {
   practical: [
     { label: 'Grocery & bakery', value: '7 a.m.–10 p.m., on the main road next to Caffe bar Puntari' },
     { label: 'Post office', value: '7–11 a.m., next to the store' },
+    { label: 'Pharmacy', value: 'In Omiš, about a 20-minute drive' },
     { label: 'Parking', value: 'Juto harbor, free (can get busy in season)' },
     { label: 'Beach restrooms', value: 'No public ones; customers can use the café’s' },
     { label: 'Shade', value: 'Not much. Bring an umbrella.' },
@@ -94,6 +96,7 @@ const de: ObiteljTekst = {
   practical: [
     { label: 'Laden & Bäckerei', value: '7–22 Uhr, an der Magistrale neben dem Caffe bar Puntari' },
     { label: 'Post', value: '7–11 Uhr, neben dem Laden' },
+    { label: 'Apotheke', value: 'In Omiš, etwa 20 Minuten mit dem Auto' },
     { label: 'Parken', value: 'Hafen Juto, kostenlos (in der Saison oft voll)' },
     { label: 'WC am Strand', value: 'Kein öffentliches; Gäste der Cafés dürfen deren WC nutzen' },
     { label: 'Schatten', value: 'Wenig. Sonnenschirm mitbringen.' },
@@ -121,6 +124,7 @@ const pl: ObiteljTekst = {
   practical: [
     { label: 'Sklep i piekarnia', value: '7–22, przy magistrali, obok Caffe bar Puntari' },
     { label: 'Poczta', value: '7–11, obok sklepu' },
+    { label: 'Apteka', value: 'W Omišu, ok. 20 minut samochodem' },
     { label: 'Parking', value: 'Port Juto, bezpłatny (w sezonie bywa tłoczno)' },
     { label: 'WC na plaży', value: 'Publicznego nie ma; goście mogą korzystać z WC w kawiarni' },
     { label: 'Cień', value: 'Niewiele. Weźcie parasol.' },
@@ -148,6 +152,7 @@ const cs: ObiteljTekst = {
   practical: [
     { label: 'Obchod a pekárna', value: '7–22 h, u magistrály vedle Caffe bar Puntari' },
     { label: 'Pošta', value: '7–11 h, vedle obchodu' },
+    { label: 'Lékárna', value: 'V Omiši, asi 20 minut autem' },
     { label: 'Parkování', value: 'Přístav Juto, zdarma (v sezóně bývá plno)' },
     { label: 'WC na pláži', value: 'Veřejné není; hosté mohou použít WC v kavárně' },
     { label: 'Stín', value: 'Málo. Vezměte si slunečník.' },
