@@ -393,3 +393,45 @@
 - id: crkva-vrata
   slika: /img/foto/crkva-vrata.jpg
   alt: { hr: "Ulaz u crkvu sv. Roka s godinom 1912. iznad vrata, desno mjesno groblje i more", en: "Entrance to St Roch’s church with the year 1912 above the door, the village cemetery and the sea to the right", de: "Eingang der Kirche St. Rochus mit der Jahreszahl 1912 über der Tür, rechts der Friedhof und das Meer", pl: "Wejście do kościoła św. Rocha z rokiem 1912 nad drzwiami, po prawej cmentarz i morze", cs: "Vchod do kostela sv. Rocha s letopočtem 1912 nad dveřmi, vpravo hřbitov a moře" }
+- id: kutlesa-ruzicasti-oblak
+  slika: /img/foto/kutlesa-ruzicasti-oblak.jpg
+  alt: { hr: "Ružičasti oblak nad stijenama i valovima na Kutleši", en: "Pink cloud over the rocks and waves at Kutleša", de: "Rosa Wolke über Felsen und Wellen in Kutleša", pl: "Różowa chmura nad skałami i falami na Kutleši", cs: "Růžový mrak nad skalami a vlnami na Kutleši" }
+- id: kutlesa-sunce-stijene
+  slika: /img/foto/kutlesa-sunce-stijene.jpg
+  alt: { hr: "Sunce iza stijena, more mirno kao ogledalo", en: "Sun behind the rocks, the sea as still as a mirror", de: "Sonne hinter den Felsen, das Meer glatt wie ein Spiegel", pl: "Słońce za skałami, morze gładkie jak lustro", cs: "Slunce za skalami, moře hladké jako zrcadlo" }
+- id: kutlesa-sljunak-oblaci
+  slika: /img/foto/kutlesa-sljunak-oblaci.jpg
+  alt: { hr: "Bijeli šljunak, prozirno more i oblaci nad kanalom", en: "White pebbles, clear water and clouds over the channel", de: "Weißer Kies, klares Wasser und Wolken über dem Kanal", pl: "Biały żwir, przejrzyste morze i chmury nad kanałem", cs: "Bílé oblázky, průzračné moře a mraky nad kanálem" }
+- id: kutlesa-brod-zaljev
+  slika: /img/foto/kutlesa-brod-zaljev.jpg
+  alt: { hr: "Kutleša odozgo: stijene u moru i brodica u zaljevu", en: "Kutleša from above: rocks in the sea and a boat in the bay", de: "Kutleša von oben: Felsen im Meer und ein Boot in der Bucht", pl: "Kutleša z góry: skały w morzu i łódka w zatoce", cs: "Kutleša shora: skály v moři a člun v zátoce" }
+- id: kutlesa-sa-staze
+  slika: /img/foto/kutlesa-sa-staze.jpg
+  alt: { hr: "Velike bijele stijene na Kutleši", en: "Big white rocks at Kutleša", de: "Große weiße Felsen in Kutleša", pl: "Duże białe skały na Kutleši", cs: "Velké bílé skály na Kutleši" }
+- id: kutlesa-stijene-oblaci
+  slika: /img/foto/kutlesa-stijene-oblaci.jpg
+  alt: { hr: "Kutleša odozgo: stijene, plaža i duboko plavo more", en: "Kutleša from above: rocks, beach and deep blue sea", de: "Kutleša von oben: Felsen, Strand und tiefblaues Meer", pl: "Kutleša z góry: skały, plaża i głęboko niebieskie morze", cs: "Kutleša shora: skály, pláž a temně modré moře" }
+- id: kutlesa-s-mora
+  slika: /img/foto/kutlesa-s-mora.jpg
+  alt: { hr: "Kutleša s mora: tirkizno more, borovi i kuće ispod brda", en: "Kutleša from the sea: turquoise water, pines and houses below the hill", de: "Kutleša vom Meer aus: türkisfarbenes Wasser, Pinien und Häuser unter dem Hang", pl: "Kutleša od strony morza: turkusowa woda, sosny i domy pod wzgórzem", cs: "Kutleša z moře: tyrkysová voda, borovice a domy pod kopcem" }
+- id: zalazak-bor-staza
+  slika: /img/foto/zalazak-bor-staza.jpg
+  alt: { hr: "Sunce zalazi iza bora, uz stazu iznad mora", en: "The sun setting behind a pine, by a path above the sea", de: "Die Sonne geht hinter einer Kiefer unter, am Weg über dem Meer", pl: "Słońce zachodzi za sosną, przy ścieżce nad morzem", cs: "Slunce zapadá za borovicí u stezky nad mořem" }
+- id: zrake-iza-brda
+  slika: /img/foto/zrake-iza-brda.jpg
+  alt: { hr: "Sunčeve zrake iza brda i galeb na nebu", en: "Sunbeams behind the hills and a gull in the sky", de: "Sonnenstrahlen hinter den Bergen und eine Möwe am Himmel", pl: "Promienie słońca za górami i mewa na niebie", cs: "Sluneční paprsky za horami a racek na nebi" }
+- id: zalazak-crveni
+  slika: /img/foto/zalazak-crveni.jpg
+  alt: { hr: "Crveni zalazak: sunce dodiruje more", en: "Red sunset: the sun touching the sea", de: "Roter Sonnenuntergang: die Sonne berührt das Meer", pl: "Czerwony zachód: słońce dotyka morza", cs: "Rudý západ: slunce se dotýká moře" }
+- id: valovi-stijene
+  slika: /img/foto/valovi-stijene.jpg
+  alt: { hr: "Valovi se razbijaju o stijene", en: "Waves breaking on the rocks", de: "Wellen brechen sich an den Felsen", pl: "Fale rozbijają się o skały", cs: "Vlny se tříští o skály" }
+- id: valovi-biokovo
+  slika: /img/foto/valovi-biokovo.jpg
+  alt: { hr: "Valovi i stijene, u pozadini Biokovo", en: "Waves and rocks, Biokovo behind", de: "Wellen und Felsen, dahinter das Biokovo", pl: "Fale i skały, w tle Biokovo", cs: "Vlny a skály, v pozadí Biokovo" }
+- id: mimice-panorama
+  slika: /img/foto/mimice-panorama.jpg
+  alt: { hr: "Mimice odozgo: kuće među borovima, more i u daljini Biokovo", en: "Mimice from above: houses among the pines, the sea and Biokovo in the distance", de: "Mimice von oben: Häuser zwischen Pinien, das Meer und in der Ferne das Biokovo", pl: "Mimice z góry: domy wśród sosen, morze, w oddali Biokovo", cs: "Mimice shora: domy mezi borovicemi, moře a v dálce Biokovo" }
+- id: mjesto-s-mora
+  slika: /img/foto/mjesto-s-mora.jpg
+  alt: { hr: "Kuće na padini i plaža, s mora", en: "Houses on the hillside and a beach, from the sea", de: "Häuser am Hang und ein Strand, vom Meer aus", pl: "Domy na zboczu i plaża, od strony morza", cs: "Domy na svahu a pláž, z moře" }

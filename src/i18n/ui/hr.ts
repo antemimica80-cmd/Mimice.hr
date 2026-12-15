@@ -96,7 +96,7 @@ const hr = {
     subtitle: 'Mirno mjesto uz more na Omiškoj rivijeri, između Omiša i Makarske.',
     ctaBeaches: 'Pogledajte plaže',
     ctaPlan: 'Kako doći',
-    imageAlt: 'Plaža Kutleša odozgo: velike stijene u tirkiznom moru, u daljini Biokovo',
+    imageAlt: 'Mimice odozgo: kuće među borovima, more i u daljini Biokovo',
   },
   emergency: {
     title: 'Hitni brojevi',

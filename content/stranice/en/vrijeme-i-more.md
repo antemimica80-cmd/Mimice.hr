@@ -13,6 +13,8 @@ fotografije:
   - { src: /img/foto/snijeg-cesta.jpg, opis: "Rare snow above Mimice, sunshine and a view of the sea" }
   - { src: /img/foto/juto-zima.jpg, opis: "Juto beach in winter, empty and calm" }
   - { src: /img/foto/jutro-plaza.jpg, opis: "An empty beach early in the morning, the sea flat as glass" }
+  - { src: /img/foto/valovi-stijene.jpg, opis: "Waves breaking on the rocks" }
+  - { src: /img/foto/valovi-biokovo.jpg, opis: "Waves and rocks, Biokovo behind" }
 ---
 
 ## Best time to visit

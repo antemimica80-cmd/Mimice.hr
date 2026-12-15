@@ -97,7 +97,7 @@ const cs: UiDict = {
     subtitle: 'Klidná přímořská obec na Omišské riviéře, mezi Omišem a Makarskou.',
     ctaBeaches: 'Prohlédněte si pláže',
     ctaPlan: 'Jak se k nám dostat',
-    imageAlt: 'Pláž Kutleša shora: velké skály v tyrkysovém moři, v dálce Biokovo',
+    imageAlt: 'Mimice shora: domy mezi borovicemi, moře a v dálce Biokovo',
   },
   emergency: {
     title: 'Tísňové linky',

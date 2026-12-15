@@ -13,6 +13,8 @@ fotografije:
   - { src: /img/foto/snijeg-cesta.jpg, opis: "Vzácný sníh nad Mimicemi, slunce a výhled na moře" }
   - { src: /img/foto/juto-zima.jpg, opis: "Pláž Juto v zimě, prázdná a klidná" }
   - { src: /img/foto/jutro-plaza.jpg, opis: "Prázdná pláž časně ráno, moře hladké jako zrcadlo" }
+  - { src: /img/foto/valovi-stijene.jpg, opis: "Vlny se tříští o skály" }
+  - { src: /img/foto/valovi-biokovo.jpg, opis: "Vlny a skály, v pozadí Biokovo" }
 ---
 
 ## Nejlepší doba návštěvy

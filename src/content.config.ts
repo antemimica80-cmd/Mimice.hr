@@ -58,6 +58,8 @@ const plaze = defineCollection({
     slika: z.string().optional(),
     slikaAlt: z.string().optional(),
     fotografije: z.array(z.object({ src: z.string(), opis: z.string() })).optional(),
+    /** Kratki video (mp4, bez zvuka) s posterom i opisom. */
+    video: z.object({ src: z.string(), poster: z.string(), opis: z.string() }).optional(),
     istaknuto: z.boolean().optional(),
     redoslijed: z.number().optional(),
     izvori,

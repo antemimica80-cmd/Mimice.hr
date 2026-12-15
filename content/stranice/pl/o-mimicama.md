@@ -12,6 +12,8 @@ fotografije:
   - { src: /img/foto/staro-selo-jesen.jpg, opis: "Kamienny dom porośnięty czerwonym bluszczem, dzwonnica i morze" }
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša ze ścieżki nad plażą, błękitne morze aż po Biokovo" }
   - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Ciężarówka Spółdzielni rolniczej Mimice i skrzynki z owocami" }
+  - { src: /img/foto/mimice-panorama.jpg, opis: "Mimice z góry: domy wśród sosen, morze, w oddali Biokovo" }
+  - { src: /img/foto/mjesto-s-mora.jpg, opis: "Domy na zboczu i plaża, od strony morza" }
 ---
 
 ## Położenie

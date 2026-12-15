@@ -22,6 +22,7 @@ slikaAlt: "Plaža Kutleša odozgo: velike stijene u tirkiznom moru, u daljini Bi
 istaknuto: true
 redoslijed: 2
 izvori: [4, 6, 62, 63, 65, 77]
+video: { src: /video/kutlesa-mirno-more.mp4, poster: /img/foto/kutlesa-mirno-more.jpg, opis: "Kutleša u sumrak: mirno more i stijene" }
 fotografije:
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša s puta iznad plaže, plavo more do Biokova" }
   - { src: /img/foto/plaza-stijene-odozgo.jpg, opis: "Stijene u moru uz šljunčanu plažu, odozgo" }
@@ -35,6 +36,13 @@ fotografije:
   - { src: /img/foto/plaza-masline.jpg, opis: "Plaža i tirkizno more između maslina" }
   - { src: /img/foto/plaza-obitelji.jpg, opis: "Kutleša ljeti: suncobrani, obitelji i plitko more" }
   - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Izlazak sunca na plaži" }
+  - { src: /img/foto/kutlesa-ruzicasti-oblak.jpg, opis: "Ružičasti oblak nad stijenama i valovima na Kutleši" }
+  - { src: /img/foto/kutlesa-sunce-stijene.jpg, opis: "Sunce iza stijena, more mirno kao ogledalo" }
+  - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "Bijeli šljunak, prozirno more i oblaci nad kanalom" }
+  - { src: /img/foto/kutlesa-brod-zaljev.jpg, opis: "Kutleša odozgo: stijene u moru i brodica u zaljevu" }
+  - { src: /img/foto/kutlesa-sa-staze.jpg, opis: "Velike bijele stijene na Kutleši" }
+  - { src: /img/foto/kutlesa-stijene-oblaci.jpg, opis: "Kutleša odozgo: stijene, plaža i duboko plavo more" }
+  - { src: /img/foto/kutlesa-s-mora.jpg, opis: "Kutleša s mora: tirkizno more, borovi i kuće ispod brda" }
 ---
 
 Kutleša je, uz Juto, **najpoznatija plaža u Mimicama**. Najugodnija je u kasno popodne.

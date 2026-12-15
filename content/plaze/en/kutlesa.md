@@ -10,6 +10,7 @@ djeca: "Yes: shallow water, and you can get there with a pram."
 psi: "Yes, in a separate, marked part of the beach."
 savjet: "{{PROVJERITI: savjet domaćina za Kutlešu}}"
 slikaAlt: "Kutleša beach from above: big rocks in the turquoise sea, Biokovo in the distance"
+video: { src: /video/kutlesa-mirno-more.mp4, poster: /img/foto/kutlesa-mirno-more.jpg, opis: "Kutleša at dusk: calm sea and rocks" }
 fotografije:
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša from the path above, blue sea all the way to Biokovo" }
   - { src: /img/foto/plaza-stijene-odozgo.jpg, opis: "Rocks in the sea beside a pebble beach, from above" }
@@ -23,6 +24,13 @@ fotografije:
   - { src: /img/foto/plaza-masline.jpg, opis: "The beach and turquoise sea framed by olive trees" }
   - { src: /img/foto/plaza-obitelji.jpg, opis: "Kutleša in summer: umbrellas, families and shallow water" }
   - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Sunrise on the beach" }
+  - { src: /img/foto/kutlesa-ruzicasti-oblak.jpg, opis: "Pink cloud over the rocks and waves at Kutleša" }
+  - { src: /img/foto/kutlesa-sunce-stijene.jpg, opis: "Sun behind the rocks, the sea as still as a mirror" }
+  - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "White pebbles, clear water and clouds over the channel" }
+  - { src: /img/foto/kutlesa-brod-zaljev.jpg, opis: "Kutleša from above: rocks in the sea and a boat in the bay" }
+  - { src: /img/foto/kutlesa-sa-staze.jpg, opis: "Big white rocks at Kutleša" }
+  - { src: /img/foto/kutlesa-stijene-oblaci.jpg, opis: "Kutleša from above: rocks, beach and deep blue sea" }
+  - { src: /img/foto/kutlesa-s-mora.jpg, opis: "Kutleša from the sea: turquoise water, pines and houses below the hill" }
 ---
 
 Together with Juto, Kutleša is **the best-known beach in Mimice**. It is most pleasant in the late afternoon.

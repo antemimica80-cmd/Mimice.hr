@@ -12,6 +12,8 @@ fotografije:
   - { src: /img/foto/staro-selo-jesen.jpg, opis: "Steinhaus mit rotem Efeu, Glockenturm und Meer" }
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša vom Weg oberhalb des Strandes, blaues Meer bis zum Biokovo" }
   - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Lastwagen der Landwirtschaftsgenossenschaft Mimice mit Obstkisten" }
+  - { src: /img/foto/mimice-panorama.jpg, opis: "Mimice von oben: Häuser zwischen Pinien, das Meer und in der Ferne das Biokovo" }
+  - { src: /img/foto/mjesto-s-mora.jpg, opis: "Häuser am Hang und ein Strand, vom Meer aus" }
 ---
 
 ## Lage

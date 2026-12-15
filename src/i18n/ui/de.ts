@@ -97,7 +97,7 @@ const de: UiDict = {
     subtitle: 'Ein ruhiger Ort am Meer an der Riviera von Omiš, zwischen Omiš und Makarska.',
     ctaBeaches: 'Strände ansehen',
     ctaPlan: 'Anreise',
-    imageAlt: 'Der Strand Kutleša von oben: große Felsen im türkisfarbenen Meer, in der Ferne das Biokovo',
+    imageAlt: 'Mimice von oben: Häuser zwischen Pinien, das Meer und in der Ferne das Biokovo',
   },
   emergency: {
     title: 'Notrufnummern',

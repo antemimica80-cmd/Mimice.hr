@@ -14,6 +14,9 @@ fotografije:
   - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Sunrise on the beach" }
   - { src: /img/foto/mjesecina-more.jpg, opis: "Moonlight on the sea, lights along the coast" }
   - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Bougainvillea in bloom, the moon behind it" }
+  - { src: /img/foto/zalazak-bor-staza.jpg, opis: "The sun setting behind a pine, by a path above the sea" }
+  - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sunbeams behind the hills and a gull in the sky" }
+  - { src: /img/foto/zalazak-crveni.jpg, opis: "Red sunset: the sun touching the sea" }
 ---
 
 The same scene every evening, yet never the same. One night the sky is pink, the next it is golden, and after the bura everything is so clear you feel you could reach out and touch Brač.

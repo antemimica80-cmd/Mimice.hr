@@ -12,6 +12,8 @@ fotografije:
   - { src: /img/foto/staro-selo-jesen.jpg, opis: "Kamenný dům porostlý červeným břečťanem, zvonice a moře" }
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša z cesty nad pláží, modré moře až k Biokovu" }
   - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Nákladní auto Zemědělského družstva Mimice a bedny s ovocem" }
+  - { src: /img/foto/mimice-panorama.jpg, opis: "Mimice shora: domy mezi borovicemi, moře a v dálce Biokovo" }
+  - { src: /img/foto/mjesto-s-mora.jpg, opis: "Domy na svahu a pláž, z moře" }
 ---
 
 ## Poloha

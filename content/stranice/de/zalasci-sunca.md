@@ -14,6 +14,9 @@ fotografije:
   - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Sonnenaufgang am Strand" }
   - { src: /img/foto/mjesecina-more.jpg, opis: "Mondlicht auf dem Meer, Lichter entlang der Küste" }
   - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Blühende Bougainvillea, dahinter der Mond" }
+  - { src: /img/foto/zalazak-bor-staza.jpg, opis: "Die Sonne geht hinter einer Kiefer unter, am Weg über dem Meer" }
+  - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sonnenstrahlen hinter den Bergen und eine Möwe am Himmel" }
+  - { src: /img/foto/zalazak-crveni.jpg, opis: "Roter Sonnenuntergang: die Sonne berührt das Meer" }
 ---
 
 Jeden Abend dasselbe Bild, und doch nie dasselbe. Einmal ist der Himmel rosa, ein anderes Mal golden, und nach der Bora ist alles so klar, dass man meint, Brač berühren zu können.

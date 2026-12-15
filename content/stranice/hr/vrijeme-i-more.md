@@ -15,6 +15,8 @@ fotografije:
   - { src: /img/foto/snijeg-cesta.jpg, opis: "Rijetki snijeg iznad Mimica, sunce i pogled na more" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaža Juto zimi, prazna i mirna" }
   - { src: /img/foto/jutro-plaza.jpg, opis: "Prazna plaža rano ujutro, more mirno kao ulje" }
+  - { src: /img/foto/valovi-stijene.jpg, opis: "Valovi se razbijaju o stijene" }
+  - { src: /img/foto/valovi-biokovo.jpg, opis: "Valovi i stijene, u pozadini Biokovo" }
 ---
 
 ## Najbolje vrijeme za posjet

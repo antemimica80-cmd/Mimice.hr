@@ -14,6 +14,8 @@ fotografije:
   - { src: /img/foto/staro-selo-jesen.jpg, opis: "Kamena kuća obrasla crvenim bršljanom, zvonik i more" }
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša s puta iznad plaže, plavo more do Biokova" }
   - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Kamion Poljoprivredne zadruge Mimice i sanduci voća" }
+  - { src: /img/foto/mimice-panorama.jpg, opis: "Mimice odozgo: kuće među borovima, more i u daljini Biokovo" }
+  - { src: /img/foto/mjesto-s-mora.jpg, opis: "Kuće na padini i plaža, s mora" }
 ---
 
 ## Položaj

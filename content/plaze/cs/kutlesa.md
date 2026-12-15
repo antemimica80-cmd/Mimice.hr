@@ -10,6 +10,7 @@ djeca: "Ano: je tu mělčina a dostanete se sem i s kočárkem."
 psi: "Ano, na zvláštní, označené části pláže."
 savjet: "{{PROVJERITI: savjet domaćina za Kutlešu}}"
 slikaAlt: "Pláž Kutleša shora: velké skály v tyrkysovém moři, v dálce Biokovo"
+video: { src: /video/kutlesa-mirno-more.mp4, poster: /img/foto/kutlesa-mirno-more.jpg, opis: "Kutleša za soumraku: klidné moře a skály" }
 fotografije:
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša z cesty nad pláží, modré moře až k Biokovu" }
   - { src: /img/foto/plaza-stijene-odozgo.jpg, opis: "Skály v moři u oblázkové pláže, shora" }
@@ -23,6 +24,13 @@ fotografije:
   - { src: /img/foto/plaza-masline.jpg, opis: "Pláž a tyrkysové moře mezi olivovníky" }
   - { src: /img/foto/plaza-obitelji.jpg, opis: "Kutleša v létě: slunečníky, rodiny a mělké moře" }
   - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Východ slunce na pláži" }
+  - { src: /img/foto/kutlesa-ruzicasti-oblak.jpg, opis: "Růžový mrak nad skalami a vlnami na Kutleši" }
+  - { src: /img/foto/kutlesa-sunce-stijene.jpg, opis: "Slunce za skalami, moře hladké jako zrcadlo" }
+  - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "Bílé oblázky, průzračné moře a mraky nad kanálem" }
+  - { src: /img/foto/kutlesa-brod-zaljev.jpg, opis: "Kutleša shora: skály v moři a člun v zátoce" }
+  - { src: /img/foto/kutlesa-sa-staze.jpg, opis: "Velké bílé skály na Kutleši" }
+  - { src: /img/foto/kutlesa-stijene-oblaci.jpg, opis: "Kutleša shora: skály, pláž a temně modré moře" }
+  - { src: /img/foto/kutlesa-s-mora.jpg, opis: "Kutleša z moře: tyrkysová voda, borovice a domy pod kopcem" }
 ---
 
 Spolu s Jutem je Kutleša **nejznámější pláží v Mimicích**. Nejpříjemnější je pozdě odpoledne.

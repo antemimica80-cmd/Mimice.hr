@@ -14,6 +14,9 @@ fotografije:
   - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Wschód słońca na plaży" }
   - { src: /img/foto/mjesecina-more.jpg, opis: "Światło księżyca na morzu, światła wzdłuż wybrzeża" }
   - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Kwitnąca bugenwilla, za nią księżyc" }
+  - { src: /img/foto/zalazak-bor-staza.jpg, opis: "Słońce zachodzi za sosną, przy ścieżce nad morzem" }
+  - { src: /img/foto/zrake-iza-brda.jpg, opis: "Promienie słońca za górami i mewa na niebie" }
+  - { src: /img/foto/zalazak-crveni.jpg, opis: "Czerwony zachód: słońce dotyka morza" }
 ---
 
 Co wieczór ten sam widok, a nigdy taki sam. Raz niebo jest różowe, innym razem złote, a po burze wszystko widać tak wyraźnie, że wydaje się, iż można dotknąć Braču.

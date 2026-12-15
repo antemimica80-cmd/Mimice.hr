@@ -16,6 +16,9 @@ fotografije:
   - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Izlazak sunca na plaži" }
   - { src: /img/foto/mjesecina-more.jpg, opis: "Mjesečina na moru, svjetla uz obalu" }
   - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Bugenvilija u cvatu, iza mjesec" }
+  - { src: /img/foto/zalazak-bor-staza.jpg, opis: "Sunce zalazi iza bora, uz stazu iznad mora" }
+  - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sunčeve zrake iza brda i galeb na nebu" }
+  - { src: /img/foto/zalazak-crveni.jpg, opis: "Crveni zalazak: sunce dodiruje more" }
 ---
 
 Svake večeri isti prizor, a nikad isti. Jednom je nebo ružičasto, drugi put zlatno, a poslije bure sve se vidi tako jasno da vam se čini da možete dohvatiti Brač.

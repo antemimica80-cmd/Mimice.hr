@@ -12,6 +12,8 @@ fotografije:
   - { src: /img/foto/staro-selo-jesen.jpg, opis: "Stone house covered in red ivy, the bell tower and the sea" }
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša from the path above, blue sea all the way to Biokovo" }
   - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Mimice farming co-op truck with crates of fruit" }
+  - { src: /img/foto/mimice-panorama.jpg, opis: "Mimice from above: houses among the pines, the sea and Biokovo in the distance" }
+  - { src: /img/foto/mjesto-s-mora.jpg, opis: "Houses on the hillside and a beach, from the sea" }
 ---
 
 ## Location

@@ -13,6 +13,8 @@ fotografije:
   - { src: /img/foto/snijeg-cesta.jpg, opis: "Seltener Schnee über Mimice, Sonne und Blick aufs Meer" }
   - { src: /img/foto/juto-zima.jpg, opis: "Strand Juto im Winter, leer und ruhig" }
   - { src: /img/foto/jutro-plaza.jpg, opis: "Ein leerer Strand am frühen Morgen, das Meer spiegelglatt" }
+  - { src: /img/foto/valovi-stijene.jpg, opis: "Wellen brechen sich an den Felsen" }
+  - { src: /img/foto/valovi-biokovo.jpg, opis: "Wellen und Felsen, dahinter das Biokovo" }
 ---
 
 ## Die beste Reisezeit

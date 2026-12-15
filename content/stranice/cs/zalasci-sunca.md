@@ -14,6 +14,9 @@ fotografije:
   - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Východ slunce na pláži" }
   - { src: /img/foto/mjesecina-more.jpg, opis: "Měsíční světlo na moři, světla podél pobřeží" }
   - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Kvetoucí bugénvilea, za ní měsíc" }
+  - { src: /img/foto/zalazak-bor-staza.jpg, opis: "Slunce zapadá za borovicí u stezky nad mořem" }
+  - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sluneční paprsky za horami a racek na nebi" }
+  - { src: /img/foto/zalazak-crveni.jpg, opis: "Rudý západ: slunce se dotýká moře" }
 ---
 
 Každý večer stejný obraz, a přece nikdy stejný. Jednou je nebe růžové, jindy zlaté a po bóře je všechno vidět tak jasně, že máte pocit, že na Brač dosáhnete.

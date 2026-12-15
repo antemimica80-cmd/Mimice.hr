@@ -13,6 +13,8 @@ fotografije:
   - { src: /img/foto/snijeg-cesta.jpg, opis: "Rzadki śnieg nad Mimicami, słońce i widok na morze" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaża Juto zimą, pusta i spokojna" }
   - { src: /img/foto/jutro-plaza.jpg, opis: "Pusta plaża wcześnie rano, morze gładkie jak lustro" }
+  - { src: /img/foto/valovi-stijene.jpg, opis: "Fale rozbijają się o skały" }
+  - { src: /img/foto/valovi-biokovo.jpg, opis: "Fale i skały, w tle Biokovo" }
 ---
 
 ## Najlepszy czas na przyjazd

@@ -97,6 +97,14 @@ const schema: Record<string, unknown> = {
         />
       </aside>
     </div>
+    {d.video && (
+      <figure class="plaza-video">
+        <video controls muted playsinline loop preload="none" poster={d.video.poster} aria-label={d.video.opis}>
+          <source src={d.video.src} type="video/mp4" />
+        </video>
+        <figcaption>{d.video.opis}</figcaption>
+      </figure>
+    )}
     {d.fotografije && <FotoNiz fotografije={d.fotografije} />}
     <Valovi class="razdjelnik" />
     <h2 class="druge">{L.allBeaches}</h2>
@@ -104,6 +112,22 @@ const schema: Record<string, unknown> = {
   </article>
 </BaseLayout>
 <style>
+  .plaza-video {
+    margin: var(--space-6) 0 0;
+  }
+  .plaza-video video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--radius, 0.75rem);
+    background: #0e2f40;
+    object-fit: cover;
+  }
+  .plaza-video figcaption {
+    margin-top: var(--space-2);
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
   .plaza {
     padding-block: var(--space-5) var(--space-6);
   }
