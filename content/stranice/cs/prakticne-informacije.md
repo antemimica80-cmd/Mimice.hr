@@ -2,6 +2,7 @@
 title: Praktické
 description: "Obchody, lékárna, ambulance v Omiši, předpověď počasí a teplota moře, tísňová čísla a časté dotazy k Mimicím."
 lead: "Na co se nás hosté ptají nejčastěji: kde je obchod a lékárna, jaké bude počasí, komu volat, když je potřeba pomoc."
+slikaAlt: "Kamenné molo, průzračné moře a Mimice pod skalami"
 ---
 
 ## Obchody a služby v Mimicích

@@ -4,15 +4,16 @@ description: "Zachody słońca w Mimicach: o której słońce zachodzi w poszcze
 lead: "Mówimy, że są najpiękniejsze na świecie. Przyjedźcie i powiedzcie nam, czy mamy rację."
 slikaAlt: "Różowe i pomarańczowe niebo nad kanałem Brački o zachodzie słońca, na pierwszym planie sosny i dach domu"
 fotografije:
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fioletowy zmierzch nad Bračem" }
+  - { src: /img/foto/zalazak-zlatni.jpg, opis: "Złoty zachód słońca, spokojne morze i sylwetka Braču" }
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fioletowy zachód nad Bračem, przez gałęzie sosny" }
   - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Zachód słońca nad molo" }
-  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Wschód też jest piękny: różowe Biokovo" }
-  - src: /img/foto/zalazak-zlatni.jpg
-    opis: "Złoty zachód, morze gładkie jak oliwa"
-  - src: /img/foto/spomenik-iseljenicima.jpg
-    opis: "Niebieska godzina nad wsią"
-  - src: /img/foto/nevera.jpg
-    opis: "Burza też ma swoje piękno"
+  - { src: /img/foto/stijene-zalazak.jpg, opis: "Skały na brzegu przed zachodem słońca" }
+  - { src: /img/foto/zalazak-bor.jpg, opis: "Zmierzch przez koronę sosny, w dole światła wioski" }
+  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruiny starej wsi o zachodzie słońca, poniżej kościół i morze" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Świt, Biokovo nabiera różu" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Wschód słońca na plaży" }
+  - { src: /img/foto/mjesecina-more.jpg, opis: "Światło księżyca na morzu, światła wzdłuż wybrzeża" }
+  - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Kwitnąca bugenwilla, za nią księżyc" }
 ---
 
 Co wieczór ten sam widok, a nigdy taki sam. Raz niebo jest różowe, innym razem złote, a po burze wszystko widać tak wyraźnie, że wydaje się, iż można dotknąć Braču.

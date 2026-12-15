@@ -11,12 +11,22 @@ psi: "Yes, in a separate, marked part of the beach."
 savjet: "Come after five in the afternoon. The sun is gentler then and the pebbles no longer burn."
 slikaAlt: "Juto beach in summer: pebbles, turquoise sea, the little harbour and houses below Omiška Dinara"
 fotografije:
-  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Juto from the west end, the harbour and Biokovo behind" }
-  - { src: /img/foto/juto-zima.jpg, opis: "Juto in winter" }
-  - { src: /img/foto/juto-odozgo.jpg, opis: "Juto from above, from the path over the village" }
-  - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Below the cliffs of Omiška Dinara" }
-  - { src: /img/foto/lucica-barke.jpg, opis: "The little harbour by the beach" }
-  - { src: /img/foto/juto-vecer.jpg, opis: "Evening on the pier" }
+  - { src: /img/foto/porat-noc-barke.jpg, opis: "Boats in the harbor at night, lights on the water" }
+  - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Sailing boats in the harbor, 1960" }
+  - { src: /img/foto/juto-odozgo.jpg, opis: "Juto from above through the greenery, clouds and Omiška Dinara overhead" }
+  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Juto beach with the village, the harbour and Biokovo behind it" }
+  - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Juto beach: pebbles and turquoise sea below the cliffs of Omiška Dinara" }
+  - { src: /img/foto/plaza-pod-dinarom-2.jpg, opis: "Juto: rocky shore below Omiška Dinara, clear sea" }
+  - { src: /img/foto/lucica-barke.jpg, opis: "Boats in the small harbour at Juto, water clear to the bottom" }
+  - { src: /img/foto/mol-zeleno-svjetlo.jpg, opis: "The pier with its little green harbour light" }
+  - { src: /img/foto/mol-i-mjesto.jpg, opis: "Stone pier, clear sea and Mimice below the cliffs" }
+  - { src: /img/foto/porat-odozgo.jpg, opis: "The harbour and waterfront houses from above, Biokovo behind" }
+  - { src: /img/foto/porat-pergola.jpg, opis: "The harbour seen from under a pergola, boats on their moorings" }
+  - { src: /img/foto/juto-vecer.jpg, opis: "Evening on the pier, village lights reflected in the sea" }
+  - { src: /img/foto/plaza-noc-valovi.jpg, opis: "Waves on the beach at night, the village lights behind" }
+  - { src: /img/foto/porat-noc-mjesec.jpg, opis: "The harbour at night under the moon" }
+  - { src: /img/foto/juto-zima.jpg, opis: "Juto beach in winter, empty and calm" }
+  - { src: /img/foto/porat-bura.jpg, opis: "The harbour from above while the bura blows" }
 ---
 
 Juto is one of the two beaches we locals go to ourselves. Together with Kutleša it is the best-known beach in Mimice.

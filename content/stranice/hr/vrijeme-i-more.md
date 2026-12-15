@@ -5,6 +5,16 @@ lead: "Prognoza, temperatura mora i kad je najbolje doći."
 izvori: [1]
 slika: /img/foto/nevera.jpg
 slikaAlt: "Oblaci nad morem prije nevere"
+fotografije:
+  - { src: /img/foto/plaza-nevera.jpg, opis: "Olujni oblaci nad plažom" }
+  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Oblaci nad kanalom prije nevere" }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "Duga nad Mimicama i Bračkim kanalom" }
+  - { src: /img/foto/duga-cempres.jpg, opis: "Duga nad mjestom, čempres i krovovi" }
+  - { src: /img/foto/porat-bura.jpg, opis: "Porat odozgo dok puše bura" }
+  - { src: /img/foto/crkva-snijeg.jpg, opis: "Crkva sv. Roka sa zvonikom pod rijetkim snijegom" }
+  - { src: /img/foto/snijeg-cesta.jpg, opis: "Rijetki snijeg iznad Mimica, sunce i pogled na more" }
+  - { src: /img/foto/juto-zima.jpg, opis: "Plaža Juto zimi, prazna i mirna" }
+  - { src: /img/foto/jutro-plaza.jpg, opis: "Prazna plaža rano ujutro, more mirno kao ulje" }
 ---
 
 ## Najbolje vrijeme za posjet

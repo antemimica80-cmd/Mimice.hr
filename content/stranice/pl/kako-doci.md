@@ -2,6 +2,7 @@
 title: Jak dojechać do Mimic
 description: "Jak dojechać do Mimic: samolotem (lotnisko Split), samochodem z Zagrzebia i Dubrownika, autobusem magistralą, promem, taksówką. Parking w miejscowości."
 lead: "Mimice leżą przy Magistrali Adriatyckiej (D8), 13 km od Omišu i 54 km od lotniska w Splicie."
+slikaAlt: "Droga między suchymi murami, nad nią skały Omiškiej Dinary"
 ---
 
 ## Samolotem

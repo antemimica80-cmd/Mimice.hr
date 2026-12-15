@@ -13,6 +13,7 @@ import Photo from '@/components/Photo.astro';
 import Polaroid from '@/components/art/Polaroid.astro';
 import { useT, alternatesFor, pathFor, type Locale } from '@/i18n';
 import { getPage, getLocalized } from '@/lib/content';
+import { getCollection } from 'astro:content';
 import { inline } from '@/lib/provjeriti';
 
 interface Props {
@@ -34,6 +35,10 @@ const nase = [
   { key: 'book', src: '/img/placeholder-knjiga-opcena.jpg', alt: 'Knjiga općena (privremena slika)' },
   { key: 'association', src: '/img/foto/lucica-tamaris.jpg', alt: 'Barka u lučici ispod tamarisa' },
 ] as const;
+/* Mozaik fotografija na naslovnici (autor: Ante Mimica) */
+const MOZAIK = ['zalazak-nad-molom', 'kutlesa-odozgo', 'porat-noc-mjesec', 'crkva-snijeg', 'plaza-kroz-bor', 'ribarska-noc-plaza', 'juto-i-mjesto'];
+const galerija = await getCollection('galerija');
+const mozaik = MOZAIK.map((id) => galerija.find((g) => g.id === id)).filter((g) => !!g);
 ---
 <BaseLayout
   lang={lang}
@@ -128,11 +133,67 @@ const nase = [
     </ul>
   </section>
 
+  <section class="container section" aria-labelledby="foto-h">
+    <h2 id="foto-h" class="sekcija-naslov">{t.pages.gallery}</h2>
+    <ul role="list" class="mozaik">
+      {
+        mozaik.map((g) => (
+          <li>
+            <a href={pathFor('gallery', lang)}>
+              <Photo src={g.data.slika} alt={g.data.alt[lang as 'hr'] ?? g.data.alt.hr} sizes="(min-width: 60rem) 30vw, 50vw" />
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="vise"><a href={pathFor('gallery', lang)}>{t.pages.gallery} →</a></p>
+  </section>
+
   <div class="container">
     <JadrankaBox lang={lang} />
   </div>
 </BaseLayout>
 <style>
+  .mozaik {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 0.5rem;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 9rem;
+  }
+  .mozaik li:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+  @media (min-width: 48rem) {
+    .mozaik {
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 12rem;
+    }
+    .mozaik li:nth-child(4) {
+      grid-row: span 2;
+    }
+  }
+  .mozaik a,
+  .mozaik :global(picture) {
+    display: block;
+    height: 100%;
+  }
+  .mozaik :global(img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+    transition: transform 0.4s ease;
+  }
+  .mozaik a {
+    overflow: hidden;
+    border-radius: var(--radius-sm);
+  }
+  .mozaik a:hover :global(img) {
+    transform: scale(1.03);
+  }
   .fb {
     margin-top: var(--space-5);
   }

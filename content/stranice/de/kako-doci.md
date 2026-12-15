@@ -2,6 +2,7 @@
 title: Anreise nach Mimice
 description: "So kommen Sie nach Mimice: mit dem Flugzeug (Flughafen Split), mit dem Auto aus Zagreb und Dubrovnik, mit dem Bus über die Küstenstraße, mit der Fähre, mit dem Taxi. Parken im Ort."
 lead: "Mimice liegt an der Adriatischen Küstenstraße (D8), 13 km von Omiš und 54 km vom Flughafen Split."
+slikaAlt: "Ein Weg zwischen Trockenmauern, darüber die Felsen der Omiška Dinara"
 ---
 
 ## Mit dem Flugzeug

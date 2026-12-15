@@ -3,6 +3,17 @@ title: Plaže u Mimicama
 description: "Plaže Juto i Kutleša u Mimicama: šljunak, kristalno more, pristup, parking i savjeti. Plus plaže u susjednim Medićima, Marušićima i Pisku."
 lead: "Dvije šljunčane plaže i more koje se vidi do dna. Juto i Kutleša."
 izvori: [4, 5, 6, 62]
+slika: /img/foto/plaza-kroz-bor.jpg
+slikaAlt: "Pogled na plažu kroz grane bora, u daljini Biokovo"
+fotografije:
+  - { src: /img/foto/juto-ljeto.jpg, opis: "Plaža Juto ljeti, iza nje lučica i kuće ispod Omiške Dinare" }
+  - { src: /img/foto/kutlesa-stijene.jpg, opis: "Kutleša odozgo: stijene u tirkiznom moru, Biokovo u daljini" }
+  - { src: /img/foto/jutro-plaza.jpg, opis: "Prazna plaža rano ujutro, more mirno kao ulje" }
+  - { src: /img/foto/stijena-kriz.jpg, opis: "Velika stijena s križem uz more" }
+  - { src: /img/foto/kafic-na-plazi.jpg, opis: "Kafić na plaži: hlad pod trstikom, more na dva koraka" }
+  - { src: /img/foto/plaza-nevera.jpg, opis: "Olujni oblaci nad plažom" }
+  - { src: /img/foto/noc-stijene-mjesec.jpg, opis: "Mjesečina nad stijenama i mirnim morem" }
+  - { src: /img/foto/mjesecina-more.jpg, opis: "Mjesečina na moru, svjetla uz obalu" }
 ---
 
 Naše dvije plaže su **Juto** i **Kutleša**. Na njih idemo i mi domaći, ne samo gosti. Najljepše su u **kasno popodne**, kad sunce popusti.

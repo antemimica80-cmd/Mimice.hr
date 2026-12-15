@@ -11,12 +11,18 @@ psi: "Yes, in a separate, marked part of the beach."
 savjet: "{{PROVJERITI: savjet domaćina za Kutlešu}}"
 slikaAlt: "Kutleša beach from above: big rocks in the turquoise sea, Biokovo in the distance"
 fotografije:
-  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša from the path above the beach" }
-  - { src: /img/foto/plaza-stijena-biokovo.jpg, opis: "A big rock in the shallows" }
-  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Summer, at noon" }
-  - { src: /img/foto/nevera.jpg, opis: "When a storm is coming" }
-  - { src: /img/foto/plaza-obitelji.jpg, opis: "Families under parasols" }
-  - { src: /img/foto/zaljev-borovi.jpg, opis: "Through the pines, Brač across the sea" }
+  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša from the path above, blue sea all the way to Biokovo" }
+  - { src: /img/foto/plaza-stijene-odozgo.jpg, opis: "Rocks in the sea beside a pebble beach, from above" }
+  - { src: /img/foto/plaza-stijene-tirkiz.jpg, opis: "A beach with rocks and turquoise water, seen from above" }
+  - { src: /img/foto/stijene-tirkiz.jpg, opis: "White rocks in turquoise water" }
+  - { src: /img/foto/prolaz-stijene.jpg, opis: "A passage between big rocks on the beach" }
+  - { src: /img/foto/plicak.jpg, opis: "Shallows so clear you can see every pebble" }
+  - { src: /img/foto/plaza-stijena-biokovo.jpg, opis: "Kutleša: a large rock in the shallows, Biokovo in the distance" }
+  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Kutleša beach with rocks in the sea, busy in summer, Biokovo in the distance" }
+  - { src: /img/foto/zaljev-odozgo.jpg, opis: "The Mimice coastline from above, pines and clear water" }
+  - { src: /img/foto/plaza-masline.jpg, opis: "The beach and turquoise sea framed by olive trees" }
+  - { src: /img/foto/plaza-obitelji.jpg, opis: "Kutleša in summer: umbrellas, families and shallow water" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Sunrise on the beach" }
 ---
 
 Together with Juto, Kutleša is **the best-known beach in Mimice**. It is most pleasant in the late afternoon.

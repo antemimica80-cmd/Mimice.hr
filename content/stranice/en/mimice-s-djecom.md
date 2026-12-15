@@ -3,6 +3,10 @@ title: Mimice with children
 description: "Mimice with children: shallow water and shade on the beach, water shoes and sea urchins, ice cream, what to do when it rains, doctor and pharmacy. Locals' tips for families."
 lead: "Shallow water, pebbles and hardly any traffic. Here's what we tell first-time parents."
 slikaAlt: "Families under parasols on Kutleša beach, the sea shallow and clear"
+fotografije:
+  - { src: /img/foto/plicak.jpg, opis: "Shallows so clear you can see every pebble" }
+  - { src: /img/foto/jutro-plaza.jpg, opis: "An empty beach early in the morning, the sea flat as glass" }
+  - { src: /img/foto/juto-ljeto.jpg, opis: "Juto beach in summer, the harbour and houses below Omiška Dinara behind" }
 ---
 
 ## Sea and beach

@@ -11,12 +11,18 @@ psi: "Ja, in einem eigenen, gekennzeichneten Strandabschnitt."
 savjet: "{{PROVJERITI: savjet domaćina za Kutlešu}}"
 slikaAlt: "Strand Kutleša von oben: große Felsen im türkisen Meer, in der Ferne das Biokovo"
 fotografije:
-  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša vom Weg über dem Strand" }
-  - { src: /img/foto/plaza-stijena-biokovo.jpg, opis: "Ein großer Felsen im flachen Wasser" }
-  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Im Sommer, mittags" }
-  - { src: /img/foto/nevera.jpg, opis: "Wenn ein Gewitter aufzieht" }
-  - { src: /img/foto/plaza-obitelji.jpg, opis: "Familien unter Sonnenschirmen" }
-  - { src: /img/foto/zaljev-borovi.jpg, opis: "Durch die Pinien, über dem Meer Brač" }
+  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša vom Weg oberhalb des Strandes, blaues Meer bis zum Biokovo" }
+  - { src: /img/foto/plaza-stijene-odozgo.jpg, opis: "Felsen im Meer neben einem Kiesstrand, von oben" }
+  - { src: /img/foto/plaza-stijene-tirkiz.jpg, opis: "Ein Strand mit Felsen und türkisfarbenem Wasser, von oben" }
+  - { src: /img/foto/stijene-tirkiz.jpg, opis: "Weiße Felsen im türkisfarbenen Meer" }
+  - { src: /img/foto/prolaz-stijene.jpg, opis: "Ein Durchgang zwischen großen Felsen am Strand" }
+  - { src: /img/foto/plicak.jpg, opis: "Flachwasser, so klar, dass man jeden Kiesel sieht" }
+  - { src: /img/foto/plaza-stijena-biokovo.jpg, opis: "Kutleša: ein großer Felsen im flachen Wasser, in der Ferne Biokovo" }
+  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Strand Kutleša mit Felsen im Meer, im Sommer voller Badegäste, in der Ferne Biokovo" }
+  - { src: /img/foto/zaljev-odozgo.jpg, opis: "Die Küste von Mimice von oben, Kiefern und klares Wasser" }
+  - { src: /img/foto/plaza-masline.jpg, opis: "Strand und türkisfarbenes Meer zwischen Olivenbäumen" }
+  - { src: /img/foto/plaza-obitelji.jpg, opis: "Kutleša im Sommer: Sonnenschirme, Familien und flaches Wasser" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Sonnenaufgang am Strand" }
 ---
 
 Zusammen mit Juto ist Kutleša **der bekannteste Strand in Mimice**. Am angenehmsten ist er am späten Nachmittag.

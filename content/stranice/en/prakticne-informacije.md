@@ -2,6 +2,7 @@
 title: Practical info
 description: "Shops, pharmacy, the clinic in Omiš, the weather forecast and sea temperature, emergency numbers and frequently asked questions about Mimice."
 lead: "What guests ask us most often: where the shop and pharmacy are, what the weather is like, who to call when you need help."
+slikaAlt: "Stone pier, clear sea and Mimice below the cliffs"
 ---
 
 ## Shops and services in Mimice

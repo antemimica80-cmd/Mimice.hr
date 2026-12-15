@@ -2,6 +2,16 @@
 title: Beaches in Mimice
 description: "The Juto and Kutleša beaches in Mimice: pebbles, crystal-clear sea, access, parking and tips. Plus beaches in neighbouring Medići, Marušići and Pisak."
 lead: "Two pebble beaches and water so clear you can see the bottom. Meet Juto and Kutleša."
+slikaAlt: "The beach through pine branches, Biokovo in the distance"
+fotografije:
+  - { src: /img/foto/juto-ljeto.jpg, opis: "Juto beach in summer, the harbour and houses below Omiška Dinara behind" }
+  - { src: /img/foto/kutlesa-stijene.jpg, opis: "Kutleša from above: rocks in turquoise water, Biokovo in the distance" }
+  - { src: /img/foto/jutro-plaza.jpg, opis: "An empty beach early in the morning, the sea flat as glass" }
+  - { src: /img/foto/stijena-kriz.jpg, opis: "A big rock topped with a cross by the sea" }
+  - { src: /img/foto/kafic-na-plazi.jpg, opis: "A beach café: shade under the reeds, the sea two steps away" }
+  - { src: /img/foto/plaza-nevera.jpg, opis: "Storm clouds rolling over the beach" }
+  - { src: /img/foto/noc-stijene-mjesec.jpg, opis: "Moonlight over the rocks and a glassy sea" }
+  - { src: /img/foto/mjesecina-more.jpg, opis: "Moonlight on the sea, lights along the coast" }
 ---
 
 Our two beaches are **Juto** and **Kutleša**. We locals go there too, not just guests. They are at their loveliest in the **late afternoon**, when the sun eases off.

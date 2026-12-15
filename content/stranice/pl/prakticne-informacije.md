@@ -2,6 +2,7 @@
 title: Praktycznie
 description: "Sklepy, apteka, ambulatorium w Omišu, prognoza pogody i temperatura morza, numery alarmowe i częste pytania o Mimice."
 lead: "O co goście pytają nas najczęściej: gdzie jest sklep i apteka, jaka będzie pogoda, do kogo dzwonić, gdy potrzebna jest pomoc."
+slikaAlt: "Kamienne molo, przejrzyste morze i Mimice pod skałami"
 ---
 
 ## Sklepy i usługi w Mimicach

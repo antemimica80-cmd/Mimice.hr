@@ -4,15 +4,16 @@ description: "Sonnenuntergänge in Mimice: wann die Sonne in jedem Monat unterge
 lead: "Wir sagen, sie sind die schönsten der Welt. Kommen Sie und sagen Sie uns, ob wir recht haben."
 slikaAlt: "Rosa und orangefarbener Himmel über dem Kanal von Brač bei Sonnenuntergang, im Vordergrund Pinien und ein Hausdach"
 fotografije:
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Violette Dämmerung über Brač" }
+  - { src: /img/foto/zalazak-zlatni.jpg, opis: "Goldener Sonnenuntergang, ruhiges Meer und die Silhouette von Brač" }
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Violetter Sonnenuntergang über Brač, durch Kiefernzweige" }
   - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Sonnenuntergang über der Mole" }
-  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Auch der Sonnenaufgang ist schön: Biokovo in Rosa" }
-  - src: /img/foto/zalazak-zlatni.jpg
-    opis: "Goldener Sonnenuntergang, das Meer glatt wie Öl"
-  - src: /img/foto/spomenik-iseljenicima.jpg
-    opis: "Die blaue Stunde über dem Dorf"
-  - src: /img/foto/nevera.jpg
-    opis: "Auch ein Gewitter hat seine Schönheit"
+  - { src: /img/foto/stijene-zalazak.jpg, opis: "Felsen am Ufer kurz vor Sonnenuntergang" }
+  - { src: /img/foto/zalazak-bor.jpg, opis: "Dämmerung durch eine Kiefernkrone, unten die Lichter des Ortes" }
+  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruinen des alten Dorfes bei Sonnenuntergang, unten Kirche und Meer" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Morgendämmerung, das Biokovo färbt sich rosa" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Sonnenaufgang am Strand" }
+  - { src: /img/foto/mjesecina-more.jpg, opis: "Mondlicht auf dem Meer, Lichter entlang der Küste" }
+  - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Blühende Bougainvillea, dahinter der Mond" }
 ---
 
 Jeden Abend dasselbe Bild, und doch nie dasselbe. Einmal ist der Himmel rosa, ein anderes Mal golden, und nach der Bora ist alles so klar, dass man meint, Brač berühren zu können.

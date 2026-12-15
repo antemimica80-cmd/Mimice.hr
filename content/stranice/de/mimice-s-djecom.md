@@ -3,6 +3,10 @@ title: Mimice mit Kindern
 description: "Mimice mit Kindern: flaches Wasser und Schatten am Strand, Badeschuhe und Seeigel, Eis, was tun bei Regen, Arzt und Apotheke. Tipps von Einheimischen für Familien."
 lead: "Mimice ist ein Ort für Familienurlaub. Das sagen wir Eltern, die zum ersten Mal zu uns kommen."
 slikaAlt: "Familien unter Sonnenschirmen am Strand Kutleša, das Meer flach und klar"
+fotografije:
+  - { src: /img/foto/plicak.jpg, opis: "Flachwasser, so klar, dass man jeden Kiesel sieht" }
+  - { src: /img/foto/jutro-plaza.jpg, opis: "Ein leerer Strand am frühen Morgen, das Meer spiegelglatt" }
+  - { src: /img/foto/juto-ljeto.jpg, opis: "Strand Juto im Sommer, dahinter der kleine Hafen und Häuser unter der Omiška Dinara" }
 ---
 
 ## Meer und Strand

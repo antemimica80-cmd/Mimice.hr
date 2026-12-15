@@ -11,12 +11,18 @@ psi: "Ano, na zvláštní, označené části pláže."
 savjet: "{{PROVJERITI: savjet domaćina za Kutlešu}}"
 slikaAlt: "Pláž Kutleša shora: velké skály v tyrkysovém moři, v dálce Biokovo"
 fotografije:
-  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša z cesty nad pláží" }
-  - { src: /img/foto/plaza-stijena-biokovo.jpg, opis: "Velká skála v mělčině" }
-  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "V létě, v poledne" }
-  - { src: /img/foto/nevera.jpg, opis: "Když se blíží bouřka" }
-  - { src: /img/foto/plaza-obitelji.jpg, opis: "Rodiny pod slunečníky" }
-  - { src: /img/foto/zaljev-borovi.jpg, opis: "Mezi borovicemi, za mořem Brač" }
+  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša z cesty nad pláží, modré moře až k Biokovu" }
+  - { src: /img/foto/plaza-stijene-odozgo.jpg, opis: "Skály v moři u oblázkové pláže, shora" }
+  - { src: /img/foto/plaza-stijene-tirkiz.jpg, opis: "Pláž se skalami a tyrkysovou vodou, shora" }
+  - { src: /img/foto/stijene-tirkiz.jpg, opis: "Bílé skály v tyrkysovém moři" }
+  - { src: /img/foto/prolaz-stijene.jpg, opis: "Průchod mezi velkými skalami na pláži" }
+  - { src: /img/foto/plicak.jpg, opis: "Mělčina tak průzračná, že je vidět každý kamínek" }
+  - { src: /img/foto/plaza-stijena-biokovo.jpg, opis: "Kutleša: velká skála na mělčině, v dálce Biokovo" }
+  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Pláž Kutleša se skalami v moři, v létě plná koupajících se, v dálce Biokovo" }
+  - { src: /img/foto/zaljev-odozgo.jpg, opis: "Pobřeží Mimic shora, borovice a čistá voda" }
+  - { src: /img/foto/plaza-masline.jpg, opis: "Pláž a tyrkysové moře mezi olivovníky" }
+  - { src: /img/foto/plaza-obitelji.jpg, opis: "Kutleša v létě: slunečníky, rodiny a mělké moře" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Východ slunce na pláži" }
 ---
 
 Spolu s Jutem je Kutleša **nejznámější pláží v Mimicích**. Nejpříjemnější je pozdě odpoledne.

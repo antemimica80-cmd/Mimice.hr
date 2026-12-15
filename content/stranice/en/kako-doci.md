@@ -2,6 +2,7 @@
 title: Getting to Mimice
 description: "How to get to Mimice: by plane (Split Airport), by car from Zagreb and Dubrovnik, by bus along the coastal road, by ferry, by taxi. Parking in the village."
 lead: "Mimice lies on the Adriatic coastal road (D8), 13 km from Omiš and 54 km from Split Airport."
+slikaAlt: "A lane between dry-stone walls, the cliffs of Omiška Dinara above"
 ---
 
 ## By plane

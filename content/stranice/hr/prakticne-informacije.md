@@ -3,6 +3,8 @@ title: Praktično
 description: "Trgovine, ljekarna, ambulanta u Omišu, vremenska prognoza i temperatura mora, hitni brojevi i česta pitanja o Mimicama."
 lead: "Ono što nas gosti najčešće pitaju: gdje je dućan i ljekarna, kakvo je vrijeme, koga zvati kad zatreba."
 izvori: [5, 62, 29, 35, 36, 38, 39, 65]
+slika: /img/foto/mol-i-mjesto.jpg
+slikaAlt: "Kameni mol, bistro more i Mimice ispod stijena"
 ---
 
 ## Trgovine i usluge u Mimicama

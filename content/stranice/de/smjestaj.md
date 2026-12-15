@@ -2,6 +2,12 @@
 title: Unterkunft in Mimice
 description: "Apartments, Ferienhäuser und Zimmer in Mimice sowie Campingplätze in der Umgebung. Tipps zur Buchung und worauf man achten sollte."
 lead: "Die meisten Unterkünfte in Mimice sind familiengeführte Apartments und Ferienhäuser am Meer."
+slikaAlt: "Ferienhäuser am Hang über dem Meer"
+fotografije:
+  - { src: /img/foto/pogled-s-terase.jpg, opis: "Blick von einer Terrasse: Dächer, Olivenbäume und Brač" }
+  - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Blühende Bougainvillea, dahinter der Mond" }
+  - { src: /img/foto/zelena-skura.jpg, opis: "Grüne Fensterläden an einem Steinhaus" }
+  - { src: /img/foto/kamene-kuce.jpg, opis: "Kršćani: alte Steinhäuser unter dem Hügel, mit Efeu bewachsen" }
 ---
 
 In Mimice gibt es keine großen Hotels. Die Unterkünfte sind überwiegend **private Apartments, Zimmer und Ferienhäuser** von Familien aus dem Ort, oft mit Meerblick und wenige Gehminuten vom Strand.

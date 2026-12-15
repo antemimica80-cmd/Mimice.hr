@@ -11,12 +11,18 @@ psi: "Tak, na osobnej, oznaczonej części plaży."
 savjet: "{{PROVJERITI: savjet domaćina za Kutlešu}}"
 slikaAlt: "Plaża Kutleša z góry: duże skały w turkusowym morzu, w oddali Biokovo"
 fotografije:
-  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša ze ścieżki nad plażą" }
-  - { src: /img/foto/plaza-stijena-biokovo.jpg, opis: "Duża skała na płyciźnie" }
-  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Latem, w południe" }
-  - { src: /img/foto/nevera.jpg, opis: "Gdy nadchodzi burza" }
-  - { src: /img/foto/plaza-obitelji.jpg, opis: "Rodziny pod parasolami" }
-  - { src: /img/foto/zaljev-borovi.jpg, opis: "Przez sosny, za morzem Brač" }
+  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša ze ścieżki nad plażą, błękitne morze aż po Biokovo" }
+  - { src: /img/foto/plaza-stijene-odozgo.jpg, opis: "Skały w morzu przy żwirowej plaży, z góry" }
+  - { src: /img/foto/plaza-stijene-tirkiz.jpg, opis: "Plaża ze skałami i turkusową wodą, z góry" }
+  - { src: /img/foto/stijene-tirkiz.jpg, opis: "Białe skały w turkusowym morzu" }
+  - { src: /img/foto/prolaz-stijene.jpg, opis: "Przejście między dużymi skałami na plaży" }
+  - { src: /img/foto/plicak.jpg, opis: "Płycizna tak przejrzysta, że widać każdy kamyk" }
+  - { src: /img/foto/plaza-stijena-biokovo.jpg, opis: "Kutleša: duża skała na płyciźnie, w oddali Biokovo" }
+  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Plaża Kutleša ze skałami w morzu, latem pełna plażowiczów, w oddali Biokovo" }
+  - { src: /img/foto/zaljev-odozgo.jpg, opis: "Wybrzeże Mimic z góry, sosny i czysta woda" }
+  - { src: /img/foto/plaza-masline.jpg, opis: "Plaża i turkusowe morze między drzewami oliwnymi" }
+  - { src: /img/foto/plaza-obitelji.jpg, opis: "Kutleša latem: parasole, rodziny i płytkie morze" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Wschód słońca na plaży" }
 ---
 
 Obok Juto, Kutleša to **najbardziej znana plaża w Mimicach**. Najprzyjemniej jest tu późnym popołudniem.

@@ -4,15 +4,16 @@ description: "Západy slunce v Mimicích: kdy slunce v jednotlivých měsících
 lead: "Říkáme, že jsou nejkrásnější na světě. Přijeďte a řekněte nám, jestli máme pravdu."
 slikaAlt: "Růžové a oranžové nebe nad Bračským kanálem při západu slunce, v popředí borovice a střecha domu"
 fotografije:
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fialový soumrak nad Bračem" }
+  - { src: /img/foto/zalazak-zlatni.jpg, opis: "Zlatý západ slunce, klidné moře a silueta Brače" }
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fialový západ nad Bračem, skrz větve borovice" }
   - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Západ slunce nad molem" }
-  - { src: /img/foto/svitanje-biokovo.jpg, opis: "I východ slunce stojí za to: růžové Biokovo" }
-  - src: /img/foto/zalazak-zlatni.jpg
-    opis: "Zlatý západ, moře hladké jako olej"
-  - src: /img/foto/spomenik-iseljenicima.jpg
-    opis: "Modrá hodinka nad vesnicí"
-  - src: /img/foto/nevera.jpg
-    opis: "I bouřka má svou krásu"
+  - { src: /img/foto/stijene-zalazak.jpg, opis: "Skály na břehu před západem slunce" }
+  - { src: /img/foto/zalazak-bor.jpg, opis: "Soumrak korunou borovice, dole světla vesnice" }
+  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Zříceniny staré vesnice při západu slunce, dole kostel a moře" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Svítání, Biokovo zrůžovělo" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Východ slunce na pláži" }
+  - { src: /img/foto/mjesecina-more.jpg, opis: "Měsíční světlo na moři, světla podél pobřeží" }
+  - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Kvetoucí bugénvilea, za ní měsíc" }
 ---
 
 Každý večer stejný obraz, a přece nikdy stejný. Jednou je nebe růžové, jindy zlaté a po bóře je všechno vidět tak jasně, že máte pocit, že na Brač dosáhnete.

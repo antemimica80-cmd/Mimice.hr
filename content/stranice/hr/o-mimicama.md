@@ -5,6 +5,14 @@ lead: "Malo mjesto na moru, s Omiškom Dinarom za leđima. Između Omiša i Maka
 izvori: [1, 2, 3, 5, 7, 8, 22, 28]
 slika: /img/foto/mjesto-odozgo.jpg
 slikaAlt: "Mimice odozgo: krovovi, zvonik sv. Roka i more"
+fotografije:
+  - { src: /img/foto/mimice-s-mora.jpg, opis: "Mimice s mora: mol, jedrilica i kuće na padini" }
+  - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Razglednica „Kupalište Mimice”, oko 1918." }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "Duga nad Mimicama i Bračkim kanalom" }
+  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Plaža Juto, iza nje mjesto, porat i Biokovo" }
+  - { src: /img/foto/zvonik-i-brac.jpg, opis: "Crveni krovovi i zvonik sv. Roka, iza more i Brač" }
+  - { src: /img/foto/staro-selo-jesen.jpg, opis: "Kamena kuća obrasla crvenim bršljanom, zvonik i more" }
+  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša s puta iznad plaže, plavo more do Biokova" }
 ---
 
 ## Položaj

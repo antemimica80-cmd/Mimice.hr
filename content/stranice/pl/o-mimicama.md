@@ -3,6 +3,14 @@ title: O Mimicach
 description: "Gdzie leżą Mimice, ilu mają mieszkańców, jaka jest przyroda i klimat. Podstawowe informacje o miejscowości Mimice na Riwierze Omiškiej."
 lead: "Mała miejscowość nad morzem u stóp Omiškiej Dinary, między Omišem a Makarską."
 slikaAlt: "Mimice z góry: dachy, dzwonnica św. Rocha i morze"
+fotografije:
+  - { src: /img/foto/mimice-s-mora.jpg, opis: "Mimice od strony morza: molo, żaglówka i domy na zboczu" }
+  - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Pocztówka „Kupalište Mimice” (kąpielisko Mimice), ok. 1918" }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "Tęcza nad Mimicami i kanałem Brački" }
+  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Plaża Juto, za nią wieś, port i Biokovo" }
+  - { src: /img/foto/zvonik-i-brac.jpg, opis: "Czerwone dachy i dzwonnica św. Rocha, za nimi morze i Brač" }
+  - { src: /img/foto/staro-selo-jesen.jpg, opis: "Kamienny dom porośnięty czerwonym bluszczem, dzwonnica i morze" }
+  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša ze ścieżki nad plażą, błękitne morze aż po Biokovo" }
 ---
 
 ## Położenie

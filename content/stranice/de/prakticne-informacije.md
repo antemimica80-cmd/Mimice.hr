@@ -2,6 +2,7 @@
 title: Praktisches
 description: "Geschäfte, Apotheke, Ambulanz in Omiš, Wettervorhersage und Wassertemperatur, Notrufnummern und häufige Fragen zu Mimice."
 lead: "Was Gäste uns am häufigsten fragen: wo Laden und Apotheke sind, wie das Wetter wird, wen man anruft, wenn man Hilfe braucht."
+slikaAlt: "Steinmole, klares Meer und Mimice unter den Felsen"
 ---
 
 ## Geschäfte und Dienstleistungen in Mimice

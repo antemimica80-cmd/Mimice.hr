@@ -19,16 +19,22 @@ oznake:
 savjet: "{{PROVJERITI: savjet domaćina za Kutlešu}}"
 slika: /img/foto/kutlesa-stijene.jpg
 slikaAlt: "Plaža Kutleša odozgo: velike stijene u tirkiznom moru, u daljini Biokovo"
-fotografije:
-  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša s puta iznad plaže" }
-  - { src: /img/foto/plaza-stijena-biokovo.jpg, opis: "Velika stijena u plićaku" }
-  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Ljeti, u podne" }
-  - { src: /img/foto/nevera.jpg, opis: "Kad dolazi nevera" }
-  - { src: /img/foto/plaza-obitelji.jpg, opis: "Obitelji pod suncobranima" }
-  - { src: /img/foto/zaljev-borovi.jpg, opis: "Kroz borove, preko mora Brač" }
 istaknuto: true
 redoslijed: 2
 izvori: [4, 6, 62, 63, 65]
+fotografije:
+  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša s puta iznad plaže, plavo more do Biokova" }
+  - { src: /img/foto/plaza-stijene-odozgo.jpg, opis: "Stijene u moru uz šljunčanu plažu, odozgo" }
+  - { src: /img/foto/plaza-stijene-tirkiz.jpg, opis: "Plaža sa stijenama i tirkiznim morem, odozgo" }
+  - { src: /img/foto/stijene-tirkiz.jpg, opis: "Bijele stijene u tirkiznom moru" }
+  - { src: /img/foto/prolaz-stijene.jpg, opis: "Prolaz između velikih stijena na plaži" }
+  - { src: /img/foto/plicak.jpg, opis: "Plićak toliko bistar da se vidi svaki kamen" }
+  - { src: /img/foto/plaza-stijena-biokovo.jpg, opis: "Kutleša: velika stijena u plićaku, Biokovo u daljini" }
+  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Plaža Kutleša sa stijenama u moru, ljeti puna kupača, u daljini Biokovo" }
+  - { src: /img/foto/zaljev-odozgo.jpg, opis: "Obala Mimica odozgo, borovi i bistro more" }
+  - { src: /img/foto/plaza-masline.jpg, opis: "Plaža i tirkizno more između maslina" }
+  - { src: /img/foto/plaza-obitelji.jpg, opis: "Kutleša ljeti: suncobrani, obitelji i plitko more" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Izlazak sunca na plaži" }
 ---
 
 Kutleša je, uz Juto, **najpoznatija plaža u Mimicama**. Najugodnija je u kasno popodne.

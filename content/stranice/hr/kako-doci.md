@@ -3,6 +3,8 @@ title: Kako doći u Mimice
 description: "Kako doći u Mimice: avionom (Zračna luka Split), autom iz Zagreba i Dubrovnika, autobusom po magistrali, trajektom, taksijem. Parking u mjestu."
 lead: "Mimice su uz Jadransku magistralu (D8), 13 km od Omiša i 54 km od zračne luke Split."
 izvori: [28, 29, 30, 31, 32, 62, 63]
+slika: /img/foto/cesta-dinara.jpg
+slikaAlt: "Cesta između suhozida, iznad stijene Omiške Dinare"
 ---
 
 ## Avionom

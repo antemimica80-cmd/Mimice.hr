@@ -4,17 +4,18 @@ description: "Zalasci sunca u Mimicama: u koliko sati sunce zalazi po mjesecima,
 lead: "Kažemo da su najljepši na svijetu. Dođite i provjerite."
 slika: /img/foto/zalazak-ruzicasti.jpg
 slikaAlt: "Ružičasto i narančasto nebo nad Bračkim kanalom u zalazak sunca, u prvom planu borovi i krov kuće"
-fotografije:
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Ljubičasti sumrak nad Bračem" }
-  - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Zalazak nad molom" }
-  - { src: /img/foto/svitanje-biokovo.jpg, opis: "I svitanje je lijepo: Biokovo u ružičastom" }
-  - src: /img/foto/zalazak-zlatni.jpg
-    opis: "Zlatni zalazak, more mirno kao ulje"
-  - src: /img/foto/spomenik-iseljenicima.jpg
-    opis: "Plavi sat iznad sela"
-  - src: /img/foto/nevera.jpg
-    opis: "I nevera ima svoju ljepotu"
 izvori: [1, 60]
+fotografije:
+  - { src: /img/foto/zalazak-zlatni.jpg, opis: "Zlatni zalazak sunca, mirno more i silueta Brača" }
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Ljubičasti zalazak nad Bračem, kroz grane bora" }
+  - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Zalazak sunca nad molom" }
+  - { src: /img/foto/stijene-zalazak.jpg, opis: "Stijene na obali pred zalazak" }
+  - { src: /img/foto/zalazak-bor.jpg, opis: "Sumrak kroz krošnju bora, dolje svjetla mjesta" }
+  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruševine starog sela u zalazak sunca, ispod crkva i more" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Svitanje, Biokovo se zarumenilo" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Izlazak sunca na plaži" }
+  - { src: /img/foto/mjesecina-more.jpg, opis: "Mjesečina na moru, svjetla uz obalu" }
+  - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Bugenvilija u cvatu, iza mjesec" }
 ---
 
 Svake večeri isti prizor, a nikad isti. Jednom je nebo ružičasto, drugi put zlatno, a poslije bure sve se vidi tako jasno da ti se čini da možeš dohvatiti Brač.

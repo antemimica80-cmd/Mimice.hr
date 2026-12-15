@@ -4,15 +4,16 @@ description: "Sunsets in Mimice: what time the sun sets each month, where to wat
 lead: "We say they're the best on the planet. Come and check for yourself."
 slikaAlt: "A pink and orange sky over the Brač channel at sunset, with pines and a house roof in the foreground"
 fotografije:
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Violet dusk over Brač" }
+  - { src: /img/foto/zalazak-zlatni.jpg, opis: "Golden sunset, calm sea and the silhouette of Brač" }
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "A violet sunset over Brač, through pine branches" }
   - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Sunset over the pier" }
-  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Sunrise is not bad either: Biokovo turning pink" }
-  - src: /img/foto/zalazak-zlatni.jpg
-    opis: "A golden sunset, the sea as smooth as oil"
-  - src: /img/foto/spomenik-iseljenicima.jpg
-    opis: "The blue hour above the village"
-  - src: /img/foto/nevera.jpg
-    opis: "A storm has its own beauty too"
+  - { src: /img/foto/stijene-zalazak.jpg, opis: "Rocks on the shore just before sunset" }
+  - { src: /img/foto/zalazak-bor.jpg, opis: "Dusk through a pine canopy, village lights below" }
+  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruins of the old village at sunset, the church and the sea below" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Dawn, with Biokovo turning pink" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Sunrise on the beach" }
+  - { src: /img/foto/mjesecina-more.jpg, opis: "Moonlight on the sea, lights along the coast" }
+  - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Bougainvillea in bloom, the moon behind it" }
 ---
 
 The same scene every evening, yet never the same. One night the sky is pink, the next it is golden, and after the bura everything is so clear you feel you could reach out and touch Brač.

@@ -2,6 +2,7 @@
 title: Jak se dostat do Mimic
 description: "Jak se dostat do Mimic: letadlem (letiště Split), autem ze Záhřebu a Dubrovníku, autobusem po magistrále, trajektem, taxíkem. Parkování v obci."
 lead: "Mimice leží u Jadranské magistrály (D8), 13 km od Omiše a 54 km od letiště Split."
+slikaAlt: "Cesta mezi suchými zídkami, nad ní skály Omišské Dinary"
 ---
 
 ## Letadlem
