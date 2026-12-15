@@ -19,6 +19,12 @@ fotografije:
   - { src: /img/foto/zalazak-bor-staza.jpg, opis: "Sunce zalazi iza bora, uz stazu iznad mora" }
   - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sunčeve zrake iza brda i galeb na nebu" }
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Crveni zalazak: sunce dodiruje more" }
+  - { src: /img/foto/zalazak-jedrilica.jpg, opis: "Ružičasto nebo i jedrilica na vezu" }
+  - { src: /img/foto/zalazak-narancasti-lucica.jpg, opis: "Narančasto nebo nad barkama u lučici, kuće na padini" }
+  - { src: /img/foto/zalazak-sunce-brodica.jpg, opis: "Sunce nad brdima i brodica na zlatnom moru" }
+  - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Barke na vezu u sumrak, svjetla na obali" }
+  - { src: /img/foto/zalazak-lucko-svjetlo.jpg, opis: "Zalazak s mola: zeleno lučko svjetlo i ljestve za kupanje" }
+  - { src: /img/foto/zalazak-bor-kanal.jpg, opis: "Narančasto nebo nad kanalom, u prvom planu bor" }
 ---
 
 Svake večeri isti prizor, a nikad isti. Jednom je nebo ružičasto, drugi put zlatno, a poslije bure sve se vidi tako jasno da vam se čini da možete dohvatiti Brač.

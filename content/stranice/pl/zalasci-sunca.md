@@ -17,6 +17,12 @@ fotografije:
   - { src: /img/foto/zalazak-bor-staza.jpg, opis: "Słońce zachodzi za sosną, przy ścieżce nad morzem" }
   - { src: /img/foto/zrake-iza-brda.jpg, opis: "Promienie słońca za górami i mewa na niebie" }
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Czerwony zachód: słońce dotyka morza" }
+  - { src: /img/foto/zalazak-jedrilica.jpg, opis: "Różowe niebo i jacht przy nabrzeżu" }
+  - { src: /img/foto/zalazak-narancasti-lucica.jpg, opis: "Pomarańczowe niebo nad łodziami w porcie, domy na zboczu" }
+  - { src: /img/foto/zalazak-sunce-brodica.jpg, opis: "Słońce nad wzgórzami i łódka na złotym morzu" }
+  - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Łodzie o zmierzchu, światła na brzegu" }
+  - { src: /img/foto/zalazak-lucko-svjetlo.jpg, opis: "Zachód z mola: zielone światło portowe i drabinka do kąpieli" }
+  - { src: /img/foto/zalazak-bor-kanal.jpg, opis: "Pomarańczowe niebo nad kanałem, z przodu sosna" }
 ---
 
 Co wieczór ten sam widok, a nigdy taki sam. Raz niebo jest różowe, innym razem złote, a po burze wszystko widać tak wyraźnie, że wydaje się, iż można dotknąć Braču.

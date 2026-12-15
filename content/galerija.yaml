@@ -435,3 +435,21 @@
 - id: mjesto-s-mora
   slika: /img/foto/mjesto-s-mora.jpg
   alt: { hr: "Kuće na padini i plaža, s mora", en: "Houses on the hillside and a beach, from the sea", de: "Häuser am Hang und ein Strand, vom Meer aus", pl: "Domy na zboczu i plaża, od strony morza", cs: "Domy na svahu a pláž, z moře" }
+- id: zalazak-jedrilica
+  slika: /img/foto/zalazak-jedrilica.jpg
+  alt: { hr: "Ružičasto nebo i jedrilica na vezu", en: "Pink sky and a moored sailing boat", de: "Rosa Himmel und ein vertäutes Segelboot", pl: "Różowe niebo i jacht przy nabrzeżu", cs: "Růžové nebe a uvázaná plachetnice" }
+- id: zalazak-narancasti-lucica
+  slika: /img/foto/zalazak-narancasti-lucica.jpg
+  alt: { hr: "Narančasto nebo nad barkama u lučici, kuće na padini", en: "Orange sky over the boats in the harbour, houses on the hillside", de: "Orangefarbener Himmel über den Booten im Hafen, Häuser am Hang", pl: "Pomarańczowe niebo nad łodziami w porcie, domy na zboczu", cs: "Oranžové nebe nad loďkami v přístavu, domy na svahu" }
+- id: zalazak-sunce-brodica
+  slika: /img/foto/zalazak-sunce-brodica.jpg
+  alt: { hr: "Sunce nad brdima i brodica na zlatnom moru", en: "The sun above the hills and a small boat on a golden sea", de: "Die Sonne über den Hügeln und ein Boot auf goldenem Meer", pl: "Słońce nad wzgórzami i łódka na złotym morzu", cs: "Slunce nad kopci a člun na zlatém moři" }
+- id: zalazak-barke-svjetla
+  slika: /img/foto/zalazak-barke-svjetla.jpg
+  alt: { hr: "Barke na vezu u sumrak, svjetla na obali", en: "Boats moored at dusk, lights along the shore", de: "Boote in der Dämmerung, Lichter am Ufer", pl: "Łodzie o zmierzchu, światła na brzegu", cs: "Loďky za soumraku, světla na břehu" }
+- id: zalazak-lucko-svjetlo
+  slika: /img/foto/zalazak-lucko-svjetlo.jpg
+  alt: { hr: "Zalazak s mola: zeleno lučko svjetlo i ljestve za kupanje", en: "Sunset from the pier: the green harbour light and a swimming ladder", de: "Sonnenuntergang von der Mole: grünes Hafenlicht und eine Badeleiter", pl: "Zachód z mola: zielone światło portowe i drabinka do kąpieli", cs: "Západ z mola: zelené přístavní světlo a žebřík do moře" }
+- id: zalazak-bor-kanal
+  slika: /img/foto/zalazak-bor-kanal.jpg
+  alt: { hr: "Narančasto nebo nad kanalom, u prvom planu bor", en: "Orange sky over the channel, a pine in front", de: "Orangefarbener Himmel über dem Kanal, vorne eine Kiefer", pl: "Pomarańczowe niebo nad kanałem, z przodu sosna", cs: "Oranžové nebe nad kanálem, vpředu borovice" }

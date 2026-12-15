@@ -17,6 +17,12 @@ fotografije:
   - { src: /img/foto/zalazak-bor-staza.jpg, opis: "Slunce zapadá za borovicí u stezky nad mořem" }
   - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sluneční paprsky za horami a racek na nebi" }
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Rudý západ: slunce se dotýká moře" }
+  - { src: /img/foto/zalazak-jedrilica.jpg, opis: "Růžové nebe a uvázaná plachetnice" }
+  - { src: /img/foto/zalazak-narancasti-lucica.jpg, opis: "Oranžové nebe nad loďkami v přístavu, domy na svahu" }
+  - { src: /img/foto/zalazak-sunce-brodica.jpg, opis: "Slunce nad kopci a člun na zlatém moři" }
+  - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Loďky za soumraku, světla na břehu" }
+  - { src: /img/foto/zalazak-lucko-svjetlo.jpg, opis: "Západ z mola: zelené přístavní světlo a žebřík do moře" }
+  - { src: /img/foto/zalazak-bor-kanal.jpg, opis: "Oranžové nebe nad kanálem, vpředu borovice" }
 ---
 
 Každý večer stejný obraz, a přece nikdy stejný. Jednou je nebe růžové, jindy zlaté a po bóře je všechno vidět tak jasně, že máte pocit, že na Brač dosáhnete.

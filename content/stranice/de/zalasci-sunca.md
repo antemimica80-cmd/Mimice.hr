@@ -17,6 +17,12 @@ fotografije:
   - { src: /img/foto/zalazak-bor-staza.jpg, opis: "Die Sonne geht hinter einer Kiefer unter, am Weg über dem Meer" }
   - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sonnenstrahlen hinter den Bergen und eine Möwe am Himmel" }
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Roter Sonnenuntergang: die Sonne berührt das Meer" }
+  - { src: /img/foto/zalazak-jedrilica.jpg, opis: "Rosa Himmel und ein vertäutes Segelboot" }
+  - { src: /img/foto/zalazak-narancasti-lucica.jpg, opis: "Orangefarbener Himmel über den Booten im Hafen, Häuser am Hang" }
+  - { src: /img/foto/zalazak-sunce-brodica.jpg, opis: "Die Sonne über den Hügeln und ein Boot auf goldenem Meer" }
+  - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Boote in der Dämmerung, Lichter am Ufer" }
+  - { src: /img/foto/zalazak-lucko-svjetlo.jpg, opis: "Sonnenuntergang von der Mole: grünes Hafenlicht und eine Badeleiter" }
+  - { src: /img/foto/zalazak-bor-kanal.jpg, opis: "Orangefarbener Himmel über dem Kanal, vorne eine Kiefer" }
 ---
 
 Jeden Abend dasselbe Bild, und doch nie dasselbe. Einmal ist der Himmel rosa, ein anderes Mal golden, und nach der Bora ist alles so klar, dass man meint, Brač berühren zu können.

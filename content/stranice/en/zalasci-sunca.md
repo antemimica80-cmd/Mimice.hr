@@ -17,6 +17,12 @@ fotografije:
   - { src: /img/foto/zalazak-bor-staza.jpg, opis: "The sun setting behind a pine, by a path above the sea" }
   - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sunbeams behind the hills and a gull in the sky" }
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Red sunset: the sun touching the sea" }
+  - { src: /img/foto/zalazak-jedrilica.jpg, opis: "Pink sky and a moored sailing boat" }
+  - { src: /img/foto/zalazak-narancasti-lucica.jpg, opis: "Orange sky over the boats in the harbour, houses on the hillside" }
+  - { src: /img/foto/zalazak-sunce-brodica.jpg, opis: "The sun above the hills and a small boat on a golden sea" }
+  - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Boats moored at dusk, lights along the shore" }
+  - { src: /img/foto/zalazak-lucko-svjetlo.jpg, opis: "Sunset from the pier: the green harbour light and a swimming ladder" }
+  - { src: /img/foto/zalazak-bor-kanal.jpg, opis: "Orange sky over the channel, a pine in front" }
 ---
 
 The same scene every evening, yet never the same. One night the sky is pink, the next it is golden, and after the bura everything is so clear you feel you could reach out and touch Brač.
