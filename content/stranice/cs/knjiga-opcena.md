@@ -2,7 +2,7 @@
 title: Knjiga općena
 description: "Knjiga općena – monografie Mimic z roku 1972 (Miro Mimica a Vid Mimica, PZ Mimice): historie obce a rodokmen všech Mimičanů od roku 1672. Zdarma ke čtení online."
 lead: "Naše kniha o nás. Monografie Mimic z roku 1972 s rodokmenem všech Mimičanů od roku 1672 do 1971."
-slikaAlt: "Obálka Knjiga općena (dočasný obrázek)"
+slikaAlt: "Obálka Knjigy općeny (Miro a Vid Mimica, 1972)"
 ---
 
 V mnoha domech v Mimicích stojí na polici jedna tlustá kniha. Jmenuje se **Knjiga općena**. Píše se v ní, kdo jsme, odkud jsme přišli a kam všude jsme odešli.

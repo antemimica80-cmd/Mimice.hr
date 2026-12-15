@@ -2,7 +2,7 @@
 title: Knjiga općena
 description: "Knjiga općena – the 1972 monograph on Mimice (Miro Mimica and Vid Mimica, PZ Mimice): the history of the village and the family tree of every Mimica since 1672. Free to read online."
 lead: "Our book about ourselves. The 1972 monograph on Mimice, with the family tree of every Mimica from 1672 to 1971."
-slikaAlt: "Cover of the Knjiga općena (temporary image)"
+slikaAlt: "Cover of the Knjiga općena (Miro and Vid Mimica, 1972)"
 ---
 
 In many houses in Mimice there is one thick book on the shelf. It is called the **Knjiga općena**. It tells who we are, where we came from and all the places we went.

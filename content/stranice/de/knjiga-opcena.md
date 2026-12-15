@@ -2,7 +2,7 @@
 title: Knjiga općena
 description: "Knjiga općena – die Monografie über Mimice von 1972 (Miro Mimica und Vid Mimica, PZ Mimice): die Geschichte des Ortes und der Stammbaum aller Mimičani seit 1672. Kostenlos online lesbar."
 lead: "Unser Buch über uns. Die Monografie über Mimice von 1972, mit dem Stammbaum aller Mimičani von 1672 bis 1971."
-slikaAlt: "Titelseite der Knjiga općena (vorläufiges Bild)"
+slikaAlt: "Titelseite der Knjiga općena (Miro und Vid Mimica, 1972)"
 ---
 
 In vielen Häusern in Mimice steht ein dickes Buch im Regal. Es heißt **Knjiga općena**. Darin steht, wer wir sind, woher wir kamen und wohin wir überall gegangen sind.

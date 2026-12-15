@@ -2,7 +2,7 @@
 title: Knjiga općena
 description: "Knjiga općena – monografia Mimic z 1972 roku (Miro Mimica i Vid Mimica, PZ Mimice): historia miejscowości i drzewo genealogiczne wszystkich mieszkańców od 1672 roku. Bezpłatnie dostępna online."
 lead: "Nasza księga o nas. Monografia Mimic z 1972 roku z drzewem genealogicznym wszystkich mieszkańców od 1672 do 1971 roku."
-slikaAlt: "Okładka Knjigi općenej (zdjęcie tymczasowe)"
+slikaAlt: "Okładka Knjigi općenej (Miro i Vid Mimica, 1972)"
 ---
 
 W wielu domach w Mimicach na półce stoi jedna gruba księga. Nazywa się **Knjiga općena**. Jest w niej zapisane, kim jesteśmy, skąd przyszliśmy i dokąd wszędzie wyjechaliśmy.

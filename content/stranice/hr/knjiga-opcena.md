@@ -2,8 +2,8 @@
 title: Knjiga općena
 description: "Knjiga općena – monografija Mimica iz 1972. (Miro Mimica i Vid Mimica, PZ Mimice): povijest mjesta i rodoslovlje svih Mimičana od 1672. Besplatno dostupna online."
 lead: "Naša knjiga o nama. Monografija Mimica iz 1972., s rodoslovljem svih Mimičana od 1672. do 1971."
-slika: /img/placeholder-knjiga-opcena.jpg
-slikaAlt: "Naslovnica Knjige općene (privremena slika)"
+slika: /img/foto/knjiga-opcena.jpg
+slikaAlt: "Naslovnica Knjige općene (Miro i Vid Mimica, 1972.)"
 izvori: [49, 50, 51, 52, 53]
 ---
 
