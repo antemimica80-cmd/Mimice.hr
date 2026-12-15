@@ -117,7 +117,7 @@ const pl: UiDict = {
     help: 'Pomoc',
   },
   home: {
-    welcome: "Spokojna strona Adriatyku",
+    welcome: "Mimice – punkt absolutnego piękna",
     welcomeSub: "Dwie żwirowe plaże, stara kamienna wieś i góra za plecami. Między Omišem a Makarską, bez wielkich hoteli.",
     tip: 'Nasza rada',
     letterTitle: 'Słowo od gospodarza',

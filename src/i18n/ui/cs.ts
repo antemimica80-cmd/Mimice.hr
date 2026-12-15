@@ -117,7 +117,7 @@ const cs: UiDict = {
     help: 'Pomoc',
   },
   home: {
-    welcome: "Klidná strana Jadranu",
+    welcome: "Mimice – bod absolutní krásy",
     welcomeSub: "Dvě oblázkové pláže, stará kamenná vesnice a hora za zády. Mezi Omišem a Makarskou, bez velkých hotelů.",
     tip: 'Náš tip',
     letterTitle: 'Slovo hostitele',

@@ -116,7 +116,7 @@ const hr = {
     help: 'Pomoć',
   },
   home: {
-    welcome: "Mirna strana Jadrana",
+    welcome: "Mimice – točka apsolutne ljepote",
     welcomeSub: "Dvije šljunčane plaže, staro kameno selo i planina za leđima. Između Omiša i Makarske, bez velikih hotela.",
     tip: 'Naš savjet',
     letterTitle: "Ukratko",

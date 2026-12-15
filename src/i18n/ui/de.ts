@@ -117,7 +117,7 @@ const de: UiDict = {
     help: 'Hilfe',
   },
   home: {
-    welcome: "Die ruhige Seite der Adria",
+    welcome: "Mimice – ein Punkt absoluter Schönheit",
     welcomeSub: "Zwei Kiesstrände, ein altes Steindorf und ein Berg im Rücken. Zwischen Omiš und Makarska, ohne große Hotels.",
     tip: 'Unser Tipp',
     letterTitle: 'Ein Wort vom Gastgeber',

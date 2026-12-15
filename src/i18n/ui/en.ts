@@ -117,7 +117,7 @@ const en: UiDict = {
     help: 'Help',
   },
   home: {
-    welcome: "The quiet side of the Adriatic",
+    welcome: "Mimice – a point of absolute beauty",
     welcomeSub: "Two pebble beaches, an old stone village and a mountain at your back. Between Omiš and Makarska, no big hotels.",
     tip: 'Our tip',
     letterTitle: "The short version",
