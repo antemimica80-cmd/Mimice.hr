@@ -1,7 +1,7 @@
 ---
 title: Kościół św. Rocha
 description: "Kościół św. Rocha w Mimicach: kamienny kościół z 1912 roku, patron wsi, święto 16 sierpnia, kolekcja obrazów „Svevidno svjetlo” i rzeźby kolonii artystycznej wokół kościoła."
-lead: "Dzwonnica, którą widać z plaży, z drogi i z łodzi. Kościół z 1912 roku, patron wsi, a przy okazji mała galeria sztuki współczesnej."
+lead: "Kościół zbudowany ze ślubu, dokończony na przekór i poświęcony z dwuletnim opóźnieniem. Przy okazji mała galeria sztuki współczesnej."
 slikaAlt: "Wejście do kościoła św. Rocha z rokiem 1912 nad drzwiami, po prawej cmentarz i morze"
 fotografije:
   - { src: /img/foto/crkva-snijeg.jpg, opis: "Kościół św. Rocha z dzwonnicą pod rzadkim śniegiem" }
@@ -12,51 +12,59 @@ fotografije:
   - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice z góry: dachy, dzwonnica św. Rocha i morze" }
 ---
 
-Szukasz punktu orientacyjnego w Mimicach? To właśnie on. Kamienną dzwonnicę św. Rocha widać z obu plaż, z drogi nadmorskiej i z morza. Stoi nad drogą, na wschód od portu, obok cmentarza.
+Każda wieś ma swój punkt orientacyjny. Naszym jest kamienna dzwonnica św. Rocha. Widać ją z obu plaż, z magistrali i z łodzi, nad drogą, na wschód od portu, obok cmentarza. Jeśli zgubisz się w Mimicach, spójrz w górę. Za tą dzwonnicą kryje się opowieść o ślubie, o przekorze i o jednym bardzo upartym proboszczu.
 
-## Krótka historia
+## Wszystko zaczęło się od ślubu
 
-Od **1857** roku stała tu mniejsza kaplica. Pięciu mężczyzn z rodu Mimica poprosiło proboszcza o zgodę na zbudowanie jej własnym kosztem, jako wotum dla św. Rocha; poświęcono ją 15 czerwca 1857. Na jej miejscu w **1912** roku zbudowano dzisiejszy **kościół św. Rocha**. Nad wejściem do dziś wykute są obie daty: **1857** dla starej kaplicy i **1912** dla nowego kościoła. Nowy kościół budowano wokół starej kaplicy, którą rozebrano dopiero, gdy był gotowy. Z jej kamieni ułożono nową ścianę frontową (Knjiga općena, s. 77, 89).
+W połowie XIX wieku Mimiców w Rogoznicy było coraz więcej, a do kościoła parafialnego i cmentarza w Lokvie było daleko. Chcieli mieć coś swojego. W **1857 roku** pięciu z nich, Nikola, Bartul, Josip, Mate i Marijan Mimica, poprosiło proboszcza don Andriję Matešana o zgodę na budowę kaplicy na Glavicy, **własnym kosztem i jako wotum dla św. Rocha**. Władze kościelne zgodziły się pod jednym warunkiem: kaplica nie może kosztować parafii ani grosza. Mimicowie zbudowali ją szybko. Już **15 czerwca 1857** don Andrija odprawił w niej pierwszą mszę. Jakieś dziesięć lat później dostała dzwonnicę (Knjiga općena, s. 77).
 
-Prosty i piękny: jedna nawa, prostokątna absyda z ciosanego kamienia, kamienny krzyż nad drzwiami i rozeta na fasadzie. Obok absydy stoi kamienna dzwonnica.
+Dlaczego akurat św. Roch? Tradycja mówi, że w **1815 roku** okolicę nawiedziła dżuma i nie zmarł na nią ani jeden Mimica, bo złożyli ślub św. Rochowi, patronowi chroniącemu przed zarazą (s. 66, 405). Święty zrobił więc swoje, a wieś odwdzięczyła mu się kościołem. W **1866 roku** przybyła też jego figura, prosto z **Wenecji**, poświęcona 16 sierpnia, w dniu jego święta (s. 78).
 
-**Trzęsienie ziemi w 1962** roku uszkodziło kościół, który następnie odnowiono. Marmurowy ołtarz poświęcono św. Rochowi **24 sierpnia 1987** roku. Na stulecie kościoła wokół przykościelnego dziedzińca zbudowano kamienny mur.
+## Kościół, którego proboszcz nie chciał poświęcić
 
-Kościół należy do parafii **Wniebowzięcia NMP** w Lokvie Rogoznicy.
+Pół wieku później kaplica była za mała. W **1912 roku** ksiądz emeryt **don Nikola Mimica** rozpoczął budowę większego kościoła. Proboszcz z Lokvy, don Mome Frančeški, był przeciw. Mieszkańcy i tak budowali, i to po swojemu. Nowy kościół rósł **wokół starej kaplicy**, jak pudełko wokół pudełka. Kaplicę rozebrali dopiero, gdy nowy kościół był gotowy, a z jej kamieni ułożyli nową ścianę frontową. Nic się nie zmarnowało.
 
-### Kościół, którego proboszcz nie chciał poświęcić
+Proboszcz się nie ugiął i nie chciał poświęcić nowego kościoła. Przez dwa lata stał więc gotowy, ale niepoświęcony. Dopiero w **1914 roku** poświęcił go nowy administrator parafii, don Gjuro Vilović, za zgodą biskupa (s. 89). Na wszelki wypadek nad wejściem wykuto obie daty: **1857** i **1912**. Spójrz, gdy będziesz przechodzić.
 
-Budowę zainicjował ksiądz emeryt **don Nikola Mimica**. Proboszcz z Lokvy, don Mome Frančeški, był temu przeciwny i nie chciał poświęcić nowego kościoła. Mieszkańcy i tak go dokończyli. Na poświęcenie czekali dwa lata, aż w 1914 roku dokonał go nowy administrator parafii, don Gjuro Vilović, za zgodą biskupa (s. 89). Na tym kłopoty się nie skończyły. W październiku 1916 wojsko zdjęło dzwony na potrzeby wojny, a nowe dotarły dopiero w 1925 roku. Jeden z nich opłacili bracia Totavci z Ameryki (s. 90, 98).
+Sam kościół jest prosty i piękny: jedna nawa, prostokątna absyda z ciosanego kamienia, kamienny krzyż nad drzwiami i rozeta na fasadzie. Obok absydy stoi kamienna dzwonnica.
+
+## Dzwony, armaty i trzęsienie ziemi
+
+Spokój nie trwał długo. W październiku **1916 roku** wojsko zdjęło dzwony i zabrało je na potrzeby wojny (s. 90). Wieś czekała bez dzwonów do **1925 roku**, kiedy przybyły nowe, większe. Jeden z nich opłacili bracia Totavci z Ameryki. Emigranci przysłali do domu cały dzwon (s. 98). W tym samym roku wokół kościoła i cmentarza posadzono sosny. Dziewczęta na zmianę podlewały je codziennie, aż się przyjęły (s. 98).
+
+W grudniu **1943 roku** działa z Braču trafiły w kościół, prosto przez okno w ołtarz (s. 116). **Trzęsienie ziemi w 1962 roku** znów go uszkodziło i został odnowiony. Marmurowy ołtarz poświęcono św. Rochowi **24 sierpnia 1987**. Na stulecie kościoła powstał kamienny mur, który dziś zamyka przykościelny dziedziniec.
+
+Do dziś kościół należy do parafii **Wniebowzięcia NMP** w Lokvie Rogoznicy. Tak, do tej samej.
 
 ## Św. Roch, nasz patron
 
-Św. Roch jest patronem Mimic, a jego święto przypada **16 sierpnia**. Wtedy też wieś obchodzi swoją *feštę*.
+Św. Roch jest patronem Mimic, a jego święto przypada **16 sierpnia**. Wtedy też odbywa się wiejska fiesta.
 
-Program z 1995 roku dobrze pokazuje, jak to wygląda: w wieczór poprzedzający poezja i muzyka w kościele. W samo święto **uroczysta procesja z figurą św. Rocha**, a potem **msza święta**. Wieczorem program przed kościołem.
+Dobrze pokazuje to program z 1995 roku: wieczorem w przeddzień poezja i muzyka w kościele. W samo święto **uroczysta procesja z figurą św. Rocha**, a potem **msza święta**. Wieczorem program przed kościołem.
 
 {{PROVJERITI: program fešte sv. Roka ove godine (misa, procesija, zabava) i tko organizira}}
 
-Jak ważny jest tu św. Roch, widać też w starej pieśni pożegnalnej, którą śpiewali mieszkańcy, wyruszając w świat: *„Zbogom Punta, zbogom sveti Roče…”* (Żegnaj, Punto, żegnaj, święty Rochu…).
+Jak ważny jest św. Roch, widać też po starej pieśni pożegnalnej, z którą mieszkańcy Mimic wyruszali w świat: *„Zbogom Punta, zbogom sveti Roče…”* („Żegnaj, Punto, żegnaj, święty Rochu…”). Zabrali go daleko. W Chile 15 sierpnia 1971 roku zebrało się 45 mieszkańców Mimic, by świętować św. Rocha (s. 185).
 
 > [!savjet] Nasza rada
-> Jeśli jesteś w Mimicach w połowie sierpnia, nie przegap procesji. To nie program dla turystów, tylko prawdziwe święto wsi. Właśnie dlatego warto.
+> Jeśli jesteś w Mimicach w połowie sierpnia, nie przegap procesji. To nie program dla turystów, tylko prawdziwe święto wsi. Właśnie dlatego warto ją zobaczyć.
 
 ## Galeria w kościele: „Svevidno svjetlo”
 
-To może zaskoczyć. W środku jest stała wystawa obrazów współczesnych malarzy chorwackich i zagranicznych, kolekcja **„Svevidno svjetlo”** (Wszystkowidzące światło).
+A teraz coś, czego nikt się nie spodziewa. W środku jest stała wystawa obrazów współczesnych malarzy chorwackich i zagranicznych, kolekcja **„Svevidno svjetlo”** („Wszechwidzące światło”).
 
-Wszyscy artyści dostali ten sam temat: *„Co mówi nam wieczne światło?”* **78 autorów** podarowało obraz, a wystawionych jest około pięćdziesięciu. Wśród nich są Berber, Botteri, Budiša, Pulitika, Rabuzin, Trebotić i Veža. Wystawę przygotował historyk sztuki **Joško Belamarić**, a otwarto ją w święto św. Rocha.
+Artyści dostali jeden temat: *„Co mówi nam wieczne światło”*. Obrazy podarowało **78 autorów**, a wystawionych jest około pięćdziesięciu. Wśród nich są Berber, Botteri, Budiša, Pulitika, Rabuzin, Trebotić i Veža. Wystawę przygotował historyk sztuki **Joško Belamarić**, a otwarto ją w dniu św. Rocha.
 
-Eksperci nazwali ją rzadkim, niemal wyjątkowym przykładem galerii sztuki współczesnej w kościele, w którym nadal odprawia się msze.
+Znawcy pisali, że to rzadki, niemal wyjątkowy przykład galerii sztuki współczesnej w kościele, w którym odprawia się msze. Mały wiejski kościół z Rabuzinem na ścianie. Niewiele wsi może to o sobie powiedzieć.
 
 {{PROVJERITI: godina otvaranja zbirke i kada je crkva otvorena za posjet izvan mise}}
 
 ## Rzeźby wokół kościoła
 
-Przykościelny dziedziniec był też pierwszą „salą” [kolonii artystycznej](/hr/likovna-kolonija/). Przed kościołem stoją kamienne rzeźby **Chrystusa ukrzyżowanego** i **św. Rocha** autorstwa Pera Jakšicia, ustawione w 1997 i 2001 roku. Biały kamienny anioł spogląda na morze. Wokół kościoła stoją też duże rzeźby z międzynarodowego sympozjum na temat Światło, Miłość, Pokój.
+Dziedziniec kościoła to także pierwsza „sala” [kolonii artystycznej](/hr/likovna-kolonija/). Przed kościołem stoją kamienne figury **ukrzyżowanego Jezusa** i **św. Rocha** rzeźbiarza Pera Jakšicia, ustawione w 1997 i 2001 roku. W stronę morza patrzy biały kamienny **anioł**. Wokół kościoła są też duże rzeźby z międzynarodowego sympozjum na temat Światło, Miłość, Pokój.
 
-## Tu się świętuje
+## Przed kościołem się świętuje
 
-Plac przed kościołem to wiejski rynek. To tutaj **18 sierpnia 2022** roku uroczyście uczczono 250 lat Mimic i 50 lat księgi [Knjiga općena](/hr/knjiga-opcena/).
+Plac przed kościołem to wiejski rynek. Tu **18 sierpnia 2022** uroczyście uczczono 250 lat Mimic i 50 lat [Knjigi općenej](/hr/knjiga-opcena/).
 
 {{PROVJERITI: raspored misa (nedjeljom i ljeti)}}

@@ -1,7 +1,7 @@
 ---
 title: Historia Mimic
 description: "Historia Mimic i okolic: gmina Rogoznica, Turcy i Wenecja, rodzina Mimica, kościół św. Rocha, emigracja i rozwój turystyki."
-lead: "Winiarze, wydobywcy piasku, emigranci aż do Ziemi Ognistej. I wieś, która w 1964 roku była końcem Europy. Krótka historia Mimic, głównie według Knjigi općenej z 1972 roku."
+lead: "Piraci, Turcy, dżuma, złoto na końcu świata i wieś, która w 1964 roku była końcem Europy. Historia Mimic opowiedziana jak opowieść, według Knjigi općenej z 1972 roku."
 slikaAlt: "Pomnik emigrantów o zmierzchu, poniżej oświetlony kościół i wieś"
 fotografije:
   - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Pocztówka „Kupalište Mimice” (kąpielisko Mimice), ok. 1918" }
@@ -26,105 +26,99 @@ fotografije:
   - { src: /img/foto/suhozid-crkva.jpg, opis: "Suchy mur nad wsią, poniżej kościół św. Rocha i morze" }
 ---
 
-Mimice to młoda wieś w starej krainie. Jako osobna miejscowość pojawia się w spisie ludności dopiero w 1948 roku. Wcześniej należała do **Lokvy Rogoznicy**, a przez wieki do średniowiecznej gminy **Rogoznica**. Najwięcej o tutejszej historii wie jedna książka: **Knjiga općena („Księga ogólna”), monografia Mimic**, którą zebrali Miro i Vid Mimica, a w 1972 roku wydała spółdzielnia rolnicza Mimice. Materiały zbierali przez trzydzieści lat od około stu osób. Większość tego, co poniżej, pochodzi stamtąd, z numerem strony w nawiasie.
+Mimice to młoda wieś w bardzo starej okolicy. Oficjalnie istnieje dopiero od 1948 roku, kiedy spis ludności po raz pierwszy wymienił ją jako osobną miejscowość. Ale ludzie od stuleci sadzili tu winorośl, uciekali przed Turkami, sprzedawali wino w Trieście i szukali złota na końcu świata. Wszystko to zapisano w jednej książce: **Knjidze općenej**, kronice Mimic, którą Miro i Vid Mimica przez trzydzieści lat zbierali od około stu osób. Wydała ją w 1972 roku Spółdzielnia rolnicza Mimice. Większość tej opowieści pochodzi właśnie stamtąd, a numer strony jest w nawiasie, dla tych, którzy lubią sprawdzać.
 
-## Gmina Rogoznica
+## Zanim powstały Mimice: Rogoznica, królowie i piraci
 
-Rogoznica pojawia się w źródłach po raz pierwszy w **1184 roku**: Rade Korilijanić z Rogoznicy był świadkiem nadania ziemi w Povljach na Braču (s. 23). **Statut gminy Rogoznica z 1235 roku** mówi, że około **1230 roku** osiedliło się tu **siedem rodów szlacheckich** ze służbą, na ziemi nadanej przez króla chorwacko-węgierskiego **Belę IV.** Knjiga općena łączy to z pobytem króla w Dalmacji, gdzie schronił się przed Mongołami. Według Andriji Kačicia rody osiedliły się na **Goricy**, w zachodniej części Rogoznicy: Dikličići (Kuzmanići), Rubnići (Knezovići), Davidovići (Marušići), Blaževići (Kardišići), Mikulići (Alaburići), Voineo (Lučići) i Radići (s. 23–24). Według tradycji książęta Kačiciowie mieli port w zatoce **Ljuto (Juto)** (s. 23). Lokva Rogoznica była samodzielną gminą od początku XIII do początku XIX wieku. Ludzie żyli z hodowli, ryb i przede wszystkim z wina („słynne wino z Rogoznicy”).
+Po raz pierwszy okolica pojawia się w źródłach w **1184 roku**. Niejaki Rade Korilijanić „z Rogoznicy” podpisał się wtedy jako świadek nadania ziemi w Povljach na Braču (s. 23). Żaden to epos, ale od czegoś trzeba zacząć.
 
-## Mimice nigdy nie należały do Poljic
+Pół wieku później robi się arystokratycznie. **Statut gminy Rogoznica z 1235 roku** mówi, że około **1230 roku** osiedliło się tu **siedem rodów szlacheckich** ze służbą, na ziemi nadanej przez króla chorwacko-węgierskiego **Belę IV.** Knjiga općena łączy to z pobytem króla w Dalmacji, gdzie schronił się przed Mongołami. Według Andriji Kačicia rody osiedliły się na **Goricy**, w zachodniej części Rogoznicy: Dikličići (Kuzmanići), Rubnići (Knezovići), Davidovići (Marušići), Blaževići (Kardišići), Mikulići (Alaburići), Voineo (Lučići) i Radići (s. 23–24). Jeśli któreś z tych nazwisk brzmi znajomo, to wiesz już, że jest stare. Rogoznica była samodzielną gminą od początku XIII do początku XIX wieku. Żyło się z hodowli, ryb i przede wszystkim z wina, „słynnego wina z Rogoznicy”.
 
-Często się sądzi, że wszystkie miejscowości wokół Omiša należały do **Republiki Poljica**. Nieprawda. Poljica rządziły się same od XIII wieku do 1807 roku, a według Statutu Poljic (1482) granica biegła **w dół Cetiny aż do Omiša**. Mimice i cała okolica na wschód od Cetiny leżały **poza Poljicami**, w gminie Rogoznica i szerszym wybrzeżu Omiša. Ale to bliscy sąsiedzi: ta sama gwara, ten sam styl życia, ta sama kuchnia (soparnik, oczywiście).
+W sąsiedztwie, w XII i XIII wieku, rządzili osławieni **piraci z Omišu** pod wodzą książąt **Kačiciów**. Pobierali od statków „myto” na trasie od Splitu do Dubrownika, dopóki Wenecja nie pokonała ich w drugiej połowie XIII wieku. Tradycja mówi, że Kačiciowie mieli port właśnie w zatoce **Ljuto (Juto)** (s. 23). Na plaży, na której dziś leżysz, cumowali więc kiedyś piraci.
 
-## Omiš i piraci
+I częsty błąd: Mimice **nigdy nie należały do Poljic**. Republika Poljica rządziła się sama od XIII wieku do 1807 roku, a według jej statutu z 1482 roku granica biegła wzdłuż Cetiny do Omišu. Wszystko na wschód od Cetiny, także Rogoznica, leżało poza nią. Bliscy sąsiedzi jednak: ta sama gwara, ten sam styl życia i oczywiście ten sam soparnik.
 
-W XII i XIII wieku pobliski **Omiš** był bazą słynnych **piratów z Omiša** pod wodzą książąt **Kačiciów**. Pobierali myto od statków między Splitem a Dubrownikiem, dopóki Wenecja nie pokonała ich w drugiej połowie XIII wieku. W XV wieku Omiš uznał władzę **Republiki Weneckiej**.
+## Turcy, Wenecjanie i bohater z pieśni
 
-## Między Turkami a Wenecją
+W XV wieku Omiš uznał władzę **Wenecji**, a z drugiej strony Omiškiej Dinary nadciągnęli **Turcy**. W **1471 roku** zajęli Krajinę, według Knjigi općenej „prawdopodobnie aż po Vrulję” (s. 24). Inne źródła podają, że Rogoznica znalazła się pod władzą turecką w 1475 roku. W 1481 była znów wenecka: sułtan Bajazyd kazał zostawić w spokoju Rogoznicę, Kučići i Poljica. Spokój trwał do końca 1498 lub początku 1499 roku, kiedy Rogoznica znów przeszła w ręce Turków. Część ludzi wyjechała, aż do Molise we Włoszech (s. 24). Wybrzeże pod Omišką Dinarą zostało całkowicie spustoszone (Przedmowa).
 
-W **1471 roku** Turcy zajęli Krajinę, według Knjigi općenej „prawdopodobnie aż po Vrulję” (s. 24). Inne źródła podają, że Rogoznica po raz pierwszy znalazła się pod **władzą turecką w 1475 roku.** W 1481 była wenecka: sułtan Bajazyd kazał zostawić w spokoju Rogoznicę, Kučići i Poljica. Pod koniec 1498 lub na początku 1499 znów przeszła w ręce Turków, a część mieszkańców wyemigrowała, aż do Molise we Włoszech (s. 24). Według Knjigi općenej wybrzeże pod Omišką Dinarą było wtedy całkowicie spustoszone (Przedmowa). Z krótkimi przerwami Turcy rządzili do **kwietnia 1684**. W styczniu mieszkańcy wybrzeża zbuntowali się przeciw sułtanowi, a **21 kwietnia 1684** zdobyto Zadvarje (s. 39–40); inne źródła podają 18 kwietnia jako datę wyzwolenia. Potem okolica należała do Wenecji aż do jej upadku w 1797 roku.
+Z krótkimi przerwami okolica pozostawała turecka przez prawie dwieście lat. W styczniu **1684 roku** mieszkańcy wybrzeża zbuntowali się przeciw sułtanowi, a **21 kwietnia 1684** zdobyto Zadvarje (s. 39–40). Inne źródła podają 18 kwietnia jako datę wyzwolenia. Potem okolica należała do Wenecji aż do jej upadku w 1797 roku.
 
-## Ród Mimica i początki wsi
+Tu pojawia się nasz pierwszy bohater. Ustna tradycja pamięta harambaszę (dowódcę powstańców) **Grgura Tafrę**, który zdobył Zadvarje na Turkach. Poeta Andrija Kačić Miošić opiewał go jako „siwego sokoła Tavrę, harambaszę z małej wsi Žeževica” (s. 40). Rodzina **Tafra (Tavra)** przybyła z Hercegowiny do **Žeževicy** koło Zadvarja i tam około **1672 roku** urodził się **Mijo** (s. 38). Według drzewa genealogicznego to on jest **pierwszym Mimicą**.
 
-Nazwa wsi pochodzi od rodu **Mimica**, a historia zaczyna się od rodziny **Tafra (Tavra)**. Knjiga općena podaje, że Tafrowie przybyli z Hercegowiny do **Žeževicy** koło Zadvarja, gdzie około **1672 roku** urodził się **Mijo Tafra** (s. 38). Pamięć ludowa przechowuje postać harambaszy (dowódcy powstańców) **Grgura Tafry**, który odbił Turkom Zadvarje. Poeta Kačić opiewał go jako „siwego sokoła Tavrę, harambaszę z małej wsi Žeževica” (s. 40). Drzewo genealogiczne w książce zaczyna się od Mija (Tavricia), „pierwszego Mimicy”, i jego żony Mandy. Dziesięć pokoleń później liczy ponad **2500 osób** (Przedmowa).
+## Mijo, pierwszy Mimica, i pierwsza winnica
 
-Mijo miał winnice nad zatokami Juto i Kutleša. Około **1772 roku** jego wnukowie z parafii **Svinišće**, z północnej strony Omiškiej Dinary, osiedlili się tu na stałe, przy wzgórzu Glavica (s. 52–53). Pierwszym Mimicą urodzonym w Rogoznicy był Ivan Jurin, w **1774 roku**, prawnuk Mija (s. 53). W **1827 roku** w sąsiedztwie zamieszkał ród **Medić** z Brela (Przedmowa). Dlatego są też Medići.
+Drzewo genealogiczne w Knjidze općenej zaczyna się od Mija (Tavricia) i jego żony Mandy. Dziesięć pokoleń później liczy ponad **2500 osób** (Przedmowa). Nieźle jak na jednego człowieka.
 
-Tradycja mówi, że to Mijo założył **pierwszą winnicę w Rogoznicy**. Sąsiedzi z Goricy śmiali się, że zepsuje im handel winem: na Boże Narodzenie wino wymieniano na zboże z ludźmi z Bośni i z głębi lądu. Mijo sprzedał swoje wino pierwszym kupcom. Potem spadł śnieg, nikt więcej nie przyjechał, a sąsiedzi zostali na święta bez chleba. Zboże pożyczyli od Mija (s. 198).
+Mijo miał winnice nad zatokami Juto i Kutleša, a tradycja mówi, że to on założył **pierwszą winnicę w Rogoznicy**. Sąsiedzi z Goricy kpili, że zepsuje im interes. Wino wymieniano wtedy na Boże Narodzenie na zboże z ludźmi z Bośni i z głębi lądu, a teraz Mijo stał się konkurencją. Mijo sprzedał swoje wino pierwszym kupcom, którzy przyjechali. Potem spadł śnieg i przyszła burza, inni kupcy nie dotarli, a sąsiedzi zostali na święta bez chleba. Zboże pożyczyli od Mija (s. 198). Mimice zaczęły się więc od wina, a pierwsza lekcja biznesu brzmiała: sprzedaj na czas.
 
-## Austria, Francja i XIX wiek
+Około **1772 roku** wnukowie Mija z parafii **Svinišće**, po północnej stronie Omiškiej Dinary, osiedlili się tu na stałe, przy Glavicy (s. 52–53). Ten rok wieś świętuje jako swoje urodziny. Pierwszym Mimicą urodzonym „po tej stronie góry” był Ivan Jurin, w **1774 roku**, prawnuk Mija (s. 53). W **1827 roku** w sąsiedztwie osiedliła się rodzina **Medić** z Breli (Przedmowa). Dlatego obok Mimic są dziś także Medići.
 
-Po upadku Wenecji okolica przeszła pod władzę **Austrii**. W latach 1807–1813 należała do napoleońskich Prowincji Iliryjskich, a potem znów do Austrii aż do 1918 roku.
+## Francuzi, dżuma i św. Roch
 
-Podróżnik **Alberto Fortis** (Viaggio in Dalmazia, 1774) płynął łodzią z Omišu w stronę Vrulji. Zatrzymał się w małej zatoce dzisiejszego Ljuta przy Mimicach, bo wydawało mu się, że z morza wystają resztki murów, i kazał narysować zatokę z jej naturalnym murem (s. 53, 150). Z czasów francuskich pochodzi opowieść o **Petarze Mimicy Tafrze**, wnuku Mija. Wyciągnął francuskiego żołnierza z jamy na Omiškiej Dinarze i zaprowadził go do Omišu. W nagrodę, jak mówi tradycja, dostał szablę i prawo do jej noszenia (s. 66).
+Po upadku Wenecji okolica przeszła pod władzę **Austrii**. W latach 1807–1813 należała do Prowincji Iliryjskich Napoleona, a potem znów do Austrii aż do 1918 roku.
 
-W **1815 roku** okolicę nawiedziła **dżuma**. Tradycja mówi, że nie zmarł na nią ani jeden Mimica, bo złożyli ślub **św. Rochowi**, patronowi chroniącemu przed zarazą (s. 66, 405). Stąd patron wsi.
+Zajrzał tu też słynny podróżnik. **Alberto Fortis** (Viaggio in Dalmazia, 1774) płynął łodzią z Omišu w stronę Vrulji. Zatrzymał się w małej zatoce dzisiejszego Ljuta, bo wydawało mu się, że z morza wystają resztki murów, i kazał narysować zatokę z jej naturalnym murem (s. 53, 150). Nazwijmy go pierwszym turystą w Mimicach. Zamiast pocztówki kazał narysować obrazek.
 
-W **1857 roku** Mimice dostały pierwszą kaplicę, na Glavicy. Pięciu mężczyzn z rodu Mimica poprosiło proboszcza o pozwolenie na budowę na własny koszt, jako ślub złożony św. Rochowi. Kaplicę poświęcono **15 czerwca 1857**, a mniej więcej dziesięć lat później dobudowano dzwonnicę (s. 77). W tym samym roku wieś wpisano do spisu ludności pod nazwą **Kutleša**, od wschodniej zatoki, z **33 domami**. Mieszkańcy i tak dalej mówili na nią Mimice (s. 77–78). Około 1860–1870 powstały pierwsze domy piętrowe; daty do dziś widać wykute na progach (s. 78).
+Z czasów francuskich pochodzi opowieść o **Petarze Mimicy Tafrze**, wnuku Mija. Wyciągnął francuskiego żołnierza z jamy na Omiškiej Dinarze i zaprowadził go do Omišu. W nagrodę, jak mówi tradycja, dostał szablę i prawo do jej noszenia (s. 66).
 
-Figurę św. Rocha sprowadzono z **Wenecji** i poświęcono **16 sierpnia 1866**. W tym samym roku młodzi mężczyźni ze wsi walczyli w **bitwie pod Vis** (s. 78). Zgodę na własny cmentarz wieś dostała w 1885 roku, a od 1886 mieszkańców Mimic nie chowano już w Lokvie (s. 78–79, 401).
+W **1815 roku** okolicę nawiedziła **dżuma**. Tradycja mówi, że nie zmarł na nią ani jeden Mimica, bo złożyli ślub **św. Rochowi**, patronowi chroniącemu przed zarazą (s. 66, 405). Święty zrobił swoje, a wieś się odwdzięczyła: w **1857 roku** pięciu Mimiców własnym kosztem zbudowało kaplicę na Glavicy, poświęconą **15 czerwca 1857**. Jakieś dziesięć lat później dostała dzwonnicę (s. 77). W **1866 roku** z **Wenecji** przybyła figura św. Rocha, poświęcona w dniu jego święta, 16 sierpnia. W tym samym roku młodzi mężczyźni ze wsi walczyli w **bitwie pod Vis** (s. 78). Całą historię kościoła, z upartym proboszczem w roli głównej, znajdziesz na stronie [Kościół św. Rocha](/pl/kosciol-sw-rocha/).
 
-Głównym źródłem dochodu było wino. Wino z Rogoznicy sprzedawano aż do Francji, a od **1896 roku** dobrze sprzedawało się w **Trieście**, gdzie mieszkańcy Mimic otwierali własne winiarnie (s. 78, 81). W 1911 roku było siedem sklepów z winem w Trieście, trzy sieci na tuńczyki i dwa porty z falochronami, Kutleša i Pisak, z trzynastoma łodziami bracera (s. 85–87). Już w **1901 roku** założono **wiejską kasę spółdzielczą** z siedzibą w domu zwanym „Kulica” (s. 85).
+## Wieś, która nazywała się Kutleša
 
-Pod koniec XIX wieku wieś była **przeludniona i biedna**, więc ludzie zaczęli wyjeżdżać: do Omiša, Splitu, Zagrzebia i Belgradu, ale przede wszystkim do **Ameryki Południowej (Chile)**, Ameryki Północnej i Australii (Przedmowa). Pomnik emigrantów nad wsią podpisali potomkowie „urodzeni w dalekiej Ziemi Ognistej”, przez Dom Chorwacki w Punta Arenas, 2019. Dosłownie z końca świata.
+W tym samym 1857 roku wieś potrzebowała nazwy do spisu ludności. Zatoka od dawna nazywała się Juto, ale wieś zapisano jako **Kutleša**, od wschodniej zatoki, z **33 domami**. Miejscowi i tak dalej mówili Mimice (s. 77–78). Państwo potrzebowało prawie stu lat, żeby ich posłuchać. Około 1860–1870 roku powstały pierwsze piętrowe domy, a daty do dziś widnieją wykute na progach (s. 78). Zgodę na własny cmentarz wieś dostała w 1885 roku, a od 1886 mieszkańców Mimic nie chowano już w Lokvie (s. 78–79, 401).
 
-Pierwsi do Ziemi Ognistej, za złotem, wyjechali około 1888 roku Jozo-Beko i Bariša Mišin (s. 173).
+## Wino do Triestu, złoto z Ziemi Ognistej
 
-## Kościół św. Rocha
+Wino było wszystkim. Wino z Rogoznicy sprzedawano aż do Francji, a od **1896 roku** świetnie szło w **Trieście**, gdzie mieszkańcy Mimic otworzyli własne winiarnie (s. 78, 81). W 1911 roku w Trieście było siedem sklepów z winem z Mimic. Na morzu działały trzy sieci na tuńczyki, a dwa porty z falochronami, Kutleša i Pisak, miały trzynaście łodzi bracera (s. 85–87). Już w **1901 roku** założono **wiejską kasę spółdzielczą** z siedzibą w domu zwanym „Kulica” (s. 85). Ducha spółdzielczości nie wymyśliła więc dopiero socjalistyczna Jugosławia.
 
-Z czasem kaplica stała się za mała. Według Knjigi općenej w **1912 roku** ją rozebrano i w tym samym miejscu postawiono większy kościół. Ściślej: nowy kościół zbudowano wokół starej kaplicy, którą zburzono dopiero, gdy nowy był gotowy. Poświęcono go w **1914 roku** (s. 89). Inne źródła jako rok budowy podają **1913**. Jest jednonawowy, z prostokątną absydą z ciosanego kamienia, kamiennym krzyżem nad drzwiami i rozetą na fasadzie. Przy absydzie stoi kamienna dzwonnica. Nowe, większe dzwony przybyły w **1925 roku**; jeden opłacili bracia z Ameryki (s. 98). **Trzęsienie ziemi w 1962 roku** uszkodziło kościół, który potem odnowiono. Marmurowy ołtarz poświęcono św. Rochowi **24 sierpnia 1987**. Kościół należy do parafii **Wniebowzięcia NMP** w Lokvie Rogoznicy. Więcej na stronie [Kościół św. Rocha](/pl/kosciol-sw-rocha/).
+Mimo to pod koniec XIX wieku wieś była **przeludniona i biedna**. Ludzie wyjeżdżali do Omišu, Splitu, Zagrzebia i Belgradu, ale najczęściej do **Ameryki Południowej (Chile)**, Ameryki Północnej i Australii (Przedmowa). Pierwsi do Ziemi Ognistej, za złotem, wyjechali około 1888 roku Jozo-Beko i Bariša Mišin (s. 173). Wrócili ze złotem i opowieściami, a za nimi ruszyli inni. Wielu złota nie znalazło i zostało, by strzyc owce na końcu świata (s. 174). Pomnik emigrantów nad wsią podpisali potomkowie „urodzeni w dalekiej Ziemi Ognistej”, za pośrednictwem Domu Chorwackiego w Punta Arenas, 2019. Dosłownie z końca świata.
 
-Z kamieni starej kaplicy zbudowano nową ścianę frontową. Budowę zainicjował ksiądz emeryt don Nikola Mimica, wbrew woli proboszcza, który nie chciał kościoła poświęcić. Poświęcił go w **1914 roku** nowy administrator parafii, don Gjuro Vilović, za zgodą biskupa (s. 89). W październiku 1916 wojsko zdjęło dzwony na potrzeby wojny (s. 90).
+## Wojna, Kozacy i wiśnie z piaskiem
 
-## Pierwsza wojna światowa
+W pierwszej wojnie światowej do wojska poszło około siedemdziesięciu mieszkańców Mimic, a zginął tylko jeden (s. 93–95). Wieś gościła też niezwykłych gości: rosyjskich jeńców, Kozaków, którzy grali na harmonii (s. 93–95). W 1916 roku wojsko zabrało nawet dzwony kościelne (s. 90). Nowe przybyły dopiero w 1925 roku, a jeden z nich opłacili bracia z Ameryki (s. 98).
 
-Z około siedemdziesięciu powołanych mieszkańców Mimic zginął tylko jeden (s. 93–95). We wsi kwaterowali rosyjscy jeńcy, Kozacy, którzy grali na harmonii (s. 93–95).
+Po wojnie okolica weszła w skład Królestwa Serbów, Chorwatów i Słoweńców, później Jugosławii. Na początku lat 20. na Ivašnjaku i w Rašćinach wydobywano **tupinę**, kamień do produkcji cementu, i wywożono ją statkami do Włoch (s. 96–99). Mimice eksportowały też suszone **wiśnie** do Ameryki. Potem niektórzy handlarze zaczęli dosypywać do nich morską wodę i piasek, i Ameryka odesłała towar. Od tej pory zbieraczom mówiono: „Nie jedzcie wiśni, tylko chleb i mięso” (s. 99).
 
-## Między wojnami
+W **1925 roku** dziewczęta na zmianę podlewały świeżo posadzone sosny wokół kościoła i cmentarza, a zalesiono też zbocze nad Juto (s. 98). Jeśli latem chłodzisz się pod sosnami na Juto, wiesz już, komu podziękować. Od **1926 roku** parowiec regularnie zawijał do Kutlešy, a w **1927 roku** na Juto zbudowano studnię z zadaszonym kranem (s. 98). Pierwszy samochód przejechał przez Rogoznicę **11 sierpnia 1933**, a dwa dni później uroczyście otwarto drogę Omiš–Makarska (s. 102).
 
-W **1925 roku** wokół kościoła i cmentarza posadzono sosny. Dziewczęta ze wsi na zmianę podlewały je codziennie, aż się przyjęły. W tym samym roku zalesiono zbocze nad portem Juto (s. 98). Jeśli latem chłodzisz się pod sosnami na Juto, już wiesz, komu podziękować. Od **1926 roku** parowiec regularnie zawijał do portu Kutleša; wcześniej tylko wtedy, gdy było co załadować, na przykład beczki wina. W **1927 roku** na Juto zbudowano studnię z zadaszonym kranem (s. 98).
+## Turyści przed turystyką i piasek na pół Splitu
 
-Na początku lat 20. na Ivašnjaku i w Rašćinach wydobywano **tupinę**, kamień do produkcji cementu, i wywożono go statkami do Włoch (s. 96–99). Mimice eksportowały też suszone **wiśnie** do Ameryki, dopóki niektórzy handlarze nie zaczęli dodawać do nich morskiej wody i piasku, a Ameryka nie odesłała towaru. Zbieraczom mówiono więc: „Nie jedzcie wiśni, tylko chleb i mięso” (s. 99). Pierwszy samochód przejechał przez Rogoznicę **11 sierpnia 1933**, a dwa dni później uroczyście otwarto drogę Omiš–Makarska (s. 102).
+Myślisz, że turystyka przyszła z magistralą? Nic z tych rzeczy. W latach 30. rozwijała się „większa turystyka komercyjna”, którą prowadził głównie Pere s mora. Oprócz gości z Belgradu, Zagrzebia i Varaždina przyjeżdżali Austriacy i Czesi (s. 103). Zagraniczni goście bywali tu więc już przed wojną.
 
-Turystyka nie zaczęła się dopiero z magistralą. W latach 30. rozwijała się „większa turystyka komercyjna”, którą prowadził głównie Pere s mora. Oprócz gości z Belgradu, Zagrzebia i Varaždina przyjeżdżało sporo Austriaków i Czechów (s. 103). Wieś miała wtedy około piętnastu łodzi do przewozu **piasku i żwiru**. Wstawano o trzeciej nad ranem, ładowano łodzie, płynięto pod żaglem z wiatrem levant do Splitu, a wracano z maestralem. Gdy nie było wiatru, wiosłowano cały dzień i noc (s. 103). W 1935 roku w Mimicach powstała spółdzielnia do eksportu piasku i żwiru (s. 103).
+Reszta wsi wydobywała **piasek**. Około piętnastu łodzi ładowało z morza piasek i żwir. Wstawano o trzeciej nad ranem, ładowano łódź, płynięto pod żaglem z wiatrem levant do Splitu, a wracano z maestralem. Gdy nie było wiatru, wiosłowano cały dzień i noc (s. 103). Dzieci z Glavicy patrzyły, jak łodzie przybijają do brzegu, a ojciec przywoził ze Splitu mięso, makaron i biały chleb (s. 103). Później dziennikarze pisali, że piaskiem z Mimic „zbudowano pół Splitu” (s. 132). W 1935 roku założono spółdzielnię do eksportu piasku i żwiru (s. 103).
 
 {{PROVJERITI: razglednica „Kupalište Mimice” datirana je u nazivu datoteke 1918. — potvrditi godinu i izdavača}}
 
-## Wojna i nazwa Mimice
+## Druga wojna światowa i nazwa MIMICE
 
-Po I wojnie światowej okolica należała do Królestwa Serbów, Chorwatów i Słoweńców, później Jugosławii. W czasie II wojny światowej wieś aktywnie działała w ruchu partyzanckim. W czerwcu **1943 roku** wybrano wiejski komitet wyzwoleńczy, a na jego pieczęci po raz pierwszy oficjalnie widniała nazwa **MIMICE** zamiast Kutleša (s. 114). Pomnik poległych, mozaikę malarza Joko Kneževicia, odsłonięto latem **1963 roku**. Upamiętnia 22 młodych mężczyzn z rodów Mimica i Medić (s. 132–133).
+W 1941 roku w porcie stała włoska straż i łodzie nie mogły wypływać bez pozwolenia, a władze NDH wysyłały wezwania do wojska i wprowadziły kunę (s. 107). Wieś była aktywna w ruchu partyzanckim. W sierpniu 1942 roku Włosi spalili sąsiednie Marušići. Mimice uratował „Stipe profesor”, który namówił ich, by oszczędzili wieś. W tym samym czasie na piętrze jednego z domów działał szpital partyzancki, a Włosi na parterze nie mieli o tym pojęcia (s. 110).
 
-Według Knjigi općenej w 1941 roku w porcie stała włoska straż i łodzie nie mogły wypływać bez pozwolenia, a władze NDH wysyłały wezwania do wojska i wprowadziły kunę (s. 107). W sierpniu 1942 Włosi spalili Marušići. Mimice uratował „Stipe profesor”, który namówił ich, by oszczędzili wieś. W tym samym czasie na piętrze jednego z domów działał szpital partyzancki, a Włosi na parterze nic o nim nie wiedzieli (s. 110). W grudniu 1943 działa z Braču trafiły w kościół św. Rocha (s. 116). W maju 1944 mieszkańcy sami zatopili swoje łodzie, żeby uchronić je przed bombami (s. 120). Gdy zabrakło soli, gotowali morską wodę (s. 124).
+W czerwcu **1943 roku** wybrano wiejski komitet wyzwoleńczy. Na jego pieczęci po raz pierwszy oficjalnie widniało **MIMICE**, a nie Kutleša (s. 114). Wieś sama oddała sobie nazwę. W grudniu 1943 roku działa z Braču trafiły w kościół św. Rocha (s. 116). W maju 1944 roku mieszkańcy sami zatopili swoje łodzie, żeby uchronić je przed bombami (s. 120). Gdy zabrakło soli, gotowali morską wodę (s. 124).
 
-W **1948 roku** Mimice po raz pierwszy wykazano w spisie jako **osobną miejscowość**.
+Pomnik poległych, mozaikę malarza Joko Kneževicia, odsłonięto latem **1963 roku**. Upamiętnia 22 młodych mężczyzn z rodzin Mimica i Medić (s. 132–133). W **1948 roku** państwo w końcu przyjęło to, co wieś wiedziała od dawna: spis ludności po raz pierwszy wymienił Mimice jako **osobną miejscowość**.
 
-## Spółdzielnia, prąd i wino
+## Spółdzielnia, prąd i 25 Antunów
 
-Spółdzielnia rolnicza Mimice powstała wiosną **1945 roku** (Knjiga općena podaje dwie daty, 25 kwietnia i 27 maja; s. 124, 136). W 1951 otworzyła winiarnię w Zagrzebiu, przy ulicy Jurišićevej. Do wina podawano smażoną rybę na porcje i gości było coraz więcej (s. 130). Przez długi czas wieś nie miała prądu. Mieszkańcy Mimic żyjący w Splicie zdobyli pierwsze pieniądze, spółdzielnia sprzedała łódź i beczki, a wieś sama kopała doły pod słupy. Prąd dotarł w **1955 roku**, a na stacji transformatorowej napisano: „Towarzysz przy towarzyszu, zbudowała spółdzielnia” (s. 130). W 1957 spółdzielnia wydrukowała nawet własne „pieniądze”: bony od 100 do 5000 dinarów (s. 131).
+Po wojnie wszystko kręciło się wokół **Spółdzielni rolniczej Mimice**, założonej wiosną **1945 roku**. Knjiga općena podaje dwie daty, 25 kwietnia i 27 maja (s. 124, 136). W 1951 roku spółdzielnia otworzyła w Zagrzebiu winiarnię, w której do wina podawano smażoną rybę (s. 130). Prąd dotarł w **1955 roku**: spółdzielnia sprzedała łódź i beczki, a mieszkańcy sami kopali doły pod słupy. Na stacji transformatorowej napisano: „Towarzysz przy towarzyszu, zbudowała spółdzielnia” (s. 130). W 1957 roku spółdzielnia wydrukowała nawet własne „pieniądze” (s. 131). Wszystkie opowieści o spółdzielni znajdziesz na stronie [O Mimicach](/pl/o-mimicach/#spółdzielnia-rolnicza-mimice).
 
-Tygodnik Globus w 1963 opisał wieś liczącą **206 osób w 65 domach**, „i we wszystkich jedno jedyne nazwisko: Mimica”. Dachy wciąż były z kamiennych płyt, bo konserwatorzy nie pozwalali na dachówkę. Przezwiska były konieczne: Galin, Bakonja, Škrpun, Cera, Longo… bo we wsi było 25 Antunów i 22 Marije (s. 131–132). Ten sam artykuł mówi, że w Mimicach nie było ani jednego rybaka: ludzie byli winiarzami. Przed wojną wydobywali też **piasek z dna morza**, z którego „zbudowano pół Splitu”, na szesnastu łodziach, prawie wszystkich wiosłowych. Wiosłowało się całą noc, żeby piasek rano dotarł do Splitu (s. 132).
+W 1963 roku tygodnik Globus opisał wieś liczącą **206 osób w 65 domach**, „i we wszystkich jest jedno jedyne nazwisko: Mimica”. Jak więc odróżnić ludzi? Przezwiskami: Galin, Bakonja, Škrpun, Cera, Longo… We wsi było 25 Antunów i 22 Marije (s. 131–132). Dachy wciąż były z kamiennych płyt, bo konserwatorzy nie pozwalali na dachówkę. Ten sam artykuł mówi, że w Mimicach nie było ani jednego rybaka. Ludzie byli winiarzami, a w 1966 roku spółdzielnia sprzedała **321 721 litrów** czerwonego „Malego plavca” i **46 026 litrów** białej „Zlataricy” (s. 132, 135).
 
-Więcej opowieści o spółdzielni znajdziesz na stronie [O Mimicach](/pl/o-mimicach/#spółdzielnia-rolnicza-mimice).
+## Koniec Europy i początek turystyki
 
-W 1966 spółdzielnia sprzedała **321 721 litrów** czerwonego „Mali plavac” i **46 026 litrów** białej „Zlataricy”, a do tego rakiję, prošek, wiśnie i suszone figi (s. 135).
+W **1964 roku** asfalt dotarł z Omišu do Mimic i tu się skończył, bo zbocze pod Glavicą się osuwało. Mieszkańcy uznali, że Europa i cywilizacja sięgają teraz „od Atlantyku do Mimic. Dalej jest Wschód.” (s. 133). Latem **1965 roku** przez Mimice otwarto **Magistralę Adriatycką** (s. 134). Wikipedia dla sąsiedniej Lokvy Rogoznicy podaje 1966 rok. Wieś podzieliła się na tych nad drogą i tych pod nią, a na Puncie, w Kutlešy, Podpoli i na Juto zaczęły wyrastać domy i domki letniskowe (s. 134).
 
-## Droga: koniec Europy i początek turystyki
-
-W **1964 roku** asfalt doszedł z Omiša do Mimic i tam się skończył, bo zbocze pod Glavicą się osuwało. Mieszkańcy żartowali, że Europa i cywilizacja sięgają teraz „od Atlantyku do Mimic. Dalej jest Wschód.” (s. 133). Latem **1965 roku** otwarto dla ruchu **Magistralę Adriatycką** przez Mimice (s. 134). Wieś podzieliła się na tych nad drogą i tych pod nią. Od tej pory budowano domy i domki letniskowe na Puncie, w Kutleši, w Podpoli i na Juto, i zaczęła się prywatna turystyka (s. 134).
-
-Wikipedia dla sąsiedniej Lokvy Rogoznicy podaje rok 1966.
-
-Od **1967 roku** w Zagrzebiu ukazywała się „Punta”, miesięcznik mieszkańców Mimic (s. 134). W 1969 redaktor pisał: „Turystyka stała się rzeczywistością Mimic!” Zajmowało się nią wtedy dziesięć do piętnastu rodzin (s. 140). Letni „Bal Punty” w 1970 na Glavicy przyciągnął około 500 osób i był już tradycją, „której chcą i mieszkańcy, i turyści” (s. 141). W tym samym roku zamknięto wiejską szkołę, 51 lat po jej założeniu, bo brakowało dzieci (s. 141).
+Od **1967 roku** w Zagrzebiu ukazywała się „Punta”, miesięcznik mieszkańców Mimic (s. 134). W 1968 roku „Punta” urządziła pierwszy **Bal Punty**: sprzedano 160 miejsc, a przyszło 400 osób (s. 137–139). W 1969 roku redaktor napisał: „Turystyka stała się rzeczywistością Mimic!” Zajmowało się nią wtedy zaledwie dziesięć do piętnastu rodzin (s. 140). Bal Punty w 1970 roku na Glavicy zgromadził około 500 osób i był już tradycją, „której chcą i miejscowi, i turyści” (s. 141). Niestety w tym samym roku zamknięto wiejską szkołę, 51 lat po jej założeniu, bo brakowało dzieci (s. 141).
 
 ## Dziś
 
-Od **1991 roku** Mimice są częścią niepodległej **Republiki Chorwacji**, w granicach miasta Omiš. Większość mieszkańców żyje z turystyki i gastronomii. Stara wieś z kamiennymi domami jest chroniona planem zagospodarowania. Najlepszym dowodem, że tradycja żyje, jest letni [wieczór rybacki](/pl/stowarzyszenie-nase-vale/).
+Od **1991 roku** Mimice są częścią niepodległej **Republiki Chorwacji**, w granicach miasta Omiš. Większość mieszkańców żyje z turystyki i gastronomii, a stara wieś z kamiennymi domami jest chroniona planem zagospodarowania. Najlepszym dowodem, że tradycja żyje, jest co lato [wieczór rybacki](/pl/stowarzyszenie-nase-vale/).
 
 ## Tradycyjne zajęcia
 
-- **Winiarstwo:** podstawa życia. Wino wymieniano kiedyś na zboże w Bośni (s. 52), a spółdzielnia sprzedawała je aż do Zagrzebia.
-- **Wydobycie piasku:** nocne wiosłowanie do Splitu, przed II wojną światową (s. 132).
+- **Uprawa winorośli:** podstawa życia, od pierwszej winnicy Mija po piwnicę spółdzielni (s. 52, 198).
+- **Wydobywanie piasku:** nocne wiosłowanie do Splitu, przed drugą wojną światową (s. 103, 132).
 - **Oliwki i suche murki:** tarasy i miedze pod Omišką Dinarą świadczą o wiekach pracy na skąpej ziemi.
-- **Rybołówstwo:** dziś to część święta. Rybacy wciąż wypływają z małych portów riwiery.
+- **Rybołówstwo:** dziś to część fiesty. Rybacy wciąż wypływają z małych portów riwiery.
 
 *Stare zdjęcia na tej stronie pochodzą z rodzinnych albumów mieszkańców Mimic.* {{PROVJERITI: autori i dopuštenje za objavu starih fotografija (mapa „Povijest”)}}
