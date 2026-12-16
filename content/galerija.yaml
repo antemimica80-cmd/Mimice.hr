@@ -453,3 +453,6 @@
 - id: zalazak-bor-kanal
   slika: /img/foto/zalazak-bor-kanal.jpg
   alt: { hr: "Narančasto nebo nad kanalom, u prvom planu bor", en: "Orange sky over the channel, a pine in front", de: "Orangefarbener Himmel über dem Kanal, vorne eine Kiefer", pl: "Pomarańczowe niebo nad kanałem, z przodu sosna", cs: "Oranžové nebe nad kanálem, vpředu borovice" }
+- id: zalazak-kapljice
+  slika: /img/foto/zalazak-kapljice.jpg
+  alt: { hr: "Val se rasprsne u kapljice pred suncem na zalasku", en: "A wave bursting into droplets against the setting sun", de: "Eine Welle zerspritzt vor der untergehenden Sonne in Tropfen", pl: "Fala rozpryskuje się w krople na tle zachodzącego słońca", cs: "Vlna se tříští na kapky proti zapadajícímu slunci" }

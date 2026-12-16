@@ -81,7 +81,7 @@ const o = obitelj(lang);
   <!-- 2. Plaže i obitelji (tirkizna) -->
   <section class="pojas pojas--tirkiz" aria-labelledby="plaze-h">
     <div class="container">
-      <h2 id="plaze-h" class="sekcija-naslov">{o.beachesTitle}</h2>
+      <div class="naslov-crtez"><h2 id="plaze-h" class="sekcija-naslov">{o.beachesTitle}</h2><Crtez name="skoljka" width={90} class="uz-naslov" /></div>
       <BeachCards lang={lang} onlyFeatured headingLevel={3} />
       <p class="vise"><a href={pathFor('beaches', lang)}>{t.home.beachesLink} →</a></p>
       <Obitelj lang={lang} dio="obitelj" />
@@ -120,7 +120,7 @@ const o = obitelj(lang);
   <!-- 4. Izleti i Jelen (maslina) -->
   <section class="pojas pojas--maslina" aria-labelledby="izleti-h">
     <div class="container">
-      <h2 id="izleti-h" class="sekcija-naslov">{o.tripsTitle}</h2>
+      <div class="naslov-crtez"><h2 id="izleti-h" class="sekcija-naslov">{o.tripsTitle}</h2><Crtez name="barka" width={90} class="uz-naslov" /></div>
       <IzletBrodom lang={lang} kratko vise={`${pathFor('activities', lang)}#brod`} />
       <Obitelj lang={lang} dio="izleti" />
     </div>
@@ -136,7 +136,7 @@ const o = obitelj(lang);
   <!-- 6. Više od plaže (kamen) -->
   <section class="pojas pojas--kamen" aria-labelledby="nase-h">
     <div class="container">
-      <h2 id="nase-h" class="sekcija-naslov">{t.home.ourTitle}</h2>
+      <div class="naslov-crtez"><h2 id="nase-h" class="sekcija-naslov">{t.home.ourTitle}</h2><Crtez name="suhozid" width={90} class="uz-naslov" /></div>
       <p class="hand nase-napomena">{t.home.ourNote}</p>
       <ul role="list" class="nase">
         {
@@ -191,6 +191,22 @@ const o = obitelj(lang);
   </section>
 </BaseLayout>
 <style>
+  .naslov-crtez {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+  }
+  .naslov-crtez :global(.uz-naslov) {
+    flex: none;
+    color: var(--accent);
+    opacity: 0.7;
+  }
+  @media (max-width: 40rem) {
+    .naslov-crtez :global(.uz-naslov) {
+      width: 60px;
+    }
+  }
   /* Pojasevi naslovnice: obična i meka pozadina se izmjenjuju. */
   .pojas {
     padding-block: var(--space-8);

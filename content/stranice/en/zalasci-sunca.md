@@ -23,6 +23,7 @@ fotografije:
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Boats moored at dusk, lights along the shore" }
   - { src: /img/foto/zalazak-lucko-svjetlo.jpg, opis: "Sunset from the pier: the green harbour light and a swimming ladder" }
   - { src: /img/foto/zalazak-bor-kanal.jpg, opis: "Orange sky over the channel, a pine in front" }
+  - { src: /img/foto/zalazak-kapljice.jpg, opis: "A wave bursting into droplets against the setting sun" }
 ---
 
 The same scene every evening, yet never the same. One night the sky is pink, the next it is golden, and after the bura everything is so clear you feel you could reach out and touch Brač.

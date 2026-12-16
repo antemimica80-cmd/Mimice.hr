@@ -23,6 +23,7 @@ fotografije:
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Boote in der Dämmerung, Lichter am Ufer" }
   - { src: /img/foto/zalazak-lucko-svjetlo.jpg, opis: "Sonnenuntergang von der Mole: grünes Hafenlicht und eine Badeleiter" }
   - { src: /img/foto/zalazak-bor-kanal.jpg, opis: "Orangefarbener Himmel über dem Kanal, vorne eine Kiefer" }
+  - { src: /img/foto/zalazak-kapljice.jpg, opis: "Eine Welle zerspritzt vor der untergehenden Sonne in Tropfen" }
 ---
 
 Jeden Abend dasselbe Bild, und doch nie dasselbe. Einmal ist der Himmel rosa, ein anderes Mal golden, und nach der Bora ist alles so klar, dass man meint, Brač berühren zu können.

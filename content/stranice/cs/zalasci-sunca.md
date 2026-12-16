@@ -23,6 +23,7 @@ fotografije:
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Loďky za soumraku, světla na břehu" }
   - { src: /img/foto/zalazak-lucko-svjetlo.jpg, opis: "Západ z mola: zelené přístavní světlo a žebřík do moře" }
   - { src: /img/foto/zalazak-bor-kanal.jpg, opis: "Oranžové nebe nad kanálem, vpředu borovice" }
+  - { src: /img/foto/zalazak-kapljice.jpg, opis: "Vlna se tříští na kapky proti zapadajícímu slunci" }
 ---
 
 Každý večer stejný obraz, a přece nikdy stejný. Jednou je nebe růžové, jindy zlaté a po bóře je všechno vidět tak jasně, že máte pocit, že na Brač dosáhnete.

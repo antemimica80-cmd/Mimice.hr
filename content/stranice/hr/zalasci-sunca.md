@@ -25,6 +25,7 @@ fotografije:
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Barke na vezu u sumrak, svjetla na obali" }
   - { src: /img/foto/zalazak-lucko-svjetlo.jpg, opis: "Zalazak s mola: zeleno lučko svjetlo i ljestve za kupanje" }
   - { src: /img/foto/zalazak-bor-kanal.jpg, opis: "Narančasto nebo nad kanalom, u prvom planu bor" }
+  - { src: /img/foto/zalazak-kapljice.jpg, opis: "Val se rasprsne u kapljice pred suncem na zalasku" }
 ---
 
 Svake večeri isti prizor, a nikad isti. Jednom je nebo ružičasto, drugi put zlatno, a poslije bure sve se vidi tako jasno da vam se čini da možete dohvatiti Brač.

@@ -3,6 +3,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import FallbackNotice from '@/components/FallbackNotice.astro';
 import Polaroid from '@/components/art/Polaroid.astro';
 import Valovi from '@/components/art/Valovi.astro';
+import Crtez from '@/components/art/Crtez.astro';
 import Savjet from '@/components/Savjet.astro';
 import Oznake from '@/components/sections/Oznake.astro';
 import Facts from '@/components/sections/Facts.astro';
@@ -106,12 +107,18 @@ const schema: Record<string, unknown> = {
       </figure>
     )}
     {d.fotografije && <FotoNiz fotografije={d.fotografije} />}
+    <Crtez name="skoljka" width={80} class="plaza-skoljka" />
     <Valovi class="razdjelnik" />
     <h2 class="druge">{L.allBeaches}</h2>
     <BeachCards lang={lang} headingLevel={3} exclude={slug} />
   </article>
 </BaseLayout>
 <style>
+  .plaza :global(.plaza-skoljka) {
+    margin: var(--space-7, 3rem) auto 0;
+    color: var(--accent);
+    opacity: 0.6;
+  }
   .plaza-video {
     margin: var(--space-6) 0 0;
   }

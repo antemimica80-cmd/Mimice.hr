@@ -23,6 +23,7 @@ fotografije:
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Łodzie o zmierzchu, światła na brzegu" }
   - { src: /img/foto/zalazak-lucko-svjetlo.jpg, opis: "Zachód z mola: zielone światło portowe i drabinka do kąpieli" }
   - { src: /img/foto/zalazak-bor-kanal.jpg, opis: "Pomarańczowe niebo nad kanałem, z przodu sosna" }
+  - { src: /img/foto/zalazak-kapljice.jpg, opis: "Fala rozpryskuje się w krople na tle zachodzącego słońca" }
 ---
 
 Co wieczór ten sam widok, a nigdy taki sam. Raz niebo jest różowe, innym razem złote, a po burze wszystko widać tak wyraźnie, że wydaje się, iż można dotknąć Braču.
