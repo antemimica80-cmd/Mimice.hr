@@ -75,9 +75,9 @@
 - id: snijeg-cesta
   slika: /img/foto/snijeg-cesta.jpg
   alt: { hr: "Rijetki snijeg iznad Mimica, sunce i pogled na more", en: "Rare snow above Mimice, sunshine and a view of the sea", de: "Seltener Schnee über Mimice, Sonne und Blick aufs Meer", pl: "Rzadki śnieg nad Mimicami, słońce i widok na morze", cs: "Vzácný sníh nad Mimicemi, slunce a výhled na moře" }
-- id: stijene-bistro-more
-  slika: /img/foto/stijene-bistro-more.jpg
-  alt: { hr: "Mirno, kristalno čisto more, stijene i sunce iza litice", en: "Calm, crystal-clear sea, rocks and the sun behind the cliff", de: "Ruhiges, kristallklares Meer, Felsen und die Sonne hinter der Klippe", pl: "Spokojne, krystalicznie czyste morze, skały i słońce za klifem", cs: "Klidné, křišťálově čisté moře, skály a slunce za útesem" }
+- id: kutlesa-zalazak-stijene
+  slika: /img/foto/kutlesa-zalazak-stijene.jpg
+  alt: { hr: "Zalazak sunca na Kutleši: mirno, kristalno čisto more i stijene", en: "Sunset at Kutleša: calm, crystal-clear sea and rocks", de: "Sonnenuntergang in Kutleša: ruhiges, kristallklares Meer und Felsen", pl: "Zachód słońca na Kutleszy: spokojne, krystalicznie czyste morze i skały", cs: "Západ slunce na Kutleši: klidné, křišťálově čisté moře a skály" }
 - id: snijeg-krovovi
   slika: /img/foto/snijeg-krovovi.jpg
   alt: { hr: "Rijetki snijeg: krovovi i brdo pod snijegom", en: "Rare snow: roofs and the hill under snow", de: "Seltener Schnee: Dächer und Hügel unter Schnee", pl: "Rzadki śnieg: dachy i wzgórze pod śniegiem", cs: "Vzácný sníh: střechy a kopec pod sněhem" }

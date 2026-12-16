@@ -22,6 +22,7 @@ fotografije:
   - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "Biały żwir, przejrzyste morze i chmury nad kanałem" }
   - { src: /img/foto/kutlesa-brod-zaljev.jpg, opis: "Kutleša z góry: skały w morzu i łódka w zatoce" }
   - { src: /img/foto/plicak.jpg, opis: "Płycizna tak przejrzysta, że widać każdy kamyk" }
+  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Zachód słońca na Kutleszy: spokojne, krystalicznie czyste morze i skały" }
 ---
 
 Obok Juto, Kutleša to **najbardziej znana plaża w Mimicach**. Najprzyjemniej jest tu późnym popołudniem.

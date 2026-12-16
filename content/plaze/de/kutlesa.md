@@ -22,6 +22,7 @@ fotografije:
   - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "Weißer Kies, klares Wasser und Wolken über dem Kanal" }
   - { src: /img/foto/kutlesa-brod-zaljev.jpg, opis: "Kutleša von oben: Felsen im Meer und ein Boot in der Bucht" }
   - { src: /img/foto/plicak.jpg, opis: "Flachwasser, so klar, dass man jeden Kiesel sieht" }
+  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Sonnenuntergang in Kutleša: ruhiges, kristallklares Meer und Felsen" }
 ---
 
 Zusammen mit Juto ist Kutleša **der bekannteste Strand in Mimice**. Am angenehmsten ist er am späten Nachmittag.

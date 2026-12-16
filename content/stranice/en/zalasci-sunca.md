@@ -17,6 +17,7 @@ fotografije:
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Red sunset: the sun touching the sea" }
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Boats moored at dusk, lights along the shore" }
   - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Kutleša beach at a winter sunset" }
+  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Sunset at Kutleša: calm, crystal-clear sea and rocks" }
 ---
 
 The same scene every evening, yet never the same. One night the sky is pink, the next it is golden, and after the bura everything is so clear you feel you could reach out and touch Brač.

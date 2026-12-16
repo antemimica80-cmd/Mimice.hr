@@ -17,6 +17,7 @@ fotografije:
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Czerwony zachód: słońce dotyka morza" }
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Łodzie o zmierzchu, światła na brzegu" }
   - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Plaża Kutleša podczas zimowego zachodu słońca" }
+  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Zachód słońca na Kutleszy: spokojne, krystalicznie czyste morze i skały" }
 ---
 
 Co wieczór ten sam widok, a nigdy taki sam. Raz niebo jest różowe, innym razem złote, a po burze wszystko widać tak wyraźnie, że wydaje się, iż można dotknąć Braču.

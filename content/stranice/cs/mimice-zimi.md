@@ -9,7 +9,7 @@ fotografije:
   - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fialový západ nad Bračem, mezi větvemi borovice" }
   - { src: /img/foto/juto-zima.jpg, opis: "Pláž Juto v zimě, prázdná a klidná" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Pláž Juto mimo sezónu: vlny, bouřkové mraky a nikdo na oblázcích" }
-  - { src: /img/foto/stijene-bistro-more.jpg, opis: "Klidné, křišťálově čisté moře, skály a slunce za útesem" }
+  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Západ slunce na Kutleši: klidné, křišťálově čisté moře a skály" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "Duha nad Mimicemi a Bračským kanálem" }
   - { src: /img/foto/porat-bura.jpg, opis: "Přístav shora, když fouká bóra" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Vlny a skály, v pozadí Biokovo" }

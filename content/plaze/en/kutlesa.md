@@ -22,6 +22,7 @@ fotografije:
   - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "White pebbles, clear water and clouds over the channel" }
   - { src: /img/foto/kutlesa-brod-zaljev.jpg, opis: "Kutleša from above: rocks in the sea and a boat in the bay" }
   - { src: /img/foto/plicak.jpg, opis: "Shallows so clear you can see every pebble" }
+  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Sunset at Kutleša: calm, crystal-clear sea and rocks" }
 ---
 
 Together with Juto, Kutleša is **the best-known beach in Mimice**. It is most pleasant in the late afternoon.

@@ -17,6 +17,7 @@ fotografije:
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Roter Sonnenuntergang: die Sonne berührt das Meer" }
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Boote in der Dämmerung, Lichter am Ufer" }
   - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Strand Kutleša bei einem Sonnenuntergang im Winter" }
+  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Sonnenuntergang in Kutleša: ruhiges, kristallklares Meer und Felsen" }
 ---
 
 Jeden Abend dasselbe Bild, und doch nie dasselbe. Einmal ist der Himmel rosa, ein anderes Mal golden, und nach der Bora ist alles so klar, dass man meint, Brač berühren zu können.

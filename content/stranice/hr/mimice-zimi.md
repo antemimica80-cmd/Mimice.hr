@@ -4,14 +4,14 @@ description: "Mimice izvan sezone i zimi: prazne plaže, bistro more, zalasci ve
 lead: "Kad ljeto ode, ostanu more, mir i boje koje ljeti ne vidite."
 slika: /img/foto/kutlesa-zimski-zalazak.jpg
 slikaAlt: "Plaža Kutleša u zimski zalazak sunca"
-izvori: [32, 60, 63, 78, 85, 86, 87]
+izvori: [32, 60, 63, 78, 85, 86, 87, 89]
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Snijeg pada nad lukom Juto" }
 fotografije:
   - { src: /img/foto/zalazak-sunca-plaza.jpg, opis: "Zalazak sunca na plaži" }
   - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Ljubičasti zalazak nad Bračem, kroz grane bora" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaža Juto zimi, prazna i mirna" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaža Juto izvan sezone: valovi, olujni oblaci i nitko na šljunku" }
-  - { src: /img/foto/stijene-bistro-more.jpg, opis: "Mirno, kristalno čisto more, stijene i sunce iza litice" }
+  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Zalazak sunca na Kutleši: mirno, kristalno čisto more i stijene" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "Duga nad Mimicama i Bračkim kanalom" }
   - { src: /img/foto/porat-bura.jpg, opis: "Porat odozgo dok puše bura" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Valovi i stijene, u pozadini Biokovo" }

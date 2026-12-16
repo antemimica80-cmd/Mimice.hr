@@ -9,7 +9,7 @@ fotografije:
   - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Purple sunset over Brač, through pine branches" }
   - { src: /img/foto/juto-zima.jpg, opis: "Juto beach in winter, empty and calm" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Juto beach off season: waves, storm clouds and nobody on the pebbles" }
-  - { src: /img/foto/stijene-bistro-more.jpg, opis: "Calm, crystal-clear sea, rocks and the sun behind the cliff" }
+  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Sunset at Kutleša: calm, crystal-clear sea and rocks" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "A rainbow over Mimice and the Brač channel" }
   - { src: /img/foto/porat-bura.jpg, opis: "The harbour from above while the bura blows" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Waves and rocks, Biokovo behind" }
