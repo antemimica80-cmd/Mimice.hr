@@ -7,7 +7,6 @@ fotografije:
   - { src: /img/foto/pogled-s-terase.jpg, opis: "Výhled z terasy: střechy, olivovníky a Brač" }
   - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Kvetoucí bugénvilea, za ní měsíc" }
   - { src: /img/foto/zelena-skura.jpg, opis: "Zelené okenice na kamenném domě" }
-  - { src: /img/foto/kamene-kuce.jpg, opis: "Kršćani: staré kamenné domy pod kopcem, porostlé břečťanem" }
 ---
 
 V Mimicích nejsou velké hotely. Ubytování tvoří hlavně **soukromé apartmány, pokoje a prázdninové domy** místních rodin, často s výhledem na moře a pár minut chůze od pláže.

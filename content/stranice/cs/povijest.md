@@ -5,24 +5,20 @@ lead: "Piráti, Turci, mor, zlato na konci světa a vesnice, která byla v roce 
 slikaAlt: "Plachetnice v přístavu, 1960"
 fotografije:
   - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Pohlednice „Kupalište Mimice“ (koupaliště Mimice), kolem 1918" }
-  - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stará pohlednice: kostel sv. Rocha a domy na svahu" }
   - { src: /img/foto/povijest-1946-selo.jpg, opis: "Vesničané před kamenným domem, 1946" }
+  - { src: /img/foto/povijest-1946-djeca.jpg, opis: "Velká skupina dětí před terasami, 1946" }
   - { src: /img/foto/povijest-djeca-ulica.jpg, opis: "Děti v kamenné uličce staré vesnice" }
   - { src: /img/foto/povijest-kuca-balkon.jpg, opis: "Kamenný dům s balkonem u moře, stará fotografie" }
   - { src: /img/foto/povijest-1951-posjet.jpg, opis: "Návštěva příbuzných z Chile, 1951" }
   - { src: /img/foto/povijest-1958-skola.jpg, opis: "Školní ročník z Mimic, 1958" }
-  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Nákladní auto zemědělského družstva Mimice a bedny ovoce" }
   - { src: /img/foto/povijest-izlet-autobus.jpg, opis: "Výlet autobusem, stará fotografie" }
+  - { src: /img/foto/povijest-izlet-brodom.jpg, opis: "Výlet lodí, stará fotografie" }
+  - { src: /img/foto/povijest-mjestani-zima.jpg, opis: "Vesničané v zimě u suché zídky, stará fotografie" }
   - { src: /img/foto/povijest-1964-radnici.jpg, opis: "Stavba propustku, 1964" }
   - { src: /img/foto/povijest-1966-gradnja.jpg, opis: "Na stavbě, 1966" }
   - { src: /img/foto/povijest-buffet.jpg, opis: "Bufet Mimice, stará fotografie" }
   - { src: /img/foto/povijest-mladi-lavovi.jpg, opis: "Fotbalový tým „Mladi lavovi“ (Mladí lvi)" }
-  - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "První rybářský večer, 1972" }
   - { src: /img/foto/povijest-1981-kafic.jpg, opis: "Káva pod tamaryškem, 1981" }
-  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Zříceniny staré vesnice při západu slunce, dole kostel a moře" }
-  - { src: /img/foto/staro-selo-skale.jpg, opis: "Kamenné schody a domy ve staré vesnici, u zdi roste fíkovník" }
-  - { src: /img/foto/kamene-kuce.jpg, opis: "Kršćani: staré kamenné domy pod kopcem, porostlé břečťanem" }
-  - { src: /img/foto/suhozid-crkva.jpg, opis: "Suchá zídka nad vesnicí, dole kostel sv. Rocha a moře" }
 ---
 
 Mimice jsou mladá vesnice ve velmi starém kraji. Oficiálně existují teprve od roku 1948, kdy je sčítání lidu poprvé uvedlo jako samostatné sídlo. Lidé tu ale po staletí sázeli révu, utíkali před Turky, prodávali víno v Terstu a hledali zlato na konci světa. To všechno je zapsané v jedné knize: **Knjize općeně**, kronice Mimic, kterou Miro a Vid Mimica třicet let sbírali od zhruba stovky lidí. Vydalo ji v roce 1972 Zemědělské družstvo Mimice. Většina následujícího příběhu pochází odtud a číslo stránky je v závorce, pro ty, kdo si rádi věci ověřují.

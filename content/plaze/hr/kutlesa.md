@@ -33,8 +33,9 @@ fotografije:
   - { src: /img/foto/prolaz-stijene.jpg, opis: "Prolaz između velikih stijena na plaži" }
   - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "Bijeli šljunak, prozirno more i oblaci nad kanalom" }
   - { src: /img/foto/kutlesa-brod-zaljev.jpg, opis: "Kutleša odozgo: stijene u moru i brodica u zaljevu" }
-  - { src: /img/foto/plicak.jpg, opis: "Plićak toliko bistar da se vidi svaki kamen" }
-  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Zalazak sunca na Kutleši: mirno, kristalno čisto more i stijene" }
+  - { src: /img/foto/plaza-stijene-tirkiz.jpg, opis: "Plaža sa stijenama i tirkiznim morem, odozgo" }
+  - { src: /img/foto/plaza-stijene-odozgo.jpg, opis: "Stijene u moru uz šljunčanu plažu, odozgo" }
+  - { src: /img/foto/noc-stijene-mjesec.jpg, opis: "Mjesečina nad stijenama i mirnim morem" }
 ---
 
 Kutleša je, uz Juto, **najpoznatija plaža u Mimicama**. Najugodnija je u kasno popodne.

@@ -6,12 +6,9 @@ slika: /img/foto/crkva-vrata.jpg
 slikaAlt: "Ulaz u crkvu sv. Roka s godinom 1912. iznad vrata, desno mjesno groblje i more"
 izvori: [14, 51, 53, 54, 61, 63, 66, 67, 68, 70, 72, 76]
 fotografije:
-  - { src: /img/foto/crkva-snijeg.jpg, opis: "Crkva sv. Roka sa zvonikom pod rijetkim snijegom" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stara razglednica: crkva sv. Roka i kuće na padini" }
   - { src: /img/foto/suhozid-crkva.jpg, opis: "Suhozid iznad mjesta, dolje crkva sv. Roka i more" }
-  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruševine starog sela u zalazak sunca, ispod crkva i more" }
   - { src: /img/foto/zvonik-i-brac.jpg, opis: "Crveni krovovi i zvonik sv. Roka, iza more i Brač" }
-  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice odozgo: krovovi, zvonik sv. Roka i more, iznad oblaci" }
 ---
 
 Svako selo ima svoj orijentir. Naš je kameni zvonik sv. Roka. Vidi se s obje plaže, s magistrale i s broda, iznad ceste, istočno od porta, uz mjesno groblje. Ako se u Mimicama izgubite, pogledajte gore. Iza tog zvonika krije se priča o zavjetu, inatu i jednom vrlo tvrdoglavom župniku.

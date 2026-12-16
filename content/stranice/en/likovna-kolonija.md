@@ -4,12 +4,17 @@ description: "The Mimice art colony: since 1997, sculptors from across Europe ha
 lead: "A village of about 240 people, and sculptures everywhere you look. It all started in 1997 with eight sculptors and a pile of Brač stone."
 slikaAlt: "A stone sculpture from the art colony under a full moon"
 fotografije:
-  - src: /img/foto/crkva-snijeg.jpg
-    opis: "St Roch's Church. The colony's sculptures stand all around it"
-  - src: /img/foto/zvonik-i-brac.jpg
-    opis: "St Roch's bell tower and Brač, the island the stone comes from"
-  - src: /img/foto/selo-zelena-vrata.jpg
-    opis: "The old village, on the walk up to the gallery"
+  - { src: /img/foto/kol-kipari-mol.jpg, opis: "Sculptors carving on the pier" }
+  - { src: /img/foto/kol-skulptura-riva.jpg, opis: "A white stone sculpture on the waterfront, boats behind" }
+  - { src: /img/foto/kol-skulptura-otvor.jpg, opis: "A sculpture with an opening that frames the harbour" }
+  - { src: /img/foto/kol-skulptura-terasa.jpg, opis: "A sculpture on a plinth above the rooftops, the sea behind" }
+  - { src: /img/foto/kol-skulptura-list.jpg, opis: "A white stone sculpture shaped like a leaf above the sea" }
+  - { src: /img/foto/kol-glave-galerija.jpg, opis: "A stone block with carved heads in front of Galerija Mimice" }
+  - { src: /img/foto/kol-postavljanje-galerija.jpg, opis: "Installing a sculpture in front of Galerija Mimice" }
+  - { src: /img/foto/kol-galerija-izlozba.jpg, opis: "Paintings and sculptures on display" }
+  - { src: /img/foto/kol-galerija-izlozba-2.jpg, opis: "Paintings, a white head on a plinth and a small bronze sculpture" }
+  - { src: /img/foto/kol-skulptura-perunike.jpg, opis: "A white sculpture in a garden, irises in front" }
+  - { src: /img/foto/kol-skulptura-vrt.jpg, opis: "A white stone sculpture in a garden among shrubs" }
 ---
 
 Walk through Mimice and you'll notice it fast: stone figures outside the church, an angel facing the sea, sculptures by the road. That's no accident. This village has been hosting artists for decades, and it shows.

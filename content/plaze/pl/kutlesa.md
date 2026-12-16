@@ -21,8 +21,9 @@ fotografije:
   - { src: /img/foto/prolaz-stijene.jpg, opis: "Przejście między dużymi skałami na plaży" }
   - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "Biały żwir, przejrzyste morze i chmury nad kanałem" }
   - { src: /img/foto/kutlesa-brod-zaljev.jpg, opis: "Kutleša z góry: skały w morzu i łódka w zatoce" }
-  - { src: /img/foto/plicak.jpg, opis: "Płycizna tak przejrzysta, że widać każdy kamyk" }
-  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Zachód słońca na Kutleszy: spokojne, krystalicznie czyste morze i skały" }
+  - { src: /img/foto/plaza-stijene-tirkiz.jpg, opis: "Plaża ze skałami i turkusową wodą, z góry" }
+  - { src: /img/foto/plaza-stijene-odozgo.jpg, opis: "Skały w morzu przy żwirowej plaży, z góry" }
+  - { src: /img/foto/noc-stijene-mjesec.jpg, opis: "Księżyc nad skałami i spokojnym morzem" }
 ---
 
 Obok Juto, Kutleša to **najbardziej znana plaża w Mimicach**. Najprzyjemniej jest tu późnym popołudniem.

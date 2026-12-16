@@ -4,8 +4,8 @@ description: "Mimice with children: shallow water and shade on the beach, water 
 lead: "Shallow water, pebbles and hardly any traffic. Here's what we tell first-time parents."
 slikaAlt: "Shallows so clear you can see every pebble"
 fotografije:
-  - { src: /img/foto/jutro-plaza.jpg, opis: "An empty beach early in the morning, the sea flat as glass" }
   - { src: /img/foto/juto-ljeto.jpg, opis: "Juto beach in summer, the harbour and houses below Omiška Dinara behind" }
+  - { src: /img/foto/plaza-obitelji.jpg, opis: "Kutleša in summer: umbrellas, families and shallow water" }
   - { src: /img/foto/plaza-masline.jpg, opis: "The beach and turquoise sea framed by olive trees" }
 ---
 

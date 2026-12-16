@@ -18,16 +18,14 @@ fotografije:
   - { src: /img/foto/juto-s-mora.jpg, opis: "Juto od strony morza: plaża i domy pod skałami Omiškiej Dinary" }
   - { src: /img/foto/juto-i-mjesto.jpg, opis: "Plaża Juto, za nią wieś, port i Biokovo" }
   - { src: /img/foto/juto-obala-mirno.jpg, opis: "Spokojne morze przy skałach, domy na cyplu" }
-  - { src: /img/foto/juto-svjetlo-zalazak.jpg, opis: "Zielone światło portowe na molo, słońce zachodzi za Bračem" }
-  - { src: /img/foto/juto-noc-mjesec.jpg, opis: "Księżyc za chmurami nad plażą, daszek z trzciny" }
-  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaża Juto poza sezonem: fale, burzowe chmury i nikogo na żwirze" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Plaża Juto: żwir i turkusowe morze pod skałami Omiškiej Dinary" }
   - { src: /img/foto/juto-odozgo.jpg, opis: "Juto z góry przez zieleń, nad nim chmury i Omiška Dinara" }
   - { src: /img/foto/lucica-barke.jpg, opis: "Łodzie w małym porcie na Juto, woda przejrzysta do dna" }
+  - { src: /img/foto/juto-svjetlo-zalazak.jpg, opis: "Zielone światło portowe na molo, słońce zachodzi za Bračem" }
   - { src: /img/foto/juto-vecer.jpg, opis: "Wieczór na molo, światła miejscowości odbijają się w morzu" }
+  - { src: /img/foto/juto-noc-mjesec.jpg, opis: "Księżyc za chmurami nad plażą, daszek z trzciny" }
   - { src: /img/foto/porat-noc-mjesec.jpg, opis: "Port nocą pod księżycem" }
-  - { src: /img/foto/juto-zima.jpg, opis: "Plaża Juto zimą, pusta i spokojna" }
-  - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Żaglówki w porcie, 1960" }
+  - { src: /img/foto/porat-noc-barke.jpg, opis: "Łodzie w porcie nocą, światła na wodzie" }
 ---
 
 Juto to jedna z dwóch plaż, na które chodzimy także my, miejscowi. Razem z Kutleszą to najbardziej znana plaża w Mimicach.

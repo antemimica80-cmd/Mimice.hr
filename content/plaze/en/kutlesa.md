@@ -21,8 +21,9 @@ fotografije:
   - { src: /img/foto/prolaz-stijene.jpg, opis: "A passage between big rocks on the beach" }
   - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "White pebbles, clear water and clouds over the channel" }
   - { src: /img/foto/kutlesa-brod-zaljev.jpg, opis: "Kutleša from above: rocks in the sea and a boat in the bay" }
-  - { src: /img/foto/plicak.jpg, opis: "Shallows so clear you can see every pebble" }
-  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Sunset at Kutleša: calm, crystal-clear sea and rocks" }
+  - { src: /img/foto/plaza-stijene-tirkiz.jpg, opis: "A beach with rocks and turquoise water, seen from above" }
+  - { src: /img/foto/plaza-stijene-odozgo.jpg, opis: "Rocks in the sea beside a pebble beach, from above" }
+  - { src: /img/foto/noc-stijene-mjesec.jpg, opis: "Moonlight over the rocks and a glassy sea" }
 ---
 
 Together with Juto, Kutleša is **the best-known beach in Mimice**. It is most pleasant in the late afternoon.

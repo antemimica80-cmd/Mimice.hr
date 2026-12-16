@@ -6,8 +6,8 @@ izvori: [4, 16, 33, 35, 62, 65]
 slika: /img/foto/plicak.jpg
 slikaAlt: "Plićak toliko bistar da se vidi svaki kamen"
 fotografije:
-  - { src: /img/foto/jutro-plaza.jpg, opis: "Prazna plaža rano ujutro, more mirno kao ulje" }
   - { src: /img/foto/juto-ljeto.jpg, opis: "Plaža Juto ljeti, iza nje lučica i kuće ispod Omiške Dinare" }
+  - { src: /img/foto/plaza-obitelji.jpg, opis: "Kutleša ljeti: suncobrani, obitelji i plitko more" }
   - { src: /img/foto/plaza-masline.jpg, opis: "Plaža i tirkizno more između maslina" }
 ---
 

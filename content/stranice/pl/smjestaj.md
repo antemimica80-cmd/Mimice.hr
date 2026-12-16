@@ -7,7 +7,6 @@ fotografije:
   - { src: /img/foto/pogled-s-terase.jpg, opis: "Widok z tarasu: dachy, oliwki i Brač" }
   - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Kwitnąca bugenwilla, za nią księżyc" }
   - { src: /img/foto/zelena-skura.jpg, opis: "Zielone okiennice na kamiennym domu" }
-  - { src: /img/foto/kamene-kuce.jpg, opis: "Kršćani: stare kamienne domy pod wzgórzem, porośnięte bluszczem" }
 ---
 
 W Mimicach nie ma dużych hoteli. Noclegi to głównie **prywatne apartamenty, pokoje i domy wakacyjne** prowadzone przez miejscowe rodziny, często z widokiem na morze i kilka minut pieszo od plaży.

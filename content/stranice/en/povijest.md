@@ -5,24 +5,20 @@ lead: "Pirates, Ottomans, the plague, gold at the end of the world and a village
 slikaAlt: "Sailing boats in the harbor, 1960"
 fotografije:
   - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Postcard “Kupalište Mimice” (Mimice bathing resort), c. 1918" }
-  - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Old postcard: St Roch’s church and houses on the slope" }
   - { src: /img/foto/povijest-1946-selo.jpg, opis: "Villagers in front of a stone house, 1946" }
+  - { src: /img/foto/povijest-1946-djeca.jpg, opis: "A big group of kids in front of the terraces, 1946" }
   - { src: /img/foto/povijest-djeca-ulica.jpg, opis: "Kids in a stone lane of the old village" }
   - { src: /img/foto/povijest-kuca-balkon.jpg, opis: "A stone house with a balcony by the sea, old photo" }
   - { src: /img/foto/povijest-1951-posjet.jpg, opis: "Relatives visiting from Chile, 1951" }
   - { src: /img/foto/povijest-1958-skola.jpg, opis: "A Mimice school class, 1958" }
-  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "The Mimice farming co-op truck and crates of fruit" }
   - { src: /img/foto/povijest-izlet-autobus.jpg, opis: "A bus trip, old photo" }
+  - { src: /img/foto/povijest-izlet-brodom.jpg, opis: "A boat trip, old photo" }
+  - { src: /img/foto/povijest-mjestani-zima.jpg, opis: "Villagers in winter by a dry-stone wall, old photo" }
   - { src: /img/foto/povijest-1964-radnici.jpg, opis: "Building a culvert, 1964" }
   - { src: /img/foto/povijest-1966-gradnja.jpg, opis: "On the building site, 1966" }
   - { src: /img/foto/povijest-buffet.jpg, opis: "The Buffet Mimice, old photo" }
   - { src: /img/foto/povijest-mladi-lavovi.jpg, opis: "Five-a-side team “Mladi lavovi” (Young Lions)" }
-  - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "The first fishermen’s night, 1972" }
   - { src: /img/foto/povijest-1981-kafic.jpg, opis: "Coffee under the tamarisk, 1981" }
-  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruins of the old village at sunset, the church and the sea below" }
-  - { src: /img/foto/staro-selo-skale.jpg, opis: "Stone steps and houses in the old village, a fig tree by the wall" }
-  - { src: /img/foto/kamene-kuce.jpg, opis: "Kršćani: old stone houses below the hill, overgrown with ivy" }
-  - { src: /img/foto/suhozid-crkva.jpg, opis: "A dry-stone wall above the village, St Roch's church and the sea below" }
 ---
 
 Mimice is a young village in a very old land. Officially it has only existed since 1948, when the census first listed it as a village in its own right. But for centuries people here planted vines, ran from the Ottomans, sold wine in Trieste and looked for gold at the end of the world. All of it is written down in one book: **Knjiga općena** (the "Common Book"), the history of Mimice that Miro and Vid Mimica spent thirty years collecting from about a hundred people. The Mimice farming co-op published it in 1972. Most of the story below comes from it, with the page number in brackets for anyone who likes to check.

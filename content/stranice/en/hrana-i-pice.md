@@ -2,21 +2,14 @@
 title: Food and drink
 description: "Where to eat in Mimice and nearby: taverns, restaurants, cafés and bakeries. Local dishes (pašticada, soparnik, brudet), wine and olive oil."
 lead: "Grilled fish, pašticada, soparnik and a glass of local wine with a view of Brač."
-slikaAlt: "Brudet fish stew with polenta, going onto plates"
+slikaAlt: "Brudet in the pot, up close"
 fotografije:
   - { src: /img/foto/jelo-riba-gradele.jpg, opis: "Mackerel on the grill" }
   - { src: /img/foto/jelo-pasticada.jpg, opis: "Pašticada with gnocchi" }
   - { src: /img/foto/jelo-soparnik.jpg, opis: "A slice of soparnik" }
   - { src: /img/foto/jelo-crni-rizot.jpg, opis: "Black cuttlefish risotto" }
-  - { src: /img/foto/brudet-kotao.jpg, opis: "Brudet in the pot, up close" }
-  - { src: /img/foto/ribarska-ulov.jpg, opis: "The catch in a crate on the pebbles" }
-  - { src: /img/foto/ciscenje-srdela.jpg, opis: "Cleaning sardines with scissors" }
   - { src: /img/foto/vecera-pod-maslinom.jpg, opis: "Dinner under an olive tree among the stone houses" }
   - { src: /img/foto/emi-terasa.jpg, opis: "A harbourside terrace with Juto beach in the background" }
-  - { src: /img/foto/kafic-na-plazi.jpg, opis: "A beach café: shade under the reeds, the sea two steps away" }
-  - { src: /img/foto/porat-pergola.jpg, opis: "The harbour seen from under a pergola, boats on their moorings" }
-  - { src: /img/foto/kamena-kuca-noc.jpg, opis: "A stone house at night" }
-  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "The Mimice farming co-op truck and crates of fruit" }
 ---
 
 In Mimice and Medići there are **a few restaurants and shops**. For a wider choice of restaurants, cafés and pastry shops you need to go to Omiš (about twenty minutes' drive) or Makarska.

@@ -5,13 +5,18 @@ lead: "Selo od dvjestotinjak ljudi i kipovi na svakom koraku. Sve je počelo 199
 slika: /img/foto/skulptura-mjesec.jpg
 slikaAlt: "Kamena skulptura s likovne kolonije pod punim mjesecom"
 fotografije:
-  - src: /img/foto/crkva-snijeg.jpg
-    opis: "Crkva sv. Roka. Oko nje stoje skulpture s kolonija"
-  - src: /img/foto/zvonik-i-brac.jpg
-    opis: "Zvonik sv. Roka i Brač, otok s kojeg dolazi kamen"
-  - src: /img/foto/selo-zelena-vrata.jpg
-    opis: "Staro selo, kamo vodi šetnja do galerije"
-izvori: [5, 14, 54, 55, 56, 58, 66, 67, 68, 69, 71]
+  - { src: /img/foto/kol-kipari-mol.jpg, opis: "Kipari klešu skulpture na molu" }
+  - { src: /img/foto/kol-skulptura-riva.jpg, opis: "Bijela kamena skulptura na rivi, iza barke" }
+  - { src: /img/foto/kol-skulptura-otvor.jpg, opis: "Skulptura s otvorom kroz koji se vidi luka" }
+  - { src: /img/foto/kol-skulptura-terasa.jpg, opis: "Skulptura na postolju iznad krovova, iza more" }
+  - { src: /img/foto/kol-skulptura-list.jpg, opis: "Bijela kamena skulptura u obliku lista iznad mora" }
+  - { src: /img/foto/kol-glave-galerija.jpg, opis: "Kameni blok s isklesanim glavama ispred Galerije Mimice" }
+  - { src: /img/foto/kol-postavljanje-galerija.jpg, opis: "Postavljanje skulpture ispred Galerije Mimice" }
+  - { src: /img/foto/kol-galerija-izlozba.jpg, opis: "Slike i skulpture na izložbi" }
+  - { src: /img/foto/kol-galerija-izlozba-2.jpg, opis: "Slike, bijela glava na postolju i mala brončana skulptura" }
+  - { src: /img/foto/kol-skulptura-perunike.jpg, opis: "Bijela skulptura u vrtu, ispred perunike" }
+  - { src: /img/foto/kol-skulptura-vrt.jpg, opis: "Bijela kamena skulptura u vrtu među grmovima" }
+izvori: [5, 14, 54, 55, 56, 58, 66, 67, 68, 69, 71, 91]
 ---
 
 Prošećite Mimicama i brzo ćete primijetiti: kamene figure ispred crkve, anđeo okrenut moru, skulpture uz cestu. Nije slučajno. Ovo je mjesto koje već desetljećima ugošćuje umjetnike, i to se vidi.

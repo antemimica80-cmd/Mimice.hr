@@ -4,12 +4,9 @@ description: "Kostel sv. Rocha v Mimicích: kamenný kostel z roku 1912, patron 
 lead: "Kostel postavený ze slibu, dostavěný ze vzdoru a požehnaný se dvouletým zpožděním. Mimochodem i malá galerie moderního umění."
 slikaAlt: "Vchod do kostela sv. Rocha s letopočtem 1912 nad dveřmi, vpravo hřbitov a moře"
 fotografije:
-  - { src: /img/foto/crkva-snijeg.jpg, opis: "Kostel sv. Rocha se zvonicí pod vzácným sněhem" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stará pohlednice: kostel sv. Rocha a domy na svahu" }
   - { src: /img/foto/suhozid-crkva.jpg, opis: "Suchá zídka nad vesnicí, dole kostel sv. Rocha a moře" }
-  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Zříceniny staré vesnice při západu slunce, dole kostel a moře" }
   - { src: /img/foto/zvonik-i-brac.jpg, opis: "Červené střechy a zvonice sv. Rocha, za nimi moře a Brač" }
-  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice shora: střechy, zvonice sv. Rocha a moře" }
 ---
 
 Každá vesnice má svůj orientační bod. Ten náš je kamenná zvonice sv. Rocha. Je vidět z obou pláží, z pobřežní silnice i z lodi, nad silnicí, východně od přístavu, vedle hřbitova. Když se v Mimicích ztratíte, podívejte se nahoru. Za tou zvonicí se skrývá příběh o slibu, o vzdoru a o jednom velmi tvrdohlavém faráři.

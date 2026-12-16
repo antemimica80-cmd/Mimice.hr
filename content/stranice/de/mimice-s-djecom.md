@@ -4,8 +4,8 @@ description: "Mimice mit Kindern: flaches Wasser und Schatten am Strand, Badesch
 lead: "Mimice ist ein Ort für Familienurlaub. Das sagen wir Eltern, die zum ersten Mal zu uns kommen."
 slikaAlt: "Flachwasser, so klar, dass man jeden Kiesel sieht"
 fotografije:
-  - { src: /img/foto/jutro-plaza.jpg, opis: "Ein leerer Strand am frühen Morgen, das Meer spiegelglatt" }
   - { src: /img/foto/juto-ljeto.jpg, opis: "Strand Juto im Sommer, dahinter der kleine Hafen und Häuser unter der Omiška Dinara" }
+  - { src: /img/foto/plaza-obitelji.jpg, opis: "Kutleša im Sommer: Sonnenschirme, Familien und flaches Wasser" }
   - { src: /img/foto/plaza-masline.jpg, opis: "Strand und türkisfarbenes Meer zwischen Olivenbäumen" }
 ---
 

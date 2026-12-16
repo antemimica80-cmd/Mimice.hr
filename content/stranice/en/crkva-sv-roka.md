@@ -4,12 +4,9 @@ description: "St Roch's Church in Mimice: a stone church from 1912, the village'
 lead: "A church built from a vow, finished out of sheer stubbornness and blessed two years late. Plus a small gallery of modern art."
 slikaAlt: "Entrance to St Roch’s church with the year 1912 above the door, the village cemetery and the sea to the right"
 fotografije:
-  - { src: /img/foto/crkva-snijeg.jpg, opis: "St Roch's Church and its bell tower under a rare snowfall" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Old postcard: St Roch’s church and houses on the slope" }
   - { src: /img/foto/suhozid-crkva.jpg, opis: "A dry-stone wall above the village, St Roch's church and the sea below" }
-  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruins of the old village at sunset, the church and the sea below" }
   - { src: /img/foto/zvonik-i-brac.jpg, opis: "Red roofs and the bell tower of St Roch, the sea and Brač behind" }
-  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice from above: roofs, the bell tower of St Roch and the sea" }
 ---
 
 Every village has a landmark. Ours is the stone bell tower of St Roch. You can see it from both beaches, from the coast road and from the boat, above the road, east of the harbor, next to the village cemetery. If you ever get lost in Mimice, look up. Behind that tower is a story about a vow, a stubborn village and an even more stubborn parish priest.

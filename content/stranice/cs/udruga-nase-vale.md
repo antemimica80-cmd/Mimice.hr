@@ -5,17 +5,12 @@ lead: "Pronajímatelé z Mimic a Medići, kteří se starají, aby byla naše ob
 slikaAlt: "Úlovek v bedně na oblázcích"
 fotografije:
   - { src: /img/foto/ribarska-kotao.jpg, opis: "Vaření v kotli na pláži, dobrovolníci Naše vale" }
+  - { src: /img/foto/ribarska-red.jpg, opis: "Rybářský večer: fronta na rybu, dobrovolníci Naše vale vydávají porce" }
   - { src: /img/foto/ribarska-brudet.jpg, opis: "Brudet s polentou se nandává na talíře" }
   - { src: /img/foto/ribarska-vaganje.jpg, opis: "Vážení úlovku" }
   - { src: /img/foto/ciscenje-ribe.jpg, opis: "Čištění ryb v moři" }
   - { src: /img/foto/ciscenje-srdela.jpg, opis: "Čištění sardinek nůžkami" }
-  - { src: /img/foto/ribarska-noc-plaza.jpg, opis: "Rybářský večer: plná pláž pod světly" }
-  - { src: /img/foto/ribarska-glazba.jpg, opis: "Kapela v pruhovaných tričkách hraje na rybářském večeru" }
-  - { src: /img/foto/klapa-pozornica.jpg, opis: "Zpěváci v pruhovaných tričkách na pódiu" }
   - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "První rybářský večer, 1972" }
-  - { src: /img/foto/lucica-barke.jpg, opis: "Loďky v přístavu na Jutu, voda průzračná až na dno" }
-  - { src: /img/foto/mreze-na-molu.jpg, opis: "Rybářské sítě na molu" }
-  - { src: /img/foto/porat-noc-mjesec.jpg, opis: "Přístav v noci pod měsícem" }
 ---
 
 Vala je naše slovo pro zátoku. „Naše vale" (naše zátoky) jsou Mimice a Medići, obce, ve kterých žijeme a kam vás zveme na dovolenou.

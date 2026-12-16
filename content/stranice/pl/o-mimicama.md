@@ -7,9 +7,7 @@ fotografije:
   - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice z góry: dachy, dzwonnica św. Rocha i morze" }
   - { src: /img/foto/mimice-s-mora.jpg, opis: "Mimice od strony morza: molo, żaglówka i domy na zboczu" }
   - { src: /img/foto/mjesto-s-mora.jpg, opis: "Domy na zboczu i plaża, od strony morza" }
-  - { src: /img/foto/staro-selo-jesen.jpg, opis: "Kamienny dom porośnięty czerwonym bluszczem, dzwonnica i morze" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "Tęcza nad Mimicami i kanałem Brački" }
-  - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Pocztówka „Kupalište Mimice” (kąpielisko Mimice), ok. 1918" }
   - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Ciężarówka Spółdzielni rolniczej Mimice i skrzynki z owocami" }
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša ze ścieżki nad plażą, błękitne morze aż po Biokovo" }
 ---

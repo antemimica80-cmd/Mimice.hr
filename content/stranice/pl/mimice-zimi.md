@@ -6,11 +6,9 @@ slikaAlt: "Plaża Kutleša podczas zimowego zachodu słońca"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Śnieg pada nad portem Juto" }
 fotografije:
   - { src: /img/foto/zalazak-sunca-plaza.jpg, opis: "Zachód słońca na plaży" }
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fioletowy zachód nad Bračem, przez gałęzie sosny" }
+  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Zachód słońca na Kutleszy: spokojne, krystalicznie czyste morze i skały" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaża Juto zimą, pusta i spokojna" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaża Juto poza sezonem: fale, burzowe chmury i nikogo na żwirze" }
-  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Zachód słońca na Kutleszy: spokojne, krystalicznie czyste morze i skały" }
-  - { src: /img/foto/mjesto-duga.jpg, opis: "Tęcza nad Mimicami i kanałem Brač" }
   - { src: /img/foto/porat-bura.jpg, opis: "Port z góry, gdy wieje bura" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Fale i skały, w tle Biokovo" }
   - { src: /img/foto/snijeg-krovovi.jpg, opis: "Rzadki śnieg: dachy i wzgórze pod śniegiem" }

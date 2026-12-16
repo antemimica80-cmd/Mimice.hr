@@ -18,16 +18,14 @@ fotografije:
   - { src: /img/foto/juto-s-mora.jpg, opis: "Juto vom Meer aus: Strand und Häuser unter den Felsen der Omiška Dinara" }
   - { src: /img/foto/juto-i-mjesto.jpg, opis: "Strand Juto, dahinter der Ort, der Hafen und das Biokovo" }
   - { src: /img/foto/juto-obala-mirno.jpg, opis: "Ruhiges Meer an den Felsen, Häuser auf der Landzunge" }
-  - { src: /img/foto/juto-svjetlo-zalazak.jpg, opis: "Das grüne Hafenlicht auf der Mole, die Sonne geht hinter Brač unter" }
-  - { src: /img/foto/juto-noc-mjesec.jpg, opis: "Der Mond hinter Wolken über dem Strand, ein Schilfdach" }
-  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Strand Juto außerhalb der Saison: Wellen, Gewitterwolken und niemand am Kies" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Strand Juto: Kiesel und türkisfarbenes Meer unter den Felsen der Omiška Dinara" }
   - { src: /img/foto/juto-odozgo.jpg, opis: "Juto von oben durch das Grün, darüber Wolken und die Omiška Dinara" }
   - { src: /img/foto/lucica-barke.jpg, opis: "Boote im kleinen Hafen von Juto, das Wasser klar bis zum Grund" }
+  - { src: /img/foto/juto-svjetlo-zalazak.jpg, opis: "Das grüne Hafenlicht auf der Mole, die Sonne geht hinter Brač unter" }
   - { src: /img/foto/juto-vecer.jpg, opis: "Abend an der Mole, die Lichter des Ortes spiegeln sich im Meer" }
+  - { src: /img/foto/juto-noc-mjesec.jpg, opis: "Der Mond hinter Wolken über dem Strand, ein Schilfdach" }
   - { src: /img/foto/porat-noc-mjesec.jpg, opis: "Der Hafen nachts unter dem Mond" }
-  - { src: /img/foto/juto-zima.jpg, opis: "Strand Juto im Winter, leer und ruhig" }
-  - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Segelboote im Hafen, 1960" }
+  - { src: /img/foto/porat-noc-barke.jpg, opis: "Boote nachts im Hafen, Lichter auf dem Wasser" }
 ---
 
 Juto ist einer der zwei Strände, an die auch wir Einheimischen gehen. Zusammen mit Kutleša ist er der bekannteste Strand in Mimice.

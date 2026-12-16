@@ -7,9 +7,7 @@ fotografije:
   - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice from above: roofs, the bell tower of St Roch and the sea" }
   - { src: /img/foto/mimice-s-mora.jpg, opis: "Mimice from the sea: the pier, a sailboat and houses on the slope" }
   - { src: /img/foto/mjesto-s-mora.jpg, opis: "Houses on the hillside and a beach, from the sea" }
-  - { src: /img/foto/staro-selo-jesen.jpg, opis: "Stone house covered in red ivy, the bell tower and the sea" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "A rainbow over Mimice and the Brač channel" }
-  - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Postcard “Kupalište Mimice” (Mimice bathing resort), c. 1918" }
   - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Mimice farming co-op truck with crates of fruit" }
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša from the path above, blue sea all the way to Biokovo" }
 ---

@@ -6,11 +6,9 @@ slikaAlt: "Kutleša beach at a winter sunset"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Snow falling over Juto harbour" }
 fotografije:
   - { src: /img/foto/zalazak-sunca-plaza.jpg, opis: "Sunset on the beach" }
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Purple sunset over Brač, through pine branches" }
+  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Sunset at Kutleša: calm, crystal-clear sea and rocks" }
   - { src: /img/foto/juto-zima.jpg, opis: "Juto beach in winter, empty and calm" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Juto beach off season: waves, storm clouds and nobody on the pebbles" }
-  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Sunset at Kutleša: calm, crystal-clear sea and rocks" }
-  - { src: /img/foto/mjesto-duga.jpg, opis: "A rainbow over Mimice and the Brač channel" }
   - { src: /img/foto/porat-bura.jpg, opis: "The harbour from above while the bura blows" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Waves and rocks, Biokovo behind" }
   - { src: /img/foto/snijeg-krovovi.jpg, opis: "Rare snow: roofs and the hill under snow" }

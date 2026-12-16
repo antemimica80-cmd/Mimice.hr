@@ -5,17 +5,12 @@ lead: "Hosts from Mimice and Medići who make sure our village gets lovelier. An
 slikaAlt: "The catch in a crate on the pebbles"
 fotografije:
   - { src: /img/foto/ribarska-kotao.jpg, opis: "Cooking in a big pot on the beach, Naše vale volunteers" }
+  - { src: /img/foto/ribarska-red.jpg, opis: "Fishermen’s night: the line for fish, Naše vale volunteers serving" }
   - { src: /img/foto/ribarska-brudet.jpg, opis: "Brudet fish stew with polenta, going onto plates" }
   - { src: /img/foto/ribarska-vaganje.jpg, opis: "Weighing the catch" }
   - { src: /img/foto/ciscenje-ribe.jpg, opis: "Cleaning fish in the sea" }
   - { src: /img/foto/ciscenje-srdela.jpg, opis: "Cleaning sardines with scissors" }
-  - { src: /img/foto/ribarska-noc-plaza.jpg, opis: "Fishermen’s night: a packed beach under the lights" }
-  - { src: /img/foto/ribarska-glazba.jpg, opis: "A band in striped shirts playing the fishermen’s night" }
-  - { src: /img/foto/klapa-pozornica.jpg, opis: "Singers in striped shirts on stage" }
   - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "The first fishermen’s night, 1972" }
-  - { src: /img/foto/lucica-barke.jpg, opis: "Boats in the small harbour at Juto, water clear to the bottom" }
-  - { src: /img/foto/mreze-na-molu.jpg, opis: "Fishing nets laid out on the pier" }
-  - { src: /img/foto/porat-noc-mjesec.jpg, opis: "The harbour at night under the moon" }
 ---
 
 Vala is our word for a cove. "Naše vale" (our coves) are Mimice and Medići, the places where we live and where we invite you on holiday.

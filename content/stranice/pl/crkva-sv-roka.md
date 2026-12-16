@@ -4,12 +4,9 @@ description: "Kościół św. Rocha w Mimicach: kamienny kościół z 1912 roku,
 lead: "Kościół zbudowany ze ślubu, dokończony na przekór i poświęcony z dwuletnim opóźnieniem. Przy okazji mała galeria sztuki współczesnej."
 slikaAlt: "Wejście do kościoła św. Rocha z rokiem 1912 nad drzwiami, po prawej cmentarz i morze"
 fotografije:
-  - { src: /img/foto/crkva-snijeg.jpg, opis: "Kościół św. Rocha z dzwonnicą pod rzadkim śniegiem" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stara pocztówka: kościół św. Rocha i domy na zboczu" }
   - { src: /img/foto/suhozid-crkva.jpg, opis: "Suchy mur nad wsią, poniżej kościół św. Rocha i morze" }
-  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruiny starej wsi o zachodzie słońca, poniżej kościół i morze" }
   - { src: /img/foto/zvonik-i-brac.jpg, opis: "Czerwone dachy i dzwonnica św. Rocha, za nimi morze i Brač" }
-  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice z góry: dachy, dzwonnica św. Rocha i morze" }
 ---
 
 Każda wieś ma swój punkt orientacyjny. Naszym jest kamienna dzwonnica św. Rocha. Widać ją z obu plaż, z magistrali i z łodzi, nad drogą, na wschód od portu, obok cmentarza. Jeśli zgubisz się w Mimicach, spójrz w górę. Za tą dzwonnicą kryje się opowieść o ślubie, o przekorze i o jednym bardzo upartym proboszczu.

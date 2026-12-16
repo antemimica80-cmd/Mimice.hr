@@ -402,6 +402,39 @@
 - id: skulptura-mjesec
   slika: /img/foto/skulptura-mjesec.jpg
   alt: { hr: "Kamena skulptura s likovne kolonije pod punim mjesecom", en: "A stone sculpture from the art colony under a full moon", de: "Eine Steinskulptur der Künstlerkolonie unter dem Vollmond", pl: "Kamienna rzeźba z kolonii artystycznej w świetle pełni księżyca", cs: "Kamenná socha z výtvarné kolonie pod úplňkem" }
+- id: kol-kipari-mol
+  slika: /img/foto/kol-kipari-mol.jpg
+  alt: { hr: "Kipari klešu skulpture na molu", en: "Sculptors carving on the pier", de: "Bildhauer arbeiten an Skulpturen auf der Mole", pl: "Rzeźbiarze kują rzeźby na molo", cs: "Sochaři tesají sochy na molu" }
+- id: kol-skulptura-riva
+  slika: /img/foto/kol-skulptura-riva.jpg
+  alt: { hr: "Bijela kamena skulptura na rivi, iza barke", en: "A white stone sculpture on the waterfront, boats behind", de: "Weiße Steinskulptur an der Uferpromenade, dahinter Boote", pl: "Biała kamienna rzeźba na nabrzeżu, za nią łodzie", cs: "Bílá kamenná socha na nábřeží, za ní lodě" }
+- id: kol-skulptura-otvor
+  slika: /img/foto/kol-skulptura-otvor.jpg
+  alt: { hr: "Skulptura s otvorom kroz koji se vidi luka", en: "A sculpture with an opening that frames the harbour", de: "Eine Skulptur mit einer Öffnung, durch die man den Hafen sieht", pl: "Rzeźba z otworem, przez który widać port", cs: "Socha s otvorem, kterým je vidět přístav" }
+- id: kol-skulptura-terasa
+  slika: /img/foto/kol-skulptura-terasa.jpg
+  alt: { hr: "Skulptura na postolju iznad krovova, iza more", en: "A sculpture on a plinth above the rooftops, the sea behind", de: "Skulptur auf einem Sockel über den Dächern, dahinter das Meer", pl: "Rzeźba na cokole nad dachami, w tle morze", cs: "Socha na podstavci nad střechami, za ní moře" }
+- id: kol-skulptura-list
+  slika: /img/foto/kol-skulptura-list.jpg
+  alt: { hr: "Bijela kamena skulptura u obliku lista iznad mora", en: "A white stone sculpture shaped like a leaf above the sea", de: "Weiße Steinskulptur in Form eines Blattes über dem Meer", pl: "Biała kamienna rzeźba w kształcie liścia nad morzem", cs: "Bílá kamenná socha ve tvaru listu nad mořem" }
+- id: kol-glave-galerija
+  slika: /img/foto/kol-glave-galerija.jpg
+  alt: { hr: "Kameni blok s isklesanim glavama ispred Galerije Mimice", en: "A stone block with carved heads in front of Galerija Mimice", de: "Steinblock mit gemeißelten Köpfen vor der Galerija Mimice", pl: "Kamienny blok z wyrzeźbionymi głowami przed Galerija Mimice", cs: "Kamenný blok s vytesanými hlavami před Galerija Mimice" }
+- id: kol-postavljanje-galerija
+  slika: /img/foto/kol-postavljanje-galerija.jpg
+  alt: { hr: "Postavljanje skulpture ispred Galerije Mimice", en: "Installing a sculpture in front of Galerija Mimice", de: "Eine Skulptur wird vor der Galerija Mimice aufgestellt", pl: "Ustawianie rzeźby przed Galerija Mimice", cs: "Instalace sochy před Galerija Mimice" }
+- id: kol-galerija-izlozba
+  slika: /img/foto/kol-galerija-izlozba.jpg
+  alt: { hr: "Slike i skulpture na izložbi", en: "Paintings and sculptures on display", de: "Gemälde und Skulpturen in der Ausstellung", pl: "Obrazy i rzeźby na wystawie", cs: "Obrazy a sochy na výstavě" }
+- id: kol-galerija-izlozba-2
+  slika: /img/foto/kol-galerija-izlozba-2.jpg
+  alt: { hr: "Slike, bijela glava na postolju i mala brončana skulptura", en: "Paintings, a white head on a plinth and a small bronze sculpture", de: "Gemälde, ein weißer Kopf auf einem Sockel und eine kleine Bronzeskulptur", pl: "Obrazy, biała głowa na cokole i mała rzeźba z brązu", cs: "Obrazy, bílá hlava na podstavci a malá bronzová socha" }
+- id: kol-skulptura-perunike
+  slika: /img/foto/kol-skulptura-perunike.jpg
+  alt: { hr: "Bijela skulptura u vrtu, ispred perunike", en: "A white sculpture in a garden, irises in front", de: "Weiße Skulptur in einem Garten, davor Schwertlilien", pl: "Biała rzeźba w ogrodzie, przed nią irysy", cs: "Bílá socha v zahradě, před ní kosatce" }
+- id: kol-skulptura-vrt
+  slika: /img/foto/kol-skulptura-vrt.jpg
+  alt: { hr: "Bijela kamena skulptura u vrtu među grmovima", en: "A white stone sculpture in a garden among shrubs", de: "Weiße Steinskulptur in einem Garten zwischen Sträuchern", pl: "Biała kamienna rzeźba w ogrodzie wśród krzewów", cs: "Bílá kamenná socha v zahradě mezi keři" }
 - id: crkva-vrata
   slika: /img/foto/crkva-vrata.jpg
   alt: { hr: "Ulaz u crkvu sv. Roka s godinom 1912. iznad vrata, desno mjesno groblje i more", en: "Entrance to St Roch’s church with the year 1912 above the door, the village cemetery and the sea to the right", de: "Eingang der Kirche St. Rochus mit der Jahreszahl 1912 über der Tür, rechts der Friedhof und das Meer", pl: "Wejście do kościoła św. Rocha z rokiem 1912 nad drzwiami, po prawej cmentarz i morze", cs: "Vchod do kostela sv. Rocha s letopočtem 1912 nad dveřmi, vpravo hřbitov a moře" }

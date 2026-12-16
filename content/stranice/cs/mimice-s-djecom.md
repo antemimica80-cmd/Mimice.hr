@@ -4,8 +4,8 @@ description: "Mimice s dětmi: mělčina a stín na pláži, boty do vody a jež
 lead: "Mimice jsou místem rodinné dovolené. Tohle říkáme rodičům, kteří k nám přijíždějí poprvé."
 slikaAlt: "Mělčina tak průzračná, že je vidět každý kamínek"
 fotografije:
-  - { src: /img/foto/jutro-plaza.jpg, opis: "Prázdná pláž časně ráno, moře hladké jako zrcadlo" }
   - { src: /img/foto/juto-ljeto.jpg, opis: "Pláž Juto v létě, za ní přístav a domy pod Omišskou Dinarou" }
+  - { src: /img/foto/plaza-obitelji.jpg, opis: "Kutleša v létě: slunečníky, rodiny a mělké moře" }
   - { src: /img/foto/plaza-masline.jpg, opis: "Pláž a tyrkysové moře mezi olivovníky" }
 ---
 

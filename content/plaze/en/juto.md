@@ -18,16 +18,14 @@ fotografije:
   - { src: /img/foto/juto-s-mora.jpg, opis: "Juto from the sea: the beach and houses below the cliffs of Omiška Dinara" }
   - { src: /img/foto/juto-i-mjesto.jpg, opis: "Juto beach with the village, the harbour and Biokovo behind it" }
   - { src: /img/foto/juto-obala-mirno.jpg, opis: "Calm sea by the rocks, houses on the point" }
-  - { src: /img/foto/juto-svjetlo-zalazak.jpg, opis: "The green harbour light on the pier, the sun setting behind Brač" }
-  - { src: /img/foto/juto-noc-mjesec.jpg, opis: "The moon behind clouds over the beach, a reed sunshade" }
-  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Juto beach off season: waves, storm clouds and nobody on the pebbles" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Juto beach: pebbles and turquoise sea below the cliffs of Omiška Dinara" }
   - { src: /img/foto/juto-odozgo.jpg, opis: "Juto from above through the greenery, clouds and Omiška Dinara overhead" }
   - { src: /img/foto/lucica-barke.jpg, opis: "Boats in the small harbour at Juto, water clear to the bottom" }
+  - { src: /img/foto/juto-svjetlo-zalazak.jpg, opis: "The green harbour light on the pier, the sun setting behind Brač" }
   - { src: /img/foto/juto-vecer.jpg, opis: "Evening on the pier, village lights reflected in the sea" }
+  - { src: /img/foto/juto-noc-mjesec.jpg, opis: "The moon behind clouds over the beach, a reed sunshade" }
   - { src: /img/foto/porat-noc-mjesec.jpg, opis: "The harbour at night under the moon" }
-  - { src: /img/foto/juto-zima.jpg, opis: "Juto beach in winter, empty and calm" }
-  - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Sailing boats in the harbor, 1960" }
+  - { src: /img/foto/porat-noc-barke.jpg, opis: "Boats in the harbor at night, lights on the water" }
 ---
 
 Juto is one of the two beaches we locals go to ourselves. Together with Kutleša it is the best-known beach in Mimice.

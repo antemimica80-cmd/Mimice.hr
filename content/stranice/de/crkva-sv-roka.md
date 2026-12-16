@@ -4,12 +4,9 @@ description: "Die Kirche des hl. Rochus in Mimice: Steinkirche von 1912, Schutzp
 lead: "Eine Kirche aus einem Gelübde gebaut, aus Trotz vollendet und mit zwei Jahren Verspätung gesegnet. Nebenbei eine kleine Galerie moderner Kunst."
 slikaAlt: "Eingang der Kirche St. Rochus mit der Jahreszahl 1912 über der Tür, rechts der Friedhof und das Meer"
 fotografije:
-  - { src: /img/foto/crkva-snijeg.jpg, opis: "Die Kirche des hl. Rochus mit Glockenturm unter seltenem Schnee" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Alte Postkarte: die Kirche St. Rochus und Häuser am Hang" }
   - { src: /img/foto/suhozid-crkva.jpg, opis: "Eine Trockenmauer über dem Ort, unten die Kirche des hl. Rochus und das Meer" }
-  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruinen des alten Dorfes bei Sonnenuntergang, unten Kirche und Meer" }
   - { src: /img/foto/zvonik-i-brac.jpg, opis: "Rote Dächer und der Glockenturm des hl. Rochus, dahinter das Meer und Brač" }
-  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice von oben: Dächer, der Glockenturm des hl. Rochus und das Meer" }
 ---
 
 Jedes Dorf hat sein Wahrzeichen. Unseres ist der steinerne Glockenturm von St. Rochus. Man sieht ihn von beiden Stränden, von der Küstenstraße und vom Boot aus, oberhalb der Straße, östlich des Hafens, neben dem Friedhof. Wer sich in Mimice verirrt, schaut einfach nach oben. Hinter diesem Turm steckt eine Geschichte über ein Gelübde, viel Trotz und einen sehr sturen Pfarrer.

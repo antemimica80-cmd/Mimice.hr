@@ -5,24 +5,20 @@ lead: "Piraci, Turcy, dżuma, złoto na końcu świata i wieś, która w 1964 ro
 slikaAlt: "Żaglówki w porcie, 1960"
 fotografije:
   - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Pocztówka „Kupalište Mimice” (kąpielisko Mimice), ok. 1918" }
-  - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stara pocztówka: kościół św. Rocha i domy na zboczu" }
   - { src: /img/foto/povijest-1946-selo.jpg, opis: "Mieszkańcy przed kamiennym domem, 1946" }
+  - { src: /img/foto/povijest-1946-djeca.jpg, opis: "Duża grupa dzieci przed tarasami, 1946" }
   - { src: /img/foto/povijest-djeca-ulica.jpg, opis: "Dzieci w kamiennej uliczce starej wsi" }
   - { src: /img/foto/povijest-kuca-balkon.jpg, opis: "Kamienny dom z balkonem nad morzem, stare zdjęcie" }
   - { src: /img/foto/povijest-1951-posjet.jpg, opis: "Wizyta krewnych z Chile, 1951" }
   - { src: /img/foto/povijest-1958-skola.jpg, opis: "Rocznik szkolny z Mimic, 1958" }
-  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Ciężarówka spółdzielni rolniczej Mimice i skrzynki owoców" }
   - { src: /img/foto/povijest-izlet-autobus.jpg, opis: "Wycieczka autobusowa, stare zdjęcie" }
+  - { src: /img/foto/povijest-izlet-brodom.jpg, opis: "Wycieczka statkiem, stare zdjęcie" }
+  - { src: /img/foto/povijest-mjestani-zima.jpg, opis: "Mieszkańcy zimą przy suchym murku, stare zdjęcie" }
   - { src: /img/foto/povijest-1964-radnici.jpg, opis: "Budowa przepustu, 1964" }
   - { src: /img/foto/povijest-1966-gradnja.jpg, opis: "Na budowie, 1966" }
   - { src: /img/foto/povijest-buffet.jpg, opis: "Bufet Mimice, stare zdjęcie" }
   - { src: /img/foto/povijest-mladi-lavovi.jpg, opis: "Drużyna piłkarska „Mladi lavovi” (Młode Lwy)" }
-  - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "Pierwszy wieczór rybacki, 1972" }
   - { src: /img/foto/povijest-1981-kafic.jpg, opis: "Kawa pod tamaryszkiem, 1981" }
-  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruiny starej wsi o zachodzie słońca, poniżej kościół i morze" }
-  - { src: /img/foto/staro-selo-skale.jpg, opis: "Kamienne schody i domy w starej wsi, przy murze rośnie figowiec" }
-  - { src: /img/foto/kamene-kuce.jpg, opis: "Kršćani: stare kamienne domy pod wzgórzem, porośnięte bluszczem" }
-  - { src: /img/foto/suhozid-crkva.jpg, opis: "Suchy mur nad wsią, poniżej kościół św. Rocha i morze" }
 ---
 
 Mimice to młoda wieś w bardzo starej okolicy. Oficjalnie istnieje dopiero od 1948 roku, kiedy spis ludności po raz pierwszy wymienił ją jako osobną miejscowość. Ale ludzie od stuleci sadzili tu winorośl, uciekali przed Turkami, sprzedawali wino w Trieście i szukali złota na końcu świata. Wszystko to zapisano w jednej książce: **Knjidze općenej**, kronice Mimic, którą Miro i Vid Mimica przez trzydzieści lat zbierali od około stu osób. Wydała ją w 1972 roku Spółdzielnia rolnicza Mimice. Większość tej opowieści pochodzi właśnie stamtąd, a numer strony jest w nawiasie, dla tych, którzy lubią sprawdzać.

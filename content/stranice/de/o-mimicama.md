@@ -7,9 +7,7 @@ fotografije:
   - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice von oben: Dächer, der Glockenturm des hl. Rochus und das Meer" }
   - { src: /img/foto/mimice-s-mora.jpg, opis: "Mimice vom Meer aus: Mole, Segelboot und Häuser am Hang" }
   - { src: /img/foto/mjesto-s-mora.jpg, opis: "Häuser am Hang und ein Strand, vom Meer aus" }
-  - { src: /img/foto/staro-selo-jesen.jpg, opis: "Steinhaus mit rotem Efeu, Glockenturm und Meer" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "Ein Regenbogen über Mimice und dem Kanal von Brač" }
-  - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Postkarte „Kupalište Mimice“ (Seebad Mimice), um 1918" }
   - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Lastwagen der Landwirtschaftsgenossenschaft Mimice mit Obstkisten" }
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša vom Weg oberhalb des Strandes, blaues Meer bis zum Biokovo" }
 ---

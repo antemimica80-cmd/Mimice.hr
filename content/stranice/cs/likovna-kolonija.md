@@ -4,12 +4,17 @@ description: "Umělecká kolonie Mimice: od roku 1997 tu sochaři z celé Evropy
 lead: "Vesnice s asi 240 obyvateli a sochy na každém kroku. Všechno začalo v roce 1997 s osmi sochaři a bloky bračského kamene."
 slikaAlt: "Kamenná socha z výtvarné kolonie pod úplňkem"
 fotografije:
-  - src: /img/foto/crkva-snijeg.jpg
-    opis: "Kostel sv. Rocha. Kolem stojí sochy z kolonií"
-  - src: /img/foto/zvonik-i-brac.jpg
-    opis: "Zvonice a Brač, ostrov, odkud pochází kámen"
-  - src: /img/foto/selo-zelena-vrata.jpg
-    opis: "Stará vesnice, cestou ke galerii"
+  - { src: /img/foto/kol-kipari-mol.jpg, opis: "Sochaři tesají sochy na molu" }
+  - { src: /img/foto/kol-skulptura-riva.jpg, opis: "Bílá kamenná socha na nábřeží, za ní lodě" }
+  - { src: /img/foto/kol-skulptura-otvor.jpg, opis: "Socha s otvorem, kterým je vidět přístav" }
+  - { src: /img/foto/kol-skulptura-terasa.jpg, opis: "Socha na podstavci nad střechami, za ní moře" }
+  - { src: /img/foto/kol-skulptura-list.jpg, opis: "Bílá kamenná socha ve tvaru listu nad mořem" }
+  - { src: /img/foto/kol-glave-galerija.jpg, opis: "Kamenný blok s vytesanými hlavami před Galerija Mimice" }
+  - { src: /img/foto/kol-postavljanje-galerija.jpg, opis: "Instalace sochy před Galerija Mimice" }
+  - { src: /img/foto/kol-galerija-izlozba.jpg, opis: "Obrazy a sochy na výstavě" }
+  - { src: /img/foto/kol-galerija-izlozba-2.jpg, opis: "Obrazy, bílá hlava na podstavci a malá bronzová socha" }
+  - { src: /img/foto/kol-skulptura-perunike.jpg, opis: "Bílá socha v zahradě, před ní kosatce" }
+  - { src: /img/foto/kol-skulptura-vrt.jpg, opis: "Bílá kamenná socha v zahradě mezi keři" }
 ---
 
 Projděte se Mimicemi a hned si všimnete: kamenné postavy před kostelem, anděl hledící na moře, sochy u cesty. Není to náhoda. Tahle vesnice už desítky let hostí umělce a je to vidět.

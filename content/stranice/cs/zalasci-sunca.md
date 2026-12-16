@@ -15,9 +15,10 @@ fotografije:
   - { src: /img/foto/stijene-zalazak.jpg, opis: "Skály na břehu před západem slunce" }
   - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sluneční paprsky za horami a racek na nebi" }
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Rudý západ: slunce se dotýká moře" }
+  - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Západ slunce nad molem" }
+  - { src: /img/foto/zalazak-bor.jpg, opis: "Soumrak korunou borovice, dole světla vesnice" }
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Loďky za soumraku, světla na břehu" }
   - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Pláž Kutleša při zimním západu slunce" }
-  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Západ slunce na Kutleši: klidné, křišťálově čisté moře a skály" }
 ---
 
 Každý večer stejný obraz, a přece nikdy stejný. Jednou je nebe růžové, jindy zlaté a po bóře je všechno vidět tak jasně, že máte pocit, že na Brač dosáhnete.

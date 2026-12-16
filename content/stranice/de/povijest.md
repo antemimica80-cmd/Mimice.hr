@@ -5,24 +5,20 @@ lead: "Piraten, Osmanen, die Pest, Gold am Ende der Welt und ein Dorf, das 1964 
 slikaAlt: "Segelboote im Hafen, 1960"
 fotografije:
   - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Postkarte „Kupalište Mimice“ (Seebad Mimice), um 1918" }
-  - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Alte Postkarte: die Kirche St. Rochus und Häuser am Hang" }
   - { src: /img/foto/povijest-1946-selo.jpg, opis: "Dorfbewohner vor einem Steinhaus, 1946" }
+  - { src: /img/foto/povijest-1946-djeca.jpg, opis: "Eine große Kindergruppe vor den Terrassen, 1946" }
   - { src: /img/foto/povijest-djeca-ulica.jpg, opis: "Kinder in einer Steingasse des alten Dorfes" }
   - { src: /img/foto/povijest-kuca-balkon.jpg, opis: "Ein Steinhaus mit Balkon am Meer, altes Foto" }
   - { src: /img/foto/povijest-1951-posjet.jpg, opis: "Besuch von Verwandten aus Chile, 1951" }
   - { src: /img/foto/povijest-1958-skola.jpg, opis: "Ein Schuljahrgang aus Mimice, 1958" }
-  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Der Lastwagen der Landwirtschaftsgenossenschaft Mimice und Obstkisten" }
   - { src: /img/foto/povijest-izlet-autobus.jpg, opis: "Ein Busausflug, altes Foto" }
+  - { src: /img/foto/povijest-izlet-brodom.jpg, opis: "Ein Bootsausflug, altes Foto" }
+  - { src: /img/foto/povijest-mjestani-zima.jpg, opis: "Dorfbewohner im Winter an einer Trockenmauer, altes Foto" }
   - { src: /img/foto/povijest-1964-radnici.jpg, opis: "Bau eines Durchlasses, 1964" }
   - { src: /img/foto/povijest-1966-gradnja.jpg, opis: "Auf der Baustelle, 1966" }
   - { src: /img/foto/povijest-buffet.jpg, opis: "Das Buffet Mimice, altes Foto" }
   - { src: /img/foto/povijest-mladi-lavovi.jpg, opis: "Kleinfeld-Fußballteam „Mladi lavovi“ (Junge Löwen)" }
-  - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "Der erste Fischerabend, 1972" }
   - { src: /img/foto/povijest-1981-kafic.jpg, opis: "Kaffee unter der Tamariske, 1981" }
-  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruinen des alten Dorfes bei Sonnenuntergang, unten Kirche und Meer" }
-  - { src: /img/foto/staro-selo-skale.jpg, opis: "Steintreppen und Häuser im alten Dorf, an der Mauer wächst ein Feigenbaum" }
-  - { src: /img/foto/kamene-kuce.jpg, opis: "Kršćani: alte Steinhäuser unter dem Hügel, mit Efeu bewachsen" }
-  - { src: /img/foto/suhozid-crkva.jpg, opis: "Eine Trockenmauer über dem Ort, unten die Kirche des hl. Rochus und das Meer" }
 ---
 
 Mimice ist ein junges Dorf in einer sehr alten Gegend. Offiziell gibt es das Dorf erst seit 1948, als die Volkszählung es zum ersten Mal als eigene Siedlung aufführte. Doch schon seit Jahrhunderten pflanzten die Menschen hier Reben, flohen vor den Osmanen, verkauften Wein in Triest und suchten Gold am Ende der Welt. All das steht in einem Buch: der **Knjiga općena**, der Chronik von Mimice, die Miro und Vid Mimica dreißig Jahre lang bei rund hundert Menschen zusammentrugen. Die Landwirtschaftsgenossenschaft Mimice gab sie 1972 heraus. Die folgende Geschichte stammt größtenteils daraus, die Seitenzahl steht in Klammern, für alle, die gern nachprüfen.

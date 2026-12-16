@@ -4,15 +4,9 @@ description: "Święto św. Rocha, śpiew klapski, zwyczaje, słowniczek miejsco
 lead: "Św. Roch, pieśń klapska, kamienne uliczki i mowa, którą usłyszycie tylko tutaj."
 slikaAlt: "Zespół w koszulkach w paski gra na wieczorze rybackim"
 fotografije:
-  - { src: /img/foto/povijest-festa-zastavice.jpg, opis: "Łodzie przystrojone flagami w porcie, stare zdjęcie" }
   - { src: /img/foto/klapa-pozornica.jpg, opis: "Śpiewacy w koszulkach w paski na scenie" }
-  - { src: /img/foto/festa-ples.jpg, opis: "Tańce do późnej nocy przed barem" }
-  - { src: /img/foto/festa-terasa-glazba.jpg, opis: "Muzyka na żywo na tarasie przy porcie" }
   - { src: /img/foto/mreze-na-molu.jpg, opis: "Sieci rybackie na molo" }
   - { src: /img/foto/kamene-skale.jpg, opis: "Kamienne schody z trawą między kamieniami we wsi" }
-  - { src: /img/foto/staro-selo-skale.jpg, opis: "Kamienne schody i domy w starej wsi, przy murze rośnie figowiec" }
-  - { src: /img/foto/vecera-pod-maslinom.jpg, opis: "Kolacja pod drzewem oliwnym wśród kamiennych domów" }
-  - { src: /img/foto/ribarska-kotao.jpg, opis: "Gotowanie w kotle na plaży, wolontariusze Naše vale" }
 ---
 
 ## Św. Roch — patron Mimic

@@ -5,10 +5,11 @@ lead: "Two pebble beaches and water so clear you can see the bottom. Meet Juto a
 slikaAlt: "Kutleša beach from above: big rocks in turquoise water, Biokovo in the distance"
 fotografije:
   - { src: /img/foto/plaza-pod-dinarom-2.jpg, opis: "Juto: rocky shore below Omiška Dinara, clear sea" }
-  - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "White pebbles, clear water and clouds over the channel" }
+  - { src: /img/foto/kutlesa-stijene.jpg, opis: "Kutleša from above: rocks in turquoise water, Biokovo in the distance" }
+  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Kutleša beach with rocks in the sea, busy in summer, Biokovo in the distance" }
   - { src: /img/foto/stijena-kriz.jpg, opis: "A big rock topped with a cross by the sea" }
   - { src: /img/foto/jutro-plaza.jpg, opis: "An empty beach early in the morning, the sea flat as glass" }
-  - { src: /img/foto/plaza-masline.jpg, opis: "The beach and turquoise sea framed by olive trees" }
+  - { src: /img/foto/plaza-kroz-bor.jpg, opis: "The beach through pine branches, Biokovo in the distance" }
   - { src: /img/foto/kafic-na-plazi.jpg, opis: "A beach café: shade under the reeds, the sea two steps away" }
   - { src: /img/foto/plaza-noc-valovi.jpg, opis: "Waves on the beach at night, the village lights behind" }
 ---

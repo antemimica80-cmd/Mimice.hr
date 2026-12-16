@@ -7,24 +7,20 @@ slika: /img/foto/povijest-1960-vupora.jpg
 slikaAlt: "Jedrilice u portu, 1960."
 fotografije:
   - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Razglednica „Kupalište Mimice”, oko 1918." }
-  - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stara razglednica: crkva sv. Roka i kuće na padini" }
   - { src: /img/foto/povijest-1946-selo.jpg, opis: "Mještani ispred kamene kuće, 1946." }
+  - { src: /img/foto/povijest-1946-djeca.jpg, opis: "Velika skupina djece ispred terasa, 1946." }
   - { src: /img/foto/povijest-djeca-ulica.jpg, opis: "Djeca u kamenoj ulici starog sela" }
   - { src: /img/foto/povijest-kuca-balkon.jpg, opis: "Kamena kuća s balkonom uz more, stara fotografija" }
   - { src: /img/foto/povijest-1951-posjet.jpg, opis: "Posjet rodbine iz Čilea, 1951." }
   - { src: /img/foto/povijest-1958-skola.jpg, opis: "Mimička školska generacija, 1958." }
-  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Kamion Poljoprivredne zadruge Mimice i sanduci voća" }
   - { src: /img/foto/povijest-izlet-autobus.jpg, opis: "Izlet autobusom, stara fotografija" }
+  - { src: /img/foto/povijest-izlet-brodom.jpg, opis: "Izlet brodom, stara fotografija" }
+  - { src: /img/foto/povijest-mjestani-zima.jpg, opis: "Mještani zimi ispred suhozida, stara fotografija" }
   - { src: /img/foto/povijest-1964-radnici.jpg, opis: "Gradnja propusta, 1964." }
   - { src: /img/foto/povijest-1966-gradnja.jpg, opis: "Na gradilištu, 1966." }
   - { src: /img/foto/povijest-buffet.jpg, opis: "Buffet Mimice, stara fotografija" }
   - { src: /img/foto/povijest-mladi-lavovi.jpg, opis: "Malonogometna ekipa „Mladi lavovi”" }
-  - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "Prva ribarska večer, 1972." }
   - { src: /img/foto/povijest-1981-kafic.jpg, opis: "Kava pod tamarisom, 1981." }
-  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruševine starog sela u zalazak sunca, ispod crkva i more" }
-  - { src: /img/foto/staro-selo-skale.jpg, opis: "Kamene skaline i kuće u starom selu, uz zid raste smokva" }
-  - { src: /img/foto/kamene-kuce.jpg, opis: "Kršćani: stare kamene kuće ispod brda, obrasle bršljanom" }
-  - { src: /img/foto/suhozid-crkva.jpg, opis: "Suhozid iznad mjesta, dolje crkva sv. Roka i more" }
 ---
 
 Mimice su mlado selo u vrlo starom kraju. Službeno postoje tek od 1948., kad ih je popis stanovništva prvi put upisao kao zasebno naselje. Ljudi su ovdje, međutim, stoljećima sadili lozu, bježali od Turaka, prodavali vino u Trstu i tražili zlato na kraju svijeta. Sve to zapisano je u jednoj knjizi: **Knjizi općenoj**, monografiji Mimica koju su trideset godina, od stotinjak ljudi, skupljali Miro i Vid Mimica. Izdala ju je 1972. Poljoprivredna zadruga Mimice. Priča koja slijedi uglavnom je odande, a broj stranice je u zagradi, za one koji vole provjeriti.

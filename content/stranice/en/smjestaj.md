@@ -7,7 +7,6 @@ fotografije:
   - { src: /img/foto/pogled-s-terase.jpg, opis: "The view from a terrace: roofs, olive trees and Brač" }
   - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Bougainvillea in bloom, the moon behind it" }
   - { src: /img/foto/zelena-skura.jpg, opis: "Green shutters on a stone house" }
-  - { src: /img/foto/kamene-kuce.jpg, opis: "Kršćani: old stone houses below the hill, overgrown with ivy" }
 ---
 
 There are no large hotels in Mimice. Accommodation is mostly **private apartments, rooms and holiday homes** let by local families, often with a sea view and a few minutes' walk from the beach.

@@ -2,19 +2,15 @@
 title: Stara wieś
 description: "Stara wieś Mimice: kamienne domy, uliczki i schody nad magistralą, kościół św. Rocha i pomnik emigrantów do Chile. Krótka historia i porady na spacer."
 lead: "Nad drogą, wśród kamiennych domów, uliczek i drzew figowych. Tu mieszkali nasi przodkowie."
-slikaAlt: "Kamienny dom porośnięty czerwonym bluszczem w starej wsi, za nim dzwonnica kościoła św. Rocha i morze z Bračem"
+slikaAlt: "Kamienny dom porośnięty czerwonym bluszczem, dzwonnica i morze"
 fotografije:
-  - { src: /img/foto/povijest-djeca-ulica.jpg, opis: "Dzieci w kamiennej uliczce starej wsi" }
-  - { src: /img/foto/povijest-1946-selo.jpg, opis: "Mieszkańcy przed kamiennym domem, 1946" }
-  - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stara pocztówka: kościół św. Rocha i domy na zboczu" }
-  - { src: /img/foto/povijest-kuca-balkon.jpg, opis: "Kamienny dom z balkonem nad morzem, stare zdjęcie" }
   - { src: /img/foto/selo-prolaz.jpg, opis: "Wąskie przejście między kamiennymi domami, na końcu morze" }
   - { src: /img/foto/selo-zelena-vrata.jpg, opis: "Kamienny dom z zielonymi drewnianymi drzwiami w starej wsi" }
   - { src: /img/foto/selo-dvoriste.jpg, opis: "Podwórze między kamiennymi domami z dachami z kamiennych płyt" }
   - { src: /img/foto/staro-selo-skale.jpg, opis: "Kamienne schody i domy w starej wsi, przy murze rośnie figowiec" }
-  - { src: /img/foto/zvonik-i-brac.jpg, opis: "Czerwone dachy i dzwonnica św. Rocha, za nimi morze i Brač" }
+  - { src: /img/foto/kamene-kuce.jpg, opis: "Kršćani: stare kamienne domy pod wzgórzem, porośnięte bluszczem" }
+  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruiny starej wsi o zachodzie słońca, poniżej kościół i morze" }
   - { src: /img/foto/spomenik-iseljenicima.jpg, opis: "Pomnik emigrantów o zmierzchu, poniżej oświetlony kościół i wieś" }
-  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice z góry: dachy, dzwonnica św. Rocha i morze" }
 ---
 
 Wystarczy wejść kilka stopni w górę od magistrali, a wszystko się zmienia. Nie ma już samochodów ani ręczników na balkonach. Tylko kamień, wąskie uliczki (kale) i widok na morze ponad dachami.

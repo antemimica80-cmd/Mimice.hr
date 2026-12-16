@@ -4,12 +4,17 @@ description: "Kolonia artystyczna Mimice: od 1997 roku rzeźbiarze z całej Euro
 lead: "Wieś licząca około 240 mieszkańców i rzeźby na każdym kroku. Wszystko zaczęło się w 1997 roku od ośmiu rzeźbiarzy i bloków kamienia z Braču."
 slikaAlt: "Kamienna rzeźba z kolonii artystycznej w świetle pełni księżyca"
 fotografije:
-  - src: /img/foto/crkva-snijeg.jpg
-    opis: "Kościół św. Rocha. Wokół stoją rzeźby z kolonii"
-  - src: /img/foto/zvonik-i-brac.jpg
-    opis: "Dzwonnica i Brač, wyspa, z której pochodzi kamień"
-  - src: /img/foto/selo-zelena-vrata.jpg
-    opis: "Stara wieś, po drodze do galerii"
+  - { src: /img/foto/kol-kipari-mol.jpg, opis: "Rzeźbiarze kują rzeźby na molo" }
+  - { src: /img/foto/kol-skulptura-riva.jpg, opis: "Biała kamienna rzeźba na nabrzeżu, za nią łodzie" }
+  - { src: /img/foto/kol-skulptura-otvor.jpg, opis: "Rzeźba z otworem, przez który widać port" }
+  - { src: /img/foto/kol-skulptura-terasa.jpg, opis: "Rzeźba na cokole nad dachami, w tle morze" }
+  - { src: /img/foto/kol-skulptura-list.jpg, opis: "Biała kamienna rzeźba w kształcie liścia nad morzem" }
+  - { src: /img/foto/kol-glave-galerija.jpg, opis: "Kamienny blok z wyrzeźbionymi głowami przed Galerija Mimice" }
+  - { src: /img/foto/kol-postavljanje-galerija.jpg, opis: "Ustawianie rzeźby przed Galerija Mimice" }
+  - { src: /img/foto/kol-galerija-izlozba.jpg, opis: "Obrazy i rzeźby na wystawie" }
+  - { src: /img/foto/kol-galerija-izlozba-2.jpg, opis: "Obrazy, biała głowa na cokole i mała rzeźba z brązu" }
+  - { src: /img/foto/kol-skulptura-perunike.jpg, opis: "Biała rzeźba w ogrodzie, przed nią irysy" }
+  - { src: /img/foto/kol-skulptura-vrt.jpg, opis: "Biała kamienna rzeźba w ogrodzie wśród krzewów" }
 ---
 
 Spacerując po Mimicach, szybko to zauważysz: kamienne postacie przed kościołem, anioł zwrócony ku morzu, rzeźby przy drodze. To nie przypadek. Ta wieś od dziesięcioleci gości artystów i to widać.

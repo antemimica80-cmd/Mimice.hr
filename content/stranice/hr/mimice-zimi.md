@@ -8,11 +8,9 @@ izvori: [32, 60, 63, 78, 85, 86, 87, 89]
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Snijeg pada nad lukom Juto" }
 fotografije:
   - { src: /img/foto/zalazak-sunca-plaza.jpg, opis: "Zalazak sunca na plaži" }
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Ljubičasti zalazak nad Bračem, kroz grane bora" }
+  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Zalazak sunca na Kutleši: mirno, kristalno čisto more i stijene" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaža Juto zimi, prazna i mirna" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaža Juto izvan sezone: valovi, olujni oblaci i nitko na šljunku" }
-  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Zalazak sunca na Kutleši: mirno, kristalno čisto more i stijene" }
-  - { src: /img/foto/mjesto-duga.jpg, opis: "Duga nad Mimicama i Bračkim kanalom" }
   - { src: /img/foto/porat-bura.jpg, opis: "Porat odozgo dok puše bura" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Valovi i stijene, u pozadini Biokovo" }
   - { src: /img/foto/snijeg-krovovi.jpg, opis: "Rijetki snijeg: krovovi i brdo pod snijegom" }

@@ -7,10 +7,11 @@ slika: /img/foto/hero-kutlesa.jpg
 slikaAlt: "Plaža Kutleša odozgo: velike stijene u tirkiznom moru, u daljini Biokovo"
 fotografije:
   - { src: /img/foto/plaza-pod-dinarom-2.jpg, opis: "Juto: kamenita obala ispod Omiške Dinare, more bistro" }
-  - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "Bijeli šljunak, prozirno more i oblaci nad kanalom" }
+  - { src: /img/foto/kutlesa-stijene.jpg, opis: "Kutleša odozgo: stijene u tirkiznom moru, Biokovo u daljini" }
+  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Plaža Kutleša sa stijenama u moru, ljeti puna kupača, u daljini Biokovo" }
   - { src: /img/foto/stijena-kriz.jpg, opis: "Velika stijena s križem uz more" }
   - { src: /img/foto/jutro-plaza.jpg, opis: "Prazna plaža rano ujutro, more mirno kao ulje" }
-  - { src: /img/foto/plaza-masline.jpg, opis: "Plaža i tirkizno more između maslina" }
+  - { src: /img/foto/plaza-kroz-bor.jpg, opis: "Pogled na plažu kroz grane bora, u daljini Biokovo" }
   - { src: /img/foto/kafic-na-plazi.jpg, opis: "Kafić na plaži: hlad pod trstikom, more na dva koraka" }
   - { src: /img/foto/plaza-noc-valovi.jpg, opis: "Valovi na plaži noću, iza svjetla mjesta" }
 ---

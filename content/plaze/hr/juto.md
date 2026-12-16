@@ -30,16 +30,14 @@ fotografije:
   - { src: /img/foto/juto-s-mora.jpg, opis: "Juto s mora: plaža i kuće ispod stijena Omiške Dinare" }
   - { src: /img/foto/juto-i-mjesto.jpg, opis: "Plaža Juto, iza nje mjesto, porat i Biokovo" }
   - { src: /img/foto/juto-obala-mirno.jpg, opis: "Mirno more uz stijene, kuće na rtu" }
-  - { src: /img/foto/juto-svjetlo-zalazak.jpg, opis: "Zeleno lučko svjetlo na molu, sunce zalazi iza Brača" }
-  - { src: /img/foto/juto-noc-mjesec.jpg, opis: "Mjesec iza oblaka nad plažom, sjenica od trske" }
-  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaža Juto izvan sezone: valovi, olujni oblaci i nitko na šljunku" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Plaža Juto: šljunak i tirkizno more ispod stijena Omiške Dinare" }
   - { src: /img/foto/juto-odozgo.jpg, opis: "Juto odozgo kroz zelenilo, iznad oblaci i Omiška Dinara" }
   - { src: /img/foto/lucica-barke.jpg, opis: "Barke u lučici na Jutu, more prozirno do dna" }
+  - { src: /img/foto/juto-svjetlo-zalazak.jpg, opis: "Zeleno lučko svjetlo na molu, sunce zalazi iza Brača" }
   - { src: /img/foto/juto-vecer.jpg, opis: "Večer na mulu, svjetla mjesta odražavaju se u moru" }
+  - { src: /img/foto/juto-noc-mjesec.jpg, opis: "Mjesec iza oblaka nad plažom, sjenica od trske" }
   - { src: /img/foto/porat-noc-mjesec.jpg, opis: "Porat noću pod mjesecom" }
-  - { src: /img/foto/juto-zima.jpg, opis: "Plaža Juto zimi, prazna i mirna" }
-  - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Jedrilice u portu, 1960." }
+  - { src: /img/foto/porat-noc-barke.jpg, opis: "Barke u portu noću, svjetla na vodi" }
 ---
 
 Juto je jedna od dviju plaža na koje i mi domaći idemo. Uz Kutlešu je najpoznatija plaža u Mimicama.

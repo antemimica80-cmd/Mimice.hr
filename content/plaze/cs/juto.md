@@ -18,16 +18,14 @@ fotografije:
   - { src: /img/foto/juto-s-mora.jpg, opis: "Juto z moře: pláž a domy pod skalami Omišské Dinary" }
   - { src: /img/foto/juto-i-mjesto.jpg, opis: "Pláž Juto, za ní vesnice, přístav a Biokovo" }
   - { src: /img/foto/juto-obala-mirno.jpg, opis: "Klidné moře u skal, domy na výběžku" }
-  - { src: /img/foto/juto-svjetlo-zalazak.jpg, opis: "Zelené přístavní světlo na molu, slunce zapadá za Bračem" }
-  - { src: /img/foto/juto-noc-mjesec.jpg, opis: "Měsíc za mraky nad pláží, stříška z rákosu" }
-  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Pláž Juto mimo sezónu: vlny, bouřkové mraky a nikdo na oblázcích" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Pláž Juto: oblázky a tyrkysové moře pod skalami Omišské Dinary" }
   - { src: /img/foto/juto-odozgo.jpg, opis: "Juto shora mezi zelení, nad ním mraky a Omiška Dinara" }
   - { src: /img/foto/lucica-barke.jpg, opis: "Loďky v přístavu na Jutu, voda průzračná až na dno" }
+  - { src: /img/foto/juto-svjetlo-zalazak.jpg, opis: "Zelené přístavní světlo na molu, slunce zapadá za Bračem" }
   - { src: /img/foto/juto-vecer.jpg, opis: "Večer na molu, světla obce se odrážejí v moři" }
+  - { src: /img/foto/juto-noc-mjesec.jpg, opis: "Měsíc za mraky nad pláží, stříška z rákosu" }
   - { src: /img/foto/porat-noc-mjesec.jpg, opis: "Přístav v noci pod měsícem" }
-  - { src: /img/foto/juto-zima.jpg, opis: "Pláž Juto v zimě, prázdná a klidná" }
-  - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Plachetnice v přístavu, 1960" }
+  - { src: /img/foto/porat-noc-barke.jpg, opis: "Lodě v přístavu v noci, světla na vodě" }
 ---
 
 Juto je jedna ze dvou pláží, kam chodíme i my místní. Spolu s Kutlešou je to nejznámější pláž v Mimicích.

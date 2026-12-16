@@ -3,22 +3,15 @@ title: Hrana i piće
 description: "Gdje jesti u Mimicama i okolici: konobe, restorani, kafići i pekare. Lokalna jela (pašticada, soparnik, brudet), vino i maslinovo ulje."
 lead: "Riba s gradela, pašticada, soparnik i čaša domaćeg vina uz pogled na Brač."
 izvori: [5, 19, 20, 42, 43, 44, 63, 65, 79, 80, 81, 82, 83, 84, 85]
-slika: /img/foto/ribarska-brudet.jpg
-slikaAlt: "Brudet s palentom ide na tanjure"
+slika: /img/foto/brudet-kotao.jpg
+slikaAlt: "Brudet u kotlu, izbliza"
 fotografije:
   - { src: /img/foto/jelo-riba-gradele.jpg, opis: "Skuše na gradelama" }
   - { src: /img/foto/jelo-pasticada.jpg, opis: "Pašticada s njokima" }
   - { src: /img/foto/jelo-soparnik.jpg, opis: "Komad soparnika" }
   - { src: /img/foto/jelo-crni-rizot.jpg, opis: "Crni rižot od sipe" }
-  - { src: /img/foto/brudet-kotao.jpg, opis: "Brudet u kotlu, izbliza" }
-  - { src: /img/foto/ribarska-ulov.jpg, opis: "Ulov u sanduku na žalu" }
-  - { src: /img/foto/ciscenje-srdela.jpg, opis: "Čišćenje srdela škarama" }
   - { src: /img/foto/vecera-pod-maslinom.jpg, opis: "Večera pod maslinom među kamenim kućama" }
   - { src: /img/foto/emi-terasa.jpg, opis: "Terasa konobe uz porat, u pozadini plaža Juto" }
-  - { src: /img/foto/kafic-na-plazi.jpg, opis: "Kafić na plaži: hlad pod trstikom, more na dva koraka" }
-  - { src: /img/foto/porat-pergola.jpg, opis: "Porat ispod pergole, barke na vezu" }
-  - { src: /img/foto/kamena-kuca-noc.jpg, opis: "Kamena kuća noću" }
-  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Kamion Poljoprivredne zadruge Mimice i sanduci voća" }
 ---
 
 U Mimicama i Medićima ima **nekoliko restorana i trgovina**. Za veći izbor restorana, kafića i slastičarnica treba otići u Omiš (dvadesetak minuta vožnje) ili Makarsku.

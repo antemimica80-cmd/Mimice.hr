@@ -6,11 +6,9 @@ slikaAlt: "Strand Kutleša bei einem Sonnenuntergang im Winter"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Schnee fällt über dem Hafen Juto" }
 fotografije:
   - { src: /img/foto/zalazak-sunca-plaza.jpg, opis: "Sonnenuntergang am Strand" }
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Violetter Sonnenuntergang über Brač, durch Kiefernzweige" }
+  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Sonnenuntergang in Kutleša: ruhiges, kristallklares Meer und Felsen" }
   - { src: /img/foto/juto-zima.jpg, opis: "Strand Juto im Winter, leer und ruhig" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Strand Juto außerhalb der Saison: Wellen, Gewitterwolken und niemand am Kies" }
-  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Sonnenuntergang in Kutleša: ruhiges, kristallklares Meer und Felsen" }
-  - { src: /img/foto/mjesto-duga.jpg, opis: "Ein Regenbogen über Mimice und dem Kanal von Brač" }
   - { src: /img/foto/porat-bura.jpg, opis: "Der Hafen von oben, während die Bora weht" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Wellen und Felsen, dahinter das Biokovo" }
   - { src: /img/foto/snijeg-krovovi.jpg, opis: "Seltener Schnee: Dächer und Hügel unter Schnee" }

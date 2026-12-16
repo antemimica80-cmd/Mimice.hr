@@ -4,15 +4,9 @@ description: "Das Fest des hl. Rochus, Klapa-Gesang, Bräuche, ein Wörterbuch d
 lead: "Der hl. Rochus, Klapa-Gesang, steinerne Gassen und eine Mundart, die man nur hier hört."
 slikaAlt: "Eine Band in Ringelshirts spielt beim Fischerabend"
 fotografije:
-  - { src: /img/foto/povijest-festa-zastavice.jpg, opis: "Mit Flaggen geschmückte Boote im Hafen, altes Foto" }
   - { src: /img/foto/klapa-pozornica.jpg, opis: "Sänger in Ringelshirts auf der Bühne" }
-  - { src: /img/foto/festa-ples.jpg, opis: "Tanzen bis spät in die Nacht vor einer Bar" }
-  - { src: /img/foto/festa-terasa-glazba.jpg, opis: "Livemusik auf einer Terrasse am Hafen" }
   - { src: /img/foto/mreze-na-molu.jpg, opis: "Fischernetze auf der Mole" }
   - { src: /img/foto/kamene-skale.jpg, opis: "Steintreppen mit Gras zwischen den Steinen im Dorf" }
-  - { src: /img/foto/staro-selo-skale.jpg, opis: "Steintreppen und Häuser im alten Dorf, an der Mauer wächst ein Feigenbaum" }
-  - { src: /img/foto/vecera-pod-maslinom.jpg, opis: "Abendessen unter einem Olivenbaum zwischen Steinhäusern" }
-  - { src: /img/foto/ribarska-kotao.jpg, opis: "Kochen im großen Kessel am Strand, Helfer von Naše vale" }
 ---
 
 ## Der hl. Rochus — Schutzpatron von Mimice

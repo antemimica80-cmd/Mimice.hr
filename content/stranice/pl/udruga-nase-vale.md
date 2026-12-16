@@ -5,17 +5,12 @@ lead: "Gospodarze z Mimic i Medići, którzy dbają o to, by nasza miejscowość
 slikaAlt: "Połów w skrzynce na kamykach"
 fotografije:
   - { src: /img/foto/ribarska-kotao.jpg, opis: "Gotowanie w kotle na plaży, wolontariusze Naše vale" }
+  - { src: /img/foto/ribarska-red.jpg, opis: "Wieczór rybacki: kolejka po rybę, wolontariusze Naše vale wydają porcje" }
   - { src: /img/foto/ribarska-brudet.jpg, opis: "Brudet z polentą trafia na talerze" }
   - { src: /img/foto/ribarska-vaganje.jpg, opis: "Ważenie połowu" }
   - { src: /img/foto/ciscenje-ribe.jpg, opis: "Czyszczenie ryb w morzu" }
   - { src: /img/foto/ciscenje-srdela.jpg, opis: "Czyszczenie sardynek nożyczkami" }
-  - { src: /img/foto/ribarska-noc-plaza.jpg, opis: "Wieczór rybacki: pełna plaża w światłach" }
-  - { src: /img/foto/ribarska-glazba.jpg, opis: "Zespół w koszulkach w paski gra na wieczorze rybackim" }
-  - { src: /img/foto/klapa-pozornica.jpg, opis: "Śpiewacy w koszulkach w paski na scenie" }
   - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "Pierwszy wieczór rybacki, 1972" }
-  - { src: /img/foto/lucica-barke.jpg, opis: "Łodzie w małym porcie na Juto, woda przejrzysta do dna" }
-  - { src: /img/foto/mreze-na-molu.jpg, opis: "Sieci rybackie na molo" }
-  - { src: /img/foto/porat-noc-mjesec.jpg, opis: "Port nocą pod księżycem" }
 ---
 
 Vala to nasze słowo na zatokę. „Naše vale" (nasze zatoki) to Mimice i Medići, miejscowości, w których mieszkamy i do których zapraszamy Was na wypoczynek.

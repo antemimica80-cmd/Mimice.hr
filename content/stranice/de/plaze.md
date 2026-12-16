@@ -5,10 +5,11 @@ lead: "Kieselstrände an kristallklarem Meer. Am bekanntesten sind Juto und Kutl
 slikaAlt: "Der Strand Kutleša von oben: große Felsen im türkisfarbenen Meer, in der Ferne das Biokovo"
 fotografije:
   - { src: /img/foto/plaza-pod-dinarom-2.jpg, opis: "Juto: felsige Küste unter der Omiška Dinara, klares Meer" }
-  - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "Weißer Kies, klares Wasser und Wolken über dem Kanal" }
+  - { src: /img/foto/kutlesa-stijene.jpg, opis: "Kutleša von oben: Felsen im türkisfarbenen Meer, in der Ferne Biokovo" }
+  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Strand Kutleša mit Felsen im Meer, im Sommer voller Badegäste, in der Ferne Biokovo" }
   - { src: /img/foto/stijena-kriz.jpg, opis: "Ein großer Felsen mit einem Kreuz am Meer" }
   - { src: /img/foto/jutro-plaza.jpg, opis: "Ein leerer Strand am frühen Morgen, das Meer spiegelglatt" }
-  - { src: /img/foto/plaza-masline.jpg, opis: "Strand und türkisfarbenes Meer zwischen Olivenbäumen" }
+  - { src: /img/foto/plaza-kroz-bor.jpg, opis: "Blick auf den Strand durch Kiefernzweige, in der Ferne Biokovo" }
   - { src: /img/foto/kafic-na-plazi.jpg, opis: "Ein Strandcafé: Schatten unter dem Schilfdach, das Meer zwei Schritte entfernt" }
   - { src: /img/foto/plaza-noc-valovi.jpg, opis: "Wellen am Strand bei Nacht, dahinter die Lichter des Ortes" }
 ---

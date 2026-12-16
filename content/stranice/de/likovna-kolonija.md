@@ -4,12 +4,17 @@ description: "Die Kunstkolonie Mimice: Seit 1997 bearbeiten Bildhauer aus ganz E
 lead: "Ein Dorf mit rund 240 Einwohnern und Skulpturen an jeder Ecke. Angefangen hat alles 1997 mit acht Bildhauern und Blöcken aus Brač-Stein."
 slikaAlt: "Eine Steinskulptur der Künstlerkolonie unter dem Vollmond"
 fotografije:
-  - src: /img/foto/crkva-snijeg.jpg
-    opis: "Die Kirche des hl. Rochus. Rundherum stehen Skulpturen der Kolonien"
-  - src: /img/foto/zvonik-i-brac.jpg
-    opis: "Der Glockenturm und Brač, die Insel, von der der Stein stammt"
-  - src: /img/foto/selo-zelena-vrata.jpg
-    opis: "Das alte Dorf, auf dem Weg zur Galerie"
+  - { src: /img/foto/kol-kipari-mol.jpg, opis: "Bildhauer arbeiten an Skulpturen auf der Mole" }
+  - { src: /img/foto/kol-skulptura-riva.jpg, opis: "Weiße Steinskulptur an der Uferpromenade, dahinter Boote" }
+  - { src: /img/foto/kol-skulptura-otvor.jpg, opis: "Eine Skulptur mit einer Öffnung, durch die man den Hafen sieht" }
+  - { src: /img/foto/kol-skulptura-terasa.jpg, opis: "Skulptur auf einem Sockel über den Dächern, dahinter das Meer" }
+  - { src: /img/foto/kol-skulptura-list.jpg, opis: "Weiße Steinskulptur in Form eines Blattes über dem Meer" }
+  - { src: /img/foto/kol-glave-galerija.jpg, opis: "Steinblock mit gemeißelten Köpfen vor der Galerija Mimice" }
+  - { src: /img/foto/kol-postavljanje-galerija.jpg, opis: "Eine Skulptur wird vor der Galerija Mimice aufgestellt" }
+  - { src: /img/foto/kol-galerija-izlozba.jpg, opis: "Gemälde und Skulpturen in der Ausstellung" }
+  - { src: /img/foto/kol-galerija-izlozba-2.jpg, opis: "Gemälde, ein weißer Kopf auf einem Sockel und eine kleine Bronzeskulptur" }
+  - { src: /img/foto/kol-skulptura-perunike.jpg, opis: "Weiße Skulptur in einem Garten, davor Schwertlilien" }
+  - { src: /img/foto/kol-skulptura-vrt.jpg, opis: "Weiße Steinskulptur in einem Garten zwischen Sträuchern" }
 ---
 
 Wer durch Mimice läuft, merkt es schnell: Steinfiguren vor der Kirche, ein Engel mit Blick aufs Meer, Skulpturen an der Straße. Das ist kein Zufall. Dieser Ort empfängt seit Jahrzehnten Künstler, und das sieht man.

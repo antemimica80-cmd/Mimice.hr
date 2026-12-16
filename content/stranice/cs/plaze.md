@@ -5,10 +5,11 @@ lead: "Oblázkové pláže u křišťálově čistého moře. Nejznámější js
 slikaAlt: "Pláž Kutleša shora: velké skály v tyrkysovém moři, v dálce Biokovo"
 fotografije:
   - { src: /img/foto/plaza-pod-dinarom-2.jpg, opis: "Juto: kamenité pobřeží pod Omišskou Dinarou, průzračné moře" }
-  - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "Bílé oblázky, průzračné moře a mraky nad kanálem" }
+  - { src: /img/foto/kutlesa-stijene.jpg, opis: "Kutleša shora: skály v tyrkysovém moři, v dálce Biokovo" }
+  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Pláž Kutleša se skalami v moři, v létě plná koupajících se, v dálce Biokovo" }
   - { src: /img/foto/stijena-kriz.jpg, opis: "Velká skála s křížem u moře" }
   - { src: /img/foto/jutro-plaza.jpg, opis: "Prázdná pláž časně ráno, moře hladké jako zrcadlo" }
-  - { src: /img/foto/plaza-masline.jpg, opis: "Pláž a tyrkysové moře mezi olivovníky" }
+  - { src: /img/foto/plaza-kroz-bor.jpg, opis: "Pohled na pláž skrz větve borovice, v dálce Biokovo" }
   - { src: /img/foto/kafic-na-plazi.jpg, opis: "Kavárna na pláži: stín pod rákosem, moře dva kroky odtud" }
   - { src: /img/foto/plaza-noc-valovi.jpg, opis: "Vlny na pláži v noci, za nimi světla vesnice" }
 ---

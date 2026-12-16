@@ -17,9 +17,10 @@ fotografije:
   - { src: /img/foto/stijene-zalazak.jpg, opis: "Stijene na obali pred zalazak" }
   - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sunčeve zrake iza brda i galeb na nebu" }
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Crveni zalazak: sunce dodiruje more" }
+  - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Zalazak sunca nad molom" }
+  - { src: /img/foto/zalazak-bor.jpg, opis: "Sumrak kroz krošnju bora, dolje svjetla mjesta" }
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Barke na vezu u sumrak, svjetla na obali" }
   - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Plaža Kutleša u zimski zalazak sunca" }
-  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Zalazak sunca na Kutleši: mirno, kristalno čisto more i stijene" }
 ---
 
 Svake večeri isti prizor, a nikad isti. Jednom je nebo ružičasto, drugi put zlatno, a poslije bure sve se vidi tako jasno da vam se čini da možete dohvatiti Brač.

@@ -4,15 +4,9 @@ description: "The feast of St Roch, klapa singing, customs, a glossary of the lo
 lead: "St Roch, klapa song, stone lanes and a way of speaking you'll only hear here."
 slikaAlt: "A band in striped shirts playing the fishermen’s night"
 fotografije:
-  - { src: /img/foto/povijest-festa-zastavice.jpg, opis: "Boats dressed in flags in the harbor, old photo" }
   - { src: /img/foto/klapa-pozornica.jpg, opis: "Singers in striped shirts on stage" }
-  - { src: /img/foto/festa-ples.jpg, opis: "Dancing late into the night outside a bar" }
-  - { src: /img/foto/festa-terasa-glazba.jpg, opis: "Live music on a terrace by the harbor" }
   - { src: /img/foto/mreze-na-molu.jpg, opis: "Fishing nets laid out on the pier" }
   - { src: /img/foto/kamene-skale.jpg, opis: "Stone steps with grass growing between the stones in the village" }
-  - { src: /img/foto/staro-selo-skale.jpg, opis: "Stone steps and houses in the old village, a fig tree by the wall" }
-  - { src: /img/foto/vecera-pod-maslinom.jpg, opis: "Dinner under an olive tree among the stone houses" }
-  - { src: /img/foto/ribarska-kotao.jpg, opis: "Cooking in a big pot on the beach, Naše vale volunteers" }
 ---
 
 ## St Roch — patron saint of Mimice

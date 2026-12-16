@@ -5,10 +5,11 @@ lead: "Żwirowe plaże nad krystalicznie czystym morzem. Najbardziej znane to Ju
 slikaAlt: "Plaża Kutleša z góry: duże skały w turkusowym morzu, w oddali Biokovo"
 fotografije:
   - { src: /img/foto/plaza-pod-dinarom-2.jpg, opis: "Juto: kamieniste wybrzeże u stóp Omiškiej Dinary, przejrzyste morze" }
-  - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "Biały żwir, przejrzyste morze i chmury nad kanałem" }
+  - { src: /img/foto/kutlesa-stijene.jpg, opis: "Kutleša z góry: skały w turkusowym morzu, w oddali Biokovo" }
+  - { src: /img/foto/plaza-stijene-ljeto.jpg, opis: "Plaża Kutleša ze skałami w morzu, latem pełna plażowiczów, w oddali Biokovo" }
   - { src: /img/foto/stijena-kriz.jpg, opis: "Duża skała z krzyżem nad morzem" }
   - { src: /img/foto/jutro-plaza.jpg, opis: "Pusta plaża wcześnie rano, morze gładkie jak lustro" }
-  - { src: /img/foto/plaza-masline.jpg, opis: "Plaża i turkusowe morze między drzewami oliwnymi" }
+  - { src: /img/foto/plaza-kroz-bor.jpg, opis: "Widok na plażę przez gałęzie sosny, w oddali Biokovo" }
   - { src: /img/foto/kafic-na-plazi.jpg, opis: "Kawiarnia na plaży: cień pod trzciną, morze dwa kroki dalej" }
   - { src: /img/foto/plaza-noc-valovi.jpg, opis: "Fale na plaży nocą, za nimi światła wsi" }
 ---

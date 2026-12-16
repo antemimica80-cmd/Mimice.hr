@@ -21,8 +21,9 @@ fotografije:
   - { src: /img/foto/prolaz-stijene.jpg, opis: "Průchod mezi velkými skalami na pláži" }
   - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "Bílé oblázky, průzračné moře a mraky nad kanálem" }
   - { src: /img/foto/kutlesa-brod-zaljev.jpg, opis: "Kutleša shora: skály v moři a člun v zátoce" }
-  - { src: /img/foto/plicak.jpg, opis: "Mělčina tak průzračná, že je vidět každý kamínek" }
-  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Západ slunce na Kutleši: klidné, křišťálově čisté moře a skály" }
+  - { src: /img/foto/plaza-stijene-tirkiz.jpg, opis: "Pláž se skalami a tyrkysovou vodou, shora" }
+  - { src: /img/foto/plaza-stijene-odozgo.jpg, opis: "Skály v moři u oblázkové pláže, shora" }
+  - { src: /img/foto/noc-stijene-mjesec.jpg, opis: "Měsíční svit nad skalami a klidným mořem" }
 ---
 
 Spolu s Jutem je Kutleša **nejznámější pláží v Mimicích**. Nejpříjemnější je pozdě odpoledne.

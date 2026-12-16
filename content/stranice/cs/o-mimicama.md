@@ -7,9 +7,7 @@ fotografije:
   - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice shora: střechy, zvonice sv. Rocha a moře" }
   - { src: /img/foto/mimice-s-mora.jpg, opis: "Mimice z moře: molo, plachetnice a domy na svahu" }
   - { src: /img/foto/mjesto-s-mora.jpg, opis: "Domy na svahu a pláž, z moře" }
-  - { src: /img/foto/staro-selo-jesen.jpg, opis: "Kamenný dům porostlý červeným břečťanem, zvonice a moře" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "Duha nad Mimicemi a Bračským kanálem" }
-  - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Pohlednice „Kupalište Mimice“ (koupaliště Mimice), kolem 1918" }
   - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Nákladní auto Zemědělského družstva Mimice a bedny s ovocem" }
   - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša z cesty nad pláží, modré moře až k Biokovu" }
 ---

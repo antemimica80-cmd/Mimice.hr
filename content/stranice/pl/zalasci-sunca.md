@@ -15,9 +15,10 @@ fotografije:
   - { src: /img/foto/stijene-zalazak.jpg, opis: "Skały na brzegu przed zachodem słońca" }
   - { src: /img/foto/zrake-iza-brda.jpg, opis: "Promienie słońca za górami i mewa na niebie" }
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Czerwony zachód: słońce dotyka morza" }
+  - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Zachód słońca nad molo" }
+  - { src: /img/foto/zalazak-bor.jpg, opis: "Zmierzch przez koronę sosny, w dole światła wioski" }
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Łodzie o zmierzchu, światła na brzegu" }
   - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Plaża Kutleša podczas zimowego zachodu słońca" }
-  - { src: /img/foto/kutlesa-zalazak-stijene.jpg, opis: "Zachód słońca na Kutleszy: spokojne, krystalicznie czyste morze i skały" }
 ---
 
 Co wieczór ten sam widok, a nigdy taki sam. Raz niebo jest różowe, innym razem złote, a po burze wszystko widać tak wyraźnie, że wydaje się, iż można dotknąć Braču.
