@@ -9,7 +9,7 @@ fotografije:
   - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Violetter Sonnenuntergang über Brač, durch Kiefernzweige" }
   - { src: /img/foto/juto-zima.jpg, opis: "Strand Juto im Winter, leer und ruhig" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Strand Juto außerhalb der Saison: Wellen, Gewitterwolken und niemand am Kies" }
-  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Wolken über dem Kanal vor dem Gewitter" }
+  - { src: /img/foto/stijene-bistro-more.jpg, opis: "Ruhiges, kristallklares Meer, Felsen und die Sonne hinter der Klippe" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "Ein Regenbogen über Mimice und dem Kanal von Brač" }
   - { src: /img/foto/porat-bura.jpg, opis: "Der Hafen von oben, während die Bora weht" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Wellen und Felsen, dahinter das Biokovo" }

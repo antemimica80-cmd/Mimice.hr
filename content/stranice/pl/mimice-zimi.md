@@ -9,7 +9,7 @@ fotografije:
   - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fioletowy zachód nad Bračem, przez gałęzie sosny" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaża Juto zimą, pusta i spokojna" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaża Juto poza sezonem: fale, burzowe chmury i nikogo na żwirze" }
-  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Chmury nad kanałem przed burzą" }
+  - { src: /img/foto/stijene-bistro-more.jpg, opis: "Spokojne, krystalicznie czyste morze, skały i słońce za klifem" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "Tęcza nad Mimicami i kanałem Brač" }
   - { src: /img/foto/porat-bura.jpg, opis: "Port z góry, gdy wieje bura" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Fale i skały, w tle Biokovo" }

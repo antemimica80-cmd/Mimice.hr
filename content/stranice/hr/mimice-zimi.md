@@ -11,7 +11,7 @@ fotografije:
   - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Ljubičasti zalazak nad Bračem, kroz grane bora" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaža Juto zimi, prazna i mirna" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaža Juto izvan sezone: valovi, olujni oblaci i nitko na šljunku" }
-  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Oblaci nad kanalom prije nevere" }
+  - { src: /img/foto/stijene-bistro-more.jpg, opis: "Mirno, kristalno čisto more, stijene i sunce iza litice" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "Duga nad Mimicama i Bračkim kanalom" }
   - { src: /img/foto/porat-bura.jpg, opis: "Porat odozgo dok puše bura" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Valovi i stijene, u pozadini Biokovo" }
