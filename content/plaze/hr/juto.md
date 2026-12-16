@@ -21,11 +21,12 @@ slika: /img/foto/juto-kroz-masline.jpg
 slikaAlt: "Plaža Juto kroz grane maslina, tirkizno more i lučica"
 istaknuto: true
 redoslijed: 1
-izvori: [4, 6, 62, 63, 65, 64, 77]
+izvori: [4, 6, 62, 63, 65, 64, 77, 92]
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Snijeg pada nad lukom Juto" }
 fotografije:
   - { src: /img/foto/juto-odozgo-sunce.jpg, opis: "Juto odozgo: šljunak, bistro more i lučica na kraju plaže" }
   - { src: /img/foto/juto-lucica-bistro.jpg, opis: "Barke u lučici Juto, more toliko bistro da se vidi svaki kamen" }
+  - { src: /img/foto/juto-more-do-dna.jpg, opis: "Juto s mora: more prozirno do dna, iza plaža, barke i kuće ispod Omiške Dinare" }
   - { src: /img/foto/juto-barka-tamaris.jpg, opis: "Barka na vezu ispod grana tamarisa, u pozadini mol i Brač" }
   - { src: /img/foto/juto-s-mora.jpg, opis: "Juto s mora: plaža i kuće ispod stijena Omiške Dinare" }
   - { src: /img/foto/juto-i-mjesto.jpg, opis: "Plaža Juto, iza nje mjesto, porat i Biokovo" }

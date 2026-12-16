@@ -14,6 +14,7 @@ video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "
 fotografije:
   - { src: /img/foto/juto-odozgo-sunce.jpg, opis: "Juto von oben: Kies, klares Wasser und der Hafen am Ende des Strandes" }
   - { src: /img/foto/juto-lucica-bistro.jpg, opis: "Boote im Hafen von Juto, das Wasser so klar, dass man jeden Stein sieht" }
+  - { src: /img/foto/juto-more-do-dna.jpg, opis: "Juto vom Meer aus: Wasser klar bis zum Grund, dahinter Strand, Boote und Häuser unter der Omiška Dinara" }
   - { src: /img/foto/juto-barka-tamaris.jpg, opis: "Ein Boot unter Tamariskenzweigen, dahinter die Mole und Brač" }
   - { src: /img/foto/juto-s-mora.jpg, opis: "Juto vom Meer aus: Strand und Häuser unter den Felsen der Omiška Dinara" }
   - { src: /img/foto/juto-i-mjesto.jpg, opis: "Strand Juto, dahinter der Ort, der Hafen und das Biokovo" }

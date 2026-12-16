@@ -14,6 +14,7 @@ video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "
 fotografije:
   - { src: /img/foto/juto-odozgo-sunce.jpg, opis: "Juto z góry: żwir, przejrzyste morze i port na końcu plaży" }
   - { src: /img/foto/juto-lucica-bistro.jpg, opis: "Łodzie w porcie Juto, woda tak przejrzysta, że widać każdy kamień" }
+  - { src: /img/foto/juto-more-do-dna.jpg, opis: "Juto od strony morza: woda przejrzysta do dna, za nią plaża, łodzie i domy pod Omišką Dinarą" }
   - { src: /img/foto/juto-barka-tamaris.jpg, opis: "Łódź pod gałęziami tamaryszku, w tle molo i Brač" }
   - { src: /img/foto/juto-s-mora.jpg, opis: "Juto od strony morza: plaża i domy pod skałami Omiškiej Dinary" }
   - { src: /img/foto/juto-i-mjesto.jpg, opis: "Plaża Juto, za nią wieś, port i Biokovo" }

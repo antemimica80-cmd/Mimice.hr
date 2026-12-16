@@ -516,6 +516,9 @@
 - id: juto-s-mora
   slika: /img/foto/juto-s-mora.jpg
   alt: { hr: "Juto s mora: plaža i kuće ispod stijena Omiške Dinare", en: "Juto from the sea: the beach and houses below the cliffs of Omiška Dinara", de: "Juto vom Meer aus: Strand und Häuser unter den Felsen der Omiška Dinara", pl: "Juto od strony morza: plaża i domy pod skałami Omiškiej Dinary", cs: "Juto z moře: pláž a domy pod skalami Omišské Dinary" }
+- id: juto-more-do-dna
+  slika: /img/foto/juto-more-do-dna.jpg
+  alt: { hr: "Juto s mora: more prozirno do dna, iza plaža, barke i kuće ispod Omiške Dinare", en: "Juto from the sea: water clear to the bottom, behind it the beach, boats and houses below Omiška Dinara", de: "Juto vom Meer aus: Wasser klar bis zum Grund, dahinter Strand, Boote und Häuser unter der Omiška Dinara", pl: "Juto od strony morza: woda przejrzysta do dna, za nią plaża, łodzie i domy pod Omišką Dinarą", cs: "Juto z moře: voda průzračná až na dno, za ní pláž, loďky a domy pod Omišskou Dinarou" }
 - id: juto-obala-mirno
   slika: /img/foto/juto-obala-mirno.jpg
   alt: { hr: "Mirno more uz stijene, kuće na rtu", en: "Calm sea by the rocks, houses on the point", de: "Ruhiges Meer an den Felsen, Häuser auf der Landzunge", pl: "Spokojne morze przy skałach, domy na cyplu", cs: "Klidné moře u skal, domy na výběžku" }
