@@ -4,7 +4,7 @@
  * Raspored je prema satelitskim snimkama Google Karata koje je poslao vlasnik (izvor 63),
  * a parking, dućan i pošta prema njegovoj poruci (izvor 62).
  * Položaji galerije, Emija, Pere s mora, Vala i White Beach Bara ispravljeni prema oznakama vlasnika (izvor 88).
- * Restoran Val i Cafe bar Tam Tam ucrtani su uz oznaku „privremeno zatvoreno” (stanje na Google Kartama, prosinac 2026.).
+ * Brojevi i legenda vode na pretragu Google Karata po nazivu objekta.
  */
 import { useT, type Locale } from '@/i18n';
 
@@ -31,7 +31,6 @@ const R = {
   jelen: { hr: 'brodom Jelen na Brač', en: 'Jelen boat trip to Brač', de: 'mit dem Boot Jelen nach Brač', pl: 'statkiem Jelen na Brač', cs: 'lodí Jelen na Brač' },
   groblje: { hr: 'groblje', en: 'cemetery', de: 'Friedhof', pl: 'cmentarz', cs: 'hřbitov' },
   galerija: { hr: 'Galerija Mimice', en: 'Mimice Gallery', de: 'Galerie Mimice', pl: 'Galeria Mimice', cs: 'Galerie Mimice' },
-  zatvoreno: { hr: 'privremeno zatvoreno', en: 'temporarily closed', de: 'vorübergehend geschlossen', pl: 'tymczasowo zamknięte', cs: 'dočasně zavřeno' },
   jelo: { hr: 'Kafići i restorani', en: 'Cafés & restaurants', de: 'Cafés & Restaurants', pl: 'Kawiarnie i restauracje', cs: 'Kavárny a restaurace' },
 } satisfies Record<string, Rjecnik>;
 const d = (k: keyof typeof R) => (R[k] as Record<string, string>)[lang] ?? R[k].en;
@@ -40,16 +39,19 @@ const d = (k: keyof typeof R) => (R[k] as Record<string, string>)[lang] ?? R[k].
  * Kafići i restorani: brojevi na crtežu + legenda ispod.
  * Položaji prema satelitskim snimkama Google Karata (izvor 63) i poruci vlasnika (izvori 62, 65).
  */
-const OBJEKTI: { n: number; x: number; y: number; naziv: string; zatvoreno?: boolean }[] = [
+const OBJEKTI: { n: number; x: number; y: number; naziv: string; upit?: string }[] = [
   { n: 1, x: 196, y: 214, naziv: 'Caffe bar Puntari' },
   { n: 2, x: 168, y: 300, naziv: 'Caffe bar Kontra' },
-  { n: 3, x: 318, y: 300, naziv: 'Emi bar & restaurant' },
-  { n: 4, x: 248, y: 302, naziv: 'Caffe bar Pere s mora' },
+  { n: 3, x: 248, y: 302, naziv: 'Emi bar & restaurant' },
+  { n: 4, x: 318, y: 300, naziv: 'Caffe bar Pere s mora' },
   { n: 5, x: 548, y: 168, naziv: 'Carevi Dvori' },
-  { n: 6, x: 556, y: 330, naziv: 'Restoran Val', zatvoreno: true },
-  { n: 7, x: 552, y: 358, naziv: 'White Beach Bar (Kutleša)' },
-  { n: 8, x: 648, y: 322, naziv: 'Cafe bar Tam Tam (Kutleša)', zatvoreno: true },
+  { n: 6, x: 556, y: 330, naziv: 'Restoran Val', upit: 'Restoran Val, Kutleša, Mimice' },
+  { n: 7, x: 552, y: 358, naziv: 'White Beach Bar (Kutleša)', upit: 'White Beach Bar, Kutleša, Mimice' },
+  { n: 8, x: 648, y: 322, naziv: 'Cafe bar Tam Tam (Kutleša)', upit: 'Cafe bar Tam Tam, Kutleša, Mimice' },
 ];
+/** Poveznica na Google Karte (pretraga po nazivu i mjestu). */
+const karta = (o: (typeof OBJEKTI)[number]) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(o.upit ?? `${o.naziv}, Mimice`)}`;
 const KUCE = [
   [110, 232], [140, 262], [262, 214], [318, 236], [236, 290], [476, 270], [506, 236],
   [640, 236], [700, 252], [742, 232], [790, 250], [830, 238], [470, 150], [610, 132],
@@ -178,10 +180,12 @@ const cestaD8 = 'M0 296 C70 286 130 262 200 256 C280 250 360 252 430 254 C520 25
     </g>
     <!-- kafići i restorani -->
     {OBJEKTI.map((o) => (
-      <g class:list={['objekt', { zatvoreno: o.zatvoreno }]}>
-        <circle cx={o.x} cy={o.y} r="11" stroke-width="2" />
-        <text x={o.x} y={o.y + 5} text-anchor="middle">{o.n}</text>
-      </g>
+      <a href={karta(o)} target="_blank" rel="noopener" aria-label={`${o.naziv} (Google Maps)`}>
+        <g class="objekt">
+          <circle cx={o.x} cy={o.y} r="11" stroke-width="2" />
+          <text x={o.x} y={o.y + 5} text-anchor="middle">{o.n}</text>
+        </g>
+      </a>
     ))}
   </svg>
   <figcaption>
@@ -189,9 +193,8 @@ const cestaD8 = 'M0 296 C70 286 130 262 200 256 C280 250 360 252 430 254 C520 25
       <p class="hand">{d('jelo')}</p>
       <ol>
         {OBJEKTI.map((o) => (
-          <li class:list={{ zatvoreno: o.zatvoreno }}>
-            <span class="br">{o.n}</span>{o.naziv}
-            {o.zatvoreno && <span class="status"> · {d('zatvoreno')}</span>}
+          <li>
+            <a href={karta(o)} target="_blank" rel="noopener"><span class="br">{o.n}</span>{o.naziv}</a>
           </li>
         ))}
       </ol>
@@ -338,14 +341,6 @@ const cestaD8 = 'M0 296 C70 286 130 262 200 256 C280 250 360 252 430 254 C520 25
     font-weight: 800;
     fill: var(--paper);
   }
-  .objekt.zatvoreno circle {
-    fill: var(--paper);
-    color: var(--text-muted);
-    stroke-dasharray: 3 3;
-  }
-  .objekt.zatvoreno text {
-    fill: var(--text-muted);
-  }
   .svjetlo {
     fill: #2f9e5b;
     color: var(--paper);
@@ -382,6 +377,17 @@ const cestaD8 = 'M0 296 C70 286 130 262 200 256 C280 250 360 252 430 254 C520 25
     font-size: var(--fs-sm);
     min-width: min(100%, 30rem);
   }
+  .legenda a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .legenda a:hover,
+  .legenda a:focus-visible {
+    text-decoration: underline;
+  }
+  .ilu-karta svg a {
+    cursor: pointer;
+  }
   .br {
     display: inline-grid;
     place-items: center;
@@ -393,15 +399,6 @@ const cestaD8 = 'M0 296 C70 286 130 262 200 256 C280 250 360 252 430 254 C520 25
     color: var(--paper);
     font-size: 0.8125rem;
     font-weight: 800;
-  }
-  li.zatvoreno {
-    color: var(--text-muted);
-  }
-  li.zatvoreno .br {
-    background: var(--text-muted);
-  }
-  .status {
-    font-style: italic;
   }
   .mala {
     margin-top: 0.5rem;

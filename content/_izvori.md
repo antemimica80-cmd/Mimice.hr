@@ -132,3 +132,4 @@ Svi izvori pristupljeni **2026-12-09** osim ako nije drukčije navedeno.
 87. Vlasnik stranice, Ante Mimica (poruka, prosinac 2026.) — fotografija kutlesa-zimski-zalazak (ranije pogrešno opisana kao svitanje) prikazuje plažu Kutleša u zimski zalazak sunca; fotografija zalazak-sunca-plaza (ranije opisana kao izlazak) je zalazak sunca.
 88. Vlasnik stranice, Ante Mimica (oznake na snimci karte, prosinac 2026.) — Galerija Mimice je zapadnije (lijevo) na ulici Mije Mimice; Emi bar i Caffe bar Pere s mora su lijevo, uz parking u luci Juto; White Beach Bar i restoran Val su na zapadnom (lijevom) dijelu Kutleše.
 89. Vlasnik stranice, Ante Mimica (poruka, prosinac 2026.) — fotografija kutlesa-zalazak-stijene prikazuje zalazak sunca na Kutleši.
+90. Vlasnik stranice, Ante Mimica (poruka, prosinac 2026.) — na karti zamijeniti mjesta Emi bara i Caffe bara Pere s mora; na karti ne označavati Val i Tam Tam kao privremeno zatvorene; brojevi vode na Google Karte.
