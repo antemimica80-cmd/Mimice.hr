@@ -2,4 +2,4 @@
 naslov: Poledne
 ---
 
-Nejsilnější slunce, takže hurá do stínu. Oběd: ryba z grilu s mangoldem a pak odpočinek za zpěvu cikád.
+Slunce je nejsilnější a moudří se schovávají do stínu. Oběd: ryba z grilu a mangold. Pak siesta za zpěvu cikád, které na rozdíl od vás nikdy neodpočívají.

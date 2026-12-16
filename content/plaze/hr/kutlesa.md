@@ -2,13 +2,13 @@
 naziv: Plaža Kutleša
 title: "Plaža Kutleša, Mimice – šljunčana plaža kod Omiša"
 description: "Kutleša je, uz Juto, najpoznatija plaža u Mimicama. Pristup, parking i savjeti za kupanje."
-kratko: "Ona s velikim stijenama u moru."
+kratko: "Ona s velikim stijenama u moru, kao da ih je netko razbacao i zaboravio pokupiti."
 tip: sljunak
-pristup: "Pješice od Juta, 5–10 minuta."
-parking: "Najbliži je u luci Juto (besplatno), pa 5–10 minuta pješice."
-hlad: "Ima ga, ali malo. Ponesite suncobran."
-djeca: "Da: ima plićak, a do plaže se može s kolicima."
-psi: "Da, na posebnom, označenom dijelu plaže."
+pristup: "Pješice od Juta, 5–10 minuta uz more. Kraće nego rasprava o tome tko nosi torbu."
+parking: "Najbliži je u luci Juto (besplatno), a odatle 5–10 minuta lagane šetnje."
+hlad: "Ima ga, ali malo. Suncobran ovdje nije luksuz, nego oprema."
+djeca: "Da: plićak za najmlađe, a kolica se do mora guraju, ne nose."
+psi: "Da, na posebnom, označenom dijelu plaže. I psi imaju svoj kutak."
 oznake:
   plicak: true
   hlad: "{{PROVJERITI: prirodni hlad na Kutleši}}"
@@ -38,8 +38,8 @@ fotografije:
   - { src: /img/foto/noc-stijene-mjesec.jpg, opis: "Mjesečina nad stijenama i mirnim morem" }
 ---
 
-Kutleša je, uz Juto, **najpoznatija plaža u Mimicama**. Najugodnija je u kasno popodne.
+Kutleša je, uz Juto, **najpoznatija plaža u Mimicama**, i prepoznat ćete je na prvi pogled: velike bijele stijene stoje u moru kao da ih je netko razbacao i zaboravio pokupiti. Najugodnija je u kasno popodne, kad sunce popusti, a stijene bace prve sjene.
 
-Od Juta do Kutleše je **5–10 minuta hoda**, a parking je u luci Juto. Do plaže se može i s **dječjim kolicima**, a za malu djecu ima **plićak**. Na plaži je **White Beach Bar**, a povrh njega restoran **Val**. **Javnog WC-a nema**, ali kao gost kafića ili restorana možete koristiti njihov. Hlada ima malo, pa ponesite suncobran. Za pse postoji **poseban, označeni dio plaže**.
+Od Juta do Kutleše je **5–10 minuta hoda**, a parking je u luci Juto, pa je mala šetnja uključena u cijenu. Do plaže se može i s **dječjim kolicima**, a za malu djecu ima **plićak**. Na plaži je **White Beach Bar**, a povrh njega restoran **Val**: kupate se dolje, piće je uz more, a večera malo iznad. **Javnog WC-a nema**, ali kao gost kafića ili restorana možete koristiti njihov. Hlada ima malo, pa ponesite suncobran. Za pse postoji **poseban, označeni dio plaže**.
 
 {{PROVJERITI: opis plaže – duljina, sadržaji, najam opreme}}

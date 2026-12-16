@@ -6,4 +6,4 @@ redoslijed: 11
 izvori: [20]
 ---
 
-Sunce je najjače, vrijeme za hlad. Ručak: riba s gradela i blitva. Onda siesta uz cvrčke.
+Sunce je najjače, a pametni se sklanjaju u hlad. Ručak: riba s gradela i blitva. Zatim siesta uz cvrčke, koji, za razliku od vas, ne odmaraju nikad.

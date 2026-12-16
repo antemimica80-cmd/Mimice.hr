@@ -2,13 +2,13 @@
 naziv: Plaża Juto
 title: "Plaża Juto, Mimice – żwirowa plaża koło Omišu"
 description: "Juto to jedna z dwóch najbardziej znanych plaż w Mimicach koło Omišu. Rady miejscowych: kiedy przyjść, z dziećmi, dojście i parking."
-kratko: "Tuż przy porcie, parkingu i wsi."
-pristup: "Z drogi nadmorskiej ulicą Prilaz moru, aż do portu. Do Kutleši 5–10 minut pieszo."
-parking: "W porcie Juto, bezpłatnie. W sezonie bywa tłoczno."
-hlad: "Jest, ale niewiele. Weźcie parasol."
-djeca: "Tak: jest płycizna, a na plażę dojedziecie z wózkiem."
-psi: "Tak, na osobnej, oznaczonej części plaży."
-savjet: "Przyjdźcie po piątej po południu. Słońce jest wtedy łagodniejsze, a kamyki już nie parzą."
+kratko: "Ta z portem, parkingiem i całą wsią za plecami. Wszystko na odległość ręcznika."
+pristup: "Z drogi nadmorskiej ulicą Prilaz moru („Dojście do morza”) aż do portu. Nazwa nie kłamie. Do Kutleši 5–10 minut pieszo."
+parking: "W porcie Juto, bezpłatnie. W sezonie bywa tłoczno, więc kto rano wstaje, ten miejsce dostaje."
+hlad: "Jest, ale niewiele. Parasol to tu nie luksus, tylko wyposażenie."
+djeca: "Tak: płycizna dla najmłodszych, a wózek do morza się pcha, a nie nosi."
+psi: "Tak, na osobnej, oznaczonej części plaży. Psy też mają swój kącik."
+savjet: "Przyjdźcie po piątej po południu. Słońce się uspokaja, kamyki przestają parzyć, a kąpiel trwa, aż zawoła was kolacja."
 slikaAlt: "Plaża Juto między gałęziami oliwek, turkusowe morze i mały port"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Śnieg pada nad portem Juto" }
 fotografije:
@@ -28,17 +28,17 @@ fotografije:
   - { src: /img/foto/porat-noc-barke.jpg, opis: "Łodzie w porcie nocą, światła na wodzie" }
 ---
 
-Juto to jedna z dwóch plaż, na które chodzimy także my, miejscowi. Razem z Kutleszą to najbardziej znana plaża w Mimicach.
+Juto to plaża, na którą chodzimy także my, miejscowi, a w turystycznej miejscowości to chyba najlepsza rekomendacja. Razem z Kutlešą to najbardziej znana plaża w Mimicach.
 
-Plaża jest żwirowa, jak większość plaż Riwiery Omiškiej. Leży poniżej Magistrali Adriatyckiej (D8).
+Jest żwirowa, jak większość plaż Riwiery Omiškiej, i leży poniżej Magistrali Adriatyckiej (D8): na górze pędzą samochody, a na dole nikt się nigdzie nie spieszy.
 
 {{PROVJERITI: opis plaže svojim riječima – duljina, kakav je šljunak, najam ležaljki, spasilac}}
 
-Przy plaży jest mały port z łodziami oraz kilka kawiarni i restauracji. Latem o 10:00 z portu wypływa **statek Jelen na wycieczkę na Brač** ([więcej](/hr/aktivnosti/#brod)). **Publicznej toalety nie ma**, ale jako gość kawiarni czy restauracji możecie skorzystać z ich toalety. Cienia jest mało, więc weźcie parasol. Dla psów jest **osobna, oznaczona część plaży**.
+Przy plaży jest mały port z łodziami oraz kilka kawiarni i restauracji, więc nikt nie musi wybierać między kąpielą a kawą. Latem o 10:00 z portu wypływa **statek Jelen na wycieczkę na Brač** ([więcej](/hr/aktivnosti/#brod)); tym, którzy lubią spać do dziesiątej, polecamy budzik. **Publicznej toalety nie ma**, ale jako gość kawiarni czy restauracji możecie skorzystać z ich toalety: jedna kawa i problem rozwiązany. Cienia jest mało, więc weźcie parasol. Dla psów jest **osobna, oznaczona część plaży**.
 
-## Dojazd
+## Jak dojechać
 
-Z magistrali do Juto prowadzi droga **Prilaz moru**. **Parking jest w porcie** i jest bezpłatny, ale w lipcu i sierpniu bywa pełny. Do Kutleši idzie się **5–10 minut** wzdłuż morza. Na plażę dojedziecie także z **wózkiem dziecięcym**, a dla małych dzieci jest **płycizna**.
+Z drogi nadmorskiej do Juto prowadzi ulica **Prilaz moru** („Dojście do morza”, nazwa, która nie zostawia wątpliwości). **Parking jest w porcie** i jest bezpłatny, ale w lipcu i sierpniu bywa pełny, więc obowiązuje stara zasada: kto rano wstaje, ten miejsce dostaje. Do Kutleši idzie się **5–10 minut** wzdłuż morza. Na plażę dojedziecie z **wózkiem dziecięcym**, a dla małych dzieci jest **płycizna**.
 
 > [!savjet]
-> Weźcie dzieciom buty do wody. Kamyki bywają ostre, a na skałach są jeżowce.
+> Weźcie dzieciom buty do wody. Kamyki bywają ostre, a na skałach mieszkają jeżowce. Nie lubią, gdy się na nie nadepnie, i wy też nie polubicie.

@@ -2,4 +2,4 @@
 naslov: Popołudnie
 ---
 
-Znowu nad morze. Słońce jest łagodniejsze, kamyki już nie parzą, a dzieci kąpią się do ostatniego promienia.
+Druga runda nad morzem. Słońce łagodnieje, kamyki już nie parzą, a dzieci nie wychodzą z wody do ostatniego promienia, choćbyście wołali je sto razy.

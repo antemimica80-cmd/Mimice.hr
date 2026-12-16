@@ -2,4 +2,4 @@
 naslov: Południe
 ---
 
-Słońce najmocniejsze, więc chowamy się w cień. Obiad: ryba z grilla z boćwiną, a potem odpoczynek przy cykadach.
+Słońce w zenicie, a mądrzy chowają się w cieniu. Obiad: ryba z grilla i botwina. Potem sjesta przy cykadach, które, w przeciwieństwie do was, nigdy nie odpoczywają.

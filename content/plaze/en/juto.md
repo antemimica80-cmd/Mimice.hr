@@ -2,13 +2,13 @@
 naziv: Juto beach
 title: "Juto beach, Mimice – a pebble beach near Omiš"
 description: "Juto is one of the two best-known beaches in Mimice near Omiš. Tips from locals: when to come, children, access and parking."
-kratko: "Right by the harbour, the parking and the village."
-pristup: "From the coastal road along Prilaz moru, down to the harbour. Kutleša is a 5–10 minute walk away."
-parking: "In Juto harbour, free of charge. It can get crowded in season."
-hlad: "There is some, but not much. Bring a parasol."
-djeca: "Yes: shallow water, and you can get there with a pram."
-psi: "Yes, in a separate, marked part of the beach."
-savjet: "Come after five in the afternoon. The sun is gentler then and the pebbles no longer burn."
+kratko: "The one with the harbour, the parking and the whole village at its back. Everything within towel's reach."
+pristup: "From the coastal road, take Prilaz moru (literally 'Way to the Sea') down to the harbour. The name doesn't lie. Kutleša is a 5–10 minute walk away."
+parking: "In Juto harbour, free of charge. It gets busy in season, so the early bird gets the spot."
+hlad: "There is some, but not much. Here a parasol isn't a luxury, it's equipment."
+djeca: "Yes: shallow water for the little ones, and you push the stroller all the way, no carrying."
+psi: "Yes, in a separate, marked part of the beach. Dogs get their own corner too."
+savjet: "Come after five in the afternoon. The sun calms down, the pebbles stop burning, and the swim lasts until dinner calls you."
 slikaAlt: "Juto beach through olive branches, turquoise sea and the little harbour"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Snow falling over Juto harbour" }
 fotografije:
@@ -28,17 +28,17 @@ fotografije:
   - { src: /img/foto/porat-noc-barke.jpg, opis: "Boats in the harbor at night, lights on the water" }
 ---
 
-Juto is one of the two beaches we locals go to ourselves. Together with Kutleša it is the best-known beach in Mimice.
+Juto is a beach we locals go to ourselves, which in a tourist village is about the best recommendation you can get. Together with Kutleša it is the best-known beach in Mimice.
 
-The beach is pebbly, like most beaches on the Omiš Riviera. It lies below the Adriatic coastal road (D8).
+It is pebbly, like most beaches on the Omiš Riviera, and lies below the Adriatic coastal road (D8): up there the cars race by, down here nobody is in a hurry to go anywhere.
 
 {{PROVJERITI: opis plaže svojim riječima – duljina, kakav je šljunak, najam ležaljki, spasilac}}
 
-Next to the beach are a small harbour with boats and a few cafés and restaurants. In summer the **Jelen boat leaves the harbour at 10 am for a trip to Brač** ([more](/hr/aktivnosti/#brod)). **There is no public toilet**, but as a guest of a café or restaurant you can use theirs. There is little shade, so bring a parasol. Dogs have a **separate, marked part of the beach**.
+Next to the beach are a small harbour with boats and a few cafés and restaurants, so nobody has to choose between a swim and a coffee. In summer the **Jelen boat leaves the harbour at 10 am for a trip to Brač** ([more](/hr/aktivnosti/#brod)); if you like to sleep until ten, we recommend an alarm clock. **There is no public toilet**, but as a guest of a café or restaurant you can use theirs: one coffee and the problem is solved. There is little shade, so bring a parasol. Dogs have a **separate, marked part of the beach**.
 
 ## Getting there
 
-From the coastal road, the **Prilaz moru** road leads down to Juto. **Parking is in the harbour** and free, but in July and August it is often full. Kutleša is a **5–10 minute walk** along the sea. You can reach the beach with a **pram**, and there is **shallow water** for small children.
+From the coastal road, the **Prilaz moru** road ("Way to the Sea", a name that leaves no room for doubt) leads down to Juto. **Parking is in the harbour** and free, but in July and August it is often full, so the old rule applies: the early bird gets the spot. Kutleša is a **5–10 minute walk** along the sea. You can reach the beach with a **pram**, and there is **shallow water** for small children.
 
 > [!savjet]
-> Bring water shoes for the children. The pebbles can be sharp, and there are sea urchins on the rocks.
+> Bring water shoes for the children. The pebbles can be sharp, and sea urchins live on the rocks. They don't like being stepped on, and neither will you.

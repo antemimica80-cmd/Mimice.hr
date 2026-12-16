@@ -2,4 +2,4 @@
 naslov: Rano
 ---
 
-Chleb ze sklepu (otwarty od 7), kawa na tarasie z widokiem na Brač. Kto lubi morze bez ludzi, kąpie się przed dziewiątą.
+Chleb ze sklepu (otwierają o 7), kawa na tarasie i Brač naprzeciwko, który cierpliwie czeka. Rada: morze jest najpiękniejsze przed dziewiątą, gdy plaża jest jeszcze prawie pusta, a towarzystwa dotrzymują wam tylko mewy.

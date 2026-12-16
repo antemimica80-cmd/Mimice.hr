@@ -2,13 +2,13 @@
 naziv: Strand Juto
 title: "Strand Juto, Mimice – Kieselstrand bei Omiš"
 description: "Juto ist einer der zwei bekanntesten Strände in Mimice bei Omiš. Tipps von Einheimischen: wann kommen, mit Kindern, Zugang und Parken."
-kratko: "Direkt am Hafen, am Parkplatz und im Ort."
-pristup: "Von der Küstenstraße über die Straße Prilaz moru bis zum kleinen Hafen. Nach Kutleša sind es 5–10 Minuten zu Fuß."
-parking: "Im Hafen Juto, kostenlos. In der Saison kann es voll werden."
-hlad: "Etwas, aber wenig. Bringen Sie einen Sonnenschirm mit."
-djeca: "Ja: flaches Wasser, und man kommt mit dem Kinderwagen hin."
-psi: "Ja, in einem eigenen, gekennzeichneten Strandabschnitt."
-savjet: "Kommen Sie nach fünf Uhr nachmittags. Dann ist die Sonne milder und die Kiesel brennen nicht mehr."
+kratko: "Der mit dem kleinen Hafen, dem Parkplatz und dem ganzen Ort im Rücken. Alles in Handtuchweite."
+pristup: "Von der Küstenstraße über die Straße Prilaz moru („Zugang zum Meer“) bis zum kleinen Hafen. Der Name hält, was er verspricht. Nach Kutleša sind es 5–10 Minuten zu Fuß."
+parking: "Im Hafen Juto, kostenlos. In der Saison wird es voll, also gilt: Wer zuerst kommt, parkt zuerst."
+hlad: "Etwas, aber wenig. Ein Sonnenschirm ist hier kein Luxus, sondern Ausrüstung."
+djeca: "Ja: flaches Wasser für die Kleinsten, und den Kinderwagen schiebt man bis ans Meer, statt ihn zu tragen."
+psi: "Ja, in einem eigenen, gekennzeichneten Strandabschnitt. Auch Hunde haben ihre Ecke."
+savjet: "Kommen Sie nach fünf Uhr nachmittags. Dann beruhigt sich die Sonne, die Kiesel brennen nicht mehr, und das Baden dauert, bis das Abendessen ruft."
 slikaAlt: "Strand Juto zwischen Olivenzweigen, türkisfarbenes Meer und der kleine Hafen"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Schnee fällt über dem Hafen Juto" }
 fotografije:
@@ -28,17 +28,17 @@ fotografije:
   - { src: /img/foto/porat-noc-barke.jpg, opis: "Boote nachts im Hafen, Lichter auf dem Wasser" }
 ---
 
-Juto ist einer der zwei Strände, an die auch wir Einheimischen gehen. Zusammen mit Kutleša ist er der bekannteste Strand in Mimice.
+Juto ist ein Strand, an den auch wir Einheimischen gehen, und das ist in einem Ferienort ungefähr die beste Empfehlung, die man bekommen kann. Zusammen mit Kutleša ist er der bekannteste Strand von Mimice.
 
-Der Strand ist ein Kieselstrand, wie die meisten Strände an der Riviera von Omiš. Er liegt unterhalb der Adriatischen Küstenstraße (D8).
+Er ist kiesig wie die meisten Strände der Riviera von Omiš und liegt unterhalb der Adriatischen Küstenstraße (D8): Oben rasen die Autos, unten hat es niemand eilig.
 
 {{PROVJERITI: opis plaže svojim riječima – duljina, kakav je šljunak, najam ležaljki, spasilac}}
 
-Am Strand liegen ein kleiner Hafen mit Booten sowie einige Cafés und Restaurants. Im Sommer legt um 10 Uhr das **Boot Jelen zum Ausflug nach Brač** ab ([mehr](/hr/aktivnosti/#brod)). **Eine öffentliche Toilette gibt es nicht**, aber als Gast eines Cafés oder Restaurants können Sie dessen Toilette benutzen. Schatten gibt es wenig, bringen Sie also einen Sonnenschirm mit. Für Hunde gibt es einen **eigenen, gekennzeichneten Strandabschnitt**.
+Am Strand liegen ein kleiner Hafen mit Booten sowie einige Cafés und Restaurants, sodass niemand zwischen Baden und Kaffee wählen muss. Im Sommer legt um 10 Uhr das **Boot Jelen zum Ausflug nach Brač** ab ([mehr](/hr/aktivnosti/#brod)); wer gern bis zehn schläft, dem empfehlen wir einen Wecker. **Eine öffentliche Toilette gibt es nicht**, aber als Gast eines Cafés oder Restaurants können Sie dessen Toilette benutzen: ein Kaffee, und das Problem ist gelöst. Schatten gibt es wenig, bringen Sie also einen Sonnenschirm mit. Für Hunde gibt es einen **eigenen, gekennzeichneten Strandabschnitt**.
 
-## Anfahrt
+## Anreise
 
-Von der Küstenstraße führt die Straße **Prilaz moru** hinunter nach Juto. **Geparkt wird im Hafen**, kostenlos, im Juli und August ist es aber oft voll. Nach Kutleša sind es **5–10 Minuten zu Fuß** am Meer entlang. Man erreicht den Strand auch mit dem **Kinderwagen**, und für kleine Kinder gibt es **flaches Wasser**.
+Von der Küstenstraße führt die Straße **Prilaz moru** („Zugang zum Meer“, ein Name, der keine Zweifel lässt) hinunter nach Juto. **Geparkt wird im Hafen**, kostenlos, aber im Juli und August ist er oft voll, also gilt die alte Regel: Wer zuerst kommt, parkt zuerst. Nach Kutleša sind es **5–10 Minuten zu Fuß** am Meer entlang. Der Strand ist mit dem **Kinderwagen** erreichbar, und für kleine Kinder gibt es **flaches Wasser**.
 
 > [!savjet]
-> Bringen Sie für die Kinder Badeschuhe mit. Die Kiesel können scharf sein, und an den Felsen gibt es Seeigel.
+> Nehmen Sie für die Kinder Badeschuhe mit. Die Kiesel können scharf sein, und auf den Steinen wohnen Seeigel. Die mögen es nicht, wenn man auf sie tritt, und Sie werden es auch nicht mögen.

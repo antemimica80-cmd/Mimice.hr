@@ -2,4 +2,4 @@
 naslov: Nachmittag
 ---
 
-Wieder ans Meer. Die Sonne ist milder, die Kiesel brennen nicht mehr, und die Kinder baden bis zum letzten Sonnenstrahl.
+Zweite Runde am Meer. Die Sonne ist milder, der Kies brennt nicht mehr, und die Kinder kommen bis zum letzten Sonnenstrahl nicht aus dem Wasser, egal wie oft Sie rufen.

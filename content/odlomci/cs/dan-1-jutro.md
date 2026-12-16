@@ -2,4 +2,4 @@
 naslov: Ráno
 ---
 
-Chleba z obchodu (otevírá v 7), káva na terase s ostrovem Brač naproti. Kdo má rád moře bez lidí, koupe se před devátou.
+Chleba z obchodu (otvírá v 7), káva na terase a naproti Brač, který trpělivě čeká. Tip: moře je nejkrásnější před devátou, dokud je pláž ještě skoro prázdná a společnost vám dělají jen racci.

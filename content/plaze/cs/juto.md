@@ -2,13 +2,13 @@
 naziv: Pláž Juto
 title: "Pláž Juto, Mimice – oblázková pláž u Omiše"
 description: "Juto je jedna ze dvou nejznámějších pláží v Mimicích u Omiše. Rady místních: kdy přijít, s dětmi, přístup a parkování."
-kratko: "Hned u přístavu, parkoviště a vesnice."
-pristup: "Z pobřežní silnice ulicí Prilaz moru až k přístavu. Ke Kutleši je to 5–10 minut pěšky."
-parking: "V přístavu Juto, zdarma. V sezóně bývá plno."
-hlad: "Trochu ano, ale málo. Vezměte si slunečník."
-djeca: "Ano: je tu mělčina a dostanete se sem i s kočárkem."
-psi: "Ano, na zvláštní, označené části pláže."
-savjet: "Přijďte po páté odpoledne. Slunce je pak mírnější a oblázky už nepálí."
+kratko: "Ta s přístavem, parkovištěm a celou vesnicí za zády. Všechno na dosah ručníku."
+pristup: "Z pobřežní silnice ulicí Prilaz moru („Přístup k moři“) až k přístavu. Název nelže. Ke Kutleši je to 5–10 minut pěšky."
+parking: "V přístavu Juto, zdarma. V sezóně bývá plno, takže kdo dřív přijde, ten dřív parkuje."
+hlad: "Trochu ano, ale málo. Slunečník tu není luxus, ale výbava."
+djeca: "Ano: mělčina pro nejmenší a kočárek se k moři tlačí, ne nosí."
+psi: "Ano, na zvláštní, označené části pláže. I psi mají svůj koutek."
+savjet: "Přijďte po páté odpoledne. Slunce se uklidní, oblázky přestanou pálit a koupání vydrží, dokud vás nezavolá večeře."
 slikaAlt: "Pláž Juto mezi větvemi oliv, tyrkysové moře a přístav"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Sníh padá nad přístavem Juto" }
 fotografije:
@@ -28,17 +28,17 @@ fotografije:
   - { src: /img/foto/porat-noc-barke.jpg, opis: "Lodě v přístavu v noci, světla na vodě" }
 ---
 
-Juto je jedna ze dvou pláží, kam chodíme i my místní. Spolu s Kutlešou je to nejznámější pláž v Mimicích.
+Juto je pláž, na kterou chodíme i my místní, a to je v turistickém místě asi to nejlepší doporučení. Spolu s Kutlešou je to nejznámější pláž v Mimicích.
 
-Pláž je oblázková, jako většina pláží Omišské riviéry. Leží pod Jadranskou magistrálou (D8).
+Je oblázková jako většina pláží Omišské riviéry a leží pod Jadranskou magistrálou (D8): nahoře se řítí auta, dole nikdo nikam nespěchá.
 
 {{PROVJERITI: opis plaže svojim riječima – duljina, kakav je šljunak, najam ležaljki, spasilac}}
 
-U pláže je malý přístav s loďkami a několik kaváren a restaurací. V létě v 10 hodin z přístavu vyplouvá **loď Jelen na výlet na Brač** ([více](/hr/aktivnosti/#brod)). **Veřejné WC tu není**, ale jako host kavárny nebo restaurace můžete použít jejich. Stínu je málo, vezměte si proto slunečník. Pro psy je tu **zvláštní, označená část pláže**.
+U pláže je malý přístav s loďkami a několik kaváren a restaurací, takže nikdo nemusí volit mezi koupáním a kávou. V létě v 10 hodin z přístavu vyplouvá **loď Jelen na výlet na Brač** ([více](/hr/aktivnosti/#brod)); kdo rád spí do deseti, tomu doporučujeme budík. **Veřejné WC tu není**, ale jako host kavárny nebo restaurace můžete použít jejich: jedna káva a problém je vyřešen. Stínu je málo, vezměte si proto slunečník. Pro psy je tu **zvláštní, označená část pláže**.
 
 ## Jak se sem dostat
 
-Z magistrály vede k Jutu silnice **Prilaz moru**. **Parkoviště je v přístavu** a je zdarma, ale v červenci a srpnu bývá plné. Ke Kutleši je to **5–10 minut pěšky** podél moře. K pláži se dostanete i s **dětským kočárkem** a pro malé děti je tu **mělčina**.
+Z pobřežní silnice vede do Juta ulice **Prilaz moru** („Přístup k moři“, název, který nenechává místo pro pochybnosti). **Parkuje se v přístavu**, zdarma, ale v červenci a srpnu tu bývá plno, takže platí staré pravidlo: kdo dřív přijde, ten dřív parkuje. Ke Kutleši je to **5–10 minut pěšky** podél moře. K pláži se dostanete i s **dětským kočárkem** a pro malé děti je tu **mělčina**.
 
 > [!savjet]
-> Vezměte dětem boty do vody. Oblázky umí být ostré a na kamenech jsou ježovky.
+> Vezměte dětem boty do vody. Oblázky bývají ostré a na kamenech bydlí ježovky. Nemají rády, když se na ně šlápne, a vy to rádi mít nebudete.

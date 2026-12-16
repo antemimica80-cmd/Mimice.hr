@@ -2,12 +2,12 @@
 naziv: Plaża Kutleša
 title: "Plaża Kutleša, Mimice – żwirowa plaża koło Omišu"
 description: "Obok Juto, Kutleša to najbardziej znana plaża w Mimicach. Dojście, parking i rady na kąpiel."
-kratko: "Ta z wielkimi skałami w morzu."
-pristup: "Pieszo z Juto, 5–10 minut."
-parking: "Najbliższy w porcie Juto (bezpłatny), potem 5–10 minut pieszo."
-hlad: "Jest, ale niewiele. Weźcie parasol."
-djeca: "Tak: jest płycizna, a na plażę dojedziecie z wózkiem."
-psi: "Tak, na osobnej, oznaczonej części plaży."
+kratko: "Ta z wielkimi skałami w morzu, jakby ktoś je rozrzucił i zapomniał pozbierać."
+pristup: "Pieszo z Juto, 5–10 minut wzdłuż morza. Krócej niż kłótnia o to, kto niesie torbę."
+parking: "Najbliższy w porcie Juto (bezpłatny), a stamtąd 5–10 minut niespiesznego spaceru."
+hlad: "Jest, ale niewiele. Parasol to tu nie luksus, tylko wyposażenie."
+djeca: "Tak: płycizna dla najmłodszych, a wózek do morza się pcha, a nie nosi."
+psi: "Tak, na osobnej, oznaczonej części plaży. Psy też mają swój kącik."
 savjet: "{{PROVJERITI: savjet domaćina za Kutlešu}}"
 slikaAlt: "Kutleša: duża skała na płyciźnie, w oddali Biokovo"
 video: { src: /video/kutlesa-mirno-more.mp4, poster: /img/foto/kutlesa-mirno-more.jpg, opis: "Kutleša o zmierzchu: spokojne morze i skały" }
@@ -26,8 +26,8 @@ fotografije:
   - { src: /img/foto/noc-stijene-mjesec.jpg, opis: "Księżyc nad skałami i spokojnym morzem" }
 ---
 
-Obok Juto, Kutleša to **najbardziej znana plaża w Mimicach**. Najprzyjemniej jest tu późnym popołudniem.
+Kutleša to, obok Juto, **najbardziej znana plaża w Mimicach**, i poznacie ją od pierwszego spojrzenia: wielkie białe skały stoją w morzu, jakby ktoś je rozrzucił i zapomniał pozbierać. Najprzyjemniej jest tu późnym popołudniem, gdy słońce odpuszcza, a skały rzucają pierwsze cienie.
 
-Z Juto do Kutleši idzie się **5–10 minut**, a parking jest w porcie Juto. Na plażę dojedziecie także z **wózkiem dziecięcym**, a dla małych dzieci jest **płycizna**. Na plaży jest **White Beach Bar**, a nad nim restauracja **Val**. **Publicznej toalety nie ma**, ale jako gość kawiarni czy restauracji możecie skorzystać z ich toalety. Cienia jest mało, więc weźcie parasol. Dla psów jest **osobna, oznaczona część plaży**.
+Z Juto do Kutleši idzie się **5–10 minut**, a parking jest w porcie Juto, więc mały spacer jest wliczony w cenę. Na plażę dojedziecie z **wózkiem dziecięcym**, a dla małych dzieci jest **płycizna**. Na plaży jest **White Beach Bar**, a nad nim restauracja **Val**: kąpiecie się na dole, drinki są nad morzem, a kolacja trochę wyżej. **Publicznej toalety nie ma**, ale jako gość kawiarni czy restauracji możecie skorzystać z ich toalety. Cienia jest mało, więc weźcie parasol. Dla psów jest **osobna, oznaczona część plaży**.
 
 {{PROVJERITI: opis plaže – duljina, sadržaji, najam opreme}}

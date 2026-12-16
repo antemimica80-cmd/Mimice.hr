@@ -2,4 +2,4 @@
 naslov: Odpoledne
 ---
 
-Zase k moři. Slunce je mírnější, oblázky už nepálí a děti se koupou do posledního paprsku.
+Druhé kolo u moře. Slunce je mírnější, oblázky už nepálí a děti nevylezou z vody až do posledního paprsku, ať je voláte, kolikrát chcete.

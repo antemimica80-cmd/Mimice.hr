@@ -6,4 +6,4 @@ redoslijed: 13
 izvori: [5]
 ---
 
-Zalazak, pa šetnja kroz staro selo. U srpnju u Omišu svake večeri pjevaju klape.
+Zalazak, pa šetnja kroz staro selo, dok se po kamenim kućama pale svjetla. U srpnju u Omišu svake večeri pjevaju klape, pa tko poželi pjesmu, ima je.

@@ -2,13 +2,13 @@
 naziv: Plaža Juto
 title: "Plaža Juto, Mimice – šljunčana plaža kod Omiša"
 description: "Juto je jedna od dviju najpoznatijih plaža u Mimicama kod Omiša. Savjeti domaćih: kada doći, kako s djecom, pristup i parking."
-kratko: "Uz luku, parking i mjesto."
+kratko: "Plaža s lučicom, parkingom i cijelim mjestom za leđima. Sve na dohvat ručnika."
 tip: sljunak
-pristup: "S magistrale cestom Prilaz moru, do same lučice. Do Kutleše je 5–10 minuta hoda."
-parking: "U luci Juto, besplatno. U sezoni zna biti gužva."
-hlad: "Ima ga, ali malo. Ponesite suncobran."
-djeca: "Da: ima plićak, a do plaže se može s kolicima."
-psi: "Da, na posebnom, označenom dijelu plaže."
+pristup: "S magistrale se spustite cestom Prilaz moru, do same lučice. Ime ceste, priznat ćete, ne laže. Do Kutleše je 5–10 minuta hoda."
+parking: "U luci Juto, besplatno. U sezoni zna biti gužva, pa mjesto bira onaj tko rano rani."
+hlad: "Ima ga, ali malo. Suncobran ovdje nije luksuz, nego oprema."
+djeca: "Da: plićak za najmlađe, a kolica se do mora guraju, ne nose."
+psi: "Da, na posebnom, označenom dijelu plaže. I psi imaju svoj kutak."
 oznake:
   plicak: true
   hlad: "{{PROVJERITI: prirodni hlad na Jutu}}"
@@ -16,7 +16,7 @@ oznake:
   kolica: true
   kafic: true
   psi: true
-savjet: "Dođite poslije pet popodne. Sunce je tada blaže, a šljunak više ne peče."
+savjet: "Dođite poslije pet popodne. Sunce se tada smiri, šljunak prestane peći, a kupanje potraje dok vas ne pozove večera."
 slika: /img/foto/juto-kroz-masline.jpg
 slikaAlt: "Plaža Juto kroz grane maslina, tirkizno more i lučica"
 istaknuto: true
@@ -40,18 +40,17 @@ fotografije:
   - { src: /img/foto/porat-noc-barke.jpg, opis: "Barke u portu noću, svjetla na vodi" }
 ---
 
-Juto je jedna od dviju plaža na koje i mi domaći idemo. Uz Kutlešu je najpoznatija plaža u Mimicama.
+Juto je plaža na koju idemo i mi domaći, a to je u turističkom mjestu otprilike najbolja preporuka koju možete dobiti. Uz Kutlešu je najpoznatija plaža u Mimicama.
 
-Plaža je šljunčana, kao i većina plaža na Omiškoj rivijeri. Nalazi se ispod Jadranske magistrale (D8).
+Šljunčana je, kao i većina plaža na Omiškoj rivijeri, i leži ispod Jadranske magistrale (D8): gore jure auti, a dolje se nitko nikamo ne žuri.
 
 {{PROVJERITI: opis plaže svojim riječima – duljina, kakav je šljunak, najam ležaljki, spasilac}}
 
-Uz plažu su lučica s barkama i nekoliko kafića i restorana. Iz luke ljeti u 10 sati isplovljava **brod Jelen na izlet na Brač** ([više](/hr/aktivnosti/#brod)). **Javnog WC-a nema**, ali kao gost kafića ili restorana možete koristiti njihov. Hlada ima malo, pa ponesite suncobran. Za pse postoji **poseban, označeni dio plaže**.
+Uz plažu su lučica s barkama i nekoliko kafića i restorana, pa nitko ne mora birati između kupanja i kave. Iz luke ljeti u 10 sati isplovljava **brod Jelen na izlet na Brač** ([više](/hr/aktivnosti/#brod)), a onima koji vole spavati do deset preporučujemo budilicu. **Javnog WC-a nema**, ali kao gost kafića ili restorana možete koristiti njihov: jedna kava i problem je riješen. Hlada ima malo, pa ponesite suncobran. Za pse postoji **poseban, označeni dio plaže**.
 
 ## Kako doći
 
-S magistrale se do Juta spušta cesta **Prilaz moru**. **Parking je u luci** i ne plaća se, ali u srpnju i kolovozu zna biti pun. Do Kutleše je **5–10 minuta hoda** uz more. Do plaže se može i s **dječjim kolicima**, a za malu djecu ima **plićak**.
+S magistrale se do Juta spušta cesta **Prilaz moru**, ime koje ne ostavlja mjesta sumnji. **Parking je u luci** i ne plaća se, ali u srpnju i kolovozu zna biti pun, pa vrijedi stara: tko rano rani, mjesto hvata. Do Kutleše je **5–10 minuta hoda** uz more. Do plaže se može i s **dječjim kolicima**, a za malu djecu ima **plićak**.
 
 > [!savjet]
-> Za djecu ponesite tenisice za more. Šljunak zna biti oštar, a na kamenju ima ježinaca.
-
+> Za djecu ponesite tenisice za more. Šljunak zna biti oštar, a na kamenju žive ježinci, koji ne vole kad ih se gazi. Ni vi to nećete voljeti.

@@ -2,12 +2,12 @@
 naziv: Pláž Kutleša
 title: "Pláž Kutleša, Mimice – oblázková pláž u Omiše"
 description: "Spolu s Jutem je Kutleša nejznámější pláží v Mimicích. Přístup, parkování a rady ke koupání."
-kratko: "Ta s velkými skalami v moři."
-pristup: "Pěšky z Juta, 5–10 minut."
-parking: "Nejbližší je v přístavu Juto (zdarma), pak 5–10 minut pěšky."
-hlad: "Trochu ano, ale málo. Vezměte si slunečník."
-djeca: "Ano: je tu mělčina a dostanete se sem i s kočárkem."
-psi: "Ano, na zvláštní, označené části pláže."
+kratko: "Ta s velkými skalami v moři, jako by je někdo rozházel a zapomněl posbírat."
+pristup: "Pěšky z Juta, 5–10 minut podél moře. Kratší než hádka o to, kdo ponese tašku."
+parking: "Nejbližší je v přístavu Juto (zdarma), odtud 5–10 minut pohodové procházky."
+hlad: "Trochu ano, ale málo. Slunečník tu není luxus, ale výbava."
+djeca: "Ano: mělčina pro nejmenší a kočárek se k moři tlačí, ne nosí."
+psi: "Ano, na zvláštní, označené části pláže. I psi mají svůj koutek."
 savjet: "{{PROVJERITI: savjet domaćina za Kutlešu}}"
 slikaAlt: "Kutleša: velká skála na mělčině, v dálce Biokovo"
 video: { src: /video/kutlesa-mirno-more.mp4, poster: /img/foto/kutlesa-mirno-more.jpg, opis: "Kutleša za soumraku: klidné moře a skály" }
@@ -26,8 +26,8 @@ fotografije:
   - { src: /img/foto/noc-stijene-mjesec.jpg, opis: "Měsíční svit nad skalami a klidným mořem" }
 ---
 
-Spolu s Jutem je Kutleša **nejznámější pláží v Mimicích**. Nejpříjemnější je pozdě odpoledne.
+Kutleša je vedle Juta **nejznámější pláž v Mimicích** a poznáte ji na první pohled: velké bílé skály stojí v moři, jako by je někdo rozházel a zapomněl posbírat. Nejpříjemnější je pozdě odpoledne, když slunce poleví a skály vrhají první stíny.
 
-Z Juta na Kutlešu je to **5–10 minut pěšky** a parkuje se v přístavu Juto. K pláži se dostanete i s **dětským kočárkem** a pro malé děti je tu **mělčina**. Na pláži je **White Beach Bar** a nad ním restaurace **Val**. **Veřejné WC tu není**, ale jako host kavárny nebo restaurace můžete použít jejich. Stínu je málo, vezměte si proto slunečník. Pro psy je tu **zvláštní, označená část pláže**.
+Z Juta na Kutlešu je to **5–10 minut pěšky** a parkuje se v přístavu Juto, takže malá procházka je v ceně. K pláži se dostanete i s **dětským kočárkem** a pro malé děti je tu **mělčina**. Na pláži je **White Beach Bar** a nad ním restaurace **Val**: koupe se dole, pití je u moře a večeře o kousek výš. **Veřejné WC tu není**, ale jako host kavárny nebo restaurace můžete použít jejich. Stínu je málo, vezměte si proto slunečník. Pro psy je tu **zvláštní, označená část pláže**.
 
 {{PROVJERITI: opis plaže – duljina, sadržaji, najam opreme}}

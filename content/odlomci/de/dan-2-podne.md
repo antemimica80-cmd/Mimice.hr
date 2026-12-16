@@ -2,4 +2,4 @@
 naslov: Mittag
 ---
 
-Die Sonne ist am stärksten, also ab in den Schatten. Mittagessen: Fisch vom Grill mit Mangold, danach Ruhe beim Zirpen der Zikaden.
+Die Sonne steht am höchsten, und die Klugen ziehen sich in den Schatten zurück. Mittagessen: Fisch vom Grill und Mangold. Dann Siesta zum Zirpen der Zikaden, die, anders als Sie, nie Pause machen.

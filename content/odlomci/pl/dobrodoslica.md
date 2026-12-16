@@ -2,4 +2,4 @@
 naslov: Co was czeka
 ---
 
-W Mimicach od samego początku wszyscy nazywają się Mimica. Mamy dwie plaże, starą kamienną wioskę i górę tuż za domami. Spisaliśmy tu to, co powiedzielibyśmy wam na tarasie.
+W Mimicach od zawsze wszyscy nazywają się Mimica, więc gdy ktoś krzyknie „Mimica!”, może się odwrócić pół wsi. Mamy dwie plaże, starą kamienną wieś i górę tuż za domami. Spisaliśmy tu wszystko, co opowiedzielibyśmy wam na tarasie przy kawie, tylko bez przerywania.
