@@ -1,7 +1,7 @@
 ---
 title: Výlety z Mimic
 description: "Výlety z Mimic: Omiš a pevnosti Mirabela a Fortica, kaňon Cetiny, Makarska, Brela, Split, Trogir, Brač, Hvar, Biokovo Skywalk, jezera u Imotski a Mostar."
-lead: "Mimice jsou skvělým výchozím bodem: Split, Makarska, ostrovy i Biokovo jsou na dosah."
+lead: "Split, Makarska, ostrovy a Biokovo. Všechno je blízko a večer jste zpátky na klidné pláži, jako byste nikam neodjeli."
 slikaAlt: "Přístav a domy u moře shora, za nimi Biokovo"
 fotografije:
   - { src: /img/foto/festa-brod-jelen.jpg, opis: "Loď Jelen plná lidí, ozdobená vlajkami" }
@@ -11,6 +11,8 @@ fotografije:
   - { src: /img/foto/obala-kaktusi.jpg, opis: "Pobřeží směrem k Omiši, v popředí opuncie" }
 ---
 
-Vzdálenosti jsou vypočteny **po silnici od centra Mimic** podle dat OpenStreetMap (OSRM) a jsou přibližné. Doba jízdy platí pro silnici bez kolon. **V létě, zejména o víkendech a v okolí Omiše a Splitu, počítejte s výrazně delší dobou.**
+Mimice jsou dobrá základna z jednoho prostého důvodu: odkudkoli se sem člověk rád vrací. Ráno Diokleciánův palác nebo ostrov, odpoledne kaňon nebo hory a večer zase vaše pláž a západ slunce za Bračem.
 
-Na výlety na ostrovy Brač a Hvar si ověřte **jízdní řád trajektů a katamaránů** na [jadrolinija.hr](https://www.jadrolinija.hr/) a v sezóně rezervujte včas.
+Vzdálenosti jsou počítány **po silnici od středu Mimic** podle dat OpenStreetMap (OSRM) a jsou přibližné. Doba jízdy platí pro silnici bez kolon, tedy pro ideální svět. **V létě, hlavně o víkendech a kolem Omiše a Splitu, počítejte s výrazně delší dobou** a kromě vody si přibalte i trpělivost.
+
+Na výlety na Brač a Hvar si ověřte **jízdní řád trajektů a katamaránů** na [jadrolinija.hr](https://www.jadrolinija.hr/) a v sezóně rezervujte včas. Na rozdíl od přátel trajekt nepočká.

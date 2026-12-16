@@ -1,7 +1,7 @@
 ---
 title: Wycieczki z Mimic
 description: "Wycieczki z Mimic: Omiš i twierdze Mirabela i Fortica, kanion Cetiny, Makarska, Brela, Split, Trogir, Brač, Hvar, Biokovo Skywalk, jeziora Imotskiego i Mostar."
-lead: "Mimice to świetna baza wypadowa: Split, Makarska, wyspy i Biokovo są w zasięgu ręki."
+lead: "Split, Makarska, wyspy i Biokovo. Wszystko jest blisko, a wieczorem wracacie na spokojną plażę, jakbyście w ogóle nie wyjeżdżali."
 slikaAlt: "Port i domy nad morzem z góry, za nimi Biokovo"
 fotografije:
   - { src: /img/foto/festa-brod-jelen.jpg, opis: "Statek Jelen pełen ludzi, przystrojony flagami" }
@@ -11,6 +11,8 @@ fotografije:
   - { src: /img/foto/obala-kaktusi.jpg, opis: "Wybrzeże w stronę Omiša, na pierwszym planie opuncje" }
 ---
 
-Odległości obliczono **drogą od centrum Mimic** na podstawie danych OpenStreetMap (OSRM) i są przybliżone. Czas jazdy dotyczy drogi bez korków. **Latem, zwłaszcza w weekendy oraz w okolicach Omišu i Splitu, liczcie się ze znacznie dłuższą jazdą.**
+Mimice to dobra baza z jednego prostego powodu: wszędzie stąd przyjemnie się wraca. Rano Pałac Dioklecjana albo wyspa, po południu kanion albo góry, a wieczorem znów wasza plaża i zachód słońca za Bračem.
 
-Na wycieczki na Brač i Hvar sprawdźcie **rozkład promów i katamaranów** na [jadrolinija.hr](https://www.jadrolinija.hr/) i rezerwujcie wcześniej w sezonie.
+Odległości są liczone **drogą od centrum Mimic** według danych OpenStreetMap (OSRM) i są przybliżone. Czas jazdy dotyczy drogi bez korków, czyli idealnego świata. **Latem, zwłaszcza w weekendy i w okolicach Omišu i Splitu, liczcie znacznie dłużej** i zabierzcie oprócz wody także cierpliwość.
+
+Na wycieczki na Brač i Hvar sprawdźcie **rozkład promów i katamaranów** na [jadrolinija.hr](https://www.jadrolinija.hr/) i w sezonie rezerwujcie wcześniej. W przeciwieństwie do przyjaciół prom nie poczeka.

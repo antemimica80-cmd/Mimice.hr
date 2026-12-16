@@ -1,7 +1,7 @@
 ---
 title: Jedzenie i picie
 description: "Gdzie zjeść w Mimicach i okolicy: konoby, restauracje, kawiarnie i piekarnie. Lokalne dania (pašticada, soparnik, brudet), wino i oliwa."
-lead: "Ryba z grilla, pašticada, soparnik i kieliszek miejscowego wina z widokiem na Brač."
+lead: "Ryba z grilla, pašticada, soparnik i kieliszek miejscowego wina z widokiem na Brač. Dieta zaczyna się po powrocie do domu."
 slikaAlt: "Brudet w kotle, z bliska"
 fotografije:
   - { src: /img/foto/jelo-riba-gradele.jpg, opis: "Makrele na ruszcie" }
@@ -12,9 +12,9 @@ fotografije:
   - { src: /img/foto/emi-terasa.jpg, opis: "Taras przy porcie, w tle plaża Juto" }
 ---
 
-W Mimicach i Medići jest **kilka restauracji i sklepów**. Po większy wybór restauracji, kawiarni i cukierni trzeba pojechać do Omišu (około dwudziestu minut jazdy) albo do Makarskiej.
+W Dalmacji o jedzeniu się nie rozmawia, tylko się o nim dyskutuje: czyja pašticada jest lepsza, jak długo gotować brudet i czy rybie trzeba czegokolwiek poza oliwą. W Mimicach i Medići jest **kilka restauracji i sklepów**, a po większy wybór restauracji, kawiarni i cukierni trzeba pojechać do Omišu (około dwudziestu minut jazdy) albo do Makarskiej.
 
-Lista lokali znajduje się poniżej. Jeśli znacie lokal, którego brakuje albo który jest zamknięty, [dajcie nam znać](/hr/kontakt/).
+Lista lokali jest poniżej, od kawy na przebudzenie po kolację na koniec dnia. Jeśli znacie lokal, którego brakuje albo który jest zamknięty, [dajcie nam znać](/hr/kontakt/).
 
 W samych Mimicach:
 
@@ -22,17 +22,16 @@ W samych Mimicach:
 - **przy magistrali, na zachodnim wjeździe do wsi:** Caffe bar Puntari, tuż obok sklepu i poczty;
 - **na Kutleszy:** White Beach Bar, a nad nim restauracja Val; przy ulicy Kutleša jest też Cafe bar Tam Tam;
 
-{{PROVJERITI: restoran Val i Cafe bar Tam Tam na Google Kartama su označeni kao privremeno zatvoreni (prosinac 2026.)}}
 - **wyżej w miejscowości:** restauracja Carevi Dvori.
 
 > [!savjet] Nasza rada
-> Chleb i pieczywo kupujemy w sklepie przy magistrali, w którym jest piekarnia (czynny od 7 do 22, zimą do 20).
+> Chleb i pieczywo kupujemy w sklepie przy magistrali, w którym jest piekarnia (czynny od 7 do 22, zimą do 20). Kto idzie po chleb o siódmej, wraca jako bohater.
 
 {{PROVJERITI: radno vrijeme i sezona za svaki kafić i restoran}}
 
 ## Kuchnia lokalna
 
-Kuchnia dalmatyńska opiera się na **rybach, oliwie, warzywach z ogrodu i winie**. Czego spróbować:
+Kuchnia dalmatyńska opiera się na **rybach, oliwie, warzywach z ogrodu i winie**, a także na cierpliwości, bo nic dobrego nie powstaje tu w pośpiechu. Czego spróbować:
 
 - **Ryba z grilla (na gradele):** świeża ryba pieczona na ruszcie, z botwiną z ziemniakami i oliwą.
 - **Brudet (brujet):** gulasz rybny z kilku gatunków ryb, gotowany z pomidorami, cebulą i winem, podawany z polentą.
@@ -42,7 +41,7 @@ Kuchnia dalmatyńska opiera się na **rybach, oliwie, warzywach z ogrodu i winie
 
 ## Krótkie przepisy
 
-To podstawowe kroki, tak jak te potrawy przygotowuje się tradycyjnie. Każdy dom ma swoją wersję.
+To podstawowe kroki, tak jak te potrawy przygotowuje się tradycyjnie. Każdy dom ma swoją wersję i każda jest, oczywiście, jedyną prawdziwą.
 
 ### Ryba z grilla
 
@@ -67,7 +66,7 @@ Dokładnie oczyść mątwę i ostrożnie wyjmij atrament. Ryż krótko podpraż,
 ## Wino i oliwa
 
 > [!zanimljivost] Ciekawostka
-> Okolice Omišu i Makarskiej słyną z czerwonego wina ze szczepu **plavac mali**, uprawianego także w sąsiednich Marušići. W średniowieczu wspomina się o „słynnym winie z Rogoznicy".
+> Okolice Omišu i Makarskiej słyną z czerwonego wina ze szczepu **plavac mali**, uprawianego także w sąsiednich Marušići. W średniowieczu wspomina się o „słynnym winie z Rogoznicy", więc miejscowi winiarze mają dobre referencje.
 
 {{PROVJERITI: lokalni proizvođači vina i maslinovog ulja u Mimicama i okolici (OPG, kušaonice)}}
 

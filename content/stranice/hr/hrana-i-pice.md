@@ -1,7 +1,7 @@
 ---
 title: Hrana i piće
 description: "Gdje jesti u Mimicama i okolici: konobe, restorani, kafići i pekare. Lokalna jela (pašticada, soparnik, brudet), vino i maslinovo ulje."
-lead: "Riba s gradela, pašticada, soparnik i čaša domaćeg vina uz pogled na Brač."
+lead: "Riba s gradela, pašticada, soparnik i čaša domaćeg vina uz pogled na Brač. Dijeta počinje kad se vratite kući."
 izvori: [5, 19, 20, 42, 43, 44, 63, 65, 79, 80, 81, 82, 83, 84, 85]
 slika: /img/foto/brudet-kotao.jpg
 slikaAlt: "Brudet u kotlu, izbliza"
@@ -14,9 +14,9 @@ fotografije:
   - { src: /img/foto/emi-terasa.jpg, opis: "Terasa konobe uz porat, u pozadini plaža Juto" }
 ---
 
-U Mimicama i Medićima ima **nekoliko restorana i trgovina**. Za veći izbor restorana, kafića i slastičarnica treba otići u Omiš (dvadesetak minuta vožnje) ili Makarsku.
+U Dalmaciji se o hrani ne razgovara, nego se o njoj raspravlja: čija je pašticada bolja, koliko dugo se kuha brudet i smije li se ribi išta dodati osim ulja. U Mimicama i Medićima ima **nekoliko restorana i trgovina**, a za veći izbor restorana, kafića i slastičarnica treba otići u Omiš (dvadesetak minuta vožnje) ili Makarsku.
 
-Popis lokala nalazi se u nastavku. Ako znate lokal koji nedostaje ili je zatvoren, [javite nam](/hr/kontakt/).
+Popis lokala je u nastavku, od kave za buđenje do večere za kraj dana. Ako znate lokal koji nedostaje ili je zatvoren, [javite nam](/hr/kontakt/).
 
 U samim Mimicama:
 
@@ -24,17 +24,16 @@ U samim Mimicama:
 - **na magistrali, na zapadnom ulazu u mjesto:** Caffe bar Puntari, odmah do dućana i pošte;
 - **na Kutleši:** White Beach Bar, a povrh njega restoran Val; u ulici Kutleša je i Cafe bar Tam Tam;
 
-{{PROVJERITI: restoran Val i Cafe bar Tam Tam na Google Kartama su označeni kao privremeno zatvoreni (prosinac 2026.)}}
 - **gore u mjestu:** restoran Carevi Dvori.
 
 > [!savjet] Naš savjet
-> Kruh i peciva kupujemo u dućanu na magistrali, u sklopu kojeg je pekara (radi od 7 do 22 sata, zimi od 7 do 20).
+> Kruh i peciva kupujemo u dućanu na magistrali, u sklopu kojeg je pekara (radi od 7 do 22 sata, zimi od 7 do 20). Tko ode po kruh u sedam, vraća se kao junak.
 
 {{PROVJERITI: radno vrijeme i sezona za svaki kafić i restoran}}
 
 ## Lokalna kuhinja
 
-Dalmatinska kuhinja temelji se na **ribi, maslinovu ulju, povrću iz vrta i vinu**. Što probati:
+Dalmatinska kuhinja temelji se na **ribi, maslinovu ulju, povrću iz vrta i vinu**, i na strpljenju, jer ništa dobro ovdje ne nastaje na brzinu. Što probati:
 
 - **Riba s gradela:** svježa riba pečena na žaru, uz blitvu s krumpirom i maslinovo ulje.
 - **Brudet (brujet):** riblji gulaš od više vrsta ribe, kuhan s rajčicom, lukom i vinom, poslužen s palentom.
@@ -44,7 +43,7 @@ Dalmatinska kuhinja temelji se na **ribi, maslinovu ulju, povrću iz vrta i vinu
 
 ## Kratki recepti
 
-Ovo su osnovni koraci, onako kako se jela tradicionalno rade. Svaka kuća ima svoju inačicu.
+Ovo su osnovni koraci, onako kako se jela tradicionalno rade. Svaka kuća ima svoju inačicu, i svaka je, naravno, jedina prava.
 
 ### Riba s gradela
 
@@ -69,7 +68,7 @@ Sipu dobro očistite i pažljivo izvadite crnilo. Rižu kratko tostirajte, pa je
 ## Vino i maslinovo ulje
 
 > [!zanimljivost] Zanimljivost
-> Kraj oko Omiša i Makarske poznat je po crnom vinu od sorte **plavac mali**, koja se uzgaja i u susjednim Marušićima. U srednjem vijeku spominje se „poznato rogozničko vino”.
+> Kraj oko Omiša i Makarske poznat je po crnom vinu od sorte **plavac mali**, koja se uzgaja i u susjednim Marušićima. U srednjem vijeku spominje se „poznato rogozničko vino”, pa se može reći da ovdašnji vinari imaju dobre reference.
 
 {{PROVJERITI: lokalni proizvođači vina i maslinovog ulja u Mimicama i okolici (OPG, kušaonice)}}
 

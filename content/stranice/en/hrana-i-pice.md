@@ -1,7 +1,7 @@
 ---
 title: Food and drink
 description: "Where to eat in Mimice and nearby: taverns, restaurants, cafés and bakeries. Local dishes (pašticada, soparnik, brudet), wine and olive oil."
-lead: "Grilled fish, pašticada, soparnik and a glass of local wine with a view of Brač."
+lead: "Grilled fish, pašticada, soparnik and a glass of local wine with a view of Brač. The diet starts when you get home."
 slikaAlt: "Brudet in the pot, up close"
 fotografije:
   - { src: /img/foto/jelo-riba-gradele.jpg, opis: "Mackerel on the grill" }
@@ -12,9 +12,9 @@ fotografije:
   - { src: /img/foto/emi-terasa.jpg, opis: "A harbourside terrace with Juto beach in the background" }
 ---
 
-In Mimice and Medići there are **a few restaurants and shops**. For a wider choice of restaurants, cafés and pastry shops you need to go to Omiš (about twenty minutes' drive) or Makarska.
+In Dalmatia people don't talk about food, they debate it: whose pašticada is better, how long a brudet should cook, and whether fish needs anything besides olive oil. In Mimice and Medići there are **a few restaurants and shops**; for a wider choice of restaurants, cafés and pastry shops you need to go to Omiš (about twenty minutes' drive) or Makarska.
 
-The list of places is below. If you know of a place that is missing or has closed, [let us know](/hr/kontakt/).
+The list of places is below, from the wake-up coffee to the end-of-day dinner. If you know of a place that is missing or has closed, [let us know](/hr/kontakt/).
 
 In Mimice itself:
 
@@ -22,17 +22,16 @@ In Mimice itself:
 - **on the coastal road, at the west end of the village:** Caffe bar Puntari, right next to the shop and the post office;
 - **at Kutleša:** White Beach Bar, with Restoran Val above it; Cafe bar Tam Tam is on Kutleša street;
 
-{{PROVJERITI: restoran Val i Cafe bar Tam Tam na Google Kartama su označeni kao privremeno zatvoreni (prosinac 2026.)}}
 - **up in the village:** Carevi Dvori restaurant.
 
 > [!savjet] Our tip
-> We buy bread and pastries at the shop on the coastal road, which has a bakery inside (open from 7 am to 10 pm, in winter until 8 pm).
+> We buy bread and pastries at the shop on the coastal road, which has a bakery inside (open from 7 am to 10 pm, in winter until 8 pm). Whoever goes for bread at seven comes back a hero.
 
 {{PROVJERITI: radno vrijeme i sezona za svaki kafić i restoran}}
 
 ## Local cuisine
 
-Dalmatian cooking is based on **fish, olive oil, vegetables from the garden and wine**. What to try:
+Dalmatian cooking is based on **fish, olive oil, vegetables from the garden and wine**, and on patience, because nothing good here is made in a hurry. What to try:
 
 - **Grilled fish (na gradele):** fresh fish cooked on the grill, with chard and potatoes and olive oil.
 - **Brudet (brujet):** a fish stew of several kinds of fish, cooked with tomato, onion and wine, served with polenta.
@@ -42,7 +41,7 @@ Dalmatian cooking is based on **fish, olive oil, vegetables from the garden and 
 
 ## Short recipes
 
-These are the basic steps, the way the dishes are traditionally made. Every family has its own version.
+These are the basic steps, the way the dishes are traditionally made. Every family has its own version, and each one is, of course, the only true one.
 
 ### Grilled fish
 
@@ -67,7 +66,7 @@ Clean the cuttlefish well and carefully take out the ink. Toast the rice briefly
 ## Wine and olive oil
 
 > [!zanimljivost] Did you know?
-> The area around Omiš and Makarska is known for red wine from the **plavac mali** grape, which is also grown in neighbouring Marušići. In the Middle Ages there is mention of "the famous wine of Rogoznica".
+> The area around Omiš and Makarska is known for red wine from the **plavac mali** grape, which is also grown in neighbouring Marušići. In the Middle Ages there is mention of "the famous wine of Rogoznica", so you could say the local winemakers have good references.
 
 {{PROVJERITI: lokalni proizvođači vina i maslinovog ulja u Mimicama i okolici (OPG, kušaonice)}}
 
