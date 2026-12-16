@@ -1,7 +1,7 @@
 ---
 title: Zalasci sunca
 description: "Zalasci sunca u Mimicama: u koliko sati sunce zalazi po mjesecima, gdje gledati i zašto su, po nama, najljepši na svijetu."
-lead: "Kažemo da su najljepši na svijetu. Dođite i provjerite."
+lead: "Kažemo da su najljepši na svijetu. Možda pretjerujemo, ali dosad se nitko nije žalio. Dođite i provjerite."
 slika: /img/foto/zalazak-bor-kanal.jpg
 slikaAlt: "Narančasto nebo nad kanalom, u prvom planu bor"
 izvori: [1, 60]
@@ -23,16 +23,16 @@ fotografije:
   - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Plaža Kutleša u zimski zalazak sunca" }
 ---
 
-Svake večeri isti prizor, a nikad isti. Jednom je nebo ružičasto, drugi put zlatno, a poslije bure sve se vidi tako jasno da vam se čini da možete dohvatiti Brač.
+Svake večeri isti prizor, a nikad isti. Jednom je nebo ružičasto, drugi put zlatno, a poslije bure sve se vidi tako jasno da vam se čini da možete dohvatiti Brač. U Mimicama zalazak nije događaj u kalendaru, nego dnevna obveza. Domaći ga gledaju već stotinama puta i još se nisu zasitili.
 
-Mimice gledaju na more prema zapadu i jugozapadu, preko Bračkog kanala. Zato sunce kod nas zalazi u more i iza otoka, a ne iza brda.
+Mimice gledaju na more prema zapadu i jugozapadu, preko Bračkog kanala. Zato sunce kod nas zalazi u more i iza otoka, a ne iza brda. Priroda je, očito, znala gdje treba posaditi mjesto.
 
 > [!savjet] Naš savjet
-> Sjednite pola sata prije zalaska. I ne odlazite čim sunce nestane: najljepše boje dođu poslije.
+> Sjednite pola sata prije zalaska. I ne odlazite čim sunce nestane: najljepše boje dođu poslije, baš kad turisti s mobitelima krenu kući.
 
 ## Kad sunce zalazi
 
-Približna vremena zalaska sredinom mjeseca, po našem vremenu:
+Približna vremena zalaska sredinom mjeseca, po našem vremenu. Večeru planirajte prema tablici, a ne obrnuto:
 
 | Mjesec | Zalazak |
 |---|---|
@@ -52,7 +52,7 @@ Približna vremena zalaska sredinom mjeseca, po našem vremenu:
 Vremena smo izračunali za središte Mimica. Ako je na obzoru otok ili brdo, sunce nestane koju minutu ranije. Najkasniji zalazak je oko 21. lipnja, oko 20:37.
 
 > [!zanimljivost] Zanimljivost
-> Ljeti sunce zalazi na sjeverozapadu, a zimi na jugozapadu. Tako se mjesto zalaska kroz godinu polako pomiče po obzoru. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
+> Ljeti sunce zalazi na sjeverozapadu, a zimi na jugozapadu. Tako se mjesto zalaska kroz godinu polako pomiče po obzoru, kao da sunce svake večeri traži bolji kadar. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
 
 ## Gdje gledati
 
@@ -60,8 +60,8 @@ Vremena smo izračunali za središte Mimica. Ako je na obzoru otok ili brdo, sun
 
 ## Plavi sat
 
-Kad sunce zađe, nebo još neko vrijeme svijetli. Prvo je narančasto, pa ružičasto, a onda tamnoplavo. Tada se u [starom selu](/hr/staro-selo/) upale svjetla, a zvonik sv. Roka zasvijetli iznad krovova.
+Kad sunce zađe, predstava nije gotova. Nebo još neko vrijeme svijetli: prvo je narančasto, pa ružičasto, a onda tamnoplavo. Tada se u [starom selu](/hr/staro-selo/) upale svjetla, a zvonik sv. Roka zasvijetli iznad krovova, kao zadnji pozdrav dana.
 
 ## Pošaljite nam svoj zalazak
 
-Ako ste snimili lijep zalazak u Mimicama, [pošaljite nam ga](/hr/kontakt/). Najljepše ćemo, uz vaše ime, objaviti u [fotografijama](/hr/fotografije/).
+Ako ste snimili lijep zalazak u Mimicama, [pošaljite nam ga](/hr/kontakt/). Najljepše ćemo, uz vaše ime, objaviti u [fotografijama](/hr/fotografije/). Upozoravamo: konkurencija je jaka.

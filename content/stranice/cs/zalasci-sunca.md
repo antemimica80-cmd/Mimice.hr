@@ -1,7 +1,7 @@
 ---
 title: Západy slunce
 description: "Západy slunce v Mimicích: kdy slunce v jednotlivých měsících zapadá, kde se dívat a proč jsou podle nás nejkrásnější na světě."
-lead: "Říkáme, že jsou nejkrásnější na světě. Přijeďte a řekněte nám, jestli máme pravdu."
+lead: "Říkáme, že jsou nejkrásnější na světě. Možná přeháníme, ale zatím si nikdo nestěžoval. Přijeďte a přesvědčte se."
 slikaAlt: "Oranžové nebe nad kanálem, vpředu borovice"
 fotografije:
   - { src: /img/foto/zalazak-sunce-brodica.jpg, opis: "Slunce nad kopci a člun na zlatém moři" }
@@ -21,16 +21,16 @@ fotografije:
   - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Pláž Kutleša při zimním západu slunce" }
 ---
 
-Každý večer stejný obraz, a přece nikdy stejný. Jednou je nebe růžové, jindy zlaté a po bóře je všechno vidět tak jasně, že máte pocit, že na Brač dosáhnete.
+Každý večer stejný obraz, a nikdy stejný. Jednou je nebe růžové, podruhé zlaté a po bóře je všechno tak průzračné, že máte pocit, že na Brač dosáhnete rukou. V Mimicích není západ slunce událost v kalendáři, ale každodenní povinnost. Místní ho viděli stokrát a pořád se ho nenabažili.
 
-Mimice hledí na moře k západu a jihozápadu, přes Bračský kanál. Proto u nás slunce zapadá do moře a za ostrov, ne za kopec.
+Mimice hledí na moře k západu a jihozápadu, přes Bračský kanál. Proto u nás slunce zapadá do moře a za ostrov, ne za kopec. Příroda zjevně věděla, kam vesnici postavit.
 
 > [!savjet] Náš tip
-> Posaďte se půl hodiny před západem. A neodcházejte hned, jak slunce zmizí: nejkrásnější barvy přijdou až potom.
+> Sedněte si půl hodiny před západem. A neodcházejte, jakmile slunce zmizí: nejkrásnější barvy přijdou potom, zrovna když turisté s mobily vyrážejí domů.
 
 ## Kdy slunce zapadá
 
-Přibližné časy západu slunce v polovině měsíce, místního času:
+Přibližné časy západu slunce v polovině měsíce, místního času. Večeři plánujte podle tabulky, ne naopak:
 
 | Měsíc | Západ |
 |---|---|
@@ -47,10 +47,10 @@ Přibližné časy západu slunce v polovině měsíce, místního času:
 | listopad | 16:29 |
 | prosinec | 16:18 |
 
-Časy jsme vypočítali pro centrum Mimic. Pokud je na obzoru ostrov nebo kopec, slunce zmizí o minutu či dvě dřív. Nejpozdější západ je kolem 21. června, asi ve 20:37.
+Časy jsme spočítali pro střed Mimic. Pokud je na obzoru ostrov nebo kopec, slunce zmizí o pár minut dřív. Nejpozdější západ je kolem 21. června, asi ve 20:37.
 
 > [!zanimljivost] Zajímavost
-> V létě slunce zapadá na severozápadě, v zimě na jihozápadě. Místo západu se tak během roku pomalu posouvá po obzoru. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
+> V létě slunce zapadá na severozápadě, v zimě na jihozápadě. Místo západu se tak během roku pomalu posouvá po obzoru, jako by slunce každý večer hledalo lepší záběr. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
 
 ## Kde se dívat
 
@@ -58,8 +58,8 @@ Přibližné časy západu slunce v polovině měsíce, místního času:
 
 ## Modrá hodinka
 
-Když slunce zapadne, nebe ještě chvíli září. Nejdřív oranžově, pak růžově a nakonec tmavě modře. Tehdy se ve [staré vesnici](/hr/staro-selo/) rozsvítí světla a nad střechami se rozzáří zvonice sv. Rocha.
+Když slunce zapadne, představení nekončí. Nebe ještě chvíli svítí: nejdřív oranžově, pak růžově a nakonec tmavomodře. Tehdy se ve [staré vesnici](/hr/staro-selo/) rozsvítí světla a zvonice sv. Rocha zazáří nad střechami jako poslední pozdrav dne.
 
-## Pošlete nám svůj západ slunce
+## Pošlete nám svůj západ
 
-Pokud jste v Mimicích vyfotili krásný západ slunce, [pošlete nám ho](/hr/kontakt/). Ty nejkrásnější zveřejníme s vaším jménem ve [fotografiích](/hr/fotografije/).
+Pokud jste v Mimicích vyfotili krásný západ slunce, [pošlete nám ho](/hr/kontakt/). Ty nejkrásnější zveřejníme s vaším jménem ve [fotografiích](/hr/fotografije/). Upozorňujeme: konkurence je silná.

@@ -1,7 +1,7 @@
 ---
 title: Zachody słońca
 description: "Zachody słońca w Mimicach: o której słońce zachodzi w poszczególnych miesiącach, gdzie je oglądać i dlaczego naszym zdaniem są najpiękniejsze na świecie."
-lead: "Mówimy, że są najpiękniejsze na świecie. Przyjedźcie i powiedzcie nam, czy mamy rację."
+lead: "Mówimy, że są najpiękniejsze na świecie. Może przesadzamy, ale na razie nikt się nie skarżył. Przyjedźcie i sprawdźcie."
 slikaAlt: "Pomarańczowe niebo nad kanałem, z przodu sosna"
 fotografije:
   - { src: /img/foto/zalazak-sunce-brodica.jpg, opis: "Słońce nad wzgórzami i łódka na złotym morzu" }
@@ -21,16 +21,16 @@ fotografije:
   - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Plaża Kutleša podczas zimowego zachodu słońca" }
 ---
 
-Co wieczór ten sam widok, a nigdy taki sam. Raz niebo jest różowe, innym razem złote, a po burze wszystko widać tak wyraźnie, że wydaje się, iż można dotknąć Braču.
+Co wieczór ten sam widok i nigdy taki sam. Raz niebo jest różowe, raz złote, a po burze wszystko widać tak wyraźnie, że wydaje się, iż można dotknąć Braču ręką. W Mimicach zachód słońca to nie wydarzenie z kalendarza, tylko codzienny obowiązek. Miejscowi widzieli go setki razy i wciąż im mało.
 
-Mimice patrzą na morze w stronę zachodu i południowego zachodu, przez kanał Brački. Dlatego słońce zachodzi u nas w morze i za wyspę, a nie za górę.
+Mimice patrzą na morze w stronę zachodu i południowego zachodu, przez Kanał Brački. Dlatego słońce zachodzi u nas w morze i za wyspę, a nie za górę. Natura najwyraźniej wiedziała, gdzie postawić wieś.
 
 > [!savjet] Nasza rada
-> Usiądźcie pół godziny przed zachodem. I nie odchodźcie, gdy tylko słońce zniknie: najpiękniejsze kolory przychodzą później.
+> Usiądźcie pół godziny przed zachodem. I nie odchodźcie, gdy tylko słońce zniknie: najpiękniejsze kolory przychodzą później, akurat gdy turyści z telefonami ruszają do domu.
 
 ## Kiedy zachodzi słońce
 
-Przybliżone godziny zachodu słońca w połowie miesiąca, czasu miejscowego:
+Przybliżone godziny zachodu słońca w połowie miesiąca, czasu miejscowego. Kolację planujcie według tabeli, a nie odwrotnie:
 
 | Miesiąc | Zachód |
 |---|---|
@@ -47,19 +47,19 @@ Przybliżone godziny zachodu słońca w połowie miesiąca, czasu miejscowego:
 | listopad | 16:29 |
 | grudzień | 16:18 |
 
-Godziny obliczyliśmy dla centrum Mimic. Jeśli na horyzoncie jest wyspa lub góra, słońce znika minutę czy dwie wcześniej. Najpóźniejszy zachód jest około 21 czerwca, około 20:37.
+Godziny obliczyliśmy dla centrum Mimic. Jeśli na horyzoncie jest wyspa albo wzgórze, słońce znika kilka minut wcześniej. Najpóźniejszy zachód jest około 21 czerwca, ok. 20:37.
 
 > [!zanimljivost] Ciekawostka
-> Latem słońce zachodzi na północnym zachodzie, a zimą na południowym zachodzie. Tak w ciągu roku miejsce zachodu powoli przesuwa się po horyzoncie. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
+> Latem słońce zachodzi na północnym zachodzie, a zimą na południowym zachodzie. Miejsce zachodu przesuwa się więc przez rok powoli po horyzoncie, jakby słońce co wieczór szukało lepszego kadru. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
 
-## Gdzie oglądać
+## Gdzie patrzeć
 
 {{PROVJERITI: najljepša mjesta za zalazak sunca u Mimicama — npr. iz starog sela, s plaže, s lučice — i kako do njih doći}}
 
 ## Niebieska godzina
 
-Gdy słońce zajdzie, niebo jeszcze przez chwilę świeci. Najpierw jest pomarańczowe, potem różowe, a potem ciemnoniebieskie. Wtedy w [starej wsi](/hr/staro-selo/) zapalają się światła, a dzwonnica św. Rocha rozświetla się nad dachami.
+Gdy słońce zajdzie, przedstawienie się nie kończy. Niebo jeszcze przez chwilę świeci: najpierw na pomarańczowo, potem na różowo, a w końcu na granatowo. Wtedy w [starej wsi](/hr/staro-selo/) zapalają się światła, a dzwonnica św. Rocha rozświetla się nad dachami, jak ostatnie pożegnanie dnia.
 
-## Przyślijcie nam swój zachód słońca
+## Przyślijcie nam swój zachód
 
-Jeśli zrobiliście piękne zdjęcie zachodu słońca w Mimicach, [przyślijcie je nam](/hr/kontakt/). Najpiękniejsze opublikujemy z Waszym imieniem w [zdjęciach](/hr/fotografije/).
+Jeśli sfotografowaliście piękny zachód słońca w Mimicach, [przyślijcie go nam](/hr/kontakt/). Najpiękniejsze opublikujemy z waszym imieniem w [zdjęciach](/hr/fotografije/). Uprzedzamy: konkurencja jest duża.

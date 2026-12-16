@@ -1,7 +1,7 @@
 ---
 title: Mimice im Winter
 description: "Mimice außerhalb der Saison und im Winter: leere Strände, klares Meer, Sonnenuntergänge schon gegen 16 Uhr und völlige Ruhe. Zum Erholen, Kraftschöpfen und für Arbeit aus der Ferne."
-lead: "Wenn der Sommer geht, bleiben das Meer, die Ruhe und Farben, die Sie im Sommer nie sehen."
+lead: "Wenn der Sommer geht, bleiben das Meer, die Ruhe und Farben, die man im Juli nie sieht. Und der Parkplatz. Der Parkplatz ist endlich frei."
 slikaAlt: "Strand Kutleša bei einem Sonnenuntergang im Winter"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Schnee fällt über dem Hafen Juto" }
 fotografije:
@@ -18,36 +18,36 @@ fotografije:
   - { src: /img/foto/snijeg-cesta.jpg, opis: "Schnee auf dem Weg über dem Meer" }
 ---
 
-Die meisten kennen Mimice aus dem Juli und August. Wir mögen es am liebsten, wenn die Gäste weg sind. Dalmatien ist auch außerhalb der Saison wunderschön, und im Winter erst recht: Die Farben von Meer und Himmel sind dann unglaublich.
+Die meisten kennen Mimice aus Juli und August. Wir lieben es am meisten, wenn die Gäste weg sind, nehmen Sie das bitte nicht persönlich. Dalmatien ist auch außerhalb der Saison wunderschön, im Winter besonders: Die Farben von Meer und Himmel sind dann unglaublich, und der Ort gehört wieder den Möwen, den Katzen und den Einheimischen.
 
-## Farben, die Sie im Sommer nicht sehen
+## Farben, die man im Sommer nicht sieht
 
-Wenn der Sommertrubel vorbei ist, bleibt das Meer kristallklar, und die Strände sind leer. Der Winter ist die Zeit der Farben: Sonnenauf- und -untergänge färben den Himmel über Brač, und bei einem winterlichen Sonnenuntergang werden sogar die Berge über Kutleša rosa. Weht die Bora, wird der Himmel blank geputzt, und Brač auf der anderen Seite des Kanals scheint zum Greifen nah. Kommt ein Unwetter, spielen die Wolken über dem Kanal ein unglaubliches Schauspiel, und die Wellen schlagen gegen die Felsen.
+Wenn der Sommertrubel vorbei ist, bleibt das Meer kristallklar und die Strände leer, als hätte sie jemand für Sie freigehalten. Der Winter ist die Zeit der Farben: Sonnenauf- und -untergänge färben den Himmel über Brač, und beim winterlichen Sonnenuntergang erröten die Berge über Kutleša. Wenn die Bora weht, klart der Himmel auf, und Brač drüben über dem Kanal scheint zum Greifen nah. Wenn ein Unwetter kommt, beginnt über dem Kanal ein unglaubliches Wolkenspiel, und die Wellen schlagen gegen die Felsen, als hätte das Meer etwas Wichtiges zu sagen.
 
-Im Winter geht die Sonne früh unter. Im Dezember schon gegen **16:18**, im Januar gegen **16:41**, und so endet jeder Tag mit einer Vorstellung über Brač. Mehr dazu auf der Seite [Sonnenuntergänge](/de/sonnenuntergaenge/).
+Im Winter geht die Sonne früh unter. Im Dezember schon gegen **16:18**, im Januar gegen **16:41**, also endet jeder Ihrer Tage mit einer Vorstellung über Brač, und zwar noch vor dem Abendessen. Mehr dazu auf der Seite [Sonnenuntergänge](/hr/zalasci-sunca/).
 
 > [!zanimljivost] Wussten Sie schon?
-> Schnee ist in Mimice sehr selten. Fällt er doch einmal, werden die Dächer und der Glockenturm von St. Rochus weiß, das Meer bleibt blau. Video und Fotos finden Sie unten auf der Seite.
+> Schnee ist in Mimice sehr selten. Fällt er doch, werden die Dächer und der Glockenturm von St. Rochus weiß, während das Meer blau bleibt, und für ein, zwei Tage sieht der Ort aus wie eine Postkarte, die sich in der Jahreszeit geirrt hat. Video und Fotos finden Sie unten auf der Seite.
 
 > [!savjet] Unser Tipp
-> Gehen Sie morgens am Strand Juto spazieren, wenn noch niemand da ist. Sie hören nur das Meer und den Kies.
+> Gehen Sie morgens am Strand von Juto spazieren, wenn niemand da ist. Sie hören nur das Meer und den Kies. Angeblich die beste Meditation, die nichts kostet.
 
-## Ruhe für die Arbeit aus der Ferne
+## Ruhe zum Arbeiten aus der Ferne
 
-Wenn Sie ortsunabhängig arbeiten und Stille brauchen, ist Mimice im Winter ein idealer Ort für digitale Nomaden. Kein Gedränge, kein Lärm, keine Parkplatzsuche. Morgens Kaffee mit Meerblick, tagsüber Arbeit, nachmittags ein Spaziergang am Meer oder auf dem Weg Richtung Kosmatica, und zum Schluss der Sonnenuntergang.
+Wenn Sie ortsunabhängig arbeiten und Stille brauchen, ist Mimice im Winter ein idealer Ort für digitale Nomaden. Kein Gedränge, kein Lärm, keine Parkplatzsuche. Morgens Kaffee mit Meerblick, tagsüber Arbeit, nachmittags ein Spaziergang am Meer oder auf dem Weg Richtung Kosmatica, und zum Tagesabschluss der Sonnenuntergang. Kollegen im Videocall werden fragen, ob das ein Hintergrundbild ist. Ist es nicht.
 
-Wenn Sie die Stadt brauchen: Der Bus auf der Küstenstraße fährt in etwa **45–50 Minuten** nach Split.
+Wenn Sie Stadt brauchen, fährt der Bus über die Küstenstraße in etwa **45–50 Minuten** nach Split.
 
-Das Internet ist in Mimice überall schnell, über Glasfaser.
+Das Internet ist in Mimice überall schnell, über Glasfaser, eine Ausrede für verspätete Arbeit gibt es also nicht.
 
-**Aufenthaltserlaubnis:** Wenn Sie nicht Staatsbürger der EU/des EWR oder der Schweiz sind und aus der Ferne für ein Unternehmen arbeiten, das nicht in Kroatien registriert ist, können Sie einen befristeten Aufenthalt als digitaler Nomade beantragen, für höchstens 18 Monate. Der Antrag kann auch online gestellt werden. Die genauen Bedingungen und Unterlagen finden Sie auf der [Seite des Innenministeriums](https://mup.gov.hr/aliens-281621/stay-and-work/286833).
+**Aufenthaltserlaubnis:** Wenn Sie kein Staatsbürger der EU/des EWR oder der Schweiz sind und aus der Ferne für ein Unternehmen arbeiten, das nicht in Kroatien registriert ist, können Sie einen befristeten Aufenthalt als digitaler Nomade beantragen, für höchstens 18 Monate. Der Antrag kann auch online gestellt werden. Die genauen Bedingungen und Unterlagen finden Sie auf der [Website des Innenministeriums](https://mup.gov.hr/aliens-281621/stay-and-work/286833).
 
-## Zum Erholen und Kraftschöpfen
+## Für Erholung und neue Kraft
 
-Mimice im Winter ist für Menschen, die völlige Ruhe brauchen und sich erholen wollen. Sie schlafen beim Rauschen des Meeres ein, gehen so viel spazieren, wie Sie möchten, und der Tag hat keinen Zeitplan. Niemand hetzt Sie.
+Mimice im Winter ist für Menschen, die völlige Ruhe und Erholung brauchen. Sie schlafen beim Rauschen des Meeres, gehen spazieren, so viel Sie wollen, und der Tag hat keinen Zeitplan. Niemand drängt Sie, und die Uhr dürfen Sie getrost zur Wand drehen.
 
 ## Bevor Sie kommen
 
-- **Unterkunft:** Viele Apartments sind nur in der Saison geöffnet. Fragen Sie Ihren Gastgeber, ob man im Winter bleiben kann und ob es eine Heizung gibt.
-- **Kleidung:** Nehmen Sie eine warme Jacke mit. Wenn die Bora weht, kann es kalt werden, auch bei Sonne.
-- **Was im Winter geöffnet hat:** der Laden mit Bäckerei und das Cafe bar Puntari, von 7 bis 20 Uhr.
+- **Unterkunft:** Viele Apartments sind nur in der Saison geöffnet. Fragen Sie den Gastgeber, ob man im Winter bleiben kann und ob es eine Heizung gibt.
+- **Kleidung:** Bringen Sie eine warme Jacke mit. Wenn die Bora weht, kann es kalt sein, auch bei Sonnenschein. Die Bora liest keine Wettervorhersage.
+- **Was im Winter geöffnet hat:** der Laden mit Bäckerei und das Cafe bar Puntari, von 7 bis 20 Uhr. Kaffee und Brot sind also gesichert.

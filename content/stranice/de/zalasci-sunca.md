@@ -1,7 +1,7 @@
 ---
 title: Sonnenuntergänge
 description: "Sonnenuntergänge in Mimice: wann die Sonne in jedem Monat untergeht, wo man zuschaut und warum sie für uns die schönsten der Welt sind."
-lead: "Wir sagen, sie sind die schönsten der Welt. Kommen Sie und sagen Sie uns, ob wir recht haben."
+lead: "Wir sagen, sie sind die schönsten der Welt. Vielleicht übertreiben wir, aber beschwert hat sich bisher niemand. Kommen Sie und prüfen Sie selbst."
 slikaAlt: "Orangefarbener Himmel über dem Kanal, vorne eine Kiefer"
 fotografije:
   - { src: /img/foto/zalazak-sunce-brodica.jpg, opis: "Die Sonne über den Hügeln und ein Boot auf goldenem Meer" }
@@ -21,16 +21,16 @@ fotografije:
   - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Strand Kutleša bei einem Sonnenuntergang im Winter" }
 ---
 
-Jeden Abend dasselbe Bild, und doch nie dasselbe. Einmal ist der Himmel rosa, ein anderes Mal golden, und nach der Bora ist alles so klar, dass man meint, Brač berühren zu können.
+Jeden Abend dasselbe Bild, und nie dasselbe. Einmal ist der Himmel rosa, dann golden, und nach der Bora ist alles so klar, dass man meint, Brač mit der Hand greifen zu können. In Mimice ist der Sonnenuntergang kein Termin im Kalender, sondern eine tägliche Verpflichtung. Die Einheimischen haben ihn hunderte Male gesehen und sind immer noch nicht satt.
 
-Mimice blickt nach Westen und Südwesten aufs Meer, über den Kanal von Brač. Deshalb geht die Sonne bei uns im Meer und hinter der Insel unter, nicht hinter einem Berg.
+Mimice blickt nach Westen und Südwesten aufs Meer, über den Brač-Kanal. Deshalb geht die Sonne bei uns im Meer und hinter der Insel unter, nicht hinter einem Berg. Die Natur wusste offenbar, wo sie das Dorf hinsetzen sollte.
 
 > [!savjet] Unser Tipp
-> Setzen Sie sich eine halbe Stunde vor Sonnenuntergang hin. Und gehen Sie nicht gleich, wenn die Sonne verschwunden ist: Die schönsten Farben kommen danach.
+> Setzen Sie sich eine halbe Stunde vor Sonnenuntergang hin. Und gehen Sie nicht, sobald die Sonne verschwunden ist: Die schönsten Farben kommen danach, genau dann, wenn die Touristen mit den Handys nach Hause gehen.
 
 ## Wann die Sonne untergeht
 
-Ungefähre Zeiten des Sonnenuntergangs zur Monatsmitte, Ortszeit:
+Ungefähre Zeiten des Sonnenuntergangs zur Monatsmitte, Ortszeit. Planen Sie das Abendessen nach der Tabelle, nicht umgekehrt:
 
 | Monat | Sonnenuntergang |
 |---|---|
@@ -47,10 +47,10 @@ Ungefähre Zeiten des Sonnenuntergangs zur Monatsmitte, Ortszeit:
 | November | 16:29 |
 | Dezember | 16:18 |
 
-Wir haben die Zeiten für das Zentrum von Mimice berechnet. Liegt eine Insel oder ein Berg am Horizont, verschwindet die Sonne ein, zwei Minuten früher. Der späteste Sonnenuntergang ist um den 21. Juni, gegen 20:37.
+Die Zeiten haben wir für die Ortsmitte von Mimice berechnet. Liegt eine Insel oder ein Berg am Horizont, verschwindet die Sonne ein paar Minuten früher. Der späteste Sonnenuntergang ist um den 21. Juni, gegen 20:37.
 
 > [!zanimljivost] Wussten Sie schon?
-> Im Sommer geht die Sonne im Nordwesten unter, im Winter im Südwesten. So wandert der Punkt des Sonnenuntergangs im Lauf des Jahres langsam am Horizont entlang. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
+> Im Sommer geht die Sonne im Nordwesten unter, im Winter im Südwesten. So wandert der Punkt des Sonnenuntergangs im Lauf des Jahres langsam über den Horizont, als suche die Sonne jeden Abend ein besseres Motiv. {{PROVJERITI: iza kojeg dijela Brača ili kojeg otoka sunce zalazi u pojedinim mjesecima, gledano iz Mimica}}
 
 ## Wo man zuschaut
 
@@ -58,8 +58,8 @@ Wir haben die Zeiten für das Zentrum von Mimice berechnet. Liegt eine Insel ode
 
 ## Die blaue Stunde
 
-Wenn die Sonne untergegangen ist, leuchtet der Himmel noch eine Weile. Erst orange, dann rosa und dann tiefblau. Dann gehen im [alten Dorf](/hr/staro-selo/) die Lichter an, und der Glockenturm des hl. Rochus leuchtet über den Dächern.
+Wenn die Sonne weg ist, ist die Vorstellung nicht vorbei. Der Himmel leuchtet noch eine Weile: erst orange, dann rosa, dann tiefblau. Dann gehen im [alten Dorf](/hr/staro-selo/) die Lichter an, und der Glockenturm von St. Rochus leuchtet über den Dächern, wie ein letzter Gruß des Tages.
 
 ## Schicken Sie uns Ihren Sonnenuntergang
 
-Wenn Sie in Mimice einen schönen Sonnenuntergang fotografiert haben, [schicken Sie ihn uns](/hr/kontakt/). Die schönsten veröffentlichen wir mit Ihrem Namen unter [Fotos](/hr/fotografije/).
+Wenn Sie in Mimice einen schönen Sonnenuntergang fotografiert haben, [schicken Sie ihn uns](/hr/kontakt/). Die schönsten veröffentlichen wir mit Ihrem Namen in den [Fotos](/hr/fotografije/). Wir warnen Sie: Die Konkurrenz ist groß.
