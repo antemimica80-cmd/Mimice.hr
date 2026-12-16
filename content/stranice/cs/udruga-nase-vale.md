@@ -13,11 +13,11 @@ fotografije:
   - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "První rybářský večer, 1972" }
 ---
 
-Vala je naše slovo pro zátoku. „Naše vale" (naše zátoky) jsou Mimice a Medići, obce, ve kterých žijeme a kam vás zveme na dovolenou.
+Vala je naše slovo pro zátoku. „Naše vale" (naše zátoky) jsou Mimice a Medići, obce, ve kterých žijeme a kam vás zveme na dovolenou. Když se pronajímatelé spojí, vznikne nebezpečně schopná parta: zorganizují rybu, feštu a všechno ostatní, co obec potřebuje.
 
 ## Kdo jsme
 
-**Spolek soukromých pronajímatelů Mimice-Medići „Naše Vale"** byl založen 10. října 2015. Sdružuje hostitele, kteří pronajímají pokoje, apartmány a domy v Mimicích a Medići.
+**Spolek soukromých pronajímatelů Mimice-Medići „Naše Vale"** byl založen 10. října 2015. Sdružuje hostitele, kteří pronajímají pokoje, apartmány a domy v Mimicích a Medići. Jinými slovy: hostitelé, kteří mají rádi svou vesnici a neumějí sedět se založenýma rukama.
 
 Ve spolku jsme se sdružili, jak se píše na jeho webu, protože *„nám záleží na tom, aby naše obce byly v každém ohledu lepší, krásnější a lépe organizované"*.
 

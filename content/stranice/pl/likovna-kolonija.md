@@ -21,7 +21,7 @@ Spacerując po Mimicach, szybko to zauważysz: kamienne postacie przed kościoł
 
 ## Jak to się zaczęło
 
-Lato **1997.** Od **25 lipca do 20 sierpnia** w Mimicach odbywa się **Pierwsze Międzynarodowe Sympozjum Rzeźby**. Pomysł i energia: **Mladenka Mimica**, ceramiczka z Mimic, która mieszka i pracuje w Stuttgarcie.
+Lato **1997.** Od **25 lipca do 20 sierpnia** w Mimicach odbywa się **Pierwsze Międzynarodowe Sympozjum Rzeźby**. Pomysł i energia: **Mladenka Mimica**, ceramiczka z Mimic, która mieszka i pracuje w Stuttgarcie. Kamień przypłynął z Braču, artyści zewsząd, a wieś dostała rzeźby, które zostały na zawsze.
 
 Ośmiu rzeźbiarzy, każdy przed swoim blokiem białego **kamienia z Braču**:
 
@@ -39,7 +39,7 @@ Ośmiu rzeźbiarzy, każdy przed swoim blokiem białego **kamienia z Braču**:
 
 ## Światło, Miłość, Pokój
 
-Kilka lat później odbyło się **II Międzynarodowe Sympozjum Rzeźby**. Siedmiu rzeźbiarzy z Niemiec, Norwegii, Słowenii i Chorwacji pracowało na niewielkim placu wokół kościoła św. Rocha, na temat **Światło, Miłość, Pokój**. Efekt: siedem dużych rzeźb.
+Kilka lat później odbyło się **II Międzynarodowe Sympozjum Rzeźby**. Siedmiu rzeźbiarzy z Niemiec, Norwegii, Słowenii i Chorwacji pracowało na niewielkim placu wokół kościoła św. Rocha, na temat **Światło, Miłość, Pokój**. Efekt: siedem dużych rzeźb. Tematy były wielkie, a miejsca mało, ale rzeźbiarze najwyraźniej nie narzekali.
 
 {{PROVJERITI: točna godina II. simpozija (katalog iz 2012. kaže „prije cijelog desetljeća”)}}
 
@@ -82,4 +82,4 @@ Katalog galerii z 2015 roku wydała sama Kolonia Artystyczna Mimice, w nakładzi
 
 ## Obrazy w kościele św. Rocha
 
-Kolonia ma też własną „salę” w kościele. W [kościele św. Rocha](/hr/crkva-sv-roka/) znajduje się stała kolekcja **„Svevidno svjetlo”** (Wszystkowidzące światło): około pięćdziesięciu obrazów współczesnych malarzy, od Rabuzina po Vežę. Więcej na stronie o kościele.
+Kolonia ma też własną „salę” w kościele. W [kościele św. Rocha](/hr/crkva-sv-roka/) znajduje się stała kolekcja **„Svevidno svjetlo”** (Wszystkowidzące światło): około pięćdziesięciu obrazów współczesnych malarzy, od Rabuzina po Vežę. Więcej na stronie o kościele. Niewiele jest miejsc, gdzie podczas mszy można obejrzeć wystawę.

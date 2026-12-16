@@ -13,7 +13,7 @@ fotografije:
   - { src: /img/foto/spomenik-iseljenicima.jpg, opis: "Das Auswandererdenkmal in der Dämmerung, darunter die beleuchtete Kirche und das Dorf" }
 ---
 
-Wenn Sie von der Küstenstraße ein paar Stufen hinaufsteigen, ändert sich alles. Keine Autos mehr, keine Handtücher auf den Balkonen. Nur Stein, enge Gassen (Kale) und der Blick über die Dächer aufs Meer.
+Wenn Sie von der Küstenstraße ein paar Stufen hinaufsteigen, ändert sich alles. Keine Autos mehr, keine Handtücher auf den Balkonen. Nur Stein, enge Gassen (Kale) und der Blick über die Dächer aufs Meer. Als hätte Sie eine geheime Treppe in ein anderes Jahrhundert geführt.
 
 Das ist das **alte Dorf Mimice** (staro selo). So nennen wir es, und so nennt es auch der Bebauungsplan der Stadt Omiš, der die alten Steinhäuser und das Ortsbild schützt.
 
@@ -31,7 +31,7 @@ Der Stammbaum in unserer [Knjiga općena](/hr/knjiga-opcena/) beginnt mit **Mijo
 
 ## Wie man lebte
 
-Ende des 19. Jahrhunderts lebten im Dorf etwa **200 Menschen**. Man lebte von Weinbergen und Wein. Die Mimičani besaßen **16 Segelschiffe**, mit denen sie den Wein nach Triest brachten, und in Triest hatten sie auch eigene Lokale.
+Ende des 19. Jahrhunderts lebten im Dorf etwa **200 Menschen**. Man lebte von Weinbergen und Wein. Die Mimičani besaßen **16 Segelschiffe**, mit denen sie den Wein nach Triest brachten, und in Triest hatten sie auch eigene Lokale. Ein kleines Dorf mit eigener Flotte und eigenen Lokalen in Triest: nicht schlecht für zweihundert Seelen.
 
 > [!prica] Eine Geschichte
 > Als die Weinberge erkrankten und Dampfschiffe die Segelschiffe ersetzten, kam die Armut. Viele gingen über den Ozean. Aus Mimice gingen mehr Menschen nach Südchile als aus jedem anderen Ort im Gebiet von Omiš.
@@ -50,6 +50,6 @@ Wenn jemand fortging, sang man:
 
 ## Anfahrt
 
-Das alte Dorf liegt oberhalb der Adriatischen Küstenstraße (D8). Man erreicht es zu Fuß, über Treppen und Gassen aus dem unteren Teil des Ortes.
+Das alte Dorf liegt oberhalb der Adriatischen Küstenstraße (D8). Man erreicht es zu Fuß, über Treppen und Gassen aus dem unteren Teil des Ortes. Lassen Sie das Auto unten: Die Gassen sind eng, und die Stufen steigen sich leider nicht von selbst.
 
 {{PROVJERITI: gdje se može parkirati za posjet starom selu i kojim putem je najlakše doći}}

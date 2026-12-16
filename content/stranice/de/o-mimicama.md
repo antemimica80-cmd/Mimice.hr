@@ -1,7 +1,7 @@
 ---
 title: Über Mimice
 description: "Wo Mimice liegt, wie viele Einwohner es hat, wie Natur und Klima sind. Grundlegende Daten über den Ort Mimice an der Riviera von Omiš."
-lead: "Ein kleiner Ort am Meer am Fuß der Omiška Dinara, zwischen Omiš und Makarska."
+lead: "Ein kleiner Ort am Meer, die Omiška Dinara im Rücken, zwischen Omiš und Makarska. Klein genug, dass jeder jeden kennt, schön genug, dass niemand weg will."
 slikaAlt: "Mimice von oben: Häuser zwischen Pinien, das Meer und in der Ferne das Biokovo"
 fotografije:
   - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice von oben: Dächer, der Glockenturm des hl. Rochus und das Meer" }
@@ -14,31 +14,31 @@ fotografije:
 
 ## Lage
 
-Mimice ist ein Ort der **Stadt Omiš** in der **Gespanschaft Split-Dalmatien**. Er liegt im östlichen Teil der **Riviera von Omiš**, die sich südlich und östlich von Omiš bis zum Küstenland von Makarska erstreckt.
+Wenn Sie Mimice auf der Karte suchen, schauen Sie genau hin: Der Ort ist klein, aber gut gelegen. Mimice ist ein Ortsteil der **Stadt Omiš** in der **Gespanschaft Split-Dalmatien**, im östlichen Teil der **Riviera von Omiš**, die sich südlich und östlich von Omiš zum Makarska-Küstenland erstreckt.
 
-- **Nach Omiš:** etwa 13 km auf der Straße (Wikipedia nennt „etwa fünfzehn Kilometer südöstlich der Stadt Omiš").
-- **Nach Makarska:** etwa 24 km auf der Straße.
-- **Nach Split:** etwa 38 km auf der Straße.
-- **Koordinaten des Zentrums:** 43,404° N, 16,813° O.
-- **Fläche des Ortes:** etwa 2,5 km².
+- **Nach Omiš:** etwa 13 km Straße (Wikipedia nennt „etwa fünfzehn Kilometer südöstlich der Stadt Omiš“).
+- **Nach Makarska:** etwa 24 km Straße.
+- **Nach Split:** etwa 38 km Straße.
+- **Koordinaten der Ortsmitte:** 43,404° N, 16,813° E, für alle, die nach den Sternen oder nach GPS reisen.
+- **Fläche:** etwa 2,5 km². Klein, aber alles ist an seinem Platz.
 
 Die Straßenentfernungen sind aus OpenStreetMap-Daten berechnet und ungefähr.
 
-Durch Mimice führt die **Adriatische Küstenstraße (Staatsstraße D8)**. Oberhalb der Straße liegt das alte Dorf mit Steinhäusern, unterhalb Häuser und Apartments, die zum Meer und zu den Stränden hinabsteigen.
+Durch Mimice führt die **Adriatische Küstenstraße (Staatsstraße D8)** und teilt den Ort in zwei Welten. Oberhalb der Straße liegt das alte Dorf mit seinen Steinhäusern, das sich am Berg festhält, unterhalb ziehen sich Häuser und Apartments zum Meer und zu den Stränden hinunter, als könnten sie es kaum erwarten, baden zu gehen.
 
-Die Nachbarorte an der Küste sind **Medići**, **Lokva Rogoznica** (Richtung Omiš) sowie **Marušići** und **Pisak** (Richtung Makarska). Mit Medići teilen wir einige Restaurants und Geschäfte, und gemeinsam sind wir auch Gastgeber von Künstlerkolonien.
+Die Nachbarorte an der Küste sind **Medići**, **Lokva Rogoznica** (Richtung Omiš) sowie **Marušići** und **Pisak** (Richtung Makarska). Mit Medići teilen wir einige Restaurants und Geschäfte, und gemeinsam sind wir Gastgeber der Kunstkolonien. Gute Nachbarn, wie es sich gehört.
 
 ## Ortsteile
 
-Der Bebauungsplan der Stadt Omiš nennt den zentralen, überwiegend bebauten Teil des Ortes **„staro selo Mimice"** (das alte Dorf Mimice). Der Plan schützt die alten Steinhäuser und das Ortsbild.
+Der Bebauungsplan der Stadt Omiš nennt den zentralen, überwiegend bebauten Teil des Ortes **„altes Dorf Mimice“**. Der Plan schützt die alten Steinhäuser und das Ortsbild, was seit Jahrhunderten gut aussieht, darf also nicht leichtfertig verändert werden.
 
 {{PROVJERITI: nazivi zaselaka i dijelova Mimica (npr. uz more, uz cestu, staro selo) — u izvorima nisu pronađeni}}
 
 ## Bevölkerung
 
-Laut den Volkszählungen des Kroatischen Statistikamts hatte Mimice:
+Mimice ist kein großer Ort, und das ist sein großer Vorteil. Laut den Volkszählungen des Kroatischen Statistikamts hatte Mimice:
 
-| Zählungsjahr | Einwohner |
+| Volkszählung | Einwohner |
 |---|---|
 | 1948 | 319 |
 | 1953 | 306 |
@@ -51,32 +51,32 @@ Laut den Volkszählungen des Kroatischen Statistikamts hatte Mimice:
 | 2021 | **241** |
 
 > [!zanimljivost] Wussten Sie schon?
-> Mimice wird seit **1948** als eigener Ort geführt, als es von Lokva Rogoznica abgetrennt wurde. Für frühere Jahre beziehen sich die Zahlen auf den damaligen Teil dieses Ortes. Im Sommer sind wegen der Gäste und der Besitzer von Ferienhäusern deutlich mehr Menschen im Ort.
+> Mimice wird seit **1948** als eigener Ort geführt, als es von Lokva Rogoznica abgetrennt wurde. Für frühere Jahre beziehen sich die Zahlen auf den damaligen Teil dieses Ortes. Im Sommer sind wegen der Gäste und der Besitzer von Ferienhäusern deutlich mehr Menschen hier, die Einwohnerzahl vervielfacht sich also für ein paar Wochen inoffiziell.
 
 ## Natur
 
-Über Mimice erhebt sich die **Omiška Dinara**, ein etwa 16 km langer Bergrücken, der östlich von Omiš parallel zur Küste verläuft. Der höchste Gipfel ist die Kula (864 m). Auf dem benachbarten Teil der Omiška Dinara, oberhalb von Lokva Rogoznica, steht die Kapelle des **hl. Veit** (sv. Vid, 639 m), zu der ein gepflegter Fußweg führt.
+Über Mimice erhebt sich die **Omiška Dinara**, ein etwa 16 km langer Bergrücken, der östlich von Omiš parallel zur Küste verläuft. Sie ist hier ständige Begleiterin: Sie schaut Ihnen beim Baden zu, beim Kaffee und auf dem Rückweg vom Strand. Der höchste Gipfel ist die Kula (864 m). Auf dem benachbarten Teil der Omiška Dinara, oberhalb von Lokva Rogoznica, steht die Kapelle **St. Veit** (sv. Vid, 639 m), zu der ein gepflegter Wanderweg führt.
 
-Die Küste ist kiesig und felsig, mit kleinen Buchten, und das Meer ist sauber und klar. An den Stränden wachsen Pinien und Tamarisken. Die Hänge der Omiška Dinara sind Steinland und Macchia, und der östliche Teil der Omiška Dinara hat in der Vergangenheit mehrmals gebrannt. Deshalb ist der Brandschutz im Sommer besonders wichtig (siehe [Praktische Informationen](/hr/prakticne-informacije/)).
+Die Küste ist kiesig und felsig, mit kleinen Buchten, das Meer sauber und klar. An den Stränden wachsen Pinien und Tamarisken, und sie spenden den wenigen Schatten, der im Sommer Gold wert ist. Die Hänge der Omiška Dinara sind Karst und Macchia, und der östliche Teil der Omiška Dinara hat in der Vergangenheit mehrmals gebrannt. Deshalb ist Brandschutz im Sommer besonders wichtig (siehe [Praktisches](/hr/prakticne-informacije/)).
 
 ## Klima
 
-Mimice hat ein **mediterranes Klima**: lange, heiße und sonnige Sommer und milde, regenreichere Winter. Zum Baden sind Juni, Juli, August und September am angenehmsten. Mai und Oktober eignen sich gut für Spaziergänge, Wanderungen und Ausflüge.
+Mimice hat **mediterranes Klima**: lange, heiße und sonnige Sommer und milde, regenreichere Winter. Für Meer und Baden sind Juni, Juli, August und September am angenehmsten. Mai und Oktober eignen sich für Spaziergänge, Wanderungen und Ausflüge, und, würden die Einheimischen sagen, für alles andere auch.
 
 > [!zanimljivost] Wussten Sie schon?
-> Typisch für diese Küste sind die Winde **Bora** (kalt und stark, vom Land), **Jugo** (feucht, vom Meer, bringt Wellen und Regen) und der sommerliche **Maestral** (erfrischender Wind vom Meer am Nachmittag).
+> Typische Winde an dieser Küste sind die **Bora** (kalt und stark, vom Land), der **Jugo** (feucht, vom Meer, bringt Wellen und Regen) und im Sommer der **Maestral** (eine erfrischende Brise vom Meer am Nachmittag). In Dalmatien weht der Wind nicht einfach: Man spricht über ihn wie über einen Verwandten mit starkem Charakter.
 
 {{PROVJERITI: službeni klimatski podaci (DHMZ) — prosječne mjesečne temperature zraka i mora za Split ili Makarsku}}
 
-Die aktuelle Vorhersage und die Wassertemperatur finden Sie auf der Seite [Wetter und Meer](/hr/prakticne-informacije/#vrijeme).
+Die aktuelle Wettervorhersage und Wassertemperatur finden Sie auf der Seite [Wetter und Meer](/hr/vrijeme-i-more/).
 
 ## Wirtschaft
 
-Früher lebten die Menschen von der Landwirtschaft (Oliven, Wein) und dem Fischfang. Heute leben die meisten vom **Tourismus und der Gastronomie**: Vermietung von Apartments und Ferienhäusern, Restaurants und Cafés.
+Früher lebten die Menschen hier von der Landwirtschaft (Oliven, Wein) und vom Fischfang. Heute leben die meisten vom **Tourismus und der Gastronomie**: Vermietung von Apartments und Ferienhäusern, Restaurants und Cafés. Die Olivenbäume sind geblieben, nur werden sie heute öfter von Gästen bewundert als von Einheimischen geerntet.
 
 ## Die Landwirtschaftsgenossenschaft Mimice
 
-Jahrzehntelang drehte sich das Leben in Mimice um eine Genossenschaft. Sie baute, gab Arbeit, bezahlte Strom und Schule und gab 1972 auch die **Knjiga općena** heraus, die Chronik des Dorfes. Hier einige Geschichten daraus (Seitenzahlen in Klammern).
+Jahrzehntelang drehte sich das Leben in Mimice um eine Genossenschaft. Sie baute, gab Arbeit, bezahlte Strom und Schule und gab 1972 auch die **Knjiga općena** heraus, die Chronik des Dorfes. Hier einige Geschichten daraus (Seitenzahlen in Klammern). Ein kleines Dorf, eine große Genossenschaft, und manche dieser Geschichten klingen heute fast unglaublich.
 
 ### Vor der Genossenschaft: die Kasse in der „Kulica“
 

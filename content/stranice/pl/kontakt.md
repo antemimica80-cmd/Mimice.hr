@@ -1,10 +1,10 @@
 ---
 title: Kontakt
 description: "Skontaktuj się z redakcją mimice.hr: poprawki, propozycje, zdjęcia i pytania o Mimice."
-lead: "Masz poprawkę, propozycję lub zdjęcie? Napisz do nas."
+lead: "Macie poprawkę, propozycję albo zdjęcie? Napiszcie do nas. Każda wiadomość jest mile widziana, nawet ta, która mówi, że się pomyliliśmy."
 ---
 
-Ta strona jest **niezależnym przewodnikiem informacyjnym** po Mimicach. Nie jest oficjalną stroną miasta Omiš ani organizacji turystycznej.
+Ta strona jest **niezależnym przewodnikiem informacyjnym** po Mimicach. Nie jest oficjalną stroną miasta Omiš ani organizacji turystycznej. Piszemy go z miłości do wsi, a nie z obowiązku służbowego.
 
 Chętnie przyjmiemy:
 

@@ -19,11 +19,11 @@ Crkva u Mimicama posvećena je **sv. Roku**. Mramorni oltar posvećen je njemu u
 
 ## Fešta
 
-Dalmatinska **fešta** je proslava cijelog mjesta: misa i procesija, a navečer glazba, ples, ića i pića na otvorenom. Na feštu dolaze i domaći koji žive drugdje, pa je to prilika da se upoznaju ljudi i običaji mjesta.
+Dalmatinska **fešta** je proslava cijelog mjesta: misa i procesija, a navečer glazba, ples, ića i pića na otvorenom. Na feštu dolaze i domaći koji žive drugdje, pa je to prilika da se upoznaju ljudi i običaji mjesta. Tko dođe gladan, ode sit, a tko dođe sam, ode s novim prijateljima.
 
 ## Klapsko pjevanje
 
-**Klapa** je skupina od pet do osam pjevača koji pjevaju višeglasno, **a cappella**, bez pratnje instrumenata. Klapsko pjevanje je od **2012.** na UNESCO-ovu popisu nematerijalne kulturne baštine čovječanstva i zaštićeno je kulturno dobro Republike Hrvatske.
+**Klapa** je skupina od pet do osam pjevača koji pjevaju višeglasno, **a cappella**, bez pratnje instrumenata. Klapsko pjevanje je od **2012.** na UNESCO-ovu popisu nematerijalne kulturne baštine čovječanstva i zaštićeno je kulturno dobro Republike Hrvatske. Ne trebaju im ni mikrofon ni gitara, samo dobro uho i kamena kala koja vraća jeku.
 
 > [!zanimljivost] Zanimljivost
 > U Omišu se od **1967.** održava **Festival dalmatinskih klapa**, najugledniji klapski festival. Svakog srpnja gotovo svaku večer ispunjava omiške ulice. Iz Mimica je do Omiša dvadesetak minuta vožnje. Više u [Događajima](#dogadaji).
@@ -43,6 +43,6 @@ Mimice i Medići domaćini su i likovne kolonije. Slikare privlači isto što i 
 ## Lokalni govor
 
 > [!zanimljivost] Zanimljivost
-> Govor Mimica pripada **ikavskom** govoru (mlađi ikavski, zapadni dijalekt). Govori se *lipo*, *bilo*, *mliko*, a ne *lijepo*, *bijelo*, *mlijeko*. Prepoznatljiv je po mnogo riječi talijanskog i mletačkog podrijetla, kao i u ostatku Dalmacije.
+> Govor Mimica pripada **ikavskom** govoru (mlađi ikavski, zapadni dijalekt). Govori se *lipo*, *bilo*, *mliko*, a ne *lijepo*, *bijelo*, *mlijeko*. Prepoznatljiv je po mnogo riječi talijanskog i mletačkog podrijetla, kao i u ostatku Dalmacije. Ako vam netko kaže da je more „lipo”, nemojte ga ispravljati. U pravu je.
 
 Mali rječnik izraza nalazi se u nastavku stranice. {{PROVJERITI: izraze iz rječnika potvrditi s mještanima Mimica}}

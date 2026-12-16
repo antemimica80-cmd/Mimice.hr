@@ -21,7 +21,7 @@ Wer durch Mimice läuft, merkt es schnell: Steinfiguren vor der Kirche, ein Enge
 
 ## Wie alles begann
 
-Sommer **1997.** Vom **25. Juli bis 20. August** findet in Mimice das **Erste internationale Bildhauersymposium** statt. Idee und Antrieb: **Mladenka Mimica**, Keramikerin aus Mimice, die in Stuttgart lebt und arbeitet.
+Sommer **1997.** Vom **25. Juli bis 20. August** findet in Mimice das **Erste internationale Bildhauersymposium** statt. Idee und Antrieb: **Mladenka Mimica**, Keramikerin aus Mimice, die in Stuttgart lebt und arbeitet. Der Stein kam von Brač, die Künstler von überallher, und das Dorf bekam Skulpturen, die für immer blieben.
 
 Acht Bildhauer, jeder vor seinem Block aus weißem **Brač-Stein**:
 
@@ -39,7 +39,7 @@ Acht Bildhauer, jeder vor seinem Block aus weißem **Brač-Stein**:
 
 ## Licht, Liebe, Frieden
 
-Einige Jahre später folgte das **Zweite internationale Bildhauersymposium**. Sieben Bildhauer aus Deutschland, Norwegen, Slowenien und Kroatien arbeiteten auf dem kleinen Platz rund um die Kirche des hl. Rochus, zum Thema **Licht, Liebe, Frieden**. Das Ergebnis: sieben große Skulpturen.
+Einige Jahre später folgte das **Zweite internationale Bildhauersymposium**. Sieben Bildhauer aus Deutschland, Norwegen, Slowenien und Kroatien arbeiteten auf dem kleinen Platz rund um die Kirche des hl. Rochus, zum Thema **Licht, Liebe, Frieden**. Das Ergebnis: sieben große Skulpturen. Die Themen waren groß, der Platz klein, aber die Bildhauer haben sich offenbar nicht beschwert.
 
 {{PROVJERITI: točna godina II. simpozija (katalog iz 2012. kaže „prije cijelog desetljeća”)}}
 
@@ -82,4 +82,4 @@ Am **26. Juli 2019** wurde die **Via Artistica** eröffnet, eine Straße der Sku
 
 ## Bilder in der Kirche des hl. Rochus
 
-Die Kolonie hat auch einen eigenen „Saal“ in der Kirche. In der [Kirche des hl. Rochus](/hr/crkva-sv-roka/) hängt die ständige Sammlung **„Svevidno svjetlo“** (Allsehendes Licht): rund fünfzig Bilder zeitgenössischer Maler, von Rabuzin bis Veža. Mehr dazu auf der Seite über die Kirche.
+Die Kolonie hat auch einen eigenen „Saal“ in der Kirche. In der [Kirche des hl. Rochus](/hr/crkva-sv-roka/) hängt die ständige Sammlung **„Svevidno svjetlo“** (Allsehendes Licht): rund fünfzig Bilder zeitgenössischer Maler, von Rabuzin bis Veža. Mehr dazu auf der Seite über die Kirche. Es gibt nicht viele Orte, an denen man während der Messe eine Ausstellung sehen kann.

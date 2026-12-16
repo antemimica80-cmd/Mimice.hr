@@ -5,7 +5,7 @@ lead: "Our book about ourselves. The 1972 monograph on Mimice, with the family t
 slikaAlt: "Cover of the Knjiga općena (Miro and Vid Mimica, 1972)"
 ---
 
-In many houses in Mimice there is one thick book on the shelf. It is called the **Knjiga općena**. It tells who we are, where we came from and all the places we went.
+In many houses in Mimice there is one thick book on the shelf. It is called the **Knjiga općena**. It tells who we are, where we came from and all the places we went. If you ever wonder why everyone here has the same surname, the answer is inside, with names, dates and the odd surprise.
 
 ## What the Knjiga općena is
 
@@ -23,7 +23,7 @@ The most precious part is the **family tree**. It contains everyone from Mimice,
 
 ## Where to read it
 
-The book has been **digitised** and can be browsed and downloaded free of charge on the [Mimice story](https://mimice-story.com.hr/knjige/) website. The family tree is there too, continued for the new generations.
+The book has been **digitised** and can be browsed and downloaded free of charge on the [Mimice story](https://mimice-story.com.hr/knjige/) website. The family tree is there too, continued for the new generations. Unlike the printed copy, this one takes up no shelf space.
 
 {{PROVJERITI: može li se tiskani primjerak Knjige općene danas negdje kupiti ili posuditi}}
 

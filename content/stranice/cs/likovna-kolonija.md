@@ -21,7 +21,7 @@ Projděte se Mimicemi a hned si všimnete: kamenné postavy před kostelem, and�
 
 ## Jak to začalo
 
-Léto **1997.** Od **25. července do 20. srpna** se v Mimicích koná **První mezinárodní sochařské sympozium**. Nápad a hnací síla: **Mladenka Mimica**, keramička z Mimic, která žije a pracuje ve Stuttgartu.
+Léto **1997.** Od **25. července do 20. srpna** se v Mimicích koná **První mezinárodní sochařské sympozium**. Nápad a hnací síla: **Mladenka Mimica**, keramička z Mimic, která žije a pracuje ve Stuttgartu. Kámen přišel z Brače, umělci odevšad a vesnice dostala sochy, které tu zůstaly navždy.
 
 Osm sochařů, každý před svým blokem bílého **bračského kamene**:
 
@@ -39,7 +39,7 @@ Osm sochařů, každý před svým blokem bílého **bračského kamene**:
 
 ## Světlo, Láska, Mír
 
-O několik let později přišlo **II. mezinárodní sochařské sympozium**. Sedm sochařů z Německa, Norska, Slovinska a Chorvatska pracovalo na malém prostoru kolem kostela sv. Rocha na téma **Světlo, Láska, Mír**. Výsledek: sedm velkých soch.
+O několik let později přišlo **II. mezinárodní sochařské sympozium**. Sedm sochařů z Německa, Norska, Slovinska a Chorvatska pracovalo na malém prostoru kolem kostela sv. Rocha na téma **Světlo, Láska, Mír**. Výsledek: sedm velkých soch. Témata byla velká a prostor malý, ale sochaři si zjevně nestěžovali.
 
 {{PROVJERITI: točna godina II. simpozija (katalog iz 2012. kaže „prije cijelog desetljeća”)}}
 
@@ -82,4 +82,4 @@ Katalog galerie z roku 2015 vydala sama Umělecká kolonie Mimice v nákladu 700
 
 ## Obrazy v kostele sv. Rocha
 
-Kolonie má i vlastní „sál“ v kostele. V [kostele sv. Rocha](/hr/crkva-sv-roka/) je stálá sbírka **„Svevidno svjetlo“** (Vševidoucí světlo): asi padesát obrazů současných malířů, od Rabuzina po Vežu. Víc na stránce o kostele.
+Kolonie má i vlastní „sál“ v kostele. V [kostele sv. Rocha](/hr/crkva-sv-roka/) je stálá sbírka **„Svevidno svjetlo“** (Vševidoucí světlo): asi padesát obrazů současných malířů, od Rabuzina po Vežu. Víc na stránce o kostele. Málokde si můžete při mši prohlédnout i výstavu.

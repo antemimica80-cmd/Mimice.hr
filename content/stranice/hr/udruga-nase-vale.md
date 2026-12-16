@@ -15,11 +15,11 @@ fotografije:
   - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "Prva ribarska večer, 1972." }
 ---
 
-Vala je naša riječ za uvalu. „Naše vale” su Mimice i Medići, mjesta u kojima živimo i u koja vas zovemo na odmor.
+Vala je naša riječ za uvalu. „Naše vale” su Mimice i Medići, mjesta u kojima živimo i u koja vas zovemo na odmor. Kad se iznajmljivači udruže, nastane opasna ekipa: organiziraju ribu, feštu i sve ostalo što mjestu treba.
 
 ## Tko smo
 
-**Udruga privatnih iznajmljivača Mimice-Medići „Naše Vale”** osnovana je 10. listopada 2015. Okuplja domaćine koji iznajmljuju sobe, apartmane i kuće u Mimicama i Medićima.
+**Udruga privatnih iznajmljivača Mimice-Medići „Naše Vale”** osnovana je 10. listopada 2015. Okuplja domaćine koji iznajmljuju sobe, apartmane i kuće u Mimicama i Medićima. Drugim riječima: domaćini koji vole svoje mjesto i ne znaju sjediti skrštenih ruku.
 
 U udrugu smo se okupili, kako piše na njezinoj stranici, jer *„nam je stalo da naša mjesta budu bolja, ljepša, bolje organizirana u svakom pogledu”*.
 

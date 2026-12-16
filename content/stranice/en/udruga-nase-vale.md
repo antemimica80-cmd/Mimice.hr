@@ -13,11 +13,11 @@ fotografije:
   - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "The first fishermen’s night, 1972" }
 ---
 
-Vala is our word for a cove. "Naše vale" (our coves) are Mimice and Medići, the places where we live and where we invite you on holiday.
+Vala is our word for a cove. "Naše vale" (our coves) are Mimice and Medići, the places where we live and where we invite you on holiday. When hosts join forces, they make a formidable team: they organise fish, parties and whatever else the village needs.
 
 ## Who we are
 
-The **Mimice-Medići private hosts' association "Naše Vale"** was founded on 10 October 2015. It brings together hosts who let rooms, apartments and houses in Mimice and Medići.
+The **Mimice-Medići private hosts' association "Naše Vale"** was founded on 10 October 2015. It brings together hosts who let rooms, apartments and houses in Mimice and Medići. In other words: hosts who love their village and can't sit around with folded arms.
 
 We came together in the association, as its website puts it, because *"we care that our villages are better, more beautiful and better organised in every way"*.
 

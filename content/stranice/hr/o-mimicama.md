@@ -1,7 +1,7 @@
 ---
 title: O Mimicama
 description: "Gdje su Mimice, koliko imaju stanovnika, kakva je priroda i klima. Osnovni podaci o mjestu Mimice na Omiškoj rivijeri."
-lead: "Malo mjesto na moru, s Omiškom Dinarom za leđima. Između Omiša i Makarske."
+lead: "Malo mjesto na moru, s Omiškom Dinarom za leđima, između Omiša i Makarske. Dovoljno malo da se svi znaju, dovoljno lijepo da nitko ne želi otići."
 izvori: [1, 2, 3, 5, 7, 8, 22, 28, 72]
 slika: /img/foto/mimice-panorama.jpg
 slikaAlt: "Mimice odozgo: kuće među borovima, more i u daljini Biokovo"
@@ -16,29 +16,29 @@ fotografije:
 
 ## Položaj
 
-Mimice su naselje u sastavu **Grada Omiša** u **Splitsko-dalmatinskoj županiji**. Nalaze se na istočnom dijelu **Omiške rivijere**, koja se proteže južno i istočno od Omiša prema Makarskom primorju.
+Ako Mimice tražite na karti, gledajte pažljivo: mjesto je malo, ali dobro smješteno. Mimice su naselje u sastavu **Grada Omiša** u **Splitsko-dalmatinskoj županiji**, na istočnom dijelu **Omiške rivijere**, koja se proteže južno i istočno od Omiša prema Makarskom primorju.
 
 - **Do Omiša:** oko 13 km cestom (Wikipedija navodi „petnaestak kilometara jugoistočno od grada Omiša”).
 - **Do Makarske:** oko 24 km cestom.
 - **Do Splita:** oko 38 km cestom.
-- **Koordinate središta:** 43,404° N, 16,813° E.
-- **Površina naselja:** oko 2,5 km².
+- **Koordinate središta:** 43,404° N, 16,813° E, za one koji putuju po zvijezdama ili po GPS-u.
+- **Površina naselja:** oko 2,5 km². Malo, ali sve je na svom mjestu.
 
 Udaljenosti cestom izračunate su iz podataka OpenStreetMapa i približne su.
 
-Kroz Mimice prolazi **Jadranska magistrala (državna cesta D8)**. Iznad ceste je staro selo s kamenim kućama, a ispod nje su kuće i apartmani koji se spuštaju prema moru i plažama.
+Kroz Mimice prolazi **Jadranska magistrala (državna cesta D8)** i dijeli mjesto na dva svijeta. Iznad ceste je staro selo s kamenim kućama, koje se drži planine, a ispod nje su kuće i apartmani koji se spuštaju prema moru i plažama, kao da im se žuri na kupanje.
 
-Susjedna mjesta uz obalu su **Medići**, **Lokva Rogoznica** (prema Omišu) te **Marušići** i **Pisak** (prema Makarskoj). S Medićima dijelimo nekoliko restorana i trgovina, a zajedno smo domaćini i likovnih kolonija.
+Susjedna mjesta uz obalu su **Medići**, **Lokva Rogoznica** (prema Omišu) te **Marušići** i **Pisak** (prema Makarskoj). S Medićima dijelimo nekoliko restorana i trgovina, a zajedno smo domaćini i likovnih kolonija. Dobri susjedi, kako i treba.
 
 ## Dijelovi mjesta
 
-Urbanistički plan Grada Omiša središnji, pretežito izgrađeni dio naselja naziva **„staro selo Mimice”**. Plan štiti stare kamene kuće i izgled naselja.
+Urbanistički plan Grada Omiša središnji, pretežito izgrađeni dio naselja naziva **„staro selo Mimice”**. Plan štiti stare kamene kuće i izgled naselja, pa se ono što je stoljećima dobro izgledalo ne smije olako mijenjati.
 
 {{PROVJERITI: nazivi zaselaka i dijelova Mimica (npr. uz more, uz cestu, staro selo) — u izvorima nisu pronađeni}}
 
 ## Stanovništvo
 
-Prema popisima stanovništva Državnog zavoda za statistiku Mimice su imale:
+Mimice nisu veliko mjesto, i to im je velika prednost. Prema popisima stanovništva Državnog zavoda za statistiku imale su:
 
 | Godina popisa | Stanovnika |
 |---|---|
@@ -53,32 +53,32 @@ Prema popisima stanovništva Državnog zavoda za statistiku Mimice su imale:
 | 2021. | **241** |
 
 > [!zanimljivost] Zanimljivost
-> Mimice se kao zasebno naselje iskazuju od **1948.**, kad su izdvojene iz naselja Lokva Rogoznica. Za ranije godine podaci se odnose na bivši dio tog naselja. Ljeti je u mjestu znatno više ljudi zbog gostiju i vlasnika kuća za odmor.
+> Mimice se kao zasebno naselje iskazuju od **1948.**, kad su izdvojene iz naselja Lokva Rogoznica. Za ranije godine podaci se odnose na bivši dio tog naselja. Ljeti je u mjestu znatno više ljudi zbog gostiju i vlasnika kuća za odmor, pa se broj stanovnika na nekoliko tjedana neslužbeno višestruko poveća.
 
 ## Priroda
 
-Iznad Mimica uzdiže se **Omiška Dinara**, brdo dugo oko 16 km koje se pruža usporedno s obalom istočno od Omiša. Najviši vrh je Kula (864 m). Na susjednom dijelu Omiške Dinare, iznad Lokve Rogoznice, nalazi se crkvica **sv. Vida** (639 m), do koje vodi uređena pješačka staza.
+Iznad Mimica uzdiže se **Omiška Dinara**, brdo dugo oko 16 km koje se pruža usporedno s obalom istočno od Omiša. Ona je ovdje stalni pratitelj: gleda vas dok se kupate, dok pijete kavu i dok se vraćate s mora. Najviši vrh je Kula (864 m). Na susjednom dijelu Omiške Dinare, iznad Lokve Rogoznice, nalazi se crkvica **sv. Vida** (639 m), do koje vodi uređena pješačka staza.
 
-Obala je šljunčana i kamenita, s malim uvalama, a more je čisto i bistro. Uz plaže rastu borovi i tamaris. Obronci Omiške Dinare su kamenjar i makija, a istočni dio Omiške Dinare u prošlosti je više puta gorio. Zato je ljeti zaštita od požara posebno važna (vidi [Praktične informacije](/hr/prakticne-informacije/)).
+Obala je šljunčana i kamenita, s malim uvalama, a more je čisto i bistro. Uz plaže rastu borovi i tamaris, i baš oni daju ono malo hlada koje se ljeti cijeni kao zlato. Obronci Omiške Dinare su kamenjar i makija, a istočni dio Omiške Dinare u prošlosti je više puta gorio. Zato je ljeti zaštita od požara posebno važna (vidi [Praktične informacije](/hr/prakticne-informacije/)).
 
 ## Klima
 
-Mimice imaju **mediteransku klimu**: duga, vruća i sunčana ljeta te blage i kišovitije zime. Za more i kupanje najugodniji su lipanj, srpanj, kolovoz i rujan. Svibanj i listopad su ugodni za šetnje, planinarenje i izlete.
+Mimice imaju **mediteransku klimu**: duga, vruća i sunčana ljeta te blage i kišovitije zime. Za more i kupanje najugodniji su lipanj, srpanj, kolovoz i rujan. Svibanj i listopad su ugodni za šetnje, planinarenje i izlete, a domaći bi rekli i za sve ostalo.
 
 > [!zanimljivost] Zanimljivost
-> Za ovu obalu karakteristični su vjetrovi **bura** (hladan i jak, s kopna), **jugo** (vlažan, s mora, donosi valove i kišu) i ljetni **maestral** (osvježavajući vjetar s mora u popodnevnim satima).
+> Za ovu obalu karakteristični su vjetrovi **bura** (hladan i jak, s kopna), **jugo** (vlažan, s mora, donosi valove i kišu) i ljetni **maestral** (osvježavajući vjetar s mora u popodnevnim satima). U Dalmaciji se za vjetar ne kaže samo da puše: o njemu se razgovara kao o rođaku s jakim karakterom.
 
 {{PROVJERITI: službeni klimatski podaci (DHMZ) — prosječne mjesečne temperature zraka i mora za Split ili Makarsku}}
 
-Aktualna prognoza i temperatura mora nalaze se na stranici [Vrijeme i more](/hr/prakticne-informacije/#vrijeme).
+Aktualna prognoza i temperatura mora nalaze se na stranici [Vrijeme i more](/hr/vrijeme-i-more/).
 
 ## Gospodarstvo
 
-Stanovnici su se nekad bavili poljodjelstvom (masline, vinova loza) i ribarstvom. Danas većina živi od **turizma i ugostiteljstva**: iznajmljivanja apartmana i kuća za odmor, restorana i kafića.
+Stanovnici su se nekad bavili poljodjelstvom (masline, vinova loza) i ribarstvom. Danas većina živi od **turizma i ugostiteljstva**: iznajmljivanja apartmana i kuća za odmor, restorana i kafića. Masline su ostale, samo što ih danas više gledaju gosti nego što ih beru domaćini.
 
 ## Poljoprivredna zadruga Mimice
 
-Desetljećima se život u Mimicama vrtio oko jedne zadruge. Ona je gradila, zapošljavala, plaćala struju i školu, a 1972. izdala je i **Knjigu općenu**, monografiju sela. Evo nekoliko priča iz te knjige (brojevi stranica su u zagradi).
+Desetljećima se život u Mimicama vrtio oko jedne zadruge. Ona je gradila, zapošljavala, plaćala struju i školu, a 1972. izdala je i **Knjigu općenu**, monografiju sela. Evo nekoliko priča iz te knjige (brojevi stranica su u zagradi). Malo selo, velika zadruga, a neke od tih priča danas zvuče gotovo nevjerojatno.
 
 ### Prije zadruge: blagajna u „Kulici”
 

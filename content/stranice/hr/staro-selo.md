@@ -15,7 +15,7 @@ fotografije:
   - { src: /img/foto/spomenik-iseljenicima.jpg, opis: "Spomenik iseljenicima u sumrak, ispod osvijetljena crkva i selo" }
 ---
 
-Kad se s magistrale popnete nekoliko skalina, promijeni se sve. Nema više auta ni ručnika na balkonima. Samo kamen, uske kale i pogled na more preko krovova.
+Kad se s magistrale popnete nekoliko skalina, promijeni se sve. Nema više auta ni ručnika na balkonima. Samo kamen, uske kale i pogled na more preko krovova. Kao da ste nekim tajnim stubištem ušli u drugo stoljeće.
 
 To je **staro selo Mimice**. Tako ga zovemo mi, a tako ga zove i urbanistički plan Grada Omiša, koji štiti stare kamene kuće i izgled sela.
 
@@ -33,7 +33,7 @@ Rodoslovlje u našoj [Knjizi općenoj](/hr/knjiga-opcena/) počinje od **Mije Ta
 
 ## Kako se živjelo
 
-Krajem 19. stoljeća u selu je živjelo oko **200 ljudi**. Živjelo se od vinograda i vina. Mimičani su imali **16 jedrenjaka** kojima su vino vozili do Trsta, a u Trstu su imali i svoje lokale.
+Krajem 19. stoljeća u selu je živjelo oko **200 ljudi**. Živjelo se od vinograda i vina. Mimičani su imali **16 jedrenjaka** kojima su vino vozili do Trsta, a u Trstu su imali i svoje lokale. Malo selo s vlastitom flotom i lokalima u Trstu: za dvjesto duša, nimalo loše.
 
 > [!prica] Priča
 > Kad su vinogradi oboljeli, a jedrenjake zamijenili parobrodi, nastala je neimaština. Mnogi su otišli preko oceana. Iz Mimica je u južni Čile otišlo više ljudi nego iz bilo kojeg drugog mjesta na omiškom području.
@@ -52,6 +52,6 @@ Kad je netko odlazio, pjevalo se:
 
 ## Kako doći
 
-Staro selo je iznad Jadranske magistrale (D8). Do njega se dolazi pješice, skalinama i kalama iz donjeg dijela mjesta.
+Staro selo je iznad Jadranske magistrale (D8). Do njega se dolazi pješice, skalinama i kalama iz donjeg dijela mjesta. Auto ostavite dolje: kale su uske, a skaline, nažalost, ne voze same.
 
 {{PROVJERITI: gdje se može parkirati za posjet starom selu i kojim putem je najlakše doći}}

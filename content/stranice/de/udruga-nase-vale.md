@@ -13,11 +13,11 @@ fotografije:
   - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "Der erste Fischerabend, 1972" }
 ---
 
-Vala ist unser Wort für Bucht. „Naše vale" (unsere Buchten) sind Mimice und Medići, die Orte, in denen wir leben und in die wir Sie in den Urlaub einladen.
+Vala ist unser Wort für Bucht. „Naše vale" (unsere Buchten) sind Mimice und Medići, die Orte, in denen wir leben und in die wir Sie in den Urlaub einladen. Wenn sich Gastgeber zusammentun, entsteht eine gefährlich gute Truppe: Sie organisieren Fisch, Feste und alles, was der Ort sonst braucht.
 
 ## Wer wir sind
 
-Der **Verein der Privatvermieter Mimice-Medići „Naše Vale"** wurde am 10. Oktober 2015 gegründet. Er vereint Gastgeber, die in Mimice und Medići Zimmer, Apartments und Häuser vermieten.
+Der **Verein der Privatvermieter Mimice-Medići „Naše Vale"** wurde am 10. Oktober 2015 gegründet. Er vereint Gastgeber, die in Mimice und Medići Zimmer, Apartments und Häuser vermieten. Mit anderen Worten: Gastgeber, die ihren Ort lieben und nicht die Hände in den Schoß legen können.
 
 Wir haben uns im Verein zusammengeschlossen, wie es auf seiner Website heißt, weil *„uns daran liegt, dass unsere Orte in jeder Hinsicht besser, schöner und besser organisiert sind"*.
 

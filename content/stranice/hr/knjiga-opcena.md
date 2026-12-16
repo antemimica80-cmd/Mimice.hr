@@ -7,7 +7,7 @@ slikaAlt: "Naslovnica Knjige općene (Miro i Vid Mimica, 1972.)"
 izvori: [49, 50, 51, 52, 53]
 ---
 
-U mnogim kućama u Mimicama na polici stoji jedna debela knjiga. Zove se **Knjiga općena**. U njoj piše tko smo, odakle smo došli i kamo smo sve otišli.
+U mnogim kućama u Mimicama na polici stoji jedna debela knjiga. Zove se **Knjiga općena**. U njoj piše tko smo, odakle smo došli i kamo smo sve otišli. Ako se ikad zapitate zašto se ovdje svi prezivaju isto, odgovor je unutra, s imenima, godinama i pokojim iznenađenjem.
 
 ## Što je Knjiga općena
 
@@ -25,7 +25,7 @@ Najdragocjeniji dio je **rodoslovlje**. U njemu su svi Mimičani, od prvoga, **M
 
 ## Gdje je pročitati
 
-Knjiga je **digitalizirana** i besplatno se može prelistati i preuzeti na stranici [Mimice story](https://mimice-story.com.hr/knjige/). Tamo je i rodoslovlje koje se nastavlja i za nove generacije.
+Knjiga je **digitalizirana** i besplatno se može prelistati i preuzeti na stranici [Mimice story](https://mimice-story.com.hr/knjige/). Tamo je i rodoslovlje koje se nastavlja i za nove generacije. Za razliku od tiskanog primjerka, ova ne zauzima mjesto na polici.
 
 {{PROVJERITI: može li se tiskani primjerak Knjige općene danas negdje kupiti ili posuditi}}
 

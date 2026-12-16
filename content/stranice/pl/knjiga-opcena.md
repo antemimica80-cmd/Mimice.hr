@@ -5,7 +5,7 @@ lead: "Nasza księga o nas. Monografia Mimic z 1972 roku z drzewem genealogiczny
 slikaAlt: "Okładka Knjigi općenej (Miro i Vid Mimica, 1972)"
 ---
 
-W wielu domach w Mimicach na półce stoi jedna gruba księga. Nazywa się **Knjiga općena**. Jest w niej zapisane, kim jesteśmy, skąd przyszliśmy i dokąd wszędzie wyjechaliśmy.
+W wielu domach w Mimicach na półce stoi jedna gruba księga. Nazywa się **Knjiga općena**. Jest w niej zapisane, kim jesteśmy, skąd przyszliśmy i dokąd wszędzie wyjechaliśmy. Jeśli kiedyś zastanowicie się, dlaczego wszyscy tu noszą to samo nazwisko, odpowiedź jest w środku, z imionami, datami i niejedną niespodzianką.
 
 ## Czym jest Knjiga općena
 
@@ -23,7 +23,7 @@ Najcenniejszą częścią jest **drzewo genealogiczne**. Są w nim wszyscy miesz
 
 ## Gdzie ją przeczytać
 
-Księga jest **zdigitalizowana** i można ją bezpłatnie przeglądać i pobrać na stronie [Mimice story](https://mimice-story.com.hr/knjige/). Jest tam też drzewo genealogiczne, kontynuowane dla nowych pokoleń.
+Księga jest **zdigitalizowana** i można ją bezpłatnie przeglądać i pobrać na stronie [Mimice story](https://mimice-story.com.hr/knjige/). Jest tam też drzewo genealogiczne, kontynuowane dla nowych pokoleń. W przeciwieństwie do drukowanego egzemplarza ta wersja nie zajmuje miejsca na półce.
 
 {{PROVJERITI: može li se tiskani primjerak Knjige općene danas negdje kupiti ili posuditi}}
 

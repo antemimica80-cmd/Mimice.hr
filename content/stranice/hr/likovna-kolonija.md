@@ -23,7 +23,7 @@ Prošećite Mimicama i brzo ćete primijetiti: kamene figure ispred crkve, anđe
 
 ## Kako je počelo
 
-Ljeto **1997.** U Mimicama se od **25. srpnja do 20. kolovoza** održava **Prvi internacionalni simpozij skulpture**. Ideja i energija: **Mladenka Mimica**, keramičarka iz Mimica koja živi i radi u Stuttgartu.
+Ljeto **1997.** U Mimicama se od **25. srpnja do 20. kolovoza** održava **Prvi internacionalni simpozij skulpture**. Ideja i energija: **Mladenka Mimica**, keramičarka iz Mimica koja živi i radi u Stuttgartu. Kamen je stigao s Brača, umjetnici sa svih strana, a selo je dobilo kipove koji su ostali zauvijek.
 
 Osam kipara, svaki pred svojim blokom bijelog **bračkog kamena**:
 
@@ -41,7 +41,7 @@ Osam kipara, svaki pred svojim blokom bijelog **bračkog kamena**:
 
 ## Svjetlo, Ljubav, Mir
 
-Nekoliko godina kasnije došao je **II. međunarodni simpozij skulpture**. Sedam kipara iz Njemačke, Norveške, Slovenije i Hrvatske radilo je na malom prostoru oko crkve sv. Roka, na temu **Svjetlo, Ljubav, Mir**. Rezultat: sedam velikih skulptura.
+Nekoliko godina kasnije došao je **II. međunarodni simpozij skulpture**. Sedam kipara iz Njemačke, Norveške, Slovenije i Hrvatske radilo je na malom prostoru oko crkve sv. Roka, na temu **Svjetlo, Ljubav, Mir**. Rezultat: sedam velikih skulptura. Teme su bile velike, a prostor malen, ali kipari se, očito, nisu žalili.
 
 {{PROVJERITI: točna godina II. simpozija (katalog iz 2012. kaže „prije cijelog desetljeća”)}}
 
@@ -84,4 +84,4 @@ Katalog galerije iz 2015. izdala je sama Likovna kolonija Mimice, u 700 primjera
 
 ## Slike u crkvi sv. Roka
 
-Kolonija ima i svoju "dvoranu" u crkvi. U [crkvi sv. Roka](/hr/crkva-sv-roka/) je stalna zbirka **„Svevidno svjetlo”**: pedesetak slika suvremenih slikara, od Rabuzina do Veže. Više o tome na stranici o crkvi.
+Kolonija ima i svoju "dvoranu" u crkvi. U [crkvi sv. Roka](/hr/crkva-sv-roka/) je stalna zbirka **„Svevidno svjetlo”**: pedesetak slika suvremenih slikara, od Rabuzina do Veže. Više o tome na stranici o crkvi. Rijetko gdje na misi možete razgledati i izložbu.

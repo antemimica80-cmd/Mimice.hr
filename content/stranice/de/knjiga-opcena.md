@@ -5,7 +5,7 @@ lead: "Unser Buch über uns. Die Monografie über Mimice von 1972, mit dem Stamm
 slikaAlt: "Titelseite der Knjiga općena (Miro und Vid Mimica, 1972)"
 ---
 
-In vielen Häusern in Mimice steht ein dickes Buch im Regal. Es heißt **Knjiga općena**. Darin steht, wer wir sind, woher wir kamen und wohin wir überall gegangen sind.
+In vielen Häusern in Mimice steht ein dickes Buch im Regal. Es heißt **Knjiga općena**. Darin steht, wer wir sind, woher wir kamen und wohin wir überall gegangen sind. Falls Sie sich je fragen, warum hier alle gleich heißen: Die Antwort steht darin, mit Namen, Jahreszahlen und der einen oder anderen Überraschung.
 
 ## Was die Knjiga općena ist
 
@@ -23,7 +23,7 @@ Der wertvollste Teil ist der **Stammbaum**. Darin stehen alle Mimičani, vom ers
 
 ## Wo man es lesen kann
 
-Das Buch ist **digitalisiert** und kann auf der Website [Mimice story](https://mimice-story.com.hr/knjige/) kostenlos durchgeblättert und heruntergeladen werden. Dort gibt es auch den Stammbaum, der für die neuen Generationen fortgeführt wird.
+Das Buch ist **digitalisiert** und kann auf der Website [Mimice story](https://mimice-story.com.hr/knjige/) kostenlos durchgeblättert und heruntergeladen werden. Dort gibt es auch den Stammbaum, der für die neuen Generationen fortgeführt wird. Anders als das gedruckte Exemplar braucht diese Fassung keinen Platz im Regal.
 
 {{PROVJERITI: može li se tiskani primjerak Knjige općene danas negdje kupiti ili posuditi}}
 

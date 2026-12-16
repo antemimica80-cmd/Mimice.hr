@@ -17,11 +17,11 @@ The church in Mimice is dedicated to **St Roch** (sv. Roko). The marble altar wa
 
 ## The festa
 
-A Dalmatian **festa** is a celebration for the whole village: mass and a procession, then in the evening music, dancing, food and drink in the open air. Locals who live elsewhere come home for the festa, so it is a chance to meet the people and customs of the place.
+A Dalmatian **festa** is a celebration for the whole village: mass and a procession, then in the evening music, dancing, food and drink in the open air. Locals who live elsewhere come home for the festa, so it is a chance to meet the people and customs of the place. Whoever comes hungry leaves full, and whoever comes alone leaves with new friends.
 
 ## Klapa singing
 
-A **klapa** is a group of five to eight singers who sing in harmony, **a cappella**, without instruments. Klapa singing has been on UNESCO's list of the intangible cultural heritage of humanity since **2012** and is protected cultural heritage of the Republic of Croatia.
+A **klapa** is a group of five to eight singers who sing in harmony, **a cappella**, without instruments. Klapa singing has been on UNESCO's list of the intangible cultural heritage of humanity since **2012** and is protected cultural heritage of the Republic of Croatia. They need neither microphone nor guitar, just a good ear and a stone lane that sends the echo back.
 
 > [!zanimljivost] Did you know?
 > Since **1967**, Omiš has hosted the **Festival of Dalmatian Klapa**, the most prestigious klapa festival. Every July it fills the streets of Omiš almost every evening. Omiš is about twenty minutes' drive from Mimice. More in [Events](#dogadaji).
@@ -41,6 +41,6 @@ Mimice and Medići also host an art colony. Painters are drawn by the same thing
 ## The local dialect
 
 > [!zanimljivost] Did you know?
-> The speech of Mimice belongs to the **Ikavian** dialect (Younger Ikavian, Western dialect). People say *lipo*, *bilo*, *mliko* rather than *lijepo*, *bijelo*, *mlijeko* (beautiful, white, milk). Like the rest of Dalmatia, it is full of words of Italian and Venetian origin.
+> The speech of Mimice belongs to the **Ikavian** dialect (Younger Ikavian, Western dialect). People say *lipo*, *bilo*, *mliko* rather than *lijepo*, *bijelo*, *mlijeko* (beautiful, white, milk). Like the rest of Dalmatia, it is full of words of Italian and Venetian origin. If someone tells you the sea is "lipo", don't correct them. They're right.
 
 A small glossary of expressions follows below. {{PROVJERITI: izraze iz rječnika potvrditi s mještanima Mimica}}

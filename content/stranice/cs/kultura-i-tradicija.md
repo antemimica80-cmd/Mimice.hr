@@ -17,11 +17,11 @@ Kostel v Mimicích je zasvěcen **sv. Rochovi** (sv. Roko). Mramorový oltář b
 
 ## Fešta
 
-Dalmatská **fešta** je oslava celé obce: mše a procesí, večer pak hudba, tanec, jídlo a pití pod širým nebem. Na feštu přijíždějí i místní, kteří žijí jinde, takže je to příležitost poznat lidi a zvyky obce.
+Dalmatská **fešta** je oslava celé obce: mše a procesí, večer pak hudba, tanec, jídlo a pití pod širým nebem. Na feštu přijíždějí i místní, kteří žijí jinde, takže je to příležitost poznat lidi a zvyky obce. Kdo přijde hladový, odejde sytý, a kdo přijde sám, odejde s novými přáteli.
 
 ## Klapový zpěv
 
-**Klapa** je skupina pěti až osmi zpěváků, kteří zpívají vícehlasně, **a cappella**, bez doprovodu nástrojů. Klapový zpěv je od roku **2012** na seznamu nehmotného kulturního dědictví lidstva UNESCO a je chráněným kulturním statkem Chorvatské republiky.
+**Klapa** je skupina pěti až osmi zpěváků, kteří zpívají vícehlasně, **a cappella**, bez doprovodu nástrojů. Klapový zpěv je od roku **2012** na seznamu nehmotného kulturního dědictví lidstva UNESCO a je chráněným kulturním statkem Chorvatské republiky. Nepotřebují mikrofon ani kytaru, jen dobrý sluch a kamennou uličku, která vrací ozvěnu.
 
 > [!zanimljivost] Zajímavost
 > V Omiši se od roku **1967** koná **Festival dalmatských klap**, nejprestižnější klapový festival. Každý červenec téměř každý večer naplní ulice Omiše. Z Mimic je to do Omiše asi dvacet minut jízdy. Více v [Akcích](#dogadaji).
@@ -41,6 +41,6 @@ Mimice a Medići hostí i výtvarnou kolonii. Malíře přitahuje totéž co ná
 ## Místní nářečí
 
 > [!zanimljivost] Zajímavost
-> Mluva Mimic patří k **ikavskému** nářečí (mladší ikavština, západní dialekt). Říká se *lipo*, *bilo*, *mliko*, nikoli *lijepo*, *bijelo*, *mlijeko* (krásně, bílé, mléko). Stejně jako ve zbytku Dalmácie je v ní mnoho slov italského a benátského původu.
+> Mluva Mimic patří k **ikavskému** nářečí (mladší ikavština, západní dialekt). Říká se *lipo*, *bilo*, *mliko*, nikoli *lijepo*, *bijelo*, *mlijeko* (krásně, bílé, mléko). Stejně jako ve zbytku Dalmácie je v ní mnoho slov italského a benátského původu. Když vám někdo řekne, že moře je „lipo“, neopravujte ho. Má pravdu.
 
 Malý slovníček výrazů najdete níže na této stránce. {{PROVJERITI: izraze iz rječnika potvrditi s mještanima Mimica}}

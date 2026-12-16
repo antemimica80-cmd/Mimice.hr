@@ -5,7 +5,7 @@ lead: "Naše kniha o nás. Monografie Mimic z roku 1972 s rodokmenem všech Mimi
 slikaAlt: "Obálka Knjigy općeny (Miro a Vid Mimica, 1972)"
 ---
 
-V mnoha domech v Mimicích stojí na polici jedna tlustá kniha. Jmenuje se **Knjiga općena**. Píše se v ní, kdo jsme, odkud jsme přišli a kam všude jsme odešli.
+V mnoha domech v Mimicích stojí na polici jedna tlustá kniha. Jmenuje se **Knjiga općena**. Píše se v ní, kdo jsme, odkud jsme přišli a kam všude jsme odešli. Pokud vás někdy napadne, proč se tu všichni jmenují stejně, odpověď je uvnitř, se jmény, letopočty a nejedním překvapením.
 
 ## Co je Knjiga općena
 
@@ -23,7 +23,7 @@ Nejcennější částí je **rodokmen**. Jsou v něm všichni Mimičané, od prv
 
 ## Kde si ji přečíst
 
-Kniha je **digitalizovaná** a lze ji zdarma prolistovat a stáhnout na webu [Mimice story](https://mimice-story.com.hr/knjige/). Je tam i rodokmen, který pokračuje pro nové generace.
+Kniha je **digitalizovaná** a lze ji zdarma prolistovat a stáhnout na webu [Mimice story](https://mimice-story.com.hr/knjige/). Je tam i rodokmen, který pokračuje pro nové generace. Na rozdíl od tištěného výtisku tahle verze nezabírá místo v knihovně.
 
 {{PROVJERITI: može li se tiskani primjerak Knjige općene danas negdje kupiti ili posuditi}}
 

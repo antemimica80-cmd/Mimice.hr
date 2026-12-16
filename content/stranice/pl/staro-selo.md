@@ -13,7 +13,7 @@ fotografije:
   - { src: /img/foto/spomenik-iseljenicima.jpg, opis: "Pomnik emigrantów o zmierzchu, poniżej oświetlony kościół i wieś" }
 ---
 
-Wystarczy wejść kilka stopni w górę od magistrali, a wszystko się zmienia. Nie ma już samochodów ani ręczników na balkonach. Tylko kamień, wąskie uliczki (kale) i widok na morze ponad dachami.
+Wystarczy wejść kilka stopni w górę od magistrali, a wszystko się zmienia. Nie ma już samochodów ani ręczników na balkonach. Tylko kamień, wąskie uliczki (kale) i widok na morze ponad dachami. Jakby jakieś tajemne schody zaprowadziły was do innego stulecia.
 
 To **stara wieś Mimice** (staro selo). Tak ją nazywamy my i tak nazywa ją plan zagospodarowania miasta Omiš, który chroni stare kamienne domy i wygląd wsi.
 
@@ -31,7 +31,7 @@ Drzewo genealogiczne w naszej [Knjidze općenej](/hr/knjiga-opcena/) zaczyna si�
 
 ## Jak się żyło
 
-Pod koniec XIX wieku we wsi mieszkało około **200 osób**. Żyło się z winnic i wina. Mieszkańcy Mimic mieli **16 żaglowców**, którymi wozili wino do Triestu, a w Trieście mieli też własne lokale.
+Pod koniec XIX wieku we wsi mieszkało około **200 osób**. Żyło się z winnic i wina. Mieszkańcy Mimic mieli **16 żaglowców**, którymi wozili wino do Triestu, a w Trieście mieli też własne lokale. Mała wieś z własną flotą i lokalami w Trieście: całkiem nieźle jak na dwieście dusz.
 
 > [!prica] Historia
 > Gdy winnice zachorowały, a żaglowce zastąpiły parowce, przyszła bieda. Wielu wyjechało za ocean. Z Mimic do południowego Chile wyjechało więcej ludzi niż z jakiejkolwiek innej miejscowości w okolicy Omišu.
@@ -50,6 +50,6 @@ Gdy ktoś wyjeżdżał, śpiewano:
 
 ## Jak dojść
 
-Stara wieś leży nad Magistralą Adriatycką (D8). Dochodzi się do niej pieszo, schodami i uliczkami z dolnej części miejscowości.
+Stara wieś leży nad Magistralą Adriatycką (D8). Dochodzi się do niej pieszo, schodami i uliczkami z dolnej części miejscowości. Samochód zostawcie na dole: uliczki są wąskie, a schody niestety same się nie pokonają.
 
 {{PROVJERITI: gdje se može parkirati za posjet starom selu i kojim putem je najlakše doći}}

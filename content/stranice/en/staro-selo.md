@@ -13,7 +13,7 @@ fotografije:
   - { src: /img/foto/spomenik-iseljenicima.jpg, opis: "Monument to the emigrants at dusk, the lit church and village below" }
 ---
 
-Climb a few steps up from the coastal road and everything changes. No more cars, no more towels on the balconies. Just stone, narrow lanes (kale) and a view of the sea over the rooftops.
+Climb a few steps up from the coastal road and everything changes. No more cars, no more towels on the balconies. Just stone, narrow lanes (kale) and a view of the sea over the rooftops. It's as if a secret staircase had taken you into another century.
 
 This is the **old village of Mimice** (staro selo). That's what we call it, and that's what the Town of Omiš's urban plan calls it too; the plan protects the old stone houses and the look of the village.
 
@@ -31,7 +31,7 @@ The family tree in our [Knjiga općena](/hr/knjiga-opcena/) begins with **Mijo T
 
 ## How people lived
 
-At the end of the 19th century about **200 people** lived in the village. They lived from vineyards and wine. The people of Mimice had **16 sailing ships** that carried their wine to Trieste, and they had their own taverns in Trieste too.
+At the end of the 19th century about **200 people** lived in the village. They lived from vineyards and wine. The people of Mimice had **16 sailing ships** that carried their wine to Trieste, and they had their own taverns in Trieste too. A small village with its own fleet and its own bars in Trieste: not bad for two hundred souls.
 
 > [!prica] A story
 > When the vineyards fell ill and steamships replaced the sailing ships, poverty set in. Many went across the ocean. More people left Mimice for southern Chile than any other place in the Omiš area.
@@ -50,6 +50,6 @@ When someone left, people sang:
 
 ## Getting there
 
-The old village is above the Adriatic coastal road (D8). You reach it on foot, by the steps and lanes from the lower part of the village.
+The old village is above the Adriatic coastal road (D8). You reach it on foot, by the steps and lanes from the lower part of the village. Leave the car below: the lanes are narrow and the steps, sadly, don't climb themselves.
 
 {{PROVJERITI: gdje se može parkirati za posjet starom selu i kojim putem je najlakše doći}}

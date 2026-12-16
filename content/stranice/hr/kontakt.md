@@ -1,10 +1,10 @@
 ---
 title: Kontakt
 description: "Kontaktirajte uredništvo stranice mimice.hr: ispravci, prijedlozi, fotografije i pitanja o Mimicama."
-lead: "Imate ispravak, prijedlog ili fotografiju? Pišite nam."
+lead: "Imate ispravak, prijedlog ili fotografiju? Pišite nam. Svaka poruka nam je draga, čak i ona koja kaže da smo pogriješili."
 ---
 
-Ova stranica je **neovisni informativni vodič** o Mimicama. Nije službena stranica Grada Omiša ni Turističke zajednice.
+Ova stranica je **neovisni informativni vodič** o Mimicama. Nije službena stranica Grada Omiša ni Turističke zajednice. Pišemo ga iz ljubavi prema mjestu, a ne po službenoj dužnosti.
 
 Rado ćemo primiti:
 

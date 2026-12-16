@@ -13,7 +13,7 @@ fotografije:
   - { src: /img/foto/spomenik-iseljenicima.jpg, opis: "Pomník vystěhovalcům za soumraku, pod ním osvětlený kostel a vesnice" }
 ---
 
-Stačí vystoupat od magistrály pár schodů a všechno se změní. Žádná auta, žádné ručníky na balkonech. Jen kámen, úzké uličky (kale) a výhled na moře přes střechy.
+Stačí vystoupat od magistrály pár schodů a všechno se změní. Žádná auta, žádné ručníky na balkonech. Jen kámen, úzké uličky (kale) a výhled na moře přes střechy. Jako by vás nějaké tajné schodiště zavedlo do jiného století.
 
 To je **stará vesnice Mimice** (staro selo). Tak jí říkáme my a tak ji nazývá i územní plán města Omiš, který chrání staré kamenné domy a vzhled vesnice.
 
@@ -31,7 +31,7 @@ Rodokmen v naší [Knjiga općena](/hr/knjiga-opcena/) začíná u **Mija Tavri�
 
 ## Jak se žilo
 
-Koncem 19. století žilo ve vesnici asi **200 lidí**. Živili se vinicemi a vínem. Mimičané měli **16 plachetnic**, kterými vozili víno do Terstu, a v Terstu měli i vlastní podniky.
+Koncem 19. století žilo ve vesnici asi **200 lidí**. Živili se vinicemi a vínem. Mimičané měli **16 plachetnic**, kterými vozili víno do Terstu, a v Terstu měli i vlastní podniky. Malá vesnice s vlastní flotilou a podniky v Terstu: na dvě stě duší vůbec ne špatné.
 
 > [!prica] Příběh
 > Když vinice onemocněly a plachetnice nahradily parníky, přišla bída. Mnozí odešli za oceán. Z Mimic odešlo do jižního Chile víc lidí než z kterékoli jiné obce v okolí Omiše.
@@ -50,6 +50,6 @@ Když někdo odcházel, zpívalo se:
 
 ## Jak se sem dostat
 
-Stará vesnice leží nad Jadranskou magistrálou (D8). Dojdete k ní pěšky, po schodech a uličkách z dolní části obce.
+Stará vesnice leží nad Jadranskou magistrálou (D8). Dojdete k ní pěšky, po schodech a uličkách z dolní části obce. Auto nechte dole: uličky jsou úzké a schody bohužel samy nevyjdou.
 
 {{PROVJERITI: gdje se može parkirati za posjet starom selu i kojim putem je najlakše doći}}

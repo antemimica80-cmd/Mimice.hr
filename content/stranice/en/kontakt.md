@@ -1,10 +1,10 @@
 ---
 title: Contact
 description: "Contact the editors of mimice.hr: corrections, suggestions, photos and questions about Mimice."
-lead: "Spotted a mistake, have a suggestion or a photo? Write to us."
+lead: "Got a correction, a suggestion or a photo? Write to us. Every message is welcome, even the one telling us we got something wrong."
 ---
 
-This site is an **independent information guide** to Mimice. It is not the official site of the Town of Omiš or of the Tourist Board.
+This site is an **independent information guide** to Mimice. It is not the official site of the Town of Omiš or of the Tourist Board. We write it out of love for the village, not out of official duty.
 
 We are happy to receive:
 

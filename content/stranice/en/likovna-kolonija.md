@@ -21,7 +21,7 @@ Walk through Mimice and you'll notice it fast: stone figures outside the church,
 
 ## How it started
 
-Summer **1997.** From **25 July to 20 August**, Mimice hosts the **First International Sculpture Symposium**. The idea and the drive behind it: **Mladenka Mimica**, a ceramic artist from Mimice who lives and works in Stuttgart.
+Summer **1997.** From **25 July to 20 August**, Mimice hosts the **First International Sculpture Symposium**. The idea and the drive behind it: **Mladenka Mimica**, a ceramic artist from Mimice who lives and works in Stuttgart. The stone came from Brač, the artists from all over, and the village got sculptures that stayed for good.
 
 Eight sculptors, each with a block of white **Brač stone**:
 
@@ -39,7 +39,7 @@ Eight sculptors, each with a block of white **Brač stone**:
 
 ## Light, Love, Peace
 
-A few years later came the **Second International Sculpture Symposium**. Seven sculptors from Germany, Norway, Slovenia and Croatia worked in the small space around St Roch's Church, on one theme: **Light, Love, Peace**. The result: seven large sculptures.
+A few years later came the **Second International Sculpture Symposium**. Seven sculptors from Germany, Norway, Slovenia and Croatia worked in the small space around St Roch's Church, on one theme: **Light, Love, Peace**. The result: seven large sculptures. The themes were big and the space was small, but the sculptors, evidently, didn't complain.
 
 {{PROVJERITI: točna godina II. simpozija (katalog iz 2012. kaže „prije cijelog desetljeća”)}}
 
@@ -82,4 +82,4 @@ On **26 July 2019**, the **Via Artistica** sculpture road opened. Works from the
 
 ## Paintings in St Roch's Church
 
-The colony has a room of its own inside the church, too. [St Roch's Church](/hr/crkva-sv-roka/) houses a permanent collection called **"Svevidno svjetlo"** (All-Seeing Light): about fifty paintings by contemporary artists, from Rabuzin to Veža. More on the church page.
+The colony has a room of its own inside the church, too. [St Roch's Church](/hr/crkva-sv-roka/) houses a permanent collection called **"Svevidno svjetlo"** (All-Seeing Light): about fifty paintings by contemporary artists, from Rabuzin to Veža. More on the church page. There aren't many places where you can see an exhibition during Mass.

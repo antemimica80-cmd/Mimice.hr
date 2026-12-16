@@ -13,11 +13,11 @@ fotografije:
   - { src: /img/foto/povijest-1972-prva-ribarska.jpg, opis: "Pierwszy wieczór rybacki, 1972" }
 ---
 
-Vala to nasze słowo na zatokę. „Naše vale" (nasze zatoki) to Mimice i Medići, miejscowości, w których mieszkamy i do których zapraszamy Was na wypoczynek.
+Vala to nasze słowo na zatokę. „Naše vale" (nasze zatoki) to Mimice i Medići, miejscowości, w których mieszkamy i do których zapraszamy Was na wypoczynek. Gdy gospodarze się zjednoczą, powstaje groźna ekipa: organizują rybę, feštę i wszystko inne, czego wsi trzeba.
 
 ## Kim jesteśmy
 
-**Stowarzyszenie prywatnych gospodarzy Mimice-Medići „Naše Vale"** założono 10 października 2015 roku. Zrzesza gospodarzy, którzy wynajmują pokoje, apartamenty i domy w Mimicach i Medići.
+**Stowarzyszenie prywatnych gospodarzy Mimice-Medići „Naše Vale"** założono 10 października 2015 roku. Zrzesza gospodarzy, którzy wynajmują pokoje, apartamenty i domy w Mimicach i Medići. Innymi słowy: gospodarze, którzy kochają swoją wieś i nie potrafią siedzieć z założonymi rękami.
 
 Zrzeszyliśmy się, jak czytamy na stronie stowarzyszenia, bo *„zależy nam, by nasze miejscowości były lepsze, piękniejsze i pod każdym względem lepiej zorganizowane"*.
 
