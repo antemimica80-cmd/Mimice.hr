@@ -40,9 +40,9 @@ Pokud pracujete na dálku a potřebujete ticho, Mimice v zimě jsou ideální m�
 
 Když potřebujete město, autobus po pobřežní silnici jede do Splitu asi **45–50 minut**.
 
-{{PROVJERITI: brzina i pouzdanost interneta u apartmanima zimi}}
+Internet je v Mimicích všude rychlý, přes optiku.
 
-{{PROVJERITI: uvjeti hrvatske dozvole boravka za digitalne nomade (službeni izvor MUP-a)}}
+**Povolení k pobytu:** pokud nejste občanem EU/EHP nebo Švýcarska a pracujete na dálku pro firmu, která není registrovaná v Chorvatsku, můžete požádat o přechodný pobyt pro digitální nomády, nejvýše na 18 měsíců. Žádost lze podat i online. Přesné podmínky a dokumenty si ověřte na [stránce ministerstva vnitra](https://mup.gov.hr/aliens-281621/stay-and-work/286833).
 
 ## Na odpočinek a zotavení
 
@@ -52,5 +52,4 @@ Mimice v zimě jsou pro lidi, kteří potřebují naprostý klid a chtějí se z
 
 - **Ubytování:** mnoho apartmánů funguje jen v sezóně. Zeptejte se hostitele, jestli se dá zůstat i v zimě a jestli je tam topení.
 - **Oblečení:** vezměte si teplou bundu. Když fouká bóra, umí být zima, i když svítí slunce.
-
-{{PROVJERITI: što radi zimi u Mimicama (dućan, pekara, kafići, restorani) i radno vrijeme}}
+- **Co je v zimě otevřené:** obchod s pekárnou a Cafe bar Puntari, od 7 do 20 hodin.

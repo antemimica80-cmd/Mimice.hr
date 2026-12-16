@@ -2,7 +2,7 @@
 title: Praktično
 description: "Trgovine, ljekarna, ambulanta u Omišu, vremenska prognoza i temperatura mora, hitni brojevi i česta pitanja o Mimicama."
 lead: "Ono što nas gosti najčešće pitaju: gdje je dućan i ljekarna, kakvo je vrijeme, koga zvati kad zatreba."
-izvori: [5, 62, 29, 35, 36, 38, 39, 65]
+izvori: [5, 62, 29, 35, 36, 38, 39, 65, 85]
 slika: /img/foto/mol-i-mjesto.jpg
 slikaAlt: "Kameni mol, bistro more i Mimice ispod stijena"
 ---
@@ -13,8 +13,8 @@ U Mimicama i Medićima ima nekoliko restorana i trgovina. Pošta je u Mimicama, 
 
 | Usluga | Gdje | Napomena |
 |---|---|---|
-| Trgovina | Supermarket na magistrali, odmah do Caffe bara Puntari | Radi **od 7 do 22 sata**. 10 min hoda od Juta, 15 od Kutleše. |
-| Pekara | U sklopu dućana na magistrali | Od 7 do 22 sata |
+| Trgovina | Supermarket na magistrali, odmah do Caffe bara Puntari | Radi **od 7 do 22 sata**, zimi od 7 do 20. 10 min hoda od Juta, 15 od Kutleše. |
+| Pekara | U sklopu dućana na magistrali | Od 7 do 22 sata, zimi od 7 do 20 |
 | Ljekarna | {{PROVJERITI: najbliža ljekarna (Omiš/Marušići?), adresa, radno vrijeme, dežurna ljekarna}} | |
 | Bankomat | {{PROVJERITI: ima li bankomat u Mimicama; najbliži}} | |
 | Pošta | Uz supermarket na magistrali | Radi **od 7 do 11 sati**. Poštanski broj Mimica: **21318** |

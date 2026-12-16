@@ -33,7 +33,7 @@ In Mimice itself:
 - **up in the village:** Carevi Dvori restaurant.
 
 > [!savjet] Our tip
-> We buy bread and pastries at the shop on the coastal road, which has a bakery inside (open from 7 am to 10 pm).
+> We buy bread and pastries at the shop on the coastal road, which has a bakery inside (open from 7 am to 10 pm, in winter until 8 pm).
 
 {{PROVJERITI: radno vrijeme i sezona za svaki kafić i restoran}}
 

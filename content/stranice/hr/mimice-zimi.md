@@ -4,7 +4,7 @@ description: "Mimice izvan sezone i zimi: prazne plaže, bistro more, zalasci ve
 lead: "Kad ljeto ode, ostanu more, mir i boje koje ljeti ne vidite."
 slika: /img/foto/svitanje-biokovo.jpg
 slikaAlt: "Svitanje, Biokovo se zarumenilo"
-izvori: [32, 60, 63, 78]
+izvori: [32, 60, 63, 78, 85, 86]
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Snijeg pada nad lukom Juto" }
 fotografije:
   - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Izlazak sunca na plaži" }
@@ -42,9 +42,9 @@ Ako radite na daljinu i trebate tišinu, Mimice zimi su idealno mjesto za digita
 
 Kad trebate grad, autobus po magistrali do Splita vozi oko **45–50 minuta**.
 
-{{PROVJERITI: brzina i pouzdanost interneta u apartmanima zimi}}
+Internet je u Mimicama svugdje brz, preko optike.
 
-{{PROVJERITI: uvjeti hrvatske dozvole boravka za digitalne nomade (službeni izvor MUP-a)}}
+**Dozvola boravka:** ako niste državljanin EU/EGP-a ili Švicarske, a radite na daljinu za tvrtku koja nije registrirana u Hrvatskoj, možete zatražiti privremeni boravak za digitalne nomade, najviše do 18 mjeseci. Zahtjev se može predati i online. Točne uvjete i dokumente provjerite na [stranici MUP-a](https://mup.gov.hr/gradjani-281562/moji-dokumenti-281563/stranci-333/privremeni-boravak-u-svrhu-boravka-digitalnih-nomada/286832).
 
 ## Za odmor i oporavak
 
@@ -54,5 +54,4 @@ Mimice zimi su za ljude koji trebaju potpuni mir i oporavak. Spavate uz zvuk mor
 
 - **Smještaj:** mnogi apartmani rade samo u sezoni. Pitajte domaćina može li se ostati zimi i ima li grijanje.
 - **Odjeća:** ponesite toplu jaknu. Kad puše bura, zna biti hladno, iako je sunčano.
-
-{{PROVJERITI: što radi zimi u Mimicama (dućan, pekara, kafići, restorani) i radno vrijeme}}
+- **Što radi zimi:** dućan s pekarom i Cafe bar Puntari, od 7 do 20 sati.

@@ -2,7 +2,7 @@
 title: Hrana i piće
 description: "Gdje jesti u Mimicama i okolici: konobe, restorani, kafići i pekare. Lokalna jela (pašticada, soparnik, brudet), vino i maslinovo ulje."
 lead: "Riba s gradela, pašticada, soparnik i čaša domaćeg vina uz pogled na Brač."
-izvori: [5, 19, 20, 42, 43, 44, 63, 65, 79, 80, 81, 82, 83, 84]
+izvori: [5, 19, 20, 42, 43, 44, 63, 65, 79, 80, 81, 82, 83, 84, 85]
 slika: /img/foto/ribarska-brudet.jpg
 slikaAlt: "Brudet s palentom ide na tanjure"
 fotografije:
@@ -35,7 +35,7 @@ U samim Mimicama:
 - **gore u mjestu:** restoran Carevi Dvori.
 
 > [!savjet] Naš savjet
-> Kruh i peciva kupujemo u dućanu na magistrali, u sklopu kojeg je pekara (radi od 7 do 22 sata).
+> Kruh i peciva kupujemo u dućanu na magistrali, u sklopu kojeg je pekara (radi od 7 do 22 sata, zimi od 7 do 20).
 
 {{PROVJERITI: radno vrijeme i sezona za svaki kafić i restoran}}
 

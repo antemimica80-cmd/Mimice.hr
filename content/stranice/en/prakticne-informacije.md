@@ -11,8 +11,8 @@ In Mimice and Medići there are a few restaurants and shops. The post office is 
 
 | Service | Where | Note |
 |---|---|---|
-| Shop | Supermarket on the coastal road, right next to Caffe bar Puntari | Open **from 7 am to 10 pm**. 10 min walk from Juto, 15 from Kutleša. |
-| Bakery | Inside the shop on the coastal road | 7 am to 10 pm |
+| Shop | Supermarket on the coastal road, right next to Caffe bar Puntari | Open **from 7 am to 10 pm**, in winter from 7 am to 8 pm. 10 min walk from Juto, 15 from Kutleša. |
+| Bakery | Inside the shop on the coastal road | 7 am to 10 pm, in winter 7 am to 8 pm |
 | Pharmacy | {{PROVJERITI: najbliža ljekarna (Omiš/Marušići?), adresa, radno vrijeme, dežurna ljekarna}} | |
 | ATM | {{PROVJERITI: ima li bankomat u Mimicama; najbliži}} | |
 | Post office | Next to the supermarket on the coastal road | Open **from 7 to 11 am**. Mimice postcode: **21318** |

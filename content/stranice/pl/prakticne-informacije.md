@@ -11,8 +11,8 @@ W Mimicach i Medići jest kilka restauracji i sklepów. Poczta jest w Mimicach, 
 
 | Usługa | Gdzie | Uwagi |
 |---|---|---|
-| Sklep | Supermarket przy magistrali, tuż obok Caffe bar Puntari | Czynny **od 7 do 22**. 10 min pieszo od Juto, 15 od Kutleši. |
-| Piekarnia | W sklepie przy magistrali | Od 7 do 22 |
+| Sklep | Supermarket przy magistrali, tuż obok Caffe bar Puntari | Czynny **od 7 do 22**, zimą od 7 do 20. 10 min pieszo od Juto, 15 od Kutleši. |
+| Piekarnia | W sklepie przy magistrali | Od 7 do 22, zimą od 7 do 20 |
 | Apteka | {{PROVJERITI: najbliža ljekarna (Omiš/Marušići?), adresa, radno vrijeme, dežurna ljekarna}} | |
 | Bankomat | {{PROVJERITI: ima li bankomat u Mimicama; najbliži}} | |
 | Poczta | Obok supermarketu przy magistrali | Czynna **od 7 do 11**. Kod pocztowy Mimic: **21318** |

@@ -33,7 +33,7 @@ In Mimice selbst:
 - **oben im Ort:** Restaurant Carevi Dvori.
 
 > [!savjet] Unser Tipp
-> Brot und Gebäck kaufen wir im Laden an der Küstenstraße, zu dem eine Bäckerei gehört (geöffnet von 7 bis 22 Uhr).
+> Brot und Gebäck kaufen wir im Laden an der Küstenstraße, zu dem eine Bäckerei gehört (geöffnet von 7 bis 22 Uhr, im Winter bis 20 Uhr).
 
 {{PROVJERITI: radno vrijeme i sezona za svaki kafić i restoran}}
 

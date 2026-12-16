@@ -33,7 +33,7 @@ Přímo v Mimicích:
 - **nahoře v obci:** restaurace Carevi Dvori.
 
 > [!savjet] Náš tip
-> Chléb a pečivo kupujeme v obchodě u magistrály, jehož součástí je pekárna (otevřeno od 7 do 22 hodin).
+> Chléb a pečivo kupujeme v obchodě u magistrály, jehož součástí je pekárna (otevřeno od 7 do 22 hodin, v zimě do 20).
 
 {{PROVJERITI: radno vrijeme i sezona za svaki kafić i restoran}}
 

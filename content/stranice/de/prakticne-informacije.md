@@ -11,8 +11,8 @@ In Mimice und Medići gibt es einige Restaurants und Geschäfte. Die Post ist in
 
 | Dienst | Wo | Hinweis |
 |---|---|---|
-| Laden | Supermarkt an der Küstenstraße, direkt neben dem Caffe bar Puntari | Geöffnet **von 7 bis 22 Uhr**. 10 Min. zu Fuß von Juto, 15 von Kutleša. |
-| Bäckerei | Im Laden an der Küstenstraße | 7 bis 22 Uhr |
+| Laden | Supermarkt an der Küstenstraße, direkt neben dem Caffe bar Puntari | Geöffnet **von 7 bis 22 Uhr**, im Winter von 7 bis 20 Uhr. 10 Min. zu Fuß von Juto, 15 von Kutleša. |
+| Bäckerei | Im Laden an der Küstenstraße | 7 bis 22 Uhr, im Winter 7 bis 20 Uhr |
 | Apotheke | {{PROVJERITI: najbliža ljekarna (Omiš/Marušići?), adresa, radno vrijeme, dežurna ljekarna}} | |
 | Geldautomat | {{PROVJERITI: ima li bankomat u Mimicama; najbliži}} | |
 | Post | Neben dem Supermarkt an der Küstenstraße | Geöffnet **von 7 bis 11 Uhr**. Postleitzahl von Mimice: **21318** |

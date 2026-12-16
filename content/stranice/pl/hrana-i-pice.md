@@ -33,7 +33,7 @@ W samych Mimicach:
 - **wyżej w miejscowości:** restauracja Carevi Dvori.
 
 > [!savjet] Nasza rada
-> Chleb i pieczywo kupujemy w sklepie przy magistrali, w którym jest piekarnia (czynny od 7 do 22).
+> Chleb i pieczywo kupujemy w sklepie przy magistrali, w którym jest piekarnia (czynny od 7 do 22, zimą do 20).
 
 {{PROVJERITI: radno vrijeme i sezona za svaki kafić i restoran}}
 

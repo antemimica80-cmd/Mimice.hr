@@ -11,8 +11,8 @@ V Mimicích a Medići je několik restaurací a obchodů. Pošta je v Mimicích,
 
 | Služba | Kde | Poznámka |
 |---|---|---|
-| Obchod | Supermarket u magistrály, hned vedle Caffe baru Puntari | Otevřeno **od 7 do 22 hodin**. 10 min chůze od Juta, 15 od Kutleši. |
-| Pekárna | V obchodě u magistrály | Od 7 do 22 hodin |
+| Obchod | Supermarket u magistrály, hned vedle Caffe baru Puntari | Otevřeno **od 7 do 22 hodin**, v zimě od 7 do 20. 10 min chůze od Juta, 15 od Kutleši. |
+| Pekárna | V obchodě u magistrály | Od 7 do 22 hodin, v zimě od 7 do 20 |
 | Lékárna | {{PROVJERITI: najbliža ljekarna (Omiš/Marušići?), adresa, radno vrijeme, dežurna ljekarna}} | |
 | Bankomat | {{PROVJERITI: ima li bankomat u Mimicama; najbliži}} | |
 | Pošta | Vedle supermarketu u magistrály | Otevřeno **od 7 do 11 hodin**. PSČ Mimic: **21318** |

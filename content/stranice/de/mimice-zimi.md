@@ -40,9 +40,9 @@ Wenn Sie ortsunabhängig arbeiten und Stille brauchen, ist Mimice im Winter ein 
 
 Wenn Sie die Stadt brauchen: Der Bus auf der Küstenstraße fährt in etwa **45–50 Minuten** nach Split.
 
-{{PROVJERITI: brzina i pouzdanost interneta u apartmanima zimi}}
+Das Internet ist in Mimice überall schnell, über Glasfaser.
 
-{{PROVJERITI: uvjeti hrvatske dozvole boravka za digitalne nomade (službeni izvor MUP-a)}}
+**Aufenthaltserlaubnis:** Wenn Sie nicht Staatsbürger der EU/des EWR oder der Schweiz sind und aus der Ferne für ein Unternehmen arbeiten, das nicht in Kroatien registriert ist, können Sie einen befristeten Aufenthalt als digitaler Nomade beantragen, für höchstens 18 Monate. Der Antrag kann auch online gestellt werden. Die genauen Bedingungen und Unterlagen finden Sie auf der [Seite des Innenministeriums](https://mup.gov.hr/aliens-281621/stay-and-work/286833).
 
 ## Zum Erholen und Kraftschöpfen
 
@@ -52,5 +52,4 @@ Mimice im Winter ist für Menschen, die völlige Ruhe brauchen und sich erholen 
 
 - **Unterkunft:** Viele Apartments sind nur in der Saison geöffnet. Fragen Sie Ihren Gastgeber, ob man im Winter bleiben kann und ob es eine Heizung gibt.
 - **Kleidung:** Nehmen Sie eine warme Jacke mit. Wenn die Bora weht, kann es kalt werden, auch bei Sonne.
-
-{{PROVJERITI: što radi zimi u Mimicama (dućan, pekara, kafići, restorani) i radno vrijeme}}
+- **Was im Winter geöffnet hat:** der Laden mit Bäckerei und das Cafe bar Puntari, von 7 bis 20 Uhr.
