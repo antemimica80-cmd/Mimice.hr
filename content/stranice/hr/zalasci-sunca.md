@@ -18,7 +18,7 @@ fotografije:
   - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sunčeve zrake iza brda i galeb na nebu" }
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Crveni zalazak: sunce dodiruje more" }
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Barke na vezu u sumrak, svjetla na obali" }
-  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Svitanje, Biokovo se zarumenilo" }
+  - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Plaža Kutleša u zimski zalazak sunca" }
 ---
 
 Svake večeri isti prizor, a nikad isti. Jednom je nebo ružičasto, drugi put zlatno, a poslije bure sve se vidi tako jasno da vam se čini da možete dohvatiti Brač.

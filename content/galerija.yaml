@@ -141,9 +141,9 @@
 - id: zalazak-sunca-plaza
   slika: /img/foto/zalazak-sunca-plaza.jpg
   alt: { hr: "Zalazak sunca na plaži", en: "Sunset on the beach", de: "Sonnenuntergang am Strand", pl: "Zachód słońca na plaży", cs: "Západ slunce na pláži" }
-- id: svitanje-biokovo
-  slika: /img/foto/svitanje-biokovo.jpg
-  alt: { hr: "Svitanje, Biokovo se zarumenilo", en: "Dawn, with Biokovo turning pink", de: "Morgendämmerung, das Biokovo färbt sich rosa", pl: "Świt, Biokovo nabiera różu", cs: "Svítání, Biokovo zrůžovělo" }
+- id: kutlesa-zimski-zalazak
+  slika: /img/foto/kutlesa-zimski-zalazak.jpg
+  alt: { hr: "Plaža Kutleša u zimski zalazak sunca", en: "Kutleša beach at a winter sunset", de: "Strand Kutleša bei einem Sonnenuntergang im Winter", pl: "Plaża Kutleša podczas zimowego zachodu słońca", cs: "Pláž Kutleša při zimním západu slunce" }
 - id: plaza-nevera
   slika: /img/foto/plaza-nevera.jpg
   alt: { hr: "Olujni oblaci nad plažom", en: "Storm clouds rolling over the beach", de: "Gewitterwolken über dem Strand", pl: "Burzowe chmury nad plażą", cs: "Bouřkové mraky nad pláží" }

@@ -2,9 +2,9 @@
 title: Mimice zimi
 description: "Mimice izvan sezone i zimi: prazne plaže, bistro more, zalasci već oko 16 sati i potpuni mir. Za odmor, oporavak i rad na daljinu."
 lead: "Kad ljeto ode, ostanu more, mir i boje koje ljeti ne vidite."
-slika: /img/foto/svitanje-biokovo.jpg
-slikaAlt: "Svitanje, Biokovo se zarumenilo"
-izvori: [32, 60, 63, 78, 85, 86]
+slika: /img/foto/kutlesa-zimski-zalazak.jpg
+slikaAlt: "Plaža Kutleša u zimski zalazak sunca"
+izvori: [32, 60, 63, 78, 85, 86, 87]
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Snijeg pada nad lukom Juto" }
 fotografije:
   - { src: /img/foto/zalazak-sunca-plaza.jpg, opis: "Zalazak sunca na plaži" }
@@ -26,7 +26,7 @@ Većina ljudi Mimice zna iz srpnja i kolovoza. Mi ih najviše volimo kad gosti o
 
 ## Boje kakve ljeti ne vidite
 
-Kad ljetna gužva ode, more ostane kristalno čisto, a plaže prazne. Zima je doba boja: u svitanje se Biokovo zarumeni, a navečer zalazak oboji nebo nad Bračem. Kad puše bura, nebo se očisti i Brač preko kanala izgleda kao da ga možete dohvatiti rukom. Kad dođe nevera, nad kanalom počnu nevjerojatne igre oblaka, a valovi udaraju o stijene.
+Kad ljetna gužva ode, more ostane kristalno čisto, a plaže prazne. Zima je doba boja: izlasci i zalasci sunca oboje nebo nad Bračem, a na zimskom zalasku porumene i planine iznad Kutleše. Kad puše bura, nebo se očisti i Brač preko kanala izgleda kao da ga možete dohvatiti rukom. Kad dođe nevera, nad kanalom počnu nevjerojatne igre oblaka, a valovi udaraju o stijene.
 
 Zalasci su zimi rani. U prosincu sunce zalazi već oko **16:18**, u siječnju oko **16:41**, pa vam svaki dan završava predstavom nad Bračem. Više o tome na stranici [Zalasci sunca](/hr/zalasci-sunca/).
 

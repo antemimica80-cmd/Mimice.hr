@@ -16,7 +16,7 @@ fotografije:
   - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sluneční paprsky za horami a racek na nebi" }
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Rudý západ: slunce se dotýká moře" }
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Loďky za soumraku, světla na břehu" }
-  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Svítání, Biokovo zrůžovělo" }
+  - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Pláž Kutleša při zimním západu slunce" }
 ---
 
 Každý večer stejný obraz, a přece nikdy stejný. Jednou je nebe růžové, jindy zlaté a po bóře je všechno vidět tak jasně, že máte pocit, že na Brač dosáhnete.

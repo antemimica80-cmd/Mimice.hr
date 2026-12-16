@@ -16,7 +16,7 @@ fotografije:
   - { src: /img/foto/zrake-iza-brda.jpg, opis: "Promienie słońca za górami i mewa na niebie" }
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Czerwony zachód: słońce dotyka morza" }
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Łodzie o zmierzchu, światła na brzegu" }
-  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Świt, Biokovo nabiera różu" }
+  - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Plaża Kutleša podczas zimowego zachodu słońca" }
 ---
 
 Co wieczór ten sam widok, a nigdy taki sam. Raz niebo jest różowe, innym razem złote, a po burze wszystko widać tak wyraźnie, że wydaje się, iż można dotknąć Braču.

@@ -16,7 +16,7 @@ fotografije:
   - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sunbeams behind the hills and a gull in the sky" }
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Red sunset: the sun touching the sea" }
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Boats moored at dusk, lights along the shore" }
-  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Dawn, with Biokovo turning pink" }
+  - { src: /img/foto/kutlesa-zimski-zalazak.jpg, opis: "Kutleša beach at a winter sunset" }
 ---
 
 The same scene every evening, yet never the same. One night the sky is pink, the next it is golden, and after the bura everything is so clear you feel you could reach out and touch Brač.

@@ -2,7 +2,7 @@
 title: Mimice in winter
 description: "Mimice off season and in winter: empty beaches, clear sea, sunsets around 4 pm and total peace. For rest, recovery and remote work."
 lead: "When summer leaves, the sea, the quiet and colours you never see in July stay behind."
-slikaAlt: "Dawn, with Biokovo turning pink"
+slikaAlt: "Kutleša beach at a winter sunset"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Snow falling over Juto harbour" }
 fotografije:
   - { src: /img/foto/zalazak-sunca-plaza.jpg, opis: "Sunset on the beach" }
@@ -16,7 +16,7 @@ fotografije:
   - { src: /img/foto/snijeg-krovovi.jpg, opis: "Rare snow: roofs and the hill under snow" }
   - { src: /img/foto/snijeg-cesta-sunce.jpg, opis: "Rare snow: a sunny road below the hill and a drystone wall" }
   - { src: /img/foto/snijeg-terasa.jpg, opis: "Rare snow: a terrace with lamps and the road in the mist" }
-  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Rare snow: St Roch's church and the roofs, the sea and Brač behind" }
+  - { src: /img/foto/crkva-snijeg.jpg, opis: "Rare snow: St Roch's church and the roofs, the sea and Brač behind" }
   - { src: /img/foto/snijeg-cesta.jpg, opis: "Snow on the road above the sea" }
 ---
 
@@ -24,7 +24,7 @@ Most people know Mimice from July and August. We love it most when the guests ha
 
 ## Colours you never see in summer
 
-Once the summer crowds leave, the sea stays crystal clear and the beaches stay empty. Winter is the season of colours: at dawn Biokovo turns pink, and in the evening the sunset paints the sky over Brač. When the bura blows, the sky is swept clean and Brač across the channel looks close enough to touch. When a storm rolls in, the clouds put on an unbelievable show over the channel and the waves crash on the rocks.
+Once the summer crowds leave, the sea stays crystal clear and the beaches stay empty. Winter is the season of colours: sunrises and sunsets paint the sky over Brač, and at a winter sunset even the mountains above Kutleša turn pink. When the bura blows, the sky is swept clean and Brač across the channel looks close enough to touch. When a storm rolls in, the clouds put on an unbelievable show over the channel and the waves crash on the rocks.
 
 Winter sunsets come early. In December the sun goes down at about **16:18**, in January at about **16:41**, so every day ends with a show over Brač. More on the [Sunsets](/en/sunsets/) page.
 

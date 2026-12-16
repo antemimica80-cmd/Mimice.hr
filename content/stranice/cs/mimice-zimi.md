@@ -2,7 +2,7 @@
 title: Mimice v zimě
 description: "Mimice mimo sezónu a v zimě: prázdné pláže, průzračné moře, západy slunce už kolem 16. hodiny a naprostý klid. Na odpočinek, zotavení i práci na dálku."
 lead: "Když léto odejde, zůstane moře, klid a barvy, které v létě neuvidíte."
-slikaAlt: "Svítání, Biokovo zrůžovělo"
+slikaAlt: "Pláž Kutleša při zimním západu slunce"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Sníh padá nad přístavem Juto" }
 fotografije:
   - { src: /img/foto/zalazak-sunca-plaza.jpg, opis: "Západ slunce na pláži" }
@@ -16,7 +16,7 @@ fotografije:
   - { src: /img/foto/snijeg-krovovi.jpg, opis: "Vzácný sníh: střechy a kopec pod sněhem" }
   - { src: /img/foto/snijeg-cesta-sunce.jpg, opis: "Vzácný sníh: slunečná cesta pod kopcem a suchá zídka" }
   - { src: /img/foto/snijeg-terasa.jpg, opis: "Vzácný sníh: terasa s lampami a cesta v mlze" }
-  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Vzácný sníh: kostel sv. Rocha a střechy, za nimi moře a Brač" }
+  - { src: /img/foto/crkva-snijeg.jpg, opis: "Vzácný sníh: kostel sv. Rocha a střechy, za nimi moře a Brač" }
   - { src: /img/foto/snijeg-cesta.jpg, opis: "Sníh na cestě nad mořem" }
 ---
 
@@ -24,7 +24,7 @@ Většina lidí zná Mimice z července a srpna. My je máme nejraději, když h
 
 ## Barvy, které v létě neuvidíte
 
-Když letní ruch skončí, moře zůstane křišťálově čisté a pláže prázdné. Zima je obdobím barev: za svítání Biokovo zrůžoví a večer západ slunce zbarví nebe nad Bračem. Když fouká bóra, nebe se vyčistí a Brač na druhé straně kanálu vypadá, jako byste si na něj mohli sáhnout. Když přijde bouřka, nad kanálem začne neuvěřitelná hra mraků a vlny bijí do skal.
+Když letní ruch skončí, moře zůstane křišťálově čisté a pláže prázdné. Zima je obdobím barev: východy a západy slunce barví nebe nad Bračem a při zimním západu slunce zrůžoví i hory nad Kutlešou. Když fouká bóra, nebe se vyčistí a Brač na druhé straně kanálu vypadá, jako byste si na něj mohli sáhnout. Když přijde bouřka, nad kanálem začne neuvěřitelná hra mraků a vlny bijí do skal.
 
 V zimě slunce zapadá brzy. V prosinci už kolem **16:18**, v lednu kolem **16:41**, takže každý den končí představením nad Bračem. Více na stránce [Západy slunce](/cs/zapady-slunce/).
 
