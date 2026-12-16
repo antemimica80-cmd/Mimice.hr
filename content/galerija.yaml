@@ -75,6 +75,15 @@
 - id: snijeg-cesta
   slika: /img/foto/snijeg-cesta.jpg
   alt: { hr: "Rijetki snijeg iznad Mimica, sunce i pogled na more", en: "Rare snow above Mimice, sunshine and a view of the sea", de: "Seltener Schnee über Mimice, Sonne und Blick aufs Meer", pl: "Rzadki śnieg nad Mimicami, słońce i widok na morze", cs: "Vzácný sníh nad Mimicemi, slunce a výhled na moře" }
+- id: snijeg-krovovi
+  slika: /img/foto/snijeg-krovovi.jpg
+  alt: { hr: "Rijetki snijeg: krovovi i brdo pod snijegom", en: "Rare snow: roofs and the hill under snow", de: "Seltener Schnee: Dächer und Hügel unter Schnee", pl: "Rzadki śnieg: dachy i wzgórze pod śniegiem", cs: "Vzácný sníh: střechy a kopec pod sněhem" }
+- id: snijeg-cesta-sunce
+  slika: /img/foto/snijeg-cesta-sunce.jpg
+  alt: { hr: "Rijetki snijeg: sunčan put ispod brda i suhozid", en: "Rare snow: a sunny road below the hill and a drystone wall", de: "Seltener Schnee: sonnige Straße unter dem Hügel und eine Trockenmauer", pl: "Rzadki śnieg: słoneczna droga pod wzgórzem i suchy murek", cs: "Vzácný sníh: slunečná cesta pod kopcem a suchá zídka" }
+- id: snijeg-terasa
+  slika: /img/foto/snijeg-terasa.jpg
+  alt: { hr: "Rijetki snijeg: terasa sa svjetiljkama i put u magli", en: "Rare snow: a terrace with lamps and the road in the mist", de: "Seltener Schnee: Terrasse mit Laternen und die Straße im Nebel", pl: "Rzadki śnieg: taras z latarniami i droga we mgle", cs: "Vzácný sníh: terasa s lampami a cesta v mlze" }
 - id: crkva-snijeg
   slika: /img/foto/crkva-snijeg.jpg
   alt: { hr: "Crkva sv. Roka sa zvonikom pod rijetkim snijegom", en: "The church of St Roch and its bell tower under a rare snowfall", de: "Die Kirche des hl. Rochus mit Glockenturm unter seltenem Schnee", pl: "Kościół św. Rocha z dzwonnicą pod rzadkim śniegiem", cs: "Kostel sv. Rocha se zvonicí pod vzácným sněhem" }

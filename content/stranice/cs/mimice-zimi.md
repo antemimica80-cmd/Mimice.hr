@@ -2,26 +2,34 @@
 title: Mimice v zimě
 description: "Mimice mimo sezónu a v zimě: prázdné pláže, průzračné moře, západy slunce už kolem 16. hodiny a naprostý klid. Na odpočinek, zotavení i práci na dálku."
 lead: "Když léto odejde, zůstane moře, klid a barvy, které v létě neuvidíte."
-slikaAlt: "Kostel sv. Rocha a střechy pod sněhem, za nimi moře a Brač"
+slikaAlt: "Svítání, Biokovo zrůžovělo"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Sníh padá nad přístavem Juto" }
 fotografije:
-  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Pláž Juto mimo sezónu: vlny, bouřkové mraky a nikdo na oblázcích" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Východ slunce na pláži" }
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fialový západ nad Bračem, mezi větvemi borovice" }
   - { src: /img/foto/juto-zima.jpg, opis: "Pláž Juto v zimě, prázdná a klidná" }
-  - { src: /img/foto/snijeg-cesta.jpg, opis: "Sníh na cestě nad mořem" }
+  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Pláž Juto mimo sezónu: vlny, bouřkové mraky a nikdo na oblázcích" }
+  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Mraky nad kanálem před bouřkou" }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "Duha nad Mimicemi a Bračským kanálem" }
   - { src: /img/foto/porat-bura.jpg, opis: "Přístav shora, když fouká bóra" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Vlny a skály, v pozadí Biokovo" }
-  - { src: /img/foto/mjesto-duga.jpg, opis: "Duha nad Mimicemi a Bračským kanálem" }
-  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Mraky nad kanálem před bouřkou" }
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fialový západ nad Bračem, mezi větvemi borovice" }
+  - { src: /img/foto/snijeg-krovovi.jpg, opis: "Vzácný sníh: střechy a kopec pod sněhem" }
+  - { src: /img/foto/snijeg-cesta-sunce.jpg, opis: "Vzácný sníh: slunečná cesta pod kopcem a suchá zídka" }
+  - { src: /img/foto/snijeg-terasa.jpg, opis: "Vzácný sníh: terasa s lampami a cesta v mlze" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Vzácný sníh: kostel sv. Rocha a střechy, za nimi moře a Brač" }
+  - { src: /img/foto/snijeg-cesta.jpg, opis: "Sníh na cestě nad mořem" }
 ---
 
 Většina lidí zná Mimice z července a srpna. My je máme nejraději, když hosté odjedou. Dalmácie je krásná i mimo sezónu, a v zimě obzvlášť: barvy moře a nebe jsou tehdy neuvěřitelné.
 
 ## Barvy, které v létě neuvidíte
 
-Když letní ruch skončí, moře zůstane průzračné a modré a pláže prázdné. Když fouká bóra, nebe se vyčistí a Brač na druhé straně kanálu vypadá, jako byste si na něj mohli sáhnout. Když přijde bouřka, moře se zvedne a vlny bijí do skal. A někdy dokonce sněží: střechy a zvonice sv. Rocha zbělají a moře zůstane modré.
+Když letní ruch skončí, moře zůstane křišťálově čisté a pláže prázdné. Zima je obdobím barev: za svítání Biokovo zrůžoví a večer západ slunce zbarví nebe nad Bračem. Když fouká bóra, nebe se vyčistí a Brač na druhé straně kanálu vypadá, jako byste si na něj mohli sáhnout. Když přijde bouřka, nad kanálem začne neuvěřitelná hra mraků a vlny bijí do skal.
 
 V zimě slunce zapadá brzy. V prosinci už kolem **16:18**, v lednu kolem **16:41**, takže každý den končí představením nad Bračem. Více na stránce [Západy slunce](/cs/zapady-slunce/).
+
+> [!zanimljivost] Zajímavost
+> Sníh je v Mimicích velmi vzácný. Když už napadne, střechy a zvonice sv. Rocha zbělají a moře zůstane modré. Video a fotografie najdete dole na stránce.
 
 > [!savjet] Náš tip
 > Projděte se ráno po pláži Juto, dokud tam nikdo není. Uslyšíte jen moře a oblázky.

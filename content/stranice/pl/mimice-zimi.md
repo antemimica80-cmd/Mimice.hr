@@ -2,26 +2,34 @@
 title: Mimice zimą
 description: "Mimice poza sezonem i zimą: puste plaże, przejrzyste morze, zachody słońca już około 16 i całkowity spokój. Na odpoczynek, regenerację i pracę zdalną."
 lead: "Kiedy lato odchodzi, zostaje morze, cisza i kolory, których latem nie zobaczycie."
-slikaAlt: "Kościół św. Rocha i dachy pod śniegiem, za nimi morze i Brač"
+slikaAlt: "Świt, Biokovo nabiera różu"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Śnieg pada nad portem Juto" }
 fotografije:
-  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaża Juto poza sezonem: fale, burzowe chmury i nikogo na żwirze" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Wschód słońca na plaży" }
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fioletowy zachód nad Bračem, przez gałęzie sosny" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaża Juto zimą, pusta i spokojna" }
-  - { src: /img/foto/snijeg-cesta.jpg, opis: "Śnieg na drodze nad morzem" }
+  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaża Juto poza sezonem: fale, burzowe chmury i nikogo na żwirze" }
+  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Chmury nad kanałem przed burzą" }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "Tęcza nad Mimicami i kanałem Brač" }
   - { src: /img/foto/porat-bura.jpg, opis: "Port z góry, gdy wieje bura" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Fale i skały, w tle Biokovo" }
-  - { src: /img/foto/mjesto-duga.jpg, opis: "Tęcza nad Mimicami i kanałem Brač" }
-  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Chmury nad kanałem przed burzą" }
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fioletowy zachód nad Bračem, przez gałęzie sosny" }
+  - { src: /img/foto/snijeg-krovovi.jpg, opis: "Rzadki śnieg: dachy i wzgórze pod śniegiem" }
+  - { src: /img/foto/snijeg-cesta-sunce.jpg, opis: "Rzadki śnieg: słoneczna droga pod wzgórzem i suchy murek" }
+  - { src: /img/foto/snijeg-terasa.jpg, opis: "Rzadki śnieg: taras z latarniami i droga we mgle" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Rzadki śnieg: kościół św. Rocha i dachy, za nimi morze i Brač" }
+  - { src: /img/foto/snijeg-cesta.jpg, opis: "Śnieg na drodze nad morzem" }
 ---
 
 Większość ludzi zna Mimice z lipca i sierpnia. My najbardziej lubimy je wtedy, gdy goście wyjadą. Dalmacja jest piękna także poza sezonem, a zimą szczególnie: kolory morza i nieba są wtedy niesamowite.
 
 ## Kolory, których latem nie zobaczycie
 
-Kiedy letni tłok minie, morze zostaje przejrzyste i niebieskie, a plaże puste. Gdy wieje bura, niebo się oczyszcza, a Brač po drugiej stronie kanału wygląda, jakby można go było dotknąć ręką. Gdy przychodzi burza, morze się podnosi, a fale uderzają o skały. A czasem pada nawet śnieg: dachy i dzwonnica św. Rocha robią się białe, a morze zostaje niebieskie.
+Kiedy letni tłok minie, morze zostaje krystalicznie czyste, a plaże puste. Zima to pora kolorów: o świcie Biokovo nabiera różu, a wieczorem zachód słońca maluje niebo nad Bračem. Gdy wieje bura, niebo się oczyszcza, a Brač po drugiej stronie kanału wygląda, jakby można go było dotknąć ręką. Gdy przychodzi burza, nad kanałem zaczyna się niesamowita gra chmur, a fale uderzają o skały.
 
 Zimą słońce zachodzi wcześnie. W grudniu już około **16:18**, w styczniu około **16:41**, więc każdy dzień kończy się spektaklem nad Bračem. Więcej na stronie [Zachody słońca](/pl/zachody-slonca/).
+
+> [!zanimljivost] Ciekawostka
+> Śnieg w Mimicach pada bardzo rzadko. Kiedy jednak spadnie, dachy i dzwonnica św. Rocha robią się białe, a morze zostaje niebieskie. Film i zdjęcia są na dole strony.
 
 > [!savjet] Nasza rada
 > Przejdźcie się rano plażą Juto, kiedy nikogo tam nie ma. Usłyszycie tylko morze i żwir.

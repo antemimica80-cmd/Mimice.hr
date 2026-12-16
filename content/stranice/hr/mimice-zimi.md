@@ -2,28 +2,36 @@
 title: Mimice zimi
 description: "Mimice izvan sezone i zimi: prazne plaže, bistro more, zalasci već oko 16 sati i potpuni mir. Za odmor, oporavak i rad na daljinu."
 lead: "Kad ljeto ode, ostanu more, mir i boje koje ljeti ne vidite."
-slika: /img/foto/crkva-snijeg.jpg
-slikaAlt: "Crkva sv. Roka i krovovi pod snijegom, iza more i Brač"
+slika: /img/foto/svitanje-biokovo.jpg
+slikaAlt: "Svitanje, Biokovo se zarumenilo"
 izvori: [32, 60, 63, 78]
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Snijeg pada nad lukom Juto" }
 fotografije:
-  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaža Juto izvan sezone: valovi, olujni oblaci i nitko na šljunku" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Izlazak sunca na plaži" }
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Ljubičasti zalazak nad Bračem, kroz grane bora" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaža Juto zimi, prazna i mirna" }
-  - { src: /img/foto/snijeg-cesta.jpg, opis: "Snijeg na putu iznad mora" }
+  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaža Juto izvan sezone: valovi, olujni oblaci i nitko na šljunku" }
+  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Oblaci nad kanalom prije nevere" }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "Duga nad Mimicama i Bračkim kanalom" }
   - { src: /img/foto/porat-bura.jpg, opis: "Porat odozgo dok puše bura" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Valovi i stijene, u pozadini Biokovo" }
-  - { src: /img/foto/mjesto-duga.jpg, opis: "Duga nad Mimicama i Bračkim kanalom" }
-  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Oblaci nad kanalom prije nevere" }
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Ljubičasti zalazak nad Bračem, kroz grane bora" }
+  - { src: /img/foto/snijeg-krovovi.jpg, opis: "Rijetki snijeg: krovovi i brdo pod snijegom" }
+  - { src: /img/foto/snijeg-cesta-sunce.jpg, opis: "Rijetki snijeg: sunčan put ispod brda i suhozid" }
+  - { src: /img/foto/snijeg-terasa.jpg, opis: "Rijetki snijeg: terasa sa svjetiljkama i put u magli" }
+  - { src: /img/foto/crkva-snijeg.jpg, opis: "Rijetki snijeg: crkva sv. Roka i krovovi, iza more i Brač" }
+  - { src: /img/foto/snijeg-cesta.jpg, opis: "Snijeg na putu iznad mora" }
 ---
 
 Većina ljudi Mimice zna iz srpnja i kolovoza. Mi ih najviše volimo kad gosti odu. Dalmacija je prekrasna i izvan sezone, a zimi pogotovo: boje mora i neba tada su nevjerojatne.
 
 ## Boje kakve ljeti ne vidite
 
-Kad ljetna gužva ode, more ostane bistro i plavo, a plaže prazne. Kad puše bura, nebo se očisti i Brač preko kanala izgleda kao da ga možete dohvatiti rukom. Kad dođe nevera, more se digne i valovi udaraju o stijene. A ponekad padne i snijeg: krovovi i zvonik sv. Roka pobijele, a more ostane plavo.
+Kad ljetna gužva ode, more ostane kristalno čisto, a plaže prazne. Zima je doba boja: u svitanje se Biokovo zarumeni, a navečer zalazak oboji nebo nad Bračem. Kad puše bura, nebo se očisti i Brač preko kanala izgleda kao da ga možete dohvatiti rukom. Kad dođe nevera, nad kanalom počnu nevjerojatne igre oblaka, a valovi udaraju o stijene.
 
 Zalasci su zimi rani. U prosincu sunce zalazi već oko **16:18**, u siječnju oko **16:41**, pa vam svaki dan završava predstavom nad Bračem. Više o tome na stranici [Zalasci sunca](/hr/zalasci-sunca/).
+
+> [!zanimljivost] Zanimljivost
+> Snijeg je u Mimicama vrlo rijedak. Kad ipak padne, krovovi i zvonik sv. Roka pobijele, a more ostane plavo. Video i fotografije su na dnu stranice.
 
 > [!savjet] Naš savjet
 > Prošećite plažom u Jutu ujutro, dok nema nikoga. Čut ćete samo more i šljunak.

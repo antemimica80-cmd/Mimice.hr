@@ -2,26 +2,34 @@
 title: Mimice im Winter
 description: "Mimice außerhalb der Saison und im Winter: leere Strände, klares Meer, Sonnenuntergänge schon gegen 16 Uhr und völlige Ruhe. Zum Erholen, Kraftschöpfen und für Arbeit aus der Ferne."
 lead: "Wenn der Sommer geht, bleiben das Meer, die Ruhe und Farben, die Sie im Sommer nie sehen."
-slikaAlt: "Die Kirche St. Rochus und die Dächer im Schnee, dahinter das Meer und Brač"
+slikaAlt: "Morgendämmerung, das Biokovo färbt sich rosa"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Schnee fällt über dem Hafen Juto" }
 fotografije:
-  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Strand Juto außerhalb der Saison: Wellen, Gewitterwolken und niemand am Kies" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Sonnenaufgang am Strand" }
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Violetter Sonnenuntergang über Brač, durch Kiefernzweige" }
   - { src: /img/foto/juto-zima.jpg, opis: "Strand Juto im Winter, leer und ruhig" }
-  - { src: /img/foto/snijeg-cesta.jpg, opis: "Schnee auf dem Weg über dem Meer" }
+  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Strand Juto außerhalb der Saison: Wellen, Gewitterwolken und niemand am Kies" }
+  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Wolken über dem Kanal vor dem Gewitter" }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "Ein Regenbogen über Mimice und dem Kanal von Brač" }
   - { src: /img/foto/porat-bura.jpg, opis: "Der Hafen von oben, während die Bora weht" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Wellen und Felsen, dahinter das Biokovo" }
-  - { src: /img/foto/mjesto-duga.jpg, opis: "Ein Regenbogen über Mimice und dem Kanal von Brač" }
-  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Wolken über dem Kanal vor dem Gewitter" }
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Violetter Sonnenuntergang über Brač, durch Kiefernzweige" }
+  - { src: /img/foto/snijeg-krovovi.jpg, opis: "Seltener Schnee: Dächer und Hügel unter Schnee" }
+  - { src: /img/foto/snijeg-cesta-sunce.jpg, opis: "Seltener Schnee: sonnige Straße unter dem Hügel und eine Trockenmauer" }
+  - { src: /img/foto/snijeg-terasa.jpg, opis: "Seltener Schnee: Terrasse mit Laternen und die Straße im Nebel" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Seltener Schnee: die Kirche St. Rochus und die Dächer, dahinter das Meer und Brač" }
+  - { src: /img/foto/snijeg-cesta.jpg, opis: "Schnee auf dem Weg über dem Meer" }
 ---
 
 Die meisten kennen Mimice aus dem Juli und August. Wir mögen es am liebsten, wenn die Gäste weg sind. Dalmatien ist auch außerhalb der Saison wunderschön, und im Winter erst recht: Die Farben von Meer und Himmel sind dann unglaublich.
 
 ## Farben, die Sie im Sommer nicht sehen
 
-Wenn der Sommertrubel vorbei ist, bleibt das Meer klar und blau, und die Strände sind leer. Weht die Bora, wird der Himmel blank geputzt, und Brač auf der anderen Seite des Kanals scheint zum Greifen nah. Kommt ein Unwetter, hebt sich das Meer, und die Wellen schlagen gegen die Felsen. Und manchmal schneit es sogar: Die Dächer und der Glockenturm von St. Rochus werden weiß, das Meer bleibt blau.
+Wenn der Sommertrubel vorbei ist, bleibt das Meer kristallklar, und die Strände sind leer. Der Winter ist die Zeit der Farben: Im Morgengrauen färbt sich das Biokovo rosa, am Abend malt der Sonnenuntergang den Himmel über Brač an. Weht die Bora, wird der Himmel blank geputzt, und Brač auf der anderen Seite des Kanals scheint zum Greifen nah. Kommt ein Unwetter, spielen die Wolken über dem Kanal ein unglaubliches Schauspiel, und die Wellen schlagen gegen die Felsen.
 
 Im Winter geht die Sonne früh unter. Im Dezember schon gegen **16:18**, im Januar gegen **16:41**, und so endet jeder Tag mit einer Vorstellung über Brač. Mehr dazu auf der Seite [Sonnenuntergänge](/de/sonnenuntergaenge/).
+
+> [!zanimljivost] Wussten Sie schon?
+> Schnee ist in Mimice sehr selten. Fällt er doch einmal, werden die Dächer und der Glockenturm von St. Rochus weiß, das Meer bleibt blau. Video und Fotos finden Sie unten auf der Seite.
 
 > [!savjet] Unser Tipp
 > Gehen Sie morgens am Strand Juto spazieren, wenn noch niemand da ist. Sie hören nur das Meer und den Kies.

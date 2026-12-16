@@ -2,26 +2,34 @@
 title: Mimice in winter
 description: "Mimice off season and in winter: empty beaches, clear sea, sunsets around 4 pm and total peace. For rest, recovery and remote work."
 lead: "When summer leaves, the sea, the quiet and colours you never see in July stay behind."
-slikaAlt: "St Roch's church and the roofs under snow, the sea and Brač behind"
+slikaAlt: "Dawn, with Biokovo turning pink"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Snow falling over Juto harbour" }
 fotografije:
-  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Juto beach off season: waves, storm clouds and nobody on the pebbles" }
+  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Sunrise on the beach" }
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Purple sunset over Brač, through pine branches" }
   - { src: /img/foto/juto-zima.jpg, opis: "Juto beach in winter, empty and calm" }
-  - { src: /img/foto/snijeg-cesta.jpg, opis: "Snow on the road above the sea" }
+  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Juto beach off season: waves, storm clouds and nobody on the pebbles" }
+  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Clouds over the channel before a storm" }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "A rainbow over Mimice and the Brač channel" }
   - { src: /img/foto/porat-bura.jpg, opis: "The harbour from above while the bura blows" }
   - { src: /img/foto/valovi-biokovo.jpg, opis: "Waves and rocks, Biokovo behind" }
-  - { src: /img/foto/mjesto-duga.jpg, opis: "A rainbow over Mimice and the Brač channel" }
-  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Clouds over the channel before a storm" }
-  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Purple sunset over Brač, through pine branches" }
+  - { src: /img/foto/snijeg-krovovi.jpg, opis: "Rare snow: roofs and the hill under snow" }
+  - { src: /img/foto/snijeg-cesta-sunce.jpg, opis: "Rare snow: a sunny road below the hill and a drystone wall" }
+  - { src: /img/foto/snijeg-terasa.jpg, opis: "Rare snow: a terrace with lamps and the road in the mist" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Rare snow: St Roch's church and the roofs, the sea and Brač behind" }
+  - { src: /img/foto/snijeg-cesta.jpg, opis: "Snow on the road above the sea" }
 ---
 
 Most people know Mimice from July and August. We love it most when the guests have gone. Dalmatia is beautiful off season, and in winter above all: the colours of the sea and the sky are unreal.
 
 ## Colours you never see in summer
 
-Once the summer crowds leave, the sea stays clear and blue and the beaches stay empty. When the bura blows, the sky is swept clean and Brač across the channel looks close enough to touch. When a storm rolls in, the sea rises and the waves crash on the rocks. And sometimes it even snows: the roofs and the bell tower of St Roch turn white, and the sea stays blue.
+Once the summer crowds leave, the sea stays crystal clear and the beaches stay empty. Winter is the season of colours: at dawn Biokovo turns pink, and in the evening the sunset paints the sky over Brač. When the bura blows, the sky is swept clean and Brač across the channel looks close enough to touch. When a storm rolls in, the clouds put on an unbelievable show over the channel and the waves crash on the rocks.
 
 Winter sunsets come early. In December the sun goes down at about **16:18**, in January at about **16:41**, so every day ends with a show over Brač. More on the [Sunsets](/en/sunsets/) page.
+
+> [!zanimljivost] Did you know?
+> Snow is very rare in Mimice. When it does fall, the roofs and the bell tower of St Roch turn white, and the sea stays blue. The video and photos are at the bottom of the page.
 
 > [!savjet] Our tip
 > Walk along Juto beach in the morning, while nobody's around. All you'll hear is the sea and the pebbles.
