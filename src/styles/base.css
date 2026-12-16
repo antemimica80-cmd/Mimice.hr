@@ -9,6 +9,11 @@
 * {
   margin: 0;
 }
+/* Ništa ne smije stranicu proširiti u stranu (mobitel: „plutanje” lijevo-desno). */
+html,
+body {
+  overflow-x: clip;
+}
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;

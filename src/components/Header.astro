@@ -245,6 +245,18 @@ const groups = NAV_GROUPS.map((g) => ({ ...g, items: g.items.filter((k) => route
   .mobile-menu[open] .menu-btn :global(.i-open) {
     display: none;
   }
+  /* Zatvoren izbornik ne smije postojati u rasporedu (inače se stranica na mobitelu „pomiče” udesno). */
+  .mobile-menu:not([open]) .mobile-panel {
+    display: none;
+  }
+  @media (max-width: 22.5rem) {
+    .header-inner {
+      gap: var(--space-2);
+    }
+    .header-actions {
+      gap: 0;
+    }
+  }
   .mobile-panel {
     position: fixed;
     inset: var(--header-h) 0 0 0;
