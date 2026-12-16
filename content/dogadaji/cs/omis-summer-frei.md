@@ -5,7 +5,7 @@ okvirno: "červen – říjen, téměř každý den v týdnu"
 mjesto: "Omiš"
 ---
 
-Program Turistického sdružení Omiš, zahájený v roce 2022, zahrnuje:
+Program Turistického sdružení Omiš, zahájený v roce 2022, zahrnuje: Většina je zdarma, takže výmluva, proč nejít, prostě neexistuje.
 
 - bezplatnou prohlídku centra s průvodcem (*History in Flip-Flops*);
 - **Summer Hats Hike**, výstup na Forticu (303 m), asi 45 minut jedním směrem, s průvodcem horského spolku Imber (vstup do pevnosti je placený);

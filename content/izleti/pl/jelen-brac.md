@@ -9,7 +9,7 @@ cijena: "dorośli 50 €, dzieci od 6 do 10 lat 25 €, dzieci do 6 lat bezpłat
 slikaAlt: "Statek Jelen zakotwiczony przed plażą w Mimicach"
 ---
 
-**Jelen** to statek z Mimic: zaczynał w **1950 roku** jako łódź rybacka, a dziś wozi gości na Brač. Wypływa o 10:00 z portu Juto, gdzie jest też bezpłatny parking.
+**Jelen** to statek z Mimic: zaczynał w **1950 roku** jako łódź rybacka, a dziś wozi gości na Brač. Wypływa o 10:00 z portu Juto, gdzie jest też bezpłatny parking. Najkrótsza droga na wycieczkę, jaką znamy: z parkingu na pokład jest tylko kilka kroków.
 
 Pierwszy przystanek to **Pučišća**, miejscowość znana z kamieniarzy i kamienia z Braču. Gdy statek płynie wzdłuż wybrzeża, na pokładzie piecze się ryby. Po południu jest kąpiel i odpoczynek w **Povljach**, a około 16:00 jesteście z powrotem w Mimicach, z całym wieczorem przed sobą.
 

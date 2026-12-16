@@ -7,4 +7,4 @@ kakoDoci: "Mit dem Auto über Split"
 trajanje: "halber Tag"
 ---
 
-Trogir ist eine Museumsstadt. Ihr gesamter historischer Kern steht unter dem Schutz der UNESCO.
+Trogir ist eine Museumsstadt. Ihr gesamter historischer Kern steht unter dem Schutz der UNESCO. So alt und schön, dass man sich selbst im Café wie im Museum fühlt, nur mit Kaffee.

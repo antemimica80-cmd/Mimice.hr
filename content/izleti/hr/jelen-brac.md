@@ -17,7 +17,7 @@ redoslijed: 0
 izvori: [63, 64, 75]
 ---
 
-**Jelen** je brod iz Mimica: počeo je kao ribarski brod **1950.**, a danas vozi goste na Brač. Polazi u 10 sati iz luke Juto, gdje je i besplatan parking.
+**Jelen** je brod iz Mimica: počeo je kao ribarski brod **1950.**, a danas vozi goste na Brač. Polazi u 10 sati iz luke Juto, gdje je i besplatan parking. Najkraći put do izleta koji znamo: od parkinga do palube samo je nekoliko koraka.
 
 Prvo se staje u **Pučišćima**, mjestu poznatom po klesarima i bračkom kamenu. Dok brod plovi uz obalu, na palubi se peče riba. Popodne je kupanje i odmor u **Povljima**, a oko 16 sati ste natrag u Mimicama, s cijelom večeri pred sobom.
 

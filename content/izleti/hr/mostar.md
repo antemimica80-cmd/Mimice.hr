@@ -9,6 +9,6 @@ redoslijed: 11
 izvori: [28]
 ---
 
-Mostar je u **Bosni i Hercegovini**, pa se prelazi granica izvan EU. Ponesite važeću osobnu iskaznicu ili putovnicu i provjerite pokriva li vaše auto-osiguranje BiH (zeleni karton). Ljeti se na granici čeka.
+Mostar je u **Bosni i Hercegovini**, pa se prelazi granica izvan EU. Ponesite važeću osobnu iskaznicu ili putovnicu i provjerite pokriva li vaše auto-osiguranje BiH (zeleni karton). Ljeti se na granici čeka. Jedini izlet na ovom popisu za koji vam treba dokument, pa ga nemojte ostaviti na plaži.
 
 {{PROVJERITI: dokumenti za ulazak u BiH za državljane EU i pravila osiguranja vozila}}

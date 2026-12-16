@@ -9,4 +9,4 @@ redoslijed: 4
 izvori: [28, 31]
 ---
 
-Makarska je cestom oko 24 km od Mimica. Iz nje vozi **trajekt Makarska – Sumartin** za Brač, a blizu je i glavni ulaz u Park prirode Biokovo.
+Makarska je cestom oko 24 km od Mimica. Iz nje vozi **trajekt Makarska – Sumartin** za Brač, a blizu je i glavni ulaz u Park prirode Biokovo. Za dane kad vam se zaželi malo gradske vreve, šetnice i izloga.

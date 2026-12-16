@@ -7,4 +7,4 @@ web: "https://www.facebook.com/omiskabozicnabajka/"
 izvori: [16]
 ---
 
-Svakog prosinca Omiš postaje maleni božićni grad: klape pjevaju božićne pjesme, a u zraku mirišu fritule i kuhano vino. Ne očekujte velike koncerte, nego prijateljsku atmosferu malog mjesta.
+Svakog prosinca Omiš postaje maleni božićni grad: klape pjevaju božićne pjesme, a u zraku mirišu fritule i kuhano vino. Ne očekujte velike koncerte, nego prijateljsku atmosferu malog mjesta. Mali grad, velika atmosfera i miris fritula koji vas prati od ulice do ulice.

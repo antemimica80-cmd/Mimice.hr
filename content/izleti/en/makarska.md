@@ -7,4 +7,4 @@ kakoDoci: "By car or by bus (Promet Makarska)"
 trajanje: "half a day"
 ---
 
-Makarska is about 24 km from Mimice by road. The **Makarska – Sumartin ferry** to Brač leaves from here, and the main entrance to Biokovo Nature Park is nearby.
+Makarska is about 24 km from Mimice by road. The **Makarska – Sumartin ferry** to Brač leaves from here, and the main entrance to Biokovo Nature Park is nearby. For days when you fancy a bit of town bustle, a promenade and shop windows.

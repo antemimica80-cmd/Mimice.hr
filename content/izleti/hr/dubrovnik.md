@@ -9,6 +9,6 @@ redoslijed: 12
 izvori: [28, 46]
 ---
 
-Dubrovnik je cestom oko 195 km i približno 3 sata vožnje. Put uz obalu prema jugu jedan je od najljepših u Hrvatskoj.
+Dubrovnik je cestom oko 195 km i približno 3 sata vožnje. Put uz obalu prema jugu jedan je od najljepših u Hrvatskoj. Put je dug, ali kažu da se isplati čak i onima koji su grad već sto puta vidjeli na televiziji.
 
 {{PROVJERITI: ruta preko Pelješkog mosta (bez prelaska granice) – izvor}}

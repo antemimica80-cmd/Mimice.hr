@@ -9,4 +9,4 @@ redoslijed: 5
 izvori: [28, 46, 32]
 ---
 
-Split, drugi najveći grad u Hrvatskoj, poznat je po **Dioklecijanovoj palači**. Iz Mimica je najlakše doći autobusom na liniji Makarska – Split, jer je parkiranje u centru Splita skupo i teško.
+Split, drugi najveći grad u Hrvatskoj, poznat je po **Dioklecijanovoj palači**. Iz Mimica je najlakše doći autobusom na liniji Makarska – Split, jer je parkiranje u centru Splita skupo i teško. Grad u kojem ljudi stoljećima žive u carskoj palači i to im je posve normalno.

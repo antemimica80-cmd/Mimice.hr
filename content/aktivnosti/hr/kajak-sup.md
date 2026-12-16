@@ -6,6 +6,6 @@ redoslijed: 3
 izvori: [6, 47]
 ---
 
-Na većim plažama Omiša i rivijere ljeti se mogu unajmiti kajaci, čamci, jet-skiji i morski trampolini. Agencije iz Omiša nude i kajak na Cetini.
+Na većim plažama Omiša i rivijere ljeti se mogu unajmiti kajaci, čamci, jet-skiji i morski trampolini. Agencije iz Omiša nude i kajak na Cetini. Vi veslate, a more se samo sjaji.
 
 {{PROVJERITI: postoji li najam kajaka/SUP-a ili čamaca u samim Mimicama}}

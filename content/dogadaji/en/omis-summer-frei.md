@@ -5,7 +5,7 @@ okvirno: "June – October, almost every day of the week"
 mjesto: "Omiš"
 ---
 
-The Omiš Tourist Board programme, launched in 2022, includes:
+The Omiš Tourist Board programme, launched in 2022, includes: Most of it is free, so there's simply no excuse not to go.
 
 - a free guided tour of the centre (*History in Flip-Flops*);
 - the **Summer Hats Hike**, a climb to Fortica (303 m), about 45 minutes each way, with a guide from the Imber mountaineering club (there is an entrance fee for the fortress);

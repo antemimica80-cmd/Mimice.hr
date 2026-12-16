@@ -9,7 +9,7 @@ cijena: "Erwachsene 50 €, Kinder von 6 bis 10 Jahren 25 €, Kinder unter 6 Ja
 slikaAlt: "Das Boot Jelen vor dem Strand von Mimice vor Anker"
 ---
 
-**Jelen** ist ein Boot aus Mimice: Es begann **1950** als Fischerboot, heute bringt es Gäste nach Brač. Abfahrt ist um 10 Uhr im Hafen Juto, wo man auch kostenlos parkt.
+**Jelen** ist ein Boot aus Mimice: Es begann **1950** als Fischerboot, heute bringt es Gäste nach Brač. Abfahrt ist um 10 Uhr im Hafen Juto, wo man auch kostenlos parkt. Der kürzeste Weg zu einem Ausflug, den wir kennen: vom Parkplatz zum Deck sind es nur ein paar Schritte.
 
 Der erste Halt ist **Pučišća**, ein Ort, der für seine Steinmetze und den Brač-Stein bekannt ist. Während das Boot an der Küste entlangfährt, wird an Deck Fisch gegrillt. Am Nachmittag wird in **Povlja** gebadet und entspannt, und gegen 16 Uhr sind Sie zurück in Mimice, mit dem ganzen Abend vor sich.
 

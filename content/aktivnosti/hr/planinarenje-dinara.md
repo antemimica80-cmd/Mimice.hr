@@ -6,7 +6,7 @@ redoslijed: 5
 izvori: [21, 22, 8]
 ---
 
-Iznad Mimica uzdiže se **Omiška Dinara**, planinski hrbat dug oko 16 km. Najviši vrh je **Kula (864 m)**. Iznad Lokve Rogoznice, na 639 m, stoji srednjovjekovna crkvica **sv. Vida** (13./14. st.).
+Iznad Mimica uzdiže se **Omiška Dinara**, planinski hrbat dug oko 16 km. Najviši vrh je **Kula (864 m)**. Iznad Lokve Rogoznice, na 639 m, stoji srednjovjekovna crkvica **sv. Vida** (13./14. st.). Omiška Dinara gleda vas cijeli dan dok se kupate. Red je da joj jednom uzvratite posjet.
 
 Oko Omiša postoji nekoliko desetaka označenih staza. Za informacije o stazama i uvjetima javite se **PD-u Imber** iz Omiša ([pdimber.com](http://www.pdimber.com/), pd.imber@hps.hr). Svakog proljeća održava se **Proljetni treking kup** (Imbertrek, Jesenice treking kup, Mosor Grebbening).
 

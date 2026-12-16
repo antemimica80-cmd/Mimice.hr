@@ -6,6 +6,6 @@ redoslijed: 8
 izvori: []
 ---
 
-Kanjoning je prolazak kanjonom hodanjem, penjanjem, skakanjem i plivanjem, a tehnički dijelovi zahtijevaju opremu.
+Kanjoning je prolazak kanjonom hodanjem, penjanjem, skakanjem i plivanjem, a tehnički dijelovi zahtijevaju opremu. Za one kojima obično kupanje nije dovoljno uzbudljivo.
 
 {{PROVJERITI: nudi li se kanjoning na Cetini i preko kojih agencija (TZ Omiš)}}

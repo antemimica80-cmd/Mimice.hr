@@ -7,4 +7,4 @@ kakoDoci: "By car via Split"
 trajanje: "half a day"
 ---
 
-Trogir is a museum town. Its entire historic core is protected by UNESCO.
+Trogir is a museum town. Its entire historic core is protected by UNESCO. So old and beautiful that even in a café you feel like you're in a museum, just with coffee.

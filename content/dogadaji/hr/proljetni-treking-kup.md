@@ -6,4 +6,4 @@ mjesto: "Omiš i okolica"
 izvori: [21]
 ---
 
-Tri natjecanja na brdima oko Omiša, s kraćim dionicama i za rekreativce.
+Tri natjecanja na brdima oko Omiša, s kraćim dionicama i za rekreativce. Za one koji planinu vole toliko da je žele pretrčati.

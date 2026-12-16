@@ -9,6 +9,6 @@ redoslijed: 3
 izvori: [28]
 ---
 
-Brela su najbliže mjesto **Makarske rivijere**, cestom oko 13 km od Mimica.
+Brela su najbliže mjesto **Makarske rivijere**, cestom oko 13 km od Mimica. Dovoljno blizu za popodnevni izlet, a dovoljno drukčije da se osjećate kao da ste otputovali.
 
 {{PROVJERITI: kratki opis Brela iz službenog izvora (TZ Brela)}}

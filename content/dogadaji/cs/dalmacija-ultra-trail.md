@@ -5,4 +5,4 @@ okvirno: "{{PROVJERITI: mjesec održavanja}}"
 mjesto: "Omiš (start)"
 ---
 
-Závod startuje v Omiši. Trasa se každý rok mění a vede přes čtyři hory (Omiška Dinara, Biokovo, Mosor, Kozjak) a tři řeky (Cetina, Jadro, Žrnovnica).
+Závod startuje v Omiši. Trasa se každý rok mění a vede přes čtyři hory (Omiška Dinara, Biokovo, Mosor, Kozjak) a tři řeky (Cetina, Jadro, Žrnovnica). Pro ty, kterým jedna hora nestačí.

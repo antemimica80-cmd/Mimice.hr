@@ -7,6 +7,6 @@ kakoDoci: "Mit dem Auto oder dem Bus Richtung Makarska"
 trajanje: "halber Tag"
 ---
 
-Brela ist der nächstgelegene Ort der **Makarska Riviera**, auf der Straße etwa 13 km von Mimice entfernt.
+Brela ist der nächstgelegene Ort der **Makarska Riviera**, auf der Straße etwa 13 km von Mimice entfernt. Nah genug für einen Nachmittagsausflug und anders genug, dass es sich wie eine Reise anfühlt.
 
 {{PROVJERITI: kratki opis Brela iz službenog izvora (TZ Brela)}}

@@ -7,4 +7,4 @@ kakoDoci: "Autem přes Split"
 trajanje: "půl dne"
 ---
 
-Trogir je město-muzeum. Celé jeho historické jádro je pod ochranou UNESCO.
+Trogir je město-muzeum. Celé jeho historické jádro je pod ochranou UNESCO. Tak starý a krásný, že se i v kavárně cítíte jako v muzeu, jen s kávou.

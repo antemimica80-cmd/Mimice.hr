@@ -9,7 +9,7 @@ cijena: "dospělí 50 €, děti od 6 do 10 let 25 €, děti do 6 let zdarma"
 slikaAlt: "Loď Jelen kotví před pláží v Mimicích"
 ---
 
-**Jelen** je loď z Mimic: začínala v roce **1950** jako rybářská loď a dnes vozí hosty na Brač. Vyplouvá v 10 hodin z přístavu Juto, kde je i bezplatné parkoviště.
+**Jelen** je loď z Mimic: začínala v roce **1950** jako rybářská loď a dnes vozí hosty na Brač. Vyplouvá v 10 hodin z přístavu Juto, kde je i bezplatné parkoviště. Nejkratší cesta na výlet, jakou známe: z parkoviště na palubu je to jen pár kroků.
 
 První zastávkou jsou **Pučišća**, obec známá svými kameníky a bračským kamenem. Zatímco loď pluje podél pobřeží, na palubě se griluje ryba. Odpoledne je koupání a odpočinek v **Povlji** a kolem 16. hodiny jste zpátky v Mimicích, s celým večerem před sebou.
 

@@ -7,6 +7,6 @@ kakoDoci: "Autem; nutný občanský průkaz nebo pas"
 trajanje: "celý den"
 ---
 
-Mostar leží v **Bosně a Hercegovině**, takže se překračuje hranice mimo EU. Vezměte si platný občanský průkaz nebo pas a ověřte si, zda vaše pojištění auta kryje Bosnu a Hercegovinu (zelená karta). V létě se na hranici čeká.
+Mostar leží v **Bosně a Hercegovině**, takže se překračuje hranice mimo EU. Vezměte si platný občanský průkaz nebo pas a ověřte si, zda vaše pojištění auta kryje Bosnu a Hercegovinu (zelená karta). V létě se na hranici čeká. Jediný výlet na tomto seznamu, na který potřebujete doklad, tak ho nenechávejte na pláži.
 
 {{PROVJERITI: dokumenti za ulazak u BiH za državljane EU i pravila osiguranja vozila}}

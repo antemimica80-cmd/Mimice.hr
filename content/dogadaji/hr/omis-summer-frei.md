@@ -6,7 +6,7 @@ mjesto: "Omiš"
 izvori: [16]
 ---
 
-Program TZ Grada Omiša, pokrenut 2022., uključuje:
+Program TZ Grada Omiša, pokrenut 2022., uključuje: Većina je besplatna, pa izgovor da ne idete jednostavno ne postoji.
 
 - besplatnu turu centrom uz vodiča (*History in Flip-Flops*);
 - **Summer Hats Hike**, uspon do Fortice (303 m), oko 45 minuta u jednom smjeru, uz vodiča PD-a Imber (ulaz u tvrđavu se naplaćuje);
