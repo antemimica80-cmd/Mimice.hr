@@ -5,7 +5,7 @@ lead: "Wenn der Sommer geht, bleiben das Meer, die Ruhe und Farben, die Sie im S
 slikaAlt: "Morgendämmerung, das Biokovo färbt sich rosa"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Schnee fällt über dem Hafen Juto" }
 fotografije:
-  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Sonnenaufgang am Strand" }
+  - { src: /img/foto/zalazak-sunca-plaza.jpg, opis: "Sonnenuntergang am Strand" }
   - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Violetter Sonnenuntergang über Brač, durch Kiefernzweige" }
   - { src: /img/foto/juto-zima.jpg, opis: "Strand Juto im Winter, leer und ruhig" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Strand Juto außerhalb der Saison: Wellen, Gewitterwolken und niemand am Kies" }

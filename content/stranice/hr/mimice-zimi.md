@@ -7,7 +7,7 @@ slikaAlt: "Svitanje, Biokovo se zarumenilo"
 izvori: [32, 60, 63, 78, 85, 86]
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Snijeg pada nad lukom Juto" }
 fotografije:
-  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Izlazak sunca na plaži" }
+  - { src: /img/foto/zalazak-sunca-plaza.jpg, opis: "Zalazak sunca na plaži" }
   - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Ljubičasti zalazak nad Bračem, kroz grane bora" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaža Juto zimi, prazna i mirna" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaža Juto izvan sezone: valovi, olujni oblaci i nitko na šljunku" }

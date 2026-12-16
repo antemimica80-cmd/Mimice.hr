@@ -5,7 +5,7 @@ lead: "Když léto odejde, zůstane moře, klid a barvy, které v létě neuvid�
 slikaAlt: "Svítání, Biokovo zrůžovělo"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Sníh padá nad přístavem Juto" }
 fotografije:
-  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Východ slunce na pláži" }
+  - { src: /img/foto/zalazak-sunca-plaza.jpg, opis: "Západ slunce na pláži" }
   - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fialový západ nad Bračem, mezi větvemi borovice" }
   - { src: /img/foto/juto-zima.jpg, opis: "Pláž Juto v zimě, prázdná a klidná" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Pláž Juto mimo sezónu: vlny, bouřkové mraky a nikdo na oblázcích" }

@@ -138,9 +138,9 @@
 - id: jutro-plaza
   slika: /img/foto/jutro-plaza.jpg
   alt: { hr: "Prazna plaža rano ujutro, more mirno kao ulje", en: "An empty beach early in the morning, the sea flat as glass", de: "Ein leerer Strand am frühen Morgen, das Meer spiegelglatt", pl: "Pusta plaża wcześnie rano, morze gładkie jak lustro", cs: "Prázdná pláž časně ráno, moře hladké jako zrcadlo" }
-- id: izlazak-sunca-plaza
-  slika: /img/foto/izlazak-sunca-plaza.jpg
-  alt: { hr: "Izlazak sunca na plaži", en: "Sunrise on the beach", de: "Sonnenaufgang am Strand", pl: "Wschód słońca na plaży", cs: "Východ slunce na pláži" }
+- id: zalazak-sunca-plaza
+  slika: /img/foto/zalazak-sunca-plaza.jpg
+  alt: { hr: "Zalazak sunca na plaži", en: "Sunset on the beach", de: "Sonnenuntergang am Strand", pl: "Zachód słońca na plaży", cs: "Západ slunce na pláži" }
 - id: svitanje-biokovo
   slika: /img/foto/svitanje-biokovo.jpg
   alt: { hr: "Svitanje, Biokovo se zarumenilo", en: "Dawn, with Biokovo turning pink", de: "Morgendämmerung, das Biokovo färbt sich rosa", pl: "Świt, Biokovo nabiera różu", cs: "Svítání, Biokovo zrůžovělo" }

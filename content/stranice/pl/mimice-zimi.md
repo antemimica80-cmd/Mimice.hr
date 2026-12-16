@@ -5,7 +5,7 @@ lead: "Kiedy lato odchodzi, zostaje morze, cisza i kolory, których latem nie zo
 slikaAlt: "Świt, Biokovo nabiera różu"
 video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Śnieg pada nad portem Juto" }
 fotografije:
-  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Wschód słońca na plaży" }
+  - { src: /img/foto/zalazak-sunca-plaza.jpg, opis: "Zachód słońca na plaży" }
   - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fioletowy zachód nad Bračem, przez gałęzie sosny" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaża Juto zimą, pusta i spokojna" }
   - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaża Juto poza sezonem: fale, burzowe chmury i nikogo na żwirze" }
