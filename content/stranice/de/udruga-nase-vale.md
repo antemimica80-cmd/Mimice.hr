@@ -2,11 +2,10 @@
 title: Verein Naše Vale
 description: "Der Verein der Privatvermieter Mimice-Medići „Naše Vale\": Fischerabende, Feste und Aktionen für den Ort. Kontakt und Mitgliedschaft."
 lead: "Vermieter aus Mimice und Medići, die dafür sorgen, dass unser Ort schöner wird. Und dass es im Sommer Feste gibt."
-slikaAlt: "Fischerabend: Schlange am Fischstand, Helfer von Naše vale teilen aus"
+slikaAlt: "Der Fang in einer Kiste auf den Kieseln"
 fotografije:
   - { src: /img/foto/ribarska-kotao.jpg, opis: "Kochen im großen Kessel am Strand, Helfer von Naše vale" }
   - { src: /img/foto/ribarska-brudet.jpg, opis: "Brudet-Fischeintopf mit Polenta wird ausgeteilt" }
-  - { src: /img/foto/ribarska-ulov.jpg, opis: "Der Fang in einer Kiste auf den Kieseln" }
   - { src: /img/foto/ribarska-vaganje.jpg, opis: "Der Fang wird gewogen" }
   - { src: /img/foto/ciscenje-ribe.jpg, opis: "Fische werden im Meer ausgenommen" }
   - { src: /img/foto/ciscenje-srdela.jpg, opis: "Sardinen werden mit der Schere geputzt" }

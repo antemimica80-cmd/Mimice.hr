@@ -3,8 +3,8 @@ title: Povijest Mimica
 description: "Povijest Mimica i okolice: općina Rogoznica, Turci i Venecija, obitelj Mimica, crkva sv. Roka, iseljavanje i razvoj turizma."
 lead: "Gusari, Turci, kuga, zlato na kraju svijeta i selo koje je 1964. bilo kraj Europe. Povijest Mimica ispričana kao priča, po Knjizi općenoj iz 1972."
 izvori: [1, 8, 9, 10, 11, 12, 13, 14, 15, 50, 59, 72, 73]
-slika: /img/foto/spomenik-iseljenicima.jpg
-slikaAlt: "Spomenik iseljenicima u sumrak, ispod osvijetljena crkva i selo"
+slika: /img/foto/povijest-1960-vupora.jpg
+slikaAlt: "Jedrilice u portu, 1960."
 fotografije:
   - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Razglednica „Kupalište Mimice”, oko 1918." }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stara razglednica: crkva sv. Roka i kuće na padini" }
@@ -15,7 +15,6 @@ fotografije:
   - { src: /img/foto/povijest-1958-skola.jpg, opis: "Mimička školska generacija, 1958." }
   - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Kamion Poljoprivredne zadruge Mimice i sanduci voća" }
   - { src: /img/foto/povijest-izlet-autobus.jpg, opis: "Izlet autobusom, stara fotografija" }
-  - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Jedrilice u portu, 1960." }
   - { src: /img/foto/povijest-1964-radnici.jpg, opis: "Gradnja propusta, 1964." }
   - { src: /img/foto/povijest-1966-gradnja.jpg, opis: "Na gradilištu, 1966." }
   - { src: /img/foto/povijest-buffet.jpg, opis: "Buffet Mimice, stara fotografija" }

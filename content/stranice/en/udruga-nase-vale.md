@@ -2,11 +2,10 @@
 title: The Naše Vale association
 description: "The Mimice-Medići private hosts' association \"Naše Vale\": fishermen's evenings, festas and projects for the village. Contact details and how to join."
 lead: "Hosts from Mimice and Medići who make sure our village gets lovelier. And that there are festas in summer."
-slikaAlt: "Fishermen’s night: the line for fish, Naše vale volunteers serving"
+slikaAlt: "The catch in a crate on the pebbles"
 fotografije:
   - { src: /img/foto/ribarska-kotao.jpg, opis: "Cooking in a big pot on the beach, Naše vale volunteers" }
   - { src: /img/foto/ribarska-brudet.jpg, opis: "Brudet fish stew with polenta, going onto plates" }
-  - { src: /img/foto/ribarska-ulov.jpg, opis: "The catch in a crate on the pebbles" }
   - { src: /img/foto/ribarska-vaganje.jpg, opis: "Weighing the catch" }
   - { src: /img/foto/ciscenje-ribe.jpg, opis: "Cleaning fish in the sea" }
   - { src: /img/foto/ciscenje-srdela.jpg, opis: "Cleaning sardines with scissors" }

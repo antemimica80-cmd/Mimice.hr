@@ -2,13 +2,12 @@
 title: Udruga Naše vale
 description: "Udruga privatnih iznajmljivača Mimice-Medići „Naše Vale”: ribarske večeri, fešte i akcije za mjesto. Kontakt i kako se učlaniti."
 lead: "Iznajmljivači iz Mimica i Medića koji se brinu da nam mjesto bude ljepše. I da ljeti bude fešte."
-slika: /img/foto/ribarska-red.jpg
-slikaAlt: "Ribarska večer: red za ribu, volonteri Naših vala dijele porcije"
+slika: /img/foto/ribarska-ulov.jpg
+slikaAlt: "Ulov u sanduku na žalu"
 izvori: [49, 57]
 fotografije:
   - { src: /img/foto/ribarska-kotao.jpg, opis: "Kuhanje u kotlu na plaži, volonteri Naših vala" }
   - { src: /img/foto/ribarska-brudet.jpg, opis: "Brudet s palentom ide na tanjure" }
-  - { src: /img/foto/ribarska-ulov.jpg, opis: "Ulov u sanduku na žalu" }
   - { src: /img/foto/ribarska-vaganje.jpg, opis: "Vaganje ulova" }
   - { src: /img/foto/ciscenje-ribe.jpg, opis: "Čišćenje ribe u moru" }
   - { src: /img/foto/ciscenje-srdela.jpg, opis: "Čišćenje srdela škarama" }

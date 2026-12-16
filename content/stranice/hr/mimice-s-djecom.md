@@ -3,12 +3,12 @@ title: Mimice s djecom
 description: "Mimice s djecom: plićak i hlad na plaži, tenisice za more i ježinci, sladoled, što raditi kad pada kiša, liječnik i ljekarna. Savjeti domaćih za obitelji."
 lead: "Plićak, šljunak i malo prometa. Ovo kažemo roditeljima koji dolaze prvi put."
 izvori: [4, 16, 33, 35, 62, 65]
-slika: /img/foto/plaza-obitelji.jpg
-slikaAlt: "Obitelji pod suncobranima na plaži Kutleša, more plitko i bistro"
+slika: /img/foto/plicak.jpg
+slikaAlt: "Plićak toliko bistar da se vidi svaki kamen"
 fotografije:
-  - { src: /img/foto/plicak.jpg, opis: "Plićak toliko bistar da se vidi svaki kamen" }
   - { src: /img/foto/jutro-plaza.jpg, opis: "Prazna plaža rano ujutro, more mirno kao ulje" }
   - { src: /img/foto/juto-ljeto.jpg, opis: "Plaža Juto ljeti, iza nje lučica i kuće ispod Omiške Dinare" }
+  - { src: /img/foto/plaza-masline.jpg, opis: "Plaža i tirkizno more između maslina" }
 ---
 
 ## More i plaža

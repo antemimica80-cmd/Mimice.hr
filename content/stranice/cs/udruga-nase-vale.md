@@ -2,11 +2,10 @@
 title: Spolek Naše Vale
 description: "Spolek soukromých pronajímatelů Mimice-Medići „Naše Vale\": rybářské večery, slavnosti a akce pro obec. Kontakt a jak se stát členem."
 lead: "Pronajímatelé z Mimic a Medići, kteří se starají, aby byla naše obec krásnější. A aby v létě byly slavnosti."
-slikaAlt: "Rybářský večer: fronta na rybu, dobrovolníci Naše vale vydávají porce"
+slikaAlt: "Úlovek v bedně na oblázcích"
 fotografije:
   - { src: /img/foto/ribarska-kotao.jpg, opis: "Vaření v kotli na pláži, dobrovolníci Naše vale" }
   - { src: /img/foto/ribarska-brudet.jpg, opis: "Brudet s polentou se nandává na talíře" }
-  - { src: /img/foto/ribarska-ulov.jpg, opis: "Úlovek v bedně na oblázcích" }
   - { src: /img/foto/ribarska-vaganje.jpg, opis: "Vážení úlovku" }
   - { src: /img/foto/ciscenje-ribe.jpg, opis: "Čištění ryb v moři" }
   - { src: /img/foto/ciscenje-srdela.jpg, opis: "Čištění sardinek nůžkami" }

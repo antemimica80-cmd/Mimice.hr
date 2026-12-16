@@ -2,7 +2,7 @@
 title: Geschichte von Mimice
 description: "Die Geschichte von Mimice und Umgebung: die Gemeinde Rogoznica, Türken und Venedig, die Familie Mimica, die Kirche des hl. Rochus, Auswanderung und die Entwicklung des Tourismus."
 lead: "Piraten, Osmanen, die Pest, Gold am Ende der Welt und ein Dorf, das 1964 das Ende Europas war. Die Geschichte von Mimice als Erzählung, nach der Knjiga općena von 1972."
-slikaAlt: "Das Auswandererdenkmal in der Dämmerung, darunter die beleuchtete Kirche und das Dorf"
+slikaAlt: "Segelboote im Hafen, 1960"
 fotografije:
   - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Postkarte „Kupalište Mimice“ (Seebad Mimice), um 1918" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Alte Postkarte: die Kirche St. Rochus und Häuser am Hang" }
@@ -13,7 +13,6 @@ fotografije:
   - { src: /img/foto/povijest-1958-skola.jpg, opis: "Ein Schuljahrgang aus Mimice, 1958" }
   - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Der Lastwagen der Landwirtschaftsgenossenschaft Mimice und Obstkisten" }
   - { src: /img/foto/povijest-izlet-autobus.jpg, opis: "Ein Busausflug, altes Foto" }
-  - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Segelboote im Hafen, 1960" }
   - { src: /img/foto/povijest-1964-radnici.jpg, opis: "Bau eines Durchlasses, 1964" }
   - { src: /img/foto/povijest-1966-gradnja.jpg, opis: "Auf der Baustelle, 1966" }
   - { src: /img/foto/povijest-buffet.jpg, opis: "Das Buffet Mimice, altes Foto" }

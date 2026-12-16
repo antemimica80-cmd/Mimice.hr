@@ -2,19 +2,16 @@
 title: Počasí a moře
 description: "Předpověď počasí pro Mimice, teplota moře a nejlepší doba návštěvy podle měsíců."
 lead: "Předpověď pro Mimice, teplota moře a kdy je nejlepší přijet."
-slikaAlt: "Mraky nad mořem před bouřkou"
+slikaAlt: "Bouřkové mraky nad pláží"
 fotografije:
-  - { src: /img/foto/plaza-nevera.jpg, opis: "Bouřkové mraky nad pláží" }
+  - { src: /img/foto/valovi-biokovo.jpg, opis: "Vlny a skály, v pozadí Biokovo" }
+  - { src: /img/foto/valovi-stijene.jpg, opis: "Vlny se tříští o skály" }
   - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Bouřkové mraky nad kanálem" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "Duha nad Mimicemi a Bračským kanálem" }
-  - { src: /img/foto/duga-cempres.jpg, opis: "Duha nad vesnicí, cypřiš a střechy" }
   - { src: /img/foto/porat-bura.jpg, opis: "Přístav shora, když fouká bóra" }
-  - { src: /img/foto/crkva-snijeg.jpg, opis: "Kostel sv. Rocha se zvonicí pod vzácným sněhem" }
   - { src: /img/foto/snijeg-cesta.jpg, opis: "Vzácný sníh nad Mimicemi, slunce a výhled na moře" }
+  - { src: /img/foto/crkva-snijeg.jpg, opis: "Kostel sv. Rocha se zvonicí pod vzácným sněhem" }
   - { src: /img/foto/juto-zima.jpg, opis: "Pláž Juto v zimě, prázdná a klidná" }
-  - { src: /img/foto/jutro-plaza.jpg, opis: "Prázdná pláž časně ráno, moře hladké jako zrcadlo" }
-  - { src: /img/foto/valovi-stijene.jpg, opis: "Vlny se tříští o skály" }
-  - { src: /img/foto/valovi-biokovo.jpg, opis: "Vlny a skály, v pozadí Biokovo" }
 ---
 
 ## Nejlepší doba návštěvy

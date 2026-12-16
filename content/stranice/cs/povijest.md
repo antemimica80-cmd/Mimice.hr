@@ -2,7 +2,7 @@
 title: Historie Mimic
 description: "Historie Mimic a okolí: obec Rogoznica, Turci a Benátky, rodina Mimica, kostel sv. Rocha, vystěhovalectví a rozvoj cestovního ruchu."
 lead: "Piráti, Turci, mor, zlato na konci světa a vesnice, která byla v roce 1964 koncem Evropy. Historie Mimic vyprávěná jako příběh, podle Knjigy općeny z roku 1972."
-slikaAlt: "Pomník vystěhovalcům za soumraku, pod ním osvětlený kostel a vesnice"
+slikaAlt: "Plachetnice v přístavu, 1960"
 fotografije:
   - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Pohlednice „Kupalište Mimice“ (koupaliště Mimice), kolem 1918" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stará pohlednice: kostel sv. Rocha a domy na svahu" }
@@ -13,7 +13,6 @@ fotografije:
   - { src: /img/foto/povijest-1958-skola.jpg, opis: "Školní ročník z Mimic, 1958" }
   - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Nákladní auto zemědělského družstva Mimice a bedny ovoce" }
   - { src: /img/foto/povijest-izlet-autobus.jpg, opis: "Výlet autobusem, stará fotografie" }
-  - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Plachetnice v přístavu, 1960" }
   - { src: /img/foto/povijest-1964-radnici.jpg, opis: "Stavba propustku, 1964" }
   - { src: /img/foto/povijest-1966-gradnja.jpg, opis: "Na stavbě, 1966" }
   - { src: /img/foto/povijest-buffet.jpg, opis: "Bufet Mimice, stará fotografie" }

@@ -6,12 +6,12 @@ interface Props {
   title?: string;
   wide?: boolean;
 }
-const { fotografije, title, wide = false } = Astro.props;
+const { fotografije, title } = Astro.props;
 const tilts = [-1.6, 1.2, -0.6, 1.8, -1.1, 0.7];
 ---
 {
   fotografije.length > 0 && (
-    <section class:list={['foto-niz', { wide, mozaik: fotografije.length >= 5 }]} aria-label={title}>
+    <section class="foto-niz" aria-label={title}>
       {title && <h2>{title}</h2>}
       <ul role="list">
         {fotografije.map((f, i) => (
@@ -22,6 +22,7 @@ const tilts = [-1.6, 1.2, -0.6, 1.8, -1.1, 0.7];
                 alt={f.alt ?? f.opis}
                 caption={f.opis}
                 tilt={tilts[i % tilts.length]}
+                prirodno
                 sizes="(min-width: 60rem) 30vw, (min-width: 36rem) 45vw, 92vw"
               />
             </a>
@@ -35,30 +36,26 @@ const tilts = [-1.6, 1.2, -0.6, 1.8, -1.1, 0.7];
   .foto-niz {
     margin-block: var(--space-7);
   }
+  /* Stupci (masonry): svaka fotografija u svom pravom obliku, ništa se ne reže. */
   .foto-niz ul {
     list-style: none;
     padding: 0;
-    display: grid;
-    gap: var(--space-6) var(--space-5);
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+    columns: 1;
+    column-gap: var(--space-5);
   }
-  @media (min-width: 48rem) {
-    .mozaik ul {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      grid-auto-flow: dense;
-    }
-    .mozaik li:first-child,
-    .mozaik li:nth-child(7n) {
-      grid-column: span 2;
-      grid-row: span 2;
-    }
-    .mozaik li:first-child :global(img),
-    .mozaik li:nth-child(7n) :global(img) {
-      aspect-ratio: 4 / 3;
+  .foto-niz li {
+    break-inside: avoid;
+    margin-bottom: var(--space-5);
+  }
+  @media (min-width: 36rem) {
+    .foto-niz ul {
+      columns: 2;
     }
   }
-  .wide ul {
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  @media (min-width: 60rem) {
+    .foto-niz ul {
+      columns: 3;
+    }
   }
   .foto-link {
     display: block;

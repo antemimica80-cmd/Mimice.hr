@@ -2,30 +2,23 @@
 title: Zalasci sunca
 description: "Zalasci sunca u Mimicama: u koliko sati sunce zalazi po mjesecima, gdje gledati i zašto su, po nama, najljepši na svijetu."
 lead: "Kažemo da su najljepši na svijetu. Dođite i provjerite."
-slika: /img/foto/zalazak-ruzicasti.jpg
-slikaAlt: "Ružičasto i narančasto nebo nad Bračkim kanalom u zalazak sunca, u prvom planu borovi i krov kuće"
+slika: /img/foto/zalazak-bor-kanal.jpg
+slikaAlt: "Narančasto nebo nad kanalom, u prvom planu bor"
 izvori: [1, 60]
 fotografije:
+  - { src: /img/foto/zalazak-sunce-brodica.jpg, opis: "Sunce nad brdima i brodica na zlatnom moru" }
+  - { src: /img/foto/zalazak-jedrilica.jpg, opis: "Ružičasto nebo i jedrilica na vezu" }
+  - { src: /img/foto/zalazak-kapljice.jpg, opis: "Val se rasprsne u kapljice pred suncem na zalasku" }
+  - { src: /img/foto/zalazak-narancasti-lucica.jpg, opis: "Narančasto nebo nad barkama u lučici, kuće na padini" }
+  - { src: /img/foto/zalazak-bor-staza.jpg, opis: "Sunce zalazi iza bora, uz stazu iznad mora" }
+  - { src: /img/foto/zalazak-lucko-svjetlo.jpg, opis: "Zalazak s mola: zeleno lučko svjetlo i ljestve za kupanje" }
   - { src: /img/foto/zalazak-zlatni.jpg, opis: "Zlatni zalazak sunca, mirno more i silueta Brača" }
   - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Ljubičasti zalazak nad Bračem, kroz grane bora" }
-  - { src: /img/foto/zalazak-nad-molom.jpg, opis: "Zalazak sunca nad molom" }
   - { src: /img/foto/stijene-zalazak.jpg, opis: "Stijene na obali pred zalazak" }
-  - { src: /img/foto/zalazak-bor.jpg, opis: "Sumrak kroz krošnju bora, dolje svjetla mjesta" }
-  - { src: /img/foto/ruine-starog-sela.jpg, opis: "Ruševine starog sela u zalazak sunca, ispod crkva i more" }
-  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Svitanje, Biokovo se zarumenilo" }
-  - { src: /img/foto/izlazak-sunca-plaza.jpg, opis: "Izlazak sunca na plaži" }
-  - { src: /img/foto/mjesecina-more.jpg, opis: "Mjesečina na moru, svjetla uz obalu" }
-  - { src: /img/foto/bugenvilija-mjesec.jpg, opis: "Bugenvilija u cvatu, iza mjesec" }
-  - { src: /img/foto/zalazak-bor-staza.jpg, opis: "Sunce zalazi iza bora, uz stazu iznad mora" }
   - { src: /img/foto/zrake-iza-brda.jpg, opis: "Sunčeve zrake iza brda i galeb na nebu" }
   - { src: /img/foto/zalazak-crveni.jpg, opis: "Crveni zalazak: sunce dodiruje more" }
-  - { src: /img/foto/zalazak-jedrilica.jpg, opis: "Ružičasto nebo i jedrilica na vezu" }
-  - { src: /img/foto/zalazak-narancasti-lucica.jpg, opis: "Narančasto nebo nad barkama u lučici, kuće na padini" }
-  - { src: /img/foto/zalazak-sunce-brodica.jpg, opis: "Sunce nad brdima i brodica na zlatnom moru" }
   - { src: /img/foto/zalazak-barke-svjetla.jpg, opis: "Barke na vezu u sumrak, svjetla na obali" }
-  - { src: /img/foto/zalazak-lucko-svjetlo.jpg, opis: "Zalazak s mola: zeleno lučko svjetlo i ljestve za kupanje" }
-  - { src: /img/foto/zalazak-bor-kanal.jpg, opis: "Narančasto nebo nad kanalom, u prvom planu bor" }
-  - { src: /img/foto/zalazak-kapljice.jpg, opis: "Val se rasprsne u kapljice pred suncem na zalasku" }
+  - { src: /img/foto/svitanje-biokovo.jpg, opis: "Svitanje, Biokovo se zarumenilo" }
 ---
 
 Svake večeri isti prizor, a nikad isti. Jednom je nebo ružičasto, drugi put zlatno, a poslije bure sve se vidi tako jasno da vam se čini da možete dohvatiti Brač.

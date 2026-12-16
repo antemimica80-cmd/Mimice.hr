@@ -2,18 +2,16 @@
 title: Über Mimice
 description: "Wo Mimice liegt, wie viele Einwohner es hat, wie Natur und Klima sind. Grundlegende Daten über den Ort Mimice an der Riviera von Omiš."
 lead: "Ein kleiner Ort am Meer am Fuß der Omiška Dinara, zwischen Omiš und Makarska."
-slikaAlt: "Mimice von oben: Dächer, der Glockenturm des hl. Rochus und das Meer"
+slikaAlt: "Mimice von oben: Häuser zwischen Pinien, das Meer und in der Ferne das Biokovo"
 fotografije:
+  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice von oben: Dächer, der Glockenturm des hl. Rochus und das Meer" }
   - { src: /img/foto/mimice-s-mora.jpg, opis: "Mimice vom Meer aus: Mole, Segelboot und Häuser am Hang" }
-  - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Postkarte „Kupalište Mimice“ (Seebad Mimice), um 1918" }
-  - { src: /img/foto/mjesto-duga.jpg, opis: "Ein Regenbogen über Mimice und dem Kanal von Brač" }
-  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Strand Juto, dahinter der Ort, der Hafen und das Biokovo" }
-  - { src: /img/foto/zvonik-i-brac.jpg, opis: "Rote Dächer und der Glockenturm des hl. Rochus, dahinter das Meer und Brač" }
-  - { src: /img/foto/staro-selo-jesen.jpg, opis: "Steinhaus mit rotem Efeu, Glockenturm und Meer" }
-  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša vom Weg oberhalb des Strandes, blaues Meer bis zum Biokovo" }
-  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Lastwagen der Landwirtschaftsgenossenschaft Mimice mit Obstkisten" }
-  - { src: /img/foto/mimice-panorama.jpg, opis: "Mimice von oben: Häuser zwischen Pinien, das Meer und in der Ferne das Biokovo" }
   - { src: /img/foto/mjesto-s-mora.jpg, opis: "Häuser am Hang und ein Strand, vom Meer aus" }
+  - { src: /img/foto/staro-selo-jesen.jpg, opis: "Steinhaus mit rotem Efeu, Glockenturm und Meer" }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "Ein Regenbogen über Mimice und dem Kanal von Brač" }
+  - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Postkarte „Kupalište Mimice“ (Seebad Mimice), um 1918" }
+  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Lastwagen der Landwirtschaftsgenossenschaft Mimice mit Obstkisten" }
+  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša vom Weg oberhalb des Strandes, blaues Meer bis zum Biokovo" }
 ---
 
 ## Lage

@@ -3,19 +3,17 @@ title: O Mimicama
 description: "Gdje su Mimice, koliko imaju stanovnika, kakva je priroda i klima. Osnovni podaci o mjestu Mimice na Omiškoj rivijeri."
 lead: "Malo mjesto na moru, s Omiškom Dinarom za leđima. Između Omiša i Makarske."
 izvori: [1, 2, 3, 5, 7, 8, 22, 28, 72]
-slika: /img/foto/mjesto-odozgo.jpg
-slikaAlt: "Mimice odozgo: krovovi, zvonik sv. Roka i more"
+slika: /img/foto/mimice-panorama.jpg
+slikaAlt: "Mimice odozgo: kuće među borovima, more i u daljini Biokovo"
 fotografije:
+  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice odozgo: krovovi, zvonik sv. Roka i more, iznad oblaci" }
   - { src: /img/foto/mimice-s-mora.jpg, opis: "Mimice s mora: mol, jedrilica i kuće na padini" }
-  - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Razglednica „Kupalište Mimice”, oko 1918." }
-  - { src: /img/foto/mjesto-duga.jpg, opis: "Duga nad Mimicama i Bračkim kanalom" }
-  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Plaža Juto, iza nje mjesto, porat i Biokovo" }
-  - { src: /img/foto/zvonik-i-brac.jpg, opis: "Crveni krovovi i zvonik sv. Roka, iza more i Brač" }
-  - { src: /img/foto/staro-selo-jesen.jpg, opis: "Kamena kuća obrasla crvenim bršljanom, zvonik i more" }
-  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša s puta iznad plaže, plavo more do Biokova" }
-  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Kamion Poljoprivredne zadruge Mimice i sanduci voća" }
-  - { src: /img/foto/mimice-panorama.jpg, opis: "Mimice odozgo: kuće među borovima, more i u daljini Biokovo" }
   - { src: /img/foto/mjesto-s-mora.jpg, opis: "Kuće na padini i plaža, s mora" }
+  - { src: /img/foto/staro-selo-jesen.jpg, opis: "Kamena kuća obrasla crvenim bršljanom, zvonik i more" }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "Duga nad Mimicama i Bračkim kanalom" }
+  - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Razglednica „Kupalište Mimice”, oko 1918." }
+  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Kamion Poljoprivredne zadruge Mimice i sanduci voća" }
+  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša s puta iznad plaže, plavo more do Biokova" }
 ---
 
 ## Položaj

@@ -2,7 +2,7 @@
 title: Historia Mimic
 description: "Historia Mimic i okolic: gmina Rogoznica, Turcy i Wenecja, rodzina Mimica, kościół św. Rocha, emigracja i rozwój turystyki."
 lead: "Piraci, Turcy, dżuma, złoto na końcu świata i wieś, która w 1964 roku była końcem Europy. Historia Mimic opowiedziana jak opowieść, według Knjigi općenej z 1972 roku."
-slikaAlt: "Pomnik emigrantów o zmierzchu, poniżej oświetlony kościół i wieś"
+slikaAlt: "Żaglówki w porcie, 1960"
 fotografije:
   - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Pocztówka „Kupalište Mimice” (kąpielisko Mimice), ok. 1918" }
   - { src: /img/foto/povijest-razglednica-crkva.jpg, opis: "Stara pocztówka: kościół św. Rocha i domy na zboczu" }
@@ -13,7 +13,6 @@ fotografije:
   - { src: /img/foto/povijest-1958-skola.jpg, opis: "Rocznik szkolny z Mimic, 1958" }
   - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Ciężarówka spółdzielni rolniczej Mimice i skrzynki owoców" }
   - { src: /img/foto/povijest-izlet-autobus.jpg, opis: "Wycieczka autobusowa, stare zdjęcie" }
-  - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Żaglówki w porcie, 1960" }
   - { src: /img/foto/povijest-1964-radnici.jpg, opis: "Budowa przepustu, 1964" }
   - { src: /img/foto/povijest-1966-gradnja.jpg, opis: "Na budowie, 1966" }
   - { src: /img/foto/povijest-buffet.jpg, opis: "Bufet Mimice, stare zdjęcie" }

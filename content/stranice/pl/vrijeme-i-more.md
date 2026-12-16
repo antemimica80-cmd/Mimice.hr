@@ -2,19 +2,16 @@
 title: Pogoda i morze
 description: "Prognoza pogody dla Mimic, temperatura morza i najlepszy czas na przyjazd w poszczególnych miesiącach."
 lead: "Prognoza dla Mimic, temperatura morza i kiedy najlepiej przyjechać."
-slikaAlt: "Chmury nad morzem przed burzą"
+slikaAlt: "Burzowe chmury nad plażą"
 fotografije:
-  - { src: /img/foto/plaza-nevera.jpg, opis: "Burzowe chmury nad plażą" }
+  - { src: /img/foto/valovi-biokovo.jpg, opis: "Fale i skały, w tle Biokovo" }
+  - { src: /img/foto/valovi-stijene.jpg, opis: "Fale rozbijają się o skały" }
   - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Burzowe chmury nad kanałem" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "Tęcza nad Mimicami i kanałem Brački" }
-  - { src: /img/foto/duga-cempres.jpg, opis: "Tęcza nad wioską, cyprys i dachy" }
   - { src: /img/foto/porat-bura.jpg, opis: "Port z góry, gdy wieje bura" }
-  - { src: /img/foto/crkva-snijeg.jpg, opis: "Kościół św. Rocha z dzwonnicą pod rzadkim śniegiem" }
   - { src: /img/foto/snijeg-cesta.jpg, opis: "Rzadki śnieg nad Mimicami, słońce i widok na morze" }
+  - { src: /img/foto/crkva-snijeg.jpg, opis: "Kościół św. Rocha z dzwonnicą pod rzadkim śniegiem" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaża Juto zimą, pusta i spokojna" }
-  - { src: /img/foto/jutro-plaza.jpg, opis: "Pusta plaża wcześnie rano, morze gładkie jak lustro" }
-  - { src: /img/foto/valovi-stijene.jpg, opis: "Fale rozbijają się o skały" }
-  - { src: /img/foto/valovi-biokovo.jpg, opis: "Fale i skały, w tle Biokovo" }
 ---
 
 ## Najlepszy czas na przyjazd

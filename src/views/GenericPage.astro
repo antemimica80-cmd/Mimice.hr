@@ -65,6 +65,7 @@ const imaSadrzaj = Astro.slots.has('default') || Astro.slots.has('before') || !!
           fetchpriority="high"
           sizes="(min-width: 52rem) 24rem, 90vw"
           class="page-polaroid"
+          prirodno
         />
       )}
       {!page?.data.slika && motiv && <Crtez name={motiv} class="page-motiv" />}

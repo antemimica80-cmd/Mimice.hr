@@ -2,18 +2,16 @@
 title: O Mimicích
 description: "Kde leží Mimice, kolik mají obyvatel, jaká je příroda a podnebí. Základní údaje o obci Mimice na Omišské riviéře."
 lead: "Malá obec u moře pod Omišskou Dinarou, mezi Omiší a Makarskou."
-slikaAlt: "Mimice shora: střechy, zvonice sv. Rocha a moře"
+slikaAlt: "Mimice shora: domy mezi borovicemi, moře a v dálce Biokovo"
 fotografije:
+  - { src: /img/foto/mjesto-odozgo.jpg, opis: "Mimice shora: střechy, zvonice sv. Rocha a moře" }
   - { src: /img/foto/mimice-s-mora.jpg, opis: "Mimice z moře: molo, plachetnice a domy na svahu" }
-  - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Pohlednice „Kupalište Mimice“ (koupaliště Mimice), kolem 1918" }
-  - { src: /img/foto/mjesto-duga.jpg, opis: "Duha nad Mimicemi a Bračským kanálem" }
-  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Pláž Juto, za ní vesnice, přístav a Biokovo" }
-  - { src: /img/foto/zvonik-i-brac.jpg, opis: "Červené střechy a zvonice sv. Rocha, za nimi moře a Brač" }
-  - { src: /img/foto/staro-selo-jesen.jpg, opis: "Kamenný dům porostlý červeným břečťanem, zvonice a moře" }
-  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša z cesty nad pláží, modré moře až k Biokovu" }
-  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Nákladní auto Zemědělského družstva Mimice a bedny s ovocem" }
-  - { src: /img/foto/mimice-panorama.jpg, opis: "Mimice shora: domy mezi borovicemi, moře a v dálce Biokovo" }
   - { src: /img/foto/mjesto-s-mora.jpg, opis: "Domy na svahu a pláž, z moře" }
+  - { src: /img/foto/staro-selo-jesen.jpg, opis: "Kamenný dům porostlý červeným břečťanem, zvonice a moře" }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "Duha nad Mimicemi a Bračským kanálem" }
+  - { src: /img/foto/povijest-1918-kupaliste.jpg, opis: "Pohlednice „Kupalište Mimice“ (koupaliště Mimice), kolem 1918" }
+  - { src: /img/foto/povijest-zadruga-kamion.jpg, opis: "Nákladní auto Zemědělského družstva Mimice a bedny s ovocem" }
+  - { src: /img/foto/kutlesa-odozgo.jpg, opis: "Kutleša z cesty nad pláží, modré moře až k Biokovu" }
 ---
 
 ## Poloha

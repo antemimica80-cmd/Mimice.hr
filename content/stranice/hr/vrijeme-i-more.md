@@ -3,20 +3,17 @@ title: Vrijeme i more
 description: "Vremenska prognoza za Mimice, temperatura mora i najbolje vrijeme za posjet po mjesecima."
 lead: "Prognoza, temperatura mora i kad je najbolje doći."
 izvori: [1]
-slika: /img/foto/nevera.jpg
-slikaAlt: "Oblaci nad morem prije nevere"
+slika: /img/foto/plaza-nevera.jpg
+slikaAlt: "Olujni oblaci nad plažom"
 fotografije:
-  - { src: /img/foto/plaza-nevera.jpg, opis: "Olujni oblaci nad plažom" }
+  - { src: /img/foto/valovi-biokovo.jpg, opis: "Valovi i stijene, u pozadini Biokovo" }
+  - { src: /img/foto/valovi-stijene.jpg, opis: "Valovi se razbijaju o stijene" }
   - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Oblaci nad kanalom prije nevere" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "Duga nad Mimicama i Bračkim kanalom" }
-  - { src: /img/foto/duga-cempres.jpg, opis: "Duga nad mjestom, čempres i krovovi" }
   - { src: /img/foto/porat-bura.jpg, opis: "Porat odozgo dok puše bura" }
-  - { src: /img/foto/crkva-snijeg.jpg, opis: "Crkva sv. Roka sa zvonikom pod rijetkim snijegom" }
   - { src: /img/foto/snijeg-cesta.jpg, opis: "Rijetki snijeg iznad Mimica, sunce i pogled na more" }
+  - { src: /img/foto/crkva-snijeg.jpg, opis: "Crkva sv. Roka sa zvonikom pod rijetkim snijegom" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaža Juto zimi, prazna i mirna" }
-  - { src: /img/foto/jutro-plaza.jpg, opis: "Prazna plaža rano ujutro, more mirno kao ulje" }
-  - { src: /img/foto/valovi-stijene.jpg, opis: "Valovi se razbijaju o stijene" }
-  - { src: /img/foto/valovi-biokovo.jpg, opis: "Valovi i stijene, u pozadini Biokovo" }
 ---
 
 ## Najbolje vrijeme za posjet

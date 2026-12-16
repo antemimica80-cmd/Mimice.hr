@@ -2,11 +2,10 @@
 title: Stowarzyszenie Naše Vale
 description: "Stowarzyszenie prywatnych gospodarzy Mimice-Medići „Naše Vale\": wieczory rybackie, festy i akcje na rzecz miejscowości. Kontakt i jak zostać członkiem."
 lead: "Gospodarze z Mimic i Medići, którzy dbają o to, by nasza miejscowość była piękniejsza. I żeby latem były festy."
-slikaAlt: "Wieczór rybacki: kolejka po rybę, wolontariusze Naše vale wydają porcje"
+slikaAlt: "Połów w skrzynce na kamykach"
 fotografije:
   - { src: /img/foto/ribarska-kotao.jpg, opis: "Gotowanie w kotle na plaży, wolontariusze Naše vale" }
   - { src: /img/foto/ribarska-brudet.jpg, opis: "Brudet z polentą trafia na talerze" }
-  - { src: /img/foto/ribarska-ulov.jpg, opis: "Połów w skrzynce na kamykach" }
   - { src: /img/foto/ribarska-vaganje.jpg, opis: "Ważenie połowu" }
   - { src: /img/foto/ciscenje-ribe.jpg, opis: "Czyszczenie ryb w morzu" }
   - { src: /img/foto/ciscenje-srdela.jpg, opis: "Czyszczenie sardynek nożyczkami" }

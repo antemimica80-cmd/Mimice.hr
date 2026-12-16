@@ -17,28 +17,21 @@ oznake:
   kafic: true
   psi: true
 savjet: "Dođite poslije pet popodne. Sunce je tada blaže, a šljunak više ne peče."
-slika: /img/foto/juto-ljeto.jpg
-slikaAlt: "Plaža Juto ljeti: šljunak, tirkizno more, lučica i kuće ispod Omiške Dinare"
+slika: /img/foto/juto-i-mjesto.jpg
+slikaAlt: "Plaža Juto, iza nje mjesto, porat i Biokovo"
 istaknuto: true
 redoslijed: 1
 izvori: [4, 6, 62, 63, 65, 64, 77]
 fotografije:
-  - { src: /img/foto/porat-noc-barke.jpg, opis: "Barke u portu noću, svjetla na vodi" }
-  - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Jedrilice u portu, 1960." }
-  - { src: /img/foto/juto-odozgo.jpg, opis: "Juto odozgo kroz zelenilo, iznad oblaci i Omiška Dinara" }
-  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Plaža Juto, iza nje mjesto, porat i Biokovo" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Plaža Juto: šljunak i tirkizno more ispod stijena Omiške Dinare" }
-  - { src: /img/foto/plaza-pod-dinarom-2.jpg, opis: "Juto: kamenita obala ispod Omiške Dinare, more bistro" }
-  - { src: /img/foto/lucica-barke.jpg, opis: "Barke u lučici na Jutu, more prozirno do dna" }
-  - { src: /img/foto/mol-zeleno-svjetlo.jpg, opis: "Mol s malim zelenim svjetionikom" }
+  - { src: /img/foto/juto-odozgo.jpg, opis: "Juto odozgo kroz zelenilo, iznad oblaci i Omiška Dinara" }
   - { src: /img/foto/mol-i-mjesto.jpg, opis: "Kameni mol, bistro more i Mimice ispod stijena" }
-  - { src: /img/foto/porat-odozgo.jpg, opis: "Porat i kuće uz more odozgo, iza Biokovo" }
-  - { src: /img/foto/porat-pergola.jpg, opis: "Porat ispod pergole, barke na vezu" }
+  - { src: /img/foto/lucica-barke.jpg, opis: "Barke u lučici na Jutu, more prozirno do dna" }
   - { src: /img/foto/juto-vecer.jpg, opis: "Večer na mulu, svjetla mjesta odražavaju se u moru" }
-  - { src: /img/foto/plaza-noc-valovi.jpg, opis: "Valovi na plaži noću, iza svjetla mjesta" }
   - { src: /img/foto/porat-noc-mjesec.jpg, opis: "Porat noću pod mjesecom" }
+  - { src: /img/foto/plaza-noc-valovi.jpg, opis: "Valovi na plaži noću, iza svjetla mjesta" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaža Juto zimi, prazna i mirna" }
-  - { src: /img/foto/porat-bura.jpg, opis: "Porat odozgo dok puše bura" }
+  - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Jedrilice u portu, 1960." }
 ---
 
 Juto je jedna od dviju plaža na koje i mi domaći idemo. Uz Kutlešu je najpoznatija plaža u Mimicama.

@@ -2,11 +2,11 @@
 title: Mimice z dziećmi
 description: "Mimice z dziećmi: płycizna i cień na plaży, buty do wody i jeżowce, lody, co robić, gdy pada, lekarz i apteka. Porady miejscowych dla rodzin."
 lead: "Mimice to miejsce na rodzinne wakacje. Oto co mówimy rodzicom, którzy przyjeżdżają do nas po raz pierwszy."
-slikaAlt: "Rodziny pod parasolami na plaży Kutleša, morze płytkie i przejrzyste"
+slikaAlt: "Płycizna tak przejrzysta, że widać każdy kamyk"
 fotografije:
-  - { src: /img/foto/plicak.jpg, opis: "Płycizna tak przejrzysta, że widać każdy kamyk" }
   - { src: /img/foto/jutro-plaza.jpg, opis: "Pusta plaża wcześnie rano, morze gładkie jak lustro" }
   - { src: /img/foto/juto-ljeto.jpg, opis: "Plaża Juto latem, za nią port i domy u stóp Omiškiej Dinary" }
+  - { src: /img/foto/plaza-masline.jpg, opis: "Plaża i turkusowe morze między drzewami oliwnymi" }
 ---
 
 ## Morze i plaża

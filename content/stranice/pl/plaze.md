@@ -2,16 +2,15 @@
 title: Plaże w Mimicach
 description: "Plaże Juto i Kutleša w Mimicach: żwir, krystalicznie czyste morze, dojście, parking i porady. Do tego plaże w sąsiednich Medići, Marušići i Pisaku."
 lead: "Żwirowe plaże nad krystalicznie czystym morzem. Najbardziej znane to Juto i Kutleša."
-slikaAlt: "Widok na plażę przez gałęzie sosny, w oddali Biokovo"
+slikaAlt: "Plaża Kutleša z góry: duże skały w turkusowym morzu, w oddali Biokovo"
 fotografije:
-  - { src: /img/foto/juto-ljeto.jpg, opis: "Plaża Juto latem, za nią port i domy u stóp Omiškiej Dinary" }
-  - { src: /img/foto/kutlesa-stijene.jpg, opis: "Kutleša z góry: skały w turkusowym morzu, w oddali Biokovo" }
-  - { src: /img/foto/jutro-plaza.jpg, opis: "Pusta plaża wcześnie rano, morze gładkie jak lustro" }
+  - { src: /img/foto/plaza-pod-dinarom-2.jpg, opis: "Juto: kamieniste wybrzeże u stóp Omiškiej Dinary, przejrzyste morze" }
+  - { src: /img/foto/kutlesa-sljunak-oblaci.jpg, opis: "Biały żwir, przejrzyste morze i chmury nad kanałem" }
   - { src: /img/foto/stijena-kriz.jpg, opis: "Duża skała z krzyżem nad morzem" }
+  - { src: /img/foto/jutro-plaza.jpg, opis: "Pusta plaża wcześnie rano, morze gładkie jak lustro" }
+  - { src: /img/foto/plaza-masline.jpg, opis: "Plaża i turkusowe morze między drzewami oliwnymi" }
   - { src: /img/foto/kafic-na-plazi.jpg, opis: "Kawiarnia na plaży: cień pod trzciną, morze dwa kroki dalej" }
-  - { src: /img/foto/plaza-nevera.jpg, opis: "Burzowe chmury nad plażą" }
-  - { src: /img/foto/noc-stijene-mjesec.jpg, opis: "Księżyc nad skałami i spokojnym morzem" }
-  - { src: /img/foto/mjesecina-more.jpg, opis: "Światło księżyca na morzu, światła wzdłuż wybrzeża" }
+  - { src: /img/foto/plaza-noc-valovi.jpg, opis: "Fale na plaży nocą, za nimi światła wsi" }
 ---
 
 Nasze dwie plaże to **Juto** i **Kutleša**. Chodzimy na nie także my, miejscowi, nie tylko goście. Najpiękniejsze są **późnym popołudniem**, gdy słońce odpuszcza.

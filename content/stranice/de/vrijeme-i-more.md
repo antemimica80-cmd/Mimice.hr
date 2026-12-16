@@ -2,19 +2,16 @@
 title: Wetter und Meer
 description: "Wettervorhersage für Mimice, Wassertemperatur und die beste Reisezeit nach Monaten."
 lead: "Die Vorhersage für Mimice, die Wassertemperatur und wann man am besten kommt."
-slikaAlt: "Wolken über dem Meer vor einem Gewitter"
+slikaAlt: "Gewitterwolken über dem Strand"
 fotografije:
-  - { src: /img/foto/plaza-nevera.jpg, opis: "Gewitterwolken über dem Strand" }
+  - { src: /img/foto/valovi-biokovo.jpg, opis: "Wellen und Felsen, dahinter das Biokovo" }
+  - { src: /img/foto/valovi-stijene.jpg, opis: "Wellen brechen sich an den Felsen" }
   - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Gewitterwolken über dem Kanal" }
   - { src: /img/foto/mjesto-duga.jpg, opis: "Ein Regenbogen über Mimice und dem Kanal von Brač" }
-  - { src: /img/foto/duga-cempres.jpg, opis: "Ein Regenbogen über dem Ort, Zypresse und Dächer" }
   - { src: /img/foto/porat-bura.jpg, opis: "Der Hafen von oben bei Bora" }
-  - { src: /img/foto/crkva-snijeg.jpg, opis: "Die Kirche des hl. Rochus mit Glockenturm unter seltenem Schnee" }
   - { src: /img/foto/snijeg-cesta.jpg, opis: "Seltener Schnee über Mimice, Sonne und Blick aufs Meer" }
+  - { src: /img/foto/crkva-snijeg.jpg, opis: "Die Kirche des hl. Rochus mit Glockenturm unter seltenem Schnee" }
   - { src: /img/foto/juto-zima.jpg, opis: "Strand Juto im Winter, leer und ruhig" }
-  - { src: /img/foto/jutro-plaza.jpg, opis: "Ein leerer Strand am frühen Morgen, das Meer spiegelglatt" }
-  - { src: /img/foto/valovi-stijene.jpg, opis: "Wellen brechen sich an den Felsen" }
-  - { src: /img/foto/valovi-biokovo.jpg, opis: "Wellen und Felsen, dahinter das Biokovo" }
 ---
 
 ## Die beste Reisezeit

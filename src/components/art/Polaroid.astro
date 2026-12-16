@@ -2,6 +2,7 @@
 /** Fotografija u okviru polaroida / stare razglednice, blago zakrenuta. */
 import Photo from '@/components/Photo.astro';
 import { plain } from '@/lib/provjeriti';
+import manifest from '@/data/images.json';
 interface Props {
   src: string;
   alt: string;
@@ -12,10 +13,14 @@ interface Props {
   fetchpriority?: 'high' | 'low' | 'auto';
   variant?: 'polaroid' | 'razglednica';
   class?: string;
+  /** Pravi omjer fotografije (uspravna ostaje uspravna), ograničen između 4:5 i 16:10. */
+  prirodno?: boolean;
 }
-const { src, alt, caption, tilt = 0, sizes, loading, fetchpriority, variant = 'polaroid', class: cls } = Astro.props;
+const { src, alt, caption, tilt = 0, sizes, loading, fetchpriority, variant = 'polaroid', class: cls, prirodno = false } = Astro.props;
+const dim = (manifest as Record<string, { width: number; height: number }>)[src];
+const omjer = prirodno && dim ? Math.min(1.6, Math.max(0.8, dim.width / dim.height)).toFixed(3) : '1.333';
 ---
-<figure class:list={['polaroid', variant, cls]} style={`--tilt:${tilt}deg`}>
+<figure class:list={['polaroid', variant, cls]} style={`--tilt:${tilt}deg;--omjer:${omjer}`}>
   <Photo src={src} alt={plain(alt)} sizes={sizes} loading={loading} fetchpriority={fetchpriority} />
   {caption && <figcaption>{caption}</figcaption>}
 </figure>
@@ -33,7 +38,7 @@ const { src, alt, caption, tilt = 0, sizes, loading, fetchpriority, variant = 'p
   }
   .polaroid :global(img) {
     width: 100%;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: var(--omjer, 1.333);
     object-fit: cover;
     background: var(--surface-2);
   }
