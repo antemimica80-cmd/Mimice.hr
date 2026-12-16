@@ -17,19 +17,27 @@ oznake:
   kafic: true
   psi: true
 savjet: "Dođite poslije pet popodne. Sunce je tada blaže, a šljunak više ne peče."
-slika: /img/foto/juto-i-mjesto.jpg
-slikaAlt: "Plaža Juto, iza nje mjesto, porat i Biokovo"
+slika: /img/foto/juto-kroz-masline.jpg
+slikaAlt: "Plaža Juto kroz grane maslina, tirkizno more i lučica"
 istaknuto: true
 redoslijed: 1
 izvori: [4, 6, 62, 63, 65, 64, 77]
+video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Snijeg pada nad lukom Juto" }
 fotografije:
+  - { src: /img/foto/juto-odozgo-sunce.jpg, opis: "Juto odozgo: šljunak, bistro more i lučica na kraju plaže" }
+  - { src: /img/foto/juto-lucica-bistro.jpg, opis: "Barke u lučici Juto, more toliko bistro da se vidi svaki kamen" }
+  - { src: /img/foto/juto-barka-tamaris.jpg, opis: "Barka na vezu ispod grana tamarisa, u pozadini mol i Brač" }
+  - { src: /img/foto/juto-s-mora.jpg, opis: "Juto s mora: plaža i kuće ispod stijena Omiške Dinare" }
+  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Plaža Juto, iza nje mjesto, porat i Biokovo" }
+  - { src: /img/foto/juto-obala-mirno.jpg, opis: "Mirno more uz stijene, kuće na rtu" }
+  - { src: /img/foto/juto-svjetlo-zalazak.jpg, opis: "Zeleno lučko svjetlo na molu, sunce zalazi iza Brača" }
+  - { src: /img/foto/juto-noc-mjesec.jpg, opis: "Mjesec iza oblaka nad plažom, sjenica od trske" }
+  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaža Juto izvan sezone: valovi, olujni oblaci i nitko na šljunku" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Plaža Juto: šljunak i tirkizno more ispod stijena Omiške Dinare" }
   - { src: /img/foto/juto-odozgo.jpg, opis: "Juto odozgo kroz zelenilo, iznad oblaci i Omiška Dinara" }
-  - { src: /img/foto/mol-i-mjesto.jpg, opis: "Kameni mol, bistro more i Mimice ispod stijena" }
   - { src: /img/foto/lucica-barke.jpg, opis: "Barke u lučici na Jutu, more prozirno do dna" }
   - { src: /img/foto/juto-vecer.jpg, opis: "Večer na mulu, svjetla mjesta odražavaju se u moru" }
   - { src: /img/foto/porat-noc-mjesec.jpg, opis: "Porat noću pod mjesecom" }
-  - { src: /img/foto/plaza-noc-valovi.jpg, opis: "Valovi na plaži noću, iza svjetla mjesta" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaža Juto zimi, prazna i mirna" }
   - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Jedrilice u portu, 1960." }
 ---

@@ -9,15 +9,23 @@ hlad: "Jest, ale niewiele. Weźcie parasol."
 djeca: "Tak: jest płycizna, a na plażę dojedziecie z wózkiem."
 psi: "Tak, na osobnej, oznaczonej części plaży."
 savjet: "Przyjdźcie po piątej po południu. Słońce jest wtedy łagodniejsze, a kamyki już nie parzą."
-slikaAlt: "Plaża Juto, za nią wieś, port i Biokovo"
+slikaAlt: "Plaża Juto między gałęziami oliwek, turkusowe morze i mały port"
+video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Śnieg pada nad portem Juto" }
 fotografije:
+  - { src: /img/foto/juto-odozgo-sunce.jpg, opis: "Juto z góry: żwir, przejrzyste morze i port na końcu plaży" }
+  - { src: /img/foto/juto-lucica-bistro.jpg, opis: "Łodzie w porcie Juto, woda tak przejrzysta, że widać każdy kamień" }
+  - { src: /img/foto/juto-barka-tamaris.jpg, opis: "Łódź pod gałęziami tamaryszku, w tle molo i Brač" }
+  - { src: /img/foto/juto-s-mora.jpg, opis: "Juto od strony morza: plaża i domy pod skałami Omiškiej Dinary" }
+  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Plaża Juto, za nią wieś, port i Biokovo" }
+  - { src: /img/foto/juto-obala-mirno.jpg, opis: "Spokojne morze przy skałach, domy na cyplu" }
+  - { src: /img/foto/juto-svjetlo-zalazak.jpg, opis: "Zielone światło portowe na molo, słońce zachodzi za Bračem" }
+  - { src: /img/foto/juto-noc-mjesec.jpg, opis: "Księżyc za chmurami nad plażą, daszek z trzciny" }
+  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaża Juto poza sezonem: fale, burzowe chmury i nikogo na żwirze" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Plaża Juto: żwir i turkusowe morze pod skałami Omiškiej Dinary" }
   - { src: /img/foto/juto-odozgo.jpg, opis: "Juto z góry przez zieleń, nad nim chmury i Omiška Dinara" }
-  - { src: /img/foto/mol-i-mjesto.jpg, opis: "Kamienne molo, przejrzyste morze i Mimice pod skałami" }
   - { src: /img/foto/lucica-barke.jpg, opis: "Łodzie w małym porcie na Juto, woda przejrzysta do dna" }
   - { src: /img/foto/juto-vecer.jpg, opis: "Wieczór na molo, światła miejscowości odbijają się w morzu" }
   - { src: /img/foto/porat-noc-mjesec.jpg, opis: "Port nocą pod księżycem" }
-  - { src: /img/foto/plaza-noc-valovi.jpg, opis: "Fale na plaży nocą, za nimi światła wsi" }
   - { src: /img/foto/juto-zima.jpg, opis: "Plaża Juto zimą, pusta i spokojna" }
   - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Żaglówki w porcie, 1960" }
 ---

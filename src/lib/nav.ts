@@ -6,7 +6,7 @@ import type { RouteKey } from '@/i18n/routes';
  */
 export const NAV_GROUPS: { id: 'holiday' | 'discover' | 'info'; motiv: 'sunce' | 'kuca' | 'pasara'; items: RouteKey[] }[] = [
   { id: 'holiday', motiv: 'sunce', items: ['beaches', 'kids', 'sunsets', 'food', 'accommodation', 'activities'] },
-  { id: 'discover', motiv: 'kuca', items: ['about', 'history', 'village', 'church', 'artGallery', 'book', 'association', 'culture'] },
+  { id: 'discover', motiv: 'kuca', items: ['about', 'winter', 'history', 'village', 'church', 'artGallery', 'book', 'association', 'culture'] },
   { id: 'info', motiv: 'pasara', items: ['gettingHere', 'practical', 'contact'] },
 ];
 

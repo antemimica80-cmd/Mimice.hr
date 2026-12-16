@@ -9,15 +9,23 @@ hlad: "Etwas, aber wenig. Bringen Sie einen Sonnenschirm mit."
 djeca: "Ja: flaches Wasser, und man kommt mit dem Kinderwagen hin."
 psi: "Ja, in einem eigenen, gekennzeichneten Strandabschnitt."
 savjet: "Kommen Sie nach fünf Uhr nachmittags. Dann ist die Sonne milder und die Kiesel brennen nicht mehr."
-slikaAlt: "Strand Juto, dahinter der Ort, der Hafen und das Biokovo"
+slikaAlt: "Strand Juto zwischen Olivenzweigen, türkisfarbenes Meer und der kleine Hafen"
+video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Schnee fällt über dem Hafen Juto" }
 fotografije:
+  - { src: /img/foto/juto-odozgo-sunce.jpg, opis: "Juto von oben: Kies, klares Wasser und der Hafen am Ende des Strandes" }
+  - { src: /img/foto/juto-lucica-bistro.jpg, opis: "Boote im Hafen von Juto, das Wasser so klar, dass man jeden Stein sieht" }
+  - { src: /img/foto/juto-barka-tamaris.jpg, opis: "Ein Boot unter Tamariskenzweigen, dahinter die Mole und Brač" }
+  - { src: /img/foto/juto-s-mora.jpg, opis: "Juto vom Meer aus: Strand und Häuser unter den Felsen der Omiška Dinara" }
+  - { src: /img/foto/juto-i-mjesto.jpg, opis: "Strand Juto, dahinter der Ort, der Hafen und das Biokovo" }
+  - { src: /img/foto/juto-obala-mirno.jpg, opis: "Ruhiges Meer an den Felsen, Häuser auf der Landzunge" }
+  - { src: /img/foto/juto-svjetlo-zalazak.jpg, opis: "Das grüne Hafenlicht auf der Mole, die Sonne geht hinter Brač unter" }
+  - { src: /img/foto/juto-noc-mjesec.jpg, opis: "Der Mond hinter Wolken über dem Strand, ein Schilfdach" }
+  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Strand Juto außerhalb der Saison: Wellen, Gewitterwolken und niemand am Kies" }
   - { src: /img/foto/plaza-pod-dinarom.jpg, opis: "Strand Juto: Kiesel und türkisfarbenes Meer unter den Felsen der Omiška Dinara" }
   - { src: /img/foto/juto-odozgo.jpg, opis: "Juto von oben durch das Grün, darüber Wolken und die Omiška Dinara" }
-  - { src: /img/foto/mol-i-mjesto.jpg, opis: "Steinmole, klares Meer und Mimice unter den Felsen" }
   - { src: /img/foto/lucica-barke.jpg, opis: "Boote im kleinen Hafen von Juto, das Wasser klar bis zum Grund" }
   - { src: /img/foto/juto-vecer.jpg, opis: "Abend an der Mole, die Lichter des Ortes spiegeln sich im Meer" }
   - { src: /img/foto/porat-noc-mjesec.jpg, opis: "Der Hafen nachts unter dem Mond" }
-  - { src: /img/foto/plaza-noc-valovi.jpg, opis: "Wellen am Strand bei Nacht, dahinter die Lichter des Ortes" }
   - { src: /img/foto/juto-zima.jpg, opis: "Strand Juto im Winter, leer und ruhig" }
   - { src: /img/foto/povijest-1960-vupora.jpg, opis: "Segelboote im Hafen, 1960" }
 ---

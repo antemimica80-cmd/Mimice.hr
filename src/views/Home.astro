@@ -126,6 +126,20 @@ const o = obitelj(lang);
     </div>
   </section>
 
+  <!-- 4b. Mimice zimi (tamni pojas) -->
+  <section class="pojas pojas--zima" aria-labelledby="zima-h">
+    <div class="container zima">
+      <a class="zima-foto" href={pathFor('winter', lang)} tabindex="-1" aria-hidden="true">
+        <Photo src="/img/foto/juto-valovi-oblaci.jpg" alt="" sizes="(min-width: 52rem) 50vw, 100vw" />
+      </a>
+      <div class="zima-tekst">
+        <h2 id="zima-h" class="sekcija-naslov">{t.home.winterTitle}</h2>
+        <p>{t.home.winterText}</p>
+        <p class="vise"><a href={pathFor('winter', lang)}>{t.home.winterLink} →</a></p>
+      </div>
+    </div>
+  </section>
+
   <!-- 5. Apartmani (obična) -->
   <section class="pojas pojas--uski">
     <div class="container">
@@ -216,6 +230,36 @@ const o = obitelj(lang);
   }
   .pojas--tirkiz {
     background: var(--tirkiz-soft);
+  }
+  .pojas--zima {
+    background: #12303f;
+    color: #e8f1f5;
+  }
+  html.ui-sans body .pojas--zima :is(h2, .nadnaslov) {
+    color: #fff;
+  }
+  .pojas--zima .vise a {
+    color: #9fd6e8;
+  }
+  .zima {
+    display: grid;
+    gap: var(--space-5);
+    align-items: center;
+  }
+  .zima-foto :global(img) {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius, 0.75rem);
+  }
+  .zima-tekst p {
+    max-width: 34rem;
+  }
+  @media (min-width: 52rem) {
+    .zima {
+      grid-template-columns: 1.1fr 1fr;
+      gap: var(--space-7, 3rem);
+    }
   }
   .pojas--maslina {
     background: var(--olive-soft);

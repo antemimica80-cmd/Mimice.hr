@@ -10,6 +10,7 @@ const en: UiDict = {
   },
   pages: {
     home: 'Home',
+    winter: 'Mimice in winter',
     about: 'About Mimice',
     history: 'History',
     culture: 'Culture & festivals',
@@ -51,6 +52,7 @@ const en: UiDict = {
       accommodation: 'where to stay',
       activities: 'sea, river, mountains and day trips',
       excursions: 'Omiš, Brač, Cetina and beyond',
+      winter: 'peace, sea and remote work',
       about: 'who we are and where',
       village: 'stone houses above the sea',
       history: 'from pirates to today',
@@ -136,6 +138,9 @@ const en: UiDict = {
     sunsetTitle: 'Sunsets',
     sunsetText: "We'll just say it: best sunsets on the coast. Come see for yourself.",
     sunsetLink: 'When the sun sets and where to watch',
+    winterTitle: 'Mimice in winter',
+    winterText: "Empty beaches, glass-clear sea and a calm you won't find in summer. For rest, recovery and remote work.",
+    winterLink: 'What winter looks like here',
     storiesTitle: 'Village stories',
     storiesNote: 'We are collecting stories from locals. If you know one, let us know.',
     amen: {

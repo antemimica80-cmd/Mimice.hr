@@ -1,0 +1,48 @@
+---
+title: Mimice zimą
+description: "Mimice poza sezonem i zimą: puste plaże, przejrzyste morze, zachody słońca już około 16 i całkowity spokój. Na odpoczynek, regenerację i pracę zdalną."
+lead: "Kiedy lato odchodzi, zostaje morze, cisza i kolory, których latem nie zobaczycie."
+slikaAlt: "Kościół św. Rocha i dachy pod śniegiem, za nimi morze i Brač"
+video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Śnieg pada nad portem Juto" }
+fotografije:
+  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaża Juto poza sezonem: fale, burzowe chmury i nikogo na żwirze" }
+  - { src: /img/foto/juto-zima.jpg, opis: "Plaża Juto zimą, pusta i spokojna" }
+  - { src: /img/foto/snijeg-cesta.jpg, opis: "Śnieg na drodze nad morzem" }
+  - { src: /img/foto/porat-bura.jpg, opis: "Port z góry, gdy wieje bura" }
+  - { src: /img/foto/valovi-biokovo.jpg, opis: "Fale i skały, w tle Biokovo" }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "Tęcza nad Mimicami i kanałem Brač" }
+  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Chmury nad kanałem przed burzą" }
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Fioletowy zachód nad Bračem, przez gałęzie sosny" }
+---
+
+Większość ludzi zna Mimice z lipca i sierpnia. My najbardziej lubimy je wtedy, gdy goście wyjadą. Dalmacja jest piękna także poza sezonem, a zimą szczególnie: kolory morza i nieba są wtedy niesamowite.
+
+## Kolory, których latem nie zobaczycie
+
+Kiedy letni tłok minie, morze zostaje przejrzyste i niebieskie, a plaże puste. Gdy wieje bura, niebo się oczyszcza, a Brač po drugiej stronie kanału wygląda, jakby można go było dotknąć ręką. Gdy przychodzi burza, morze się podnosi, a fale uderzają o skały. A czasem pada nawet śnieg: dachy i dzwonnica św. Rocha robią się białe, a morze zostaje niebieskie.
+
+Zimą słońce zachodzi wcześnie. W grudniu już około **16:18**, w styczniu około **16:41**, więc każdy dzień kończy się spektaklem nad Bračem. Więcej na stronie [Zachody słońca](/pl/zachody-slonca/).
+
+> [!savjet] Nasza rada
+> Przejdźcie się rano plażą Juto, kiedy nikogo tam nie ma. Usłyszycie tylko morze i żwir.
+
+## Spokój do pracy zdalnej
+
+Jeśli pracujecie zdalnie i potrzebujecie ciszy, Mimice zimą to idealne miejsce dla cyfrowych nomadów. Bez tłumów, bez hałasu, bez szukania parkingu. Rano kawa z widokiem na morze, w dzień praca, po południu spacer nad morzem albo ścieżką w stronę Kosmaticy, a na koniec dnia zachód słońca.
+
+Kiedy potrzebujecie miasta, autobus jadący nadmorską drogą dojeżdża do Splitu w około **45–50 minut**.
+
+{{PROVJERITI: brzina i pouzdanost interneta u apartmanima zimi}}
+
+{{PROVJERITI: uvjeti hrvatske dozvole boravka za digitalne nomade (službeni izvor MUP-a)}}
+
+## Na odpoczynek i regenerację
+
+Mimice zimą są dla ludzi, którzy potrzebują całkowitego spokoju i chcą odzyskać siły. Zasypiacie przy szumie morza, spacerujecie, ile chcecie, a dzień nie ma planu. Nikt was nie pogania.
+
+## Zanim przyjedziecie
+
+- **Nocleg:** wiele apartamentów działa tylko w sezonie. Zapytajcie gospodarza, czy można zostać zimą i czy jest ogrzewanie.
+- **Ubranie:** weźcie ciepłą kurtkę. Gdy wieje bura, potrafi być zimno, nawet w słońcu.
+
+{{PROVJERITI: što radi zimi u Mimicama (dućan, pekara, kafići, restorani) i radno vrijeme}}

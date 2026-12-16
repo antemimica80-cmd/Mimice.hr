@@ -9,6 +9,7 @@ const hr = {
   },
   pages: {
     home: 'Početna',
+    winter: 'Mimice zimi',
     about: 'O Mimicama',
     history: 'Povijest',
     culture: 'Kultura i fešte',
@@ -50,6 +51,7 @@ const hr = {
       accommodation: 'gdje ćete spavati',
       activities: 'more, rijeka, planina i izleti',
       excursions: 'Omiš, Brač, Cetina i dalje',
+      winter: 'mir, more i rad na daljinu',
       about: 'tko smo i gdje smo',
       village: 'kamene kuće iznad mora',
       history: 'od gusara do danas',
@@ -135,6 +137,9 @@ const hr = {
     sunsetTitle: 'Zalasci sunca',
     sunsetText: "Reći ćemo otvoreno: najljepši zalasci na obali. Dođite i uvjerite se.",
     sunsetLink: 'Kad sunce zalazi i gdje gledati',
+    winterTitle: 'Mimice zimi',
+    winterText: 'Prazne plaže, more bistro kao staklo i mir kakav ljeti ne postoji. Za odmor, oporavak i rad na daljinu.',
+    winterLink: 'Kako izgleda zima kod nas',
     storiesTitle: 'Priče iz mjesta',
     storiesNote: 'Priče skupljamo od domaćih. Ako znate neku, javite nam.',
     amen: {

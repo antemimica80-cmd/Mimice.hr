@@ -1,0 +1,50 @@
+---
+title: Mimice zimi
+description: "Mimice izvan sezone i zimi: prazne plaže, bistro more, zalasci već oko 16 sati i potpuni mir. Za odmor, oporavak i rad na daljinu."
+lead: "Kad ljeto ode, ostanu more, mir i boje koje ljeti ne vidite."
+slika: /img/foto/crkva-snijeg.jpg
+slikaAlt: "Crkva sv. Roka i krovovi pod snijegom, iza more i Brač"
+izvori: [32, 60, 63, 78]
+video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Snijeg pada nad lukom Juto" }
+fotografije:
+  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Plaža Juto izvan sezone: valovi, olujni oblaci i nitko na šljunku" }
+  - { src: /img/foto/juto-zima.jpg, opis: "Plaža Juto zimi, prazna i mirna" }
+  - { src: /img/foto/snijeg-cesta.jpg, opis: "Snijeg na putu iznad mora" }
+  - { src: /img/foto/porat-bura.jpg, opis: "Porat odozgo dok puše bura" }
+  - { src: /img/foto/valovi-biokovo.jpg, opis: "Valovi i stijene, u pozadini Biokovo" }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "Duga nad Mimicama i Bračkim kanalom" }
+  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Oblaci nad kanalom prije nevere" }
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Ljubičasti zalazak nad Bračem, kroz grane bora" }
+---
+
+Većina ljudi Mimice zna iz srpnja i kolovoza. Mi ih najviše volimo kad gosti odu. Dalmacija je prekrasna i izvan sezone, a zimi pogotovo: boje mora i neba tada su nevjerojatne.
+
+## Boje kakve ljeti ne vidite
+
+Kad ljetna gužva ode, more ostane bistro i plavo, a plaže prazne. Kad puše bura, nebo se očisti i Brač preko kanala izgleda kao da ga možete dohvatiti rukom. Kad dođe nevera, more se digne i valovi udaraju o stijene. A ponekad padne i snijeg: krovovi i zvonik sv. Roka pobijele, a more ostane plavo.
+
+Zalasci su zimi rani. U prosincu sunce zalazi već oko **16:18**, u siječnju oko **16:41**, pa vam svaki dan završava predstavom nad Bračem. Više o tome na stranici [Zalasci sunca](/hr/zalasci-sunca/).
+
+> [!savjet] Naš savjet
+> Prošećite plažom u Jutu ujutro, dok nema nikoga. Čut ćete samo more i šljunak.
+
+## Mir za rad na daljinu
+
+Ako radite na daljinu i trebate tišinu, Mimice zimi su idealno mjesto za digitalne nomade. Nema gužve, nema buke i nema traženja parkinga. Ujutro kava s pogledom na more, preko dana posao, popodne šetnja uz more ili stazom prema Kosmatici, a na kraju dana zalazak sunca.
+
+Kad trebate grad, autobus po magistrali do Splita vozi oko **45–50 minuta**.
+
+{{PROVJERITI: brzina i pouzdanost interneta u apartmanima zimi}}
+
+{{PROVJERITI: uvjeti hrvatske dozvole boravka za digitalne nomade (službeni izvor MUP-a)}}
+
+## Za odmor i oporavak
+
+Mimice zimi su za ljude koji trebaju potpuni mir i oporavak. Spavate uz zvuk mora, hodate koliko želite, a dan nema raspored. Nitko vas ne žuri.
+
+## Prije nego što dođete
+
+- **Smještaj:** mnogi apartmani rade samo u sezoni. Pitajte domaćina može li se ostati zimi i ima li grijanje.
+- **Odjeća:** ponesite toplu jaknu. Kad puše bura, zna biti hladno, iako je sunčano.
+
+{{PROVJERITI: što radi zimi u Mimicama (dućan, pekara, kafići, restorani) i radno vrijeme}}

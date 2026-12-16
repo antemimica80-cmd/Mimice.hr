@@ -30,6 +30,7 @@ const stranice = defineCollection({
     slika: z.string().optional(),
     slikaAlt: z.string().optional(),
     fotografije: z.array(z.object({ src: z.string(), opis: z.string() })).optional(),
+    video: z.object({ src: z.string(), poster: z.string(), opis: z.string() }).optional(),
     azurirano: z.coerce.date().optional(),
     izvori,
   }),

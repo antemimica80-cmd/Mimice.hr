@@ -4,6 +4,7 @@ import FallbackNotice from '@/components/FallbackNotice.astro';
 import Body from '@/components/sections/Body.astro';
 import Polaroid from '@/components/art/Polaroid.astro';
 import FotoNiz from '@/components/sections/FotoNiz.astro';
+import Video from '@/components/sections/Video.astro';
 import Crtez, { type Motiv } from '@/components/art/Crtez.astro';
 import Valovi from '@/components/art/Valovi.astro';
 import { NAV_GROUPS } from '@/lib/nav';
@@ -23,14 +24,14 @@ const title = page?.data.title ?? t.pages[routeKey];
 const grupa = NAV_GROUPS.find((g) => g.items.includes(routeKey));
 /** Rukom crtani motiv u zaglavlju stranice (kad stranica nema svoju fotografiju). */
 const MOTIVI: Partial<Record<RouteKey, Motiv>> = {
-  beaches: 'skoljka', kids: 'skoljka', sunsets: 'sunce-more', food: 'loza', accommodation: 'skure', activities: 'brod',
+  winter: 'valovi', beaches: 'skoljka', kids: 'skoljka', sunsets: 'sunce-more', food: 'loza', accommodation: 'skure', activities: 'brod',
   excursions: 'barka', about: 'kuca', village: 'suhozid', history: 'suhozid', book: 'skure', artGallery: 'crkva', church: 'crkva',
   association: 'pasara', culture: 'oleandar', events: 'oleandar', gallery: 'smokva', gettingHere: 'brod',
   map: 'kuca', weather: 'valovi', practical: 'skure', faq: 'maslina', hosts: 'kuca', contact: 'smokva',
 };
 /** Drugi crtež, na kraju stranice (ispod teksta i fotografija, nikad preko njih). */
 const KRAJ: Partial<Record<RouteKey, Motiv>> = {
-  beaches: 'valovi', kids: 'valovi', sunsets: 'valovi', food: 'stablo-masline', activities: 'valovi', excursions: 'brod',
+  winter: 'sunce-more', beaches: 'valovi', kids: 'valovi', sunsets: 'valovi', food: 'stablo-masline', activities: 'valovi', excursions: 'brod',
   about: 'stablo-masline', village: 'stablo-masline', history: 'stablo-masline', book: 'suhozid', church: 'suhozid',
   culture: 'loza', events: 'loza', weather: 'barka', gettingHere: 'barka', gallery: 'sunce-more',
 };
@@ -81,6 +82,7 @@ const imaSadrzaj = Astro.slots.has('default') || Astro.slots.has('before') || !!
           !imaSadrzaj && <p class="notice">{t.ui.inPreparation}</p>
         )
       }
+      {page?.data.video && <Video {...page.data.video} />}
       {page?.data.fotografije && <FotoNiz fotografije={page.data.fotografije} />}
       <slot />
       {kraj && <Crtez name={kraj} width={150} class="page-kraj" />}

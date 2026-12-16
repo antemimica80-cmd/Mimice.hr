@@ -4,6 +4,7 @@ import FallbackNotice from '@/components/FallbackNotice.astro';
 import Polaroid from '@/components/art/Polaroid.astro';
 import Valovi from '@/components/art/Valovi.astro';
 import Crtez from '@/components/art/Crtez.astro';
+import Video from '@/components/sections/Video.astro';
 import Savjet from '@/components/Savjet.astro';
 import Oznake from '@/components/sections/Oznake.astro';
 import Facts from '@/components/sections/Facts.astro';
@@ -98,14 +99,7 @@ const schema: Record<string, unknown> = {
         />
       </aside>
     </div>
-    {d.video && (
-      <figure class="plaza-video">
-        <video controls muted playsinline loop preload="none" poster={d.video.poster} aria-label={d.video.opis}>
-          <source src={d.video.src} type="video/mp4" />
-        </video>
-        <figcaption>{d.video.opis}</figcaption>
-      </figure>
-    )}
+    {d.video && <Video {...d.video} />}
     {d.fotografije && <FotoNiz fotografije={d.fotografije} />}
     <Crtez name="skoljka" width={80} class="plaza-skoljka" />
     <Valovi class="razdjelnik" />
@@ -118,22 +112,6 @@ const schema: Record<string, unknown> = {
     margin: var(--space-7, 3rem) auto 0;
     color: var(--accent);
     opacity: 0.6;
-  }
-  .plaza-video {
-    margin: var(--space-6) 0 0;
-  }
-  .plaza-video video {
-    display: block;
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    border-radius: var(--radius, 0.75rem);
-    background: #0e2f40;
-    object-fit: cover;
-  }
-  .plaza-video figcaption {
-    margin-top: var(--space-2);
-    font-size: 0.9rem;
-    color: var(--text-muted);
   }
   .plaza {
     padding-block: var(--space-5) var(--space-6);

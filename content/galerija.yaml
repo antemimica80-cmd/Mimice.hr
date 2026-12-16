@@ -456,3 +456,30 @@
 - id: zalazak-kapljice
   slika: /img/foto/zalazak-kapljice.jpg
   alt: { hr: "Val se rasprsne u kapljice pred suncem na zalasku", en: "A wave bursting into droplets against the setting sun", de: "Eine Welle zerspritzt vor der untergehenden Sonne in Tropfen", pl: "Fala rozpryskuje się w krople na tle zachodzącego słońca", cs: "Vlna se tříští na kapky proti zapadajícímu slunci" }
+- id: juto-kroz-masline
+  slika: /img/foto/juto-kroz-masline.jpg
+  alt: { hr: "Plaža Juto kroz grane maslina, tirkizno more i lučica", en: "Juto beach through olive branches, turquoise sea and the little harbour", de: "Strand Juto zwischen Olivenzweigen, türkisfarbenes Meer und der kleine Hafen", pl: "Plaża Juto między gałęziami oliwek, turkusowe morze i mały port", cs: "Pláž Juto mezi větvemi oliv, tyrkysové moře a přístav" }
+- id: juto-odozgo-sunce
+  slika: /img/foto/juto-odozgo-sunce.jpg
+  alt: { hr: "Juto odozgo: šljunak, bistro more i lučica na kraju plaže", en: "Juto from above: pebbles, clear water and the harbour at the end of the beach", de: "Juto von oben: Kies, klares Wasser und der Hafen am Ende des Strandes", pl: "Juto z góry: żwir, przejrzyste morze i port na końcu plaży", cs: "Juto shora: oblázky, průzračné moře a přístav na konci pláže" }
+- id: juto-lucica-bistro
+  slika: /img/foto/juto-lucica-bistro.jpg
+  alt: { hr: "Barke u lučici Juto, more toliko bistro da se vidi svaki kamen", en: "Boats in Juto harbour, water so clear you can see every stone", de: "Boote im Hafen von Juto, das Wasser so klar, dass man jeden Stein sieht", pl: "Łodzie w porcie Juto, woda tak przejrzysta, że widać każdy kamień", cs: "Loďky v přístavu Juto, voda tak čirá, že je vidět každý kámen" }
+- id: juto-barka-tamaris
+  slika: /img/foto/juto-barka-tamaris.jpg
+  alt: { hr: "Barka na vezu ispod grana tamarisa, u pozadini mol i Brač", en: "A boat moored under tamarisk branches, the pier and Brač behind", de: "Ein Boot unter Tamariskenzweigen, dahinter die Mole und Brač", pl: "Łódź pod gałęziami tamaryszku, w tle molo i Brač", cs: "Loďka pod větvemi tamarišku, v pozadí molo a Brač" }
+- id: juto-s-mora
+  slika: /img/foto/juto-s-mora.jpg
+  alt: { hr: "Juto s mora: plaža i kuće ispod stijena Omiške Dinare", en: "Juto from the sea: the beach and houses below the cliffs of Omiška Dinara", de: "Juto vom Meer aus: Strand und Häuser unter den Felsen der Omiška Dinara", pl: "Juto od strony morza: plaża i domy pod skałami Omiškiej Dinary", cs: "Juto z moře: pláž a domy pod skalami Omišské Dinary" }
+- id: juto-obala-mirno
+  slika: /img/foto/juto-obala-mirno.jpg
+  alt: { hr: "Mirno more uz stijene, kuće na rtu", en: "Calm sea by the rocks, houses on the point", de: "Ruhiges Meer an den Felsen, Häuser auf der Landzunge", pl: "Spokojne morze przy skałach, domy na cyplu", cs: "Klidné moře u skal, domy na výběžku" }
+- id: juto-svjetlo-zalazak
+  slika: /img/foto/juto-svjetlo-zalazak.jpg
+  alt: { hr: "Zeleno lučko svjetlo na molu, sunce zalazi iza Brača", en: "The green harbour light on the pier, the sun setting behind Brač", de: "Das grüne Hafenlicht auf der Mole, die Sonne geht hinter Brač unter", pl: "Zielone światło portowe na molo, słońce zachodzi za Bračem", cs: "Zelené přístavní světlo na molu, slunce zapadá za Bračem" }
+- id: juto-noc-mjesec
+  slika: /img/foto/juto-noc-mjesec.jpg
+  alt: { hr: "Mjesec iza oblaka nad plažom, sjenica od trske", en: "The moon behind clouds over the beach, a reed sunshade", de: "Der Mond hinter Wolken über dem Strand, ein Schilfdach", pl: "Księżyc za chmurami nad plażą, daszek z trzciny", cs: "Měsíc za mraky nad pláží, stříška z rákosu" }
+- id: juto-valovi-oblaci
+  slika: /img/foto/juto-valovi-oblaci.jpg
+  alt: { hr: "Plaža Juto izvan sezone: valovi, olujni oblaci i nitko na šljunku", en: "Juto beach off season: waves, storm clouds and nobody on the pebbles", de: "Strand Juto außerhalb der Saison: Wellen, Gewitterwolken und niemand am Kies", pl: "Plaża Juto poza sezonem: fale, burzowe chmury i nikogo na żwirze", cs: "Pláž Juto mimo sezónu: vlny, bouřkové mraky a nikdo na oblázcích" }

@@ -20,6 +20,7 @@ export const ROUTES = {
   practical: { slugs: { hr: 'prakticne-informacije', en: 'practical-information', de: 'praktische-informationen', pl: 'informacje-praktyczne', cs: 'prakticke-informace', sl: 'prakticne-informacije' } },
   emergency: { slugs: { hr: 'hitni-brojevi', en: 'emergency-numbers', de: 'notrufnummern', pl: 'numery-alarmowe', cs: 'tisnove-linky', sl: 'nujne-stevilke' } },
   events: { slugs: { hr: 'dogadaji', en: 'events', de: 'veranstaltungen', pl: 'wydarzenia', cs: 'akce', sl: 'dogodki' } },
+  winter: { slugs: { hr: 'mimice-zimi', en: 'mimice-in-winter', de: 'mimice-im-winter', pl: 'mimice-zima', cs: 'mimice-v-zime', sl: 'mimice-pozimi' } },
   weather: { slugs: { hr: 'vrijeme-i-more', en: 'weather-and-sea', de: 'wetter-und-meer', pl: 'pogoda-i-morze', cs: 'pocasi-a-more', sl: 'vreme-in-morje' } },
   kids: {
     slugs: { hr: 'mimice-s-djecom', en: 'mimice-with-kids', de: 'mimice-mit-kindern', pl: 'mimice-z-dziecmi', cs: 'mimice-s-detmi', sl: 'mimice-z-otroki' },

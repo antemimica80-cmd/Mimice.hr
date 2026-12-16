@@ -9,6 +9,7 @@ const sl: UiDict = {
   ...en,
   pages: {
     home: 'Domov',
+    winter: 'Mimice pozimi',
     about: 'O Mimicah',
     history: 'Zgodovina',
     culture: 'Kultura in praznovanja',

@@ -1,0 +1,48 @@
+---
+title: Mimice im Winter
+description: "Mimice außerhalb der Saison und im Winter: leere Strände, klares Meer, Sonnenuntergänge schon gegen 16 Uhr und völlige Ruhe. Zum Erholen, Kraftschöpfen und für Arbeit aus der Ferne."
+lead: "Wenn der Sommer geht, bleiben das Meer, die Ruhe und Farben, die Sie im Sommer nie sehen."
+slikaAlt: "Die Kirche St. Rochus und die Dächer im Schnee, dahinter das Meer und Brač"
+video: { src: /video/juto-snijeg.mp4, poster: /img/foto/juto-snijeg.jpg, opis: "Schnee fällt über dem Hafen Juto" }
+fotografije:
+  - { src: /img/foto/juto-valovi-oblaci.jpg, opis: "Strand Juto außerhalb der Saison: Wellen, Gewitterwolken und niemand am Kies" }
+  - { src: /img/foto/juto-zima.jpg, opis: "Strand Juto im Winter, leer und ruhig" }
+  - { src: /img/foto/snijeg-cesta.jpg, opis: "Schnee auf dem Weg über dem Meer" }
+  - { src: /img/foto/porat-bura.jpg, opis: "Der Hafen von oben, während die Bora weht" }
+  - { src: /img/foto/valovi-biokovo.jpg, opis: "Wellen und Felsen, dahinter das Biokovo" }
+  - { src: /img/foto/mjesto-duga.jpg, opis: "Ein Regenbogen über Mimice und dem Kanal von Brač" }
+  - { src: /img/foto/olujni-oblaci-plaza.jpg, opis: "Wolken über dem Kanal vor dem Gewitter" }
+  - { src: /img/foto/zalazak-ljubicasti.jpg, opis: "Violetter Sonnenuntergang über Brač, durch Kiefernzweige" }
+---
+
+Die meisten kennen Mimice aus dem Juli und August. Wir mögen es am liebsten, wenn die Gäste weg sind. Dalmatien ist auch außerhalb der Saison wunderschön, und im Winter erst recht: Die Farben von Meer und Himmel sind dann unglaublich.
+
+## Farben, die Sie im Sommer nicht sehen
+
+Wenn der Sommertrubel vorbei ist, bleibt das Meer klar und blau, und die Strände sind leer. Weht die Bora, wird der Himmel blank geputzt, und Brač auf der anderen Seite des Kanals scheint zum Greifen nah. Kommt ein Unwetter, hebt sich das Meer, und die Wellen schlagen gegen die Felsen. Und manchmal schneit es sogar: Die Dächer und der Glockenturm von St. Rochus werden weiß, das Meer bleibt blau.
+
+Im Winter geht die Sonne früh unter. Im Dezember schon gegen **16:18**, im Januar gegen **16:41**, und so endet jeder Tag mit einer Vorstellung über Brač. Mehr dazu auf der Seite [Sonnenuntergänge](/de/sonnenuntergaenge/).
+
+> [!savjet] Unser Tipp
+> Gehen Sie morgens am Strand Juto spazieren, wenn noch niemand da ist. Sie hören nur das Meer und den Kies.
+
+## Ruhe für die Arbeit aus der Ferne
+
+Wenn Sie ortsunabhängig arbeiten und Stille brauchen, ist Mimice im Winter ein idealer Ort für digitale Nomaden. Kein Gedränge, kein Lärm, keine Parkplatzsuche. Morgens Kaffee mit Meerblick, tagsüber Arbeit, nachmittags ein Spaziergang am Meer oder auf dem Weg Richtung Kosmatica, und zum Schluss der Sonnenuntergang.
+
+Wenn Sie die Stadt brauchen: Der Bus auf der Küstenstraße fährt in etwa **45–50 Minuten** nach Split.
+
+{{PROVJERITI: brzina i pouzdanost interneta u apartmanima zimi}}
+
+{{PROVJERITI: uvjeti hrvatske dozvole boravka za digitalne nomade (službeni izvor MUP-a)}}
+
+## Zum Erholen und Kraftschöpfen
+
+Mimice im Winter ist für Menschen, die völlige Ruhe brauchen und sich erholen wollen. Sie schlafen beim Rauschen des Meeres ein, gehen so viel spazieren, wie Sie möchten, und der Tag hat keinen Zeitplan. Niemand hetzt Sie.
+
+## Bevor Sie kommen
+
+- **Unterkunft:** Viele Apartments sind nur in der Saison geöffnet. Fragen Sie Ihren Gastgeber, ob man im Winter bleiben kann und ob es eine Heizung gibt.
+- **Kleidung:** Nehmen Sie eine warme Jacke mit. Wenn die Bora weht, kann es kalt werden, auch bei Sonne.
+
+{{PROVJERITI: što radi zimi u Mimicama (dućan, pekara, kafići, restorani) i radno vrijeme}}

@@ -10,6 +10,7 @@ const cs: UiDict = {
   },
   pages: {
     home: 'Úvod',
+    winter: 'Mimice v zimě',
     about: 'O Mimicích',
     history: 'Historie',
     culture: 'Kultura a slavnosti',
@@ -51,6 +52,7 @@ const cs: UiDict = {
       accommodation: 'kde bydlet',
       activities: 'moře, řeka, hory a výlety',
       excursions: 'Omiš, Brač, Cetina a dál',
+      winter: 'klid, moře a práce na dálku',
       about: 'kdo jsme a kde',
       village: 'kamenné domy nad mořem',
       history: 'od pirátů po dnešek',
@@ -136,6 +138,9 @@ const cs: UiDict = {
     sunsetTitle: 'Západy slunce',
     sunsetText: 'Říkáme, že jsou nejkrásnější na světě. Přijeďte a řekněte nám, jestli máme pravdu.',
     sunsetLink: 'Kdy slunce zapadá a kam se dívat',
+    winterTitle: 'Mimice v zimě',
+    winterText: 'Prázdné pláže, moře čiré jako sklo a klid, jaký v létě nenajdete. Na odpočinek, zotavení i práci na dálku.',
+    winterLink: 'Jak u nás vypadá zima',
     storiesTitle: 'Příběhy z místa',
     storiesNote: 'Příběhy sbíráme od místních. Znáte nějaký? Napište nám.',
     amen: {

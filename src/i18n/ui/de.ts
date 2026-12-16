@@ -10,6 +10,7 @@ const de: UiDict = {
   },
   pages: {
     home: 'Startseite',
+    winter: 'Mimice im Winter',
     about: 'Über Mimice',
     history: 'Geschichte',
     culture: 'Kultur & Feste',
@@ -51,6 +52,7 @@ const de: UiDict = {
       accommodation: 'wo Sie wohnen',
       activities: 'Meer, Fluss, Berge und Ausflüge',
       excursions: 'Omiš, Brač, Cetina und weiter',
+      winter: 'Ruhe, Meer und Arbeit aus der Ferne',
       about: 'wer wir sind und wo',
       village: 'Steinhäuser über dem Meer',
       history: 'von Piraten bis heute',
@@ -136,6 +138,9 @@ const de: UiDict = {
     sunsetTitle: 'Sonnenuntergänge',
     sunsetText: 'Wir sagen: die schönsten der Welt. Kommen Sie und sagen Sie uns, ob wir recht haben.',
     sunsetLink: 'Wann die Sonne untergeht und wo man zuschaut',
+    winterTitle: 'Mimice im Winter',
+    winterText: 'Leere Strände, glasklares Meer und eine Ruhe, die es im Sommer nicht gibt. Für Erholung, neue Kraft und Arbeit aus der Ferne.',
+    winterLink: 'So sieht der Winter bei uns aus',
     storiesTitle: 'Geschichten aus dem Ort',
     storiesNote: 'Wir sammeln Geschichten von Einheimischen. Kennen Sie eine? Schreiben Sie uns.',
     amen: {

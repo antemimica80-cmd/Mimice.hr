@@ -1,0 +1,33 @@
+---
+/** Kratki video bez zvuka, s posterom i opisom. Učitava se tek kad ga posjetitelj pokrene. */
+interface Props {
+  src: string;
+  poster: string;
+  opis: string;
+}
+const { src, poster, opis } = Astro.props;
+---
+<figure class="video">
+  <video controls muted playsinline loop preload="none" poster={poster} aria-label={opis}>
+    <source src={src} type="video/mp4" />
+  </video>
+  <figcaption>{opis}</figcaption>
+</figure>
+<style>
+  .video {
+    margin: var(--space-6) 0 0;
+  }
+  video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--radius, 0.75rem);
+    background: #0e2f40;
+    object-fit: cover;
+  }
+  figcaption {
+    margin-top: var(--space-2);
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+</style>
