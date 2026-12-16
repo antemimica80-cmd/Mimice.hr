@@ -3,6 +3,7 @@
  * Ručno crtana, shematska karta Mimica (nije u mjerilu).
  * Raspored je prema satelitskim snimkama Google Karata koje je poslao vlasnik (izvor 63),
  * a parking, dućan i pošta prema njegovoj poruci (izvor 62).
+ * Položaji galerije, Emija, Pere s mora, Vala i White Beach Bara ispravljeni prema oznakama vlasnika (izvor 88).
  * Restoran Val i Cafe bar Tam Tam ucrtani su uz oznaku „privremeno zatvoreno” (stanje na Google Kartama, prosinac 2026.).
  */
 import { useT, type Locale } from '@/i18n';
@@ -42,11 +43,11 @@ const d = (k: keyof typeof R) => (R[k] as Record<string, string>)[lang] ?? R[k].
 const OBJEKTI: { n: number; x: number; y: number; naziv: string; zatvoreno?: boolean }[] = [
   { n: 1, x: 196, y: 214, naziv: 'Caffe bar Puntari' },
   { n: 2, x: 168, y: 300, naziv: 'Caffe bar Kontra' },
-  { n: 3, x: 352, y: 312, naziv: 'Emi bar & restaurant' },
-  { n: 4, x: 384, y: 300, naziv: 'Caffe bar Pere s mora' },
+  { n: 3, x: 318, y: 300, naziv: 'Emi bar & restaurant' },
+  { n: 4, x: 248, y: 302, naziv: 'Caffe bar Pere s mora' },
   { n: 5, x: 548, y: 168, naziv: 'Carevi Dvori' },
-  { n: 6, x: 594, y: 330, naziv: 'Restoran Val', zatvoreno: true },
-  { n: 7, x: 590, y: 372, naziv: 'White Beach Bar (Kutleša)' },
+  { n: 6, x: 556, y: 330, naziv: 'Restoran Val', zatvoreno: true },
+  { n: 7, x: 552, y: 358, naziv: 'White Beach Bar (Kutleša)' },
   { n: 8, x: 648, y: 322, naziv: 'Cafe bar Tam Tam (Kutleša)', zatvoreno: true },
 ];
 const KUCE = [
@@ -71,7 +72,7 @@ const cestaD8 = 'M0 296 C70 286 130 262 200 256 C280 250 360 252 430 254 C520 25
     <text class="h small zeleno" x="244" y="108" text-anchor="end">{d('staza')}</text>
     <!-- Mije Mimice (gornja ulica) -->
     <path class="ulica" d="M110 150 C220 132 330 138 440 130 S640 126 820 112" stroke-width="3" />
-    <text class="tag" x="640" y="118">Mije Mimice</text>
+    <text class="tag" x="690" y="112">Mije Mimice</text>
     <!-- Svetoga Roka: od magistrale kod dućana, kroz mjesto, pokraj crkve, prema istoku -->
     <path class="ulica" d="M190 254 C230 236 290 222 360 214 C420 208 470 196 540 176 C620 154 720 142 820 136" stroke-width="3" />
     <text class="tag" x="282" y="214">Svetoga Roka</text>
@@ -171,9 +172,9 @@ const cestaD8 = 'M0 296 C70 286 130 262 200 256 C280 250 360 252 430 254 C520 25
     </g>
     <!-- Galerija Mimice (stara škola), gornji dio sela -->
     <g class="tocka galerija">
-      <rect x="716" y="128" width="22" height="18" rx="2" stroke-width="2" />
-      <path d="M720 142 l5 -6 l4 4 l3 -3 l3 5" stroke-width="1.4" />
-      <text class="h small" x="746" y="182" text-anchor="middle">{d('galerija')}</text>
+      <rect x="566" y="122" width="22" height="18" rx="2" stroke-width="2" />
+      <path d="M570 136 l5 -6 l4 4 l3 -3 l3 5" stroke-width="1.4" />
+      <text class="h small" x="577" y="110" text-anchor="middle">{d('galerija')}</text>
     </g>
     <!-- kafići i restorani -->
     {OBJEKTI.map((o) => (
@@ -211,12 +212,17 @@ const cestaD8 = 'M0 296 C70 286 130 262 200 256 C280 250 360 252 430 254 C520 25
     background: var(--paper);
     border: 1px solid var(--border);
   }
+  /* Na mobitelu cijela karta stane u širinu; natpisi su malo veći da ostanu čitljivi. */
   @media (max-width: 40rem) {
-    .ilu-karta {
-      overflow-x: auto;
+    .ilu-karta .h {
+      font-size: 26px;
     }
-    .ilu-karta > svg {
-      min-width: 38rem;
+    .ilu-karta .small,
+    .ilu-karta .tocka .lbl {
+      font-size: 22px;
+    }
+    .ilu-karta .tag {
+      font-size: 18px;
     }
   }
   .planina,
